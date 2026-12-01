@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제삽보사 도식</title>
+<style>
+:root{
+  --bg:#fbfaf7; --panel:#ffffff; --ink:#1f2328; --muted:#5d636b; --line:#d9d6cf;
+  --bu:#b4441c; --bu-soft:#f7e3d9; --sa:#1f56b8; --sa-soft:#dde7f7;
+  --qi:#7a5a00;
+  --l1:#f4efe4; --l2:#ece3d0; --l3:#e1d3b6;
+  --needle:#5b6470; --accent:#6b4f2a;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#17181b; --panel:#202226; --ink:#e7e5e0; --muted:#a3a7ad; --line:#3a3d43;
+    --bu:#f08a5d; --bu-soft:#3d2a21; --sa:#7fa8ef; --sa-soft:#1f2a3d;
+    --qi:#e0bf5f;
+    --l1:#2a2823; --l2:#332f27; --l3:#3d372b;
+    --needle:#b7bec8; --accent:#d4b58a;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#17181b; --panel:#202226; --ink:#e7e5e0; --muted:#a3a7ad; --line:#3a3d43;
+  --bu:#f08a5d; --bu-soft:#3d2a21; --sa:#7fa8ef; --sa-soft:#1f2a3d;
+  --qi:#e0bf5f;
+  --l1:#2a2823; --l2:#332f27; --l3:#3d372b;
+  --needle:#b7bec8; --accent:#d4b58a;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.7;font-size:16px}
+.hz{font-family:"Noto Serif KR","Batang","Noto Serif CJK TC",serif}
+main{max-width:1000px;margin:0 auto;padding:32px 16px 64px}
+header h1{font-size:1.9rem;margin:0 0 4px;letter-spacing:-.01em}
+header .sub{color:var(--muted);margin:0 0 20px}
+h2{font-size:1.3rem;margin:44px 0 6px;padding-top:8px;border-top:1px solid var(--line)}
+h2 .no{color:var(--accent);margin-right:6px}
+h3{font-size:1.05rem;margin:18px 0 6px}
+p.lead{color:var(--muted);margin:0 0 14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:720px){.grid2{grid-template-columns:1fr}}
+svg{width:100%;height:auto;display:block}
+.cap{font-size:.86rem;color:var(--muted);margin-top:8px}
+.tag{display:inline-block;font-size:.78rem;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-right:4px}
+.bu{color:var(--bu)} .sa{color:var(--sa)}
+.bubg{background:var(--bu-soft)} .sabg{background:var(--sa-soft)}
+blockquote{margin:10px 0;padding:8px 14px;border-left:3px solid var(--accent);background:var(--panel);border-radius:0 8px 8px 0}
+blockquote .hz{display:block;color:var(--muted);font-size:.92rem}
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl:before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 16px 36px}
+.tl li:before{content:"";position:absolute;left:5px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--panel);border:3px solid var(--accent)}
+.tl .when{font-size:.8rem;color:var(--muted)}
+.tl b{font-weight:700}
+/* flow */
+.flow{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.flow .full{grid-column:1/-1}
+.step{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--panel);position:relative}
+.step .k{font-size:.78rem;color:var(--muted)}
+.step.bu-s{border-color:var(--bu);background:var(--bu-soft)}
+.step.sa-s{border-color:var(--sa);background:var(--sa-soft)}
+.down{text-align:center;color:var(--muted);font-size:1.1rem;line-height:1;margin:-2px 0}
+@media (max-width:720px){.flow{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:var(--panel);font-weight:700}
+.tw{overflow-x:auto}
+.note{font-size:.88rem;color:var(--muted)}
+footer{margin-top:48px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+a{color:var(--sa)}
+/* svg classes */
+.s-l1{fill:var(--l1)} .s-l2{fill:var(--l2)} .s-l3{fill:var(--l3)}
+.s-skin{stroke:var(--accent);stroke-width:2}
+.s-txt{fill:var(--ink);font-size:13px}
+.s-mut{fill:var(--muted);font-size:11.5px}
+.s-hz{font-family:"Noto Serif KR","Batang",serif}
+.s-needle{stroke:var(--needle);stroke-width:3;stroke-linecap:round}
+.s-handle{fill:var(--needle)}
+.s-bu{stroke:var(--bu);fill:none} .s-sa{stroke:var(--sa);fill:none}
+.f-bu{fill:var(--bu)} .f-sa{fill:var(--sa)} .f-qi{fill:var(--qi)}
+.s-qi{stroke:var(--qi);fill:none;stroke-width:2;stroke-dasharray:2 4}
+.thick{stroke-width:6} .thin{stroke-width:2;stroke-dasharray:6 5}
+.s-grid{stroke:var(--line);stroke-width:1}
+.s-ax{stroke:var(--muted);stroke-width:1.2}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="header-counter-bar" style="margin:6px 0;"><span class="page-view-counter" style="display:inline-flex;align-items:center;margin:0 4px;vertical-align:middle;" title="Views 열람 횟수"><a href="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/02_고전문헌_통합비교분석/중국침구자구법통감_제삽보사_도식/제삽보사_도식.html/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;"><img src="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/02_고전문헌_통합비교분석/중국침구자구법통감_제삽보사_도식/제삽보사_도식.html.svg?style=flat-square&label=%EC%A1%B0%ED%9A%8C%EC%88%98&color=2563eb&labelColor=0f172a" alt="Views" style="height:20px;vertical-align:middle;border-radius:3px;" /></a></span></div>
+  <h1>제삽보사 <span class="hz">(提插補瀉)</span> 도식</h1>
+  <p class="sub">『중국침구자구법통감(中國鍼灸刺灸法通鑑)』 제3편 자법 고대편 「2. 침자 보사 → (1) 보사 요소 → 9) 제삽」을 중심으로, 서질·소산화·투천량 조문을 함께 엮어 조작 과정을 그림으로 정리했다.</p>
+  <span class="tag">원전: 영추 관능 · 난경 78난</span><span class="tag">근대: 침구요결여안마십법 권1</span><span class="tag">확장: 금침부 소산화·투천량</span>
+</header>
+
+<!-- 1 -->
+<h2><span class="no">1</span>개념의 성립 — 출침·입침에서 제삽으로</h2>
+<p class="lead">『영추』의 “伸而迎之 / 微內而徐推之”는 본래 침을 넣고 빼는 동작을 가리킨 듯하며, 『난경』 78난이 이를 <b>득기 뒤의 밀어 넣기·들어 올리기</b>로 넓히면서 “제삽”이 한 쌍의 보사 요소가 되었다(통감의 해설).</p>
+<div class="card">
+<ol class="tl">
+  <li><span class="when">『영추(靈樞)』 「관능(官能)」</span><br>
+    <b class="sa">사</b>: 침을 들어 올려 맞이한다 <span class="hz">伸而迎之</span> · <b class="bu">보</b>: 살짝 넣어 천천히 민다 <span class="hz">微內而徐推之</span>
+    <div class="note">※ 통감 주[030-4]: 도장본 등에는 「微旋而徐推之」이므로 「微內」는 오식일 수 있음.</div></li>
+  <li><span class="when">『난경(難經)』 「칠십팔난(七十八難)」</span><br>
+    <span class="hz">得氣，因推而納之，是謂補；動而伸之，是謂瀉</span> — 득기 후 <b class="bu">밀어 넣음=보</b>, <b class="sa">움직여 들어 올림=사</b>. <b>제삽이 보사 요소로 성립</b>.</li>
+  <li><span class="when">금원(金元) 이후 「한열 자법」</span><br>
+    제삽을 명확·체계적으로 논한 글이 한열 자법에 많이 나타남. 『금침부(金鍼賦)』의 소산화 <span class="hz">慢提緊按</span>, 투천량 <span class="hz">緊提慢按</span>.</li>
+  <li><span class="when">『침구요결여안마십법(鍼灸要訣與按摩十法)』 권1</span><br>
+    천·인·지 3부 + 보·사법 제3~5결(<span class="hz">慢提緊按 / 退圓進方 / 入多出少</span>와 그 반대)로 조작을 정식화 → <b>이 문서 도식 2~4의 근거</b>.</li>
+  <li><span class="when">현대 (통감 「현대 연구 동향」)</span><br>
+    누씨: 얕은→깊은 곳으로 <b>강삽·경제</b> 반복=보, 깊은→얕은 곳으로 <b>강제·경삽</b> 반복=사. 강씨: 꽂을 때·올릴 때 <b>손가락 힘의 강약</b>으로 보사를 나눔. 흔히 염전 보사와 배합.</li>
+</ol>
+</div>
+
+<!-- 2 -->
+<h2><span class="no">2</span>천·인·지 3부와 제삽의 힘 배분</h2>
+<p class="lead">“처음 3푼 들어간 곳이 천부, 다시 3푼이 인부, 또 3푼이 지부. 위기는 천부에 있다.” 보법은 <b>천천히 들고 빠르게 눌러</b> 위의 기를 아래로 채우고, 사법은 <b>빠르게 들고 천천히 눌러</b> 지부의 기를 천부로 빼낸다.</p>
+<div class="grid2">
+  <div class="card">
+    <svg viewBox="0 0 360 390" role="img" aria-label="보법 慢提緊按 도식">
+      <defs>
+        <marker id="abu" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="f-bu"/></marker>
+        <marker id="aqi" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="f-qi"/></marker>
+      </defs>
+      <text x="180" y="20" text-anchor="middle" class="s-txt" style="font-weight:700;font-size:15px;fill:var(--bu)">보법 제3결 · 慢提緊按</text>
+      <rect x="20" y="70" width="320" height="80" class="s-l1"/>
+      <rect x="20" y="150" width="320" height="80" class="s-l2"/>
+      <rect x="20" y="230" width="320" height="80" class="s-l3"/>
+      <line x1="20" y1="70" x2="340" y2="70" class="s-skin"/>
+      <text x="336" y="64" text-anchor="end" class="s-mut">피부</text>
+      <text x="28" y="100" class="s-txt s-hz">天部</text><text x="28" y="117" class="s-mut">0–3푼 · 衛氣</text>
+      <text x="28" y="180" class="s-txt s-hz">人部</text><text x="28" y="197" class="s-mut">3–6푼</text>
+      <text x="28" y="260" class="s-txt s-hz">地部</text><text x="28" y="277" class="s-mut">6–9푼 · 營分</text>
+      <rect x="168" y="30" width="14" height="36" rx="3" class="s-handle"/>
+      <line x1="175" y1="66" x2="175" y2="285" class="s-needle"/>
+      <!-- qi -->
+      <path d="M140,92 C128,160 128,220 140,282" class="s-qi" marker-end="url(#aqi)"/>
+      <!-- press thick -->
+      <line x1="215" y1="88" x2="215" y2="272" class="s-bu thick" marker-end="url(#abu)"/>
+      <text x="226" y="170" class="s-txt s-hz" style="fill:var(--bu);font-weight:700">緊按</text>
+      <text x="226" y="186" class="s-mut">빠르고 세게</text>
+      <!-- lift thin -->
+      <line x1="290" y1="272" x2="290" y2="92" class="s-bu thin" marker-end="url(#abu)"/>
+      <text x="298" y="210" class="s-txt s-hz" style="fill:var(--bu)">慢提</text>
+      <text x="298" y="226" class="s-mut">천천히</text>
+      <text x="180" y="336" text-anchor="middle" class="s-txt s-hz" style="fill:var(--qi)">上氣填入下部 · 從衛取氣</text>
+      <text x="180" y="356" text-anchor="middle" class="s-mut">들 때 아래 기가 새지 않고, 누를 때 위 기가 아래로 채워짐</text>
+      <text x="180" y="376" text-anchor="middle" class="s-mut">※ 반드시 비벼 돌린(搓轉) 뒤에 시행</text>
+    </svg>
+  </div>
+  <div class="card" >
+    <svg viewBox="0 0 360 390" role="img" aria-label="사법 緊提慢按 도식">
+      <defs>
+        <marker id="asa" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="f-sa"/></marker>
+        <marker id="aqi2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="f-qi"/></marker>
+      </defs>
+      <text x="180" y="20" text-anchor="middle" class="s-txt" style="font-weight:700;font-size:15px;fill:var(--sa)">사법 제3결 · 緊提慢按</text>
+      <rect x="20" y="70" width="320" height="80" class="s-l1"/>
+      <rect x="20" y="150" width="320" height="80" class="s-l2"/>
+      <rect x="20" y="230" width="320" height="80" class="s-l3"/>
+      <line x1="20" y1="70" x2="340" y2="70" class="s-skin"/>
+      <text x="336" y="64" text-anchor="end" class="s-mut">피부</text>
+      <text x="28" y="100" class="s-txt s-hz">天部</text><text x="28" y="117" class="s-mut">0–3푼 · 衛部</text>
+      <text x="28" y="180" class="s-txt s-hz">人部</text><text x="28" y="197" class="s-mut">3–6푼</text>
+      <text x="28" y="260" class="s-txt s-hz">地部</text><text x="28" y="277" class="s-mut">6–9푼 · 營</text>
+      <rect x="168" y="30" width="14" height="36" rx="3" class="s-handle"/>
+      <line x1="175" y1="66" x2="175" y2="285" class="s-needle"/>
+      <path d="M140,282 C128,220 128,140 140,52" class="s-qi" marker-end="url(#aqi2)"/>
+      <!-- lift thick -->
+      <line x1="215" y1="272" x2="215" y2="88" class="s-sa thick" marker-end="url(#asa)"/>
+      <text x="226" y="170" class="s-txt s-hz" style="fill:var(--sa);font-weight:700">緊提</text>
+      <text x="226" y="186" class="s-mut">빠르고 세게</text>
+      <line x1="290" y1="92" x2="290" y2="272" class="s-sa thin" marker-end="url(#asa)"/>
+      <text x="298" y="210" class="s-txt s-hz" style="fill:var(--sa)">慢按</text>
+      <text x="298" y="226" class="s-mut">천천히</text>
+      <text x="180" y="336" text-anchor="middle" class="s-txt s-hz" style="fill:var(--qi)">地部之氣泄出天部 · 從營置氣</text>
+      <text x="180" y="356" text-anchor="middle" class="s-mut">들 때 아래 기가 위로 나가고, 누를 때 위의 사기가 들지 않음</text>
+      <text x="180" y="376" text-anchor="middle" class="s-mut">※ 비벼 돌림을 조금 늦춘 뒤 제안(提按)</text>
+    </svg>
+  </div>
+</div>
+<p class="cap">굵은 실선 = 힘을 주어 빠르게 하는 방향, 가는 점선 = 가볍고 느리게 하는 방향, 점 화살표 = 기의 이동. 3푼 단위의 층 구분은 『침구요결여안마십법』의 표현을 따랐으며 실제 자입 깊이는 혈위·체질에 따라 달라진다.</p>
+
+<!-- 3 -->
+<h2><span class="no">3</span>삼진일퇴·삼퇴일진 — 시간에 따른 침의 깊이</h2>
+<p class="lead">보법 제5결 <span class="hz">入多出少(三進一退)</span>: 침을 천부로 한 번 들고 세 번 눌러 천→인→지로. 사법 제5결 <span class="hz">出多入少(三退一進)</span>: 지부까지 한 번 꽂고 세 번 들어 지→인→천으로. 도식은 이 조문을 단계화한 것이다.</p>
+<div class="grid2">
+  <div class="card">
+    <svg viewBox="0 0 360 300" role="img" aria-label="삼진일퇴 깊이-시간 그래프">
+      <text x="180" y="18" text-anchor="middle" class="s-txt" style="font-weight:700;fill:var(--bu)">보 · 三進一退 (按 3 : 提 1)</text>
+      <rect x="60" y="50" width="285" height="66" class="s-l1"/>
+      <rect x="60" y="116" width="285" height="66" class="s-l2"/>
+      <rect x="60" y="182" width="285" height="66" class="s-l3"/>
+      <line x1="60" y1="50" x2="345" y2="50" class="s-skin"/>
+      <line x1="60" y1="40" x2="60" y2="262" class="s-ax"/>
+      <line x1="60" y1="262" x2="345" y2="262" class="s-ax"/>
+      <text x="8" y="54" class="s-mut">피부 0</text>
+      <text x="8" y="87" class="s-txt s-hz">天部</text>
+      <text x="8" y="153" class="s-txt s-hz">人部</text>
+      <text x="8" y="219" class="s-txt s-hz">地部</text>
+      <text x="345" y="280" text-anchor="end" class="s-mut">시간 →</text>
+      <text x="22" y="276" class="s-mut">깊이↓</text>
+      <!-- cycle 1 -->
+      <line x1="64" y1="64" x2="76" y2="116" class="s-bu" stroke-width="5"/>
+      <line x1="76" y1="116" x2="96" y2="116" class="s-bu" stroke-width="2"/>
+      <line x1="96" y1="116" x2="108" y2="182" class="s-bu" stroke-width="5"/>
+      <line x1="108" y1="182" x2="128" y2="182" class="s-bu" stroke-width="2"/>
+      <line x1="128" y1="182" x2="140" y2="244" class="s-bu" stroke-width="5"/>
+      <line x1="140" y1="244" x2="158" y2="244" class="s-bu" stroke-width="2"/>
+      <line x1="158" y1="244" x2="226" y2="64" class="s-bu thin"/>
+      <!-- cycle 2 -->
+      <line x1="226" y1="64" x2="238" y2="116" class="s-bu" stroke-width="5"/>
+      <line x1="238" y1="116" x2="258" y2="116" class="s-bu" stroke-width="2"/>
+      <line x1="258" y1="116" x2="270" y2="182" class="s-bu" stroke-width="5"/>
+      <line x1="270" y1="182" x2="290" y2="182" class="s-bu" stroke-width="2"/>
+      <line x1="290" y1="182" x2="302" y2="244" class="s-bu" stroke-width="5"/>
+      <line x1="302" y1="244" x2="330" y2="244" class="s-bu" stroke-width="2"/>
+      <text x="80" y="100" class="s-txt" style="fill:var(--bu);font-size:12px">按①</text>
+      <text x="112" y="168" class="s-txt" style="fill:var(--bu);font-size:12px">按②</text>
+      <text x="106" y="236" class="s-txt" style="fill:var(--bu);font-size:12px">按③</text>
+      <text x="208" y="170" class="s-txt" style="fill:var(--bu);font-size:12px">提(一退)</text>
+      <text x="208" y="185" class="s-mut">천천히</text>
+    </svg>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 360 300" role="img" aria-label="삼퇴일진 깊이-시간 그래프">
+      <text x="180" y="18" text-anchor="middle" class="s-txt" style="font-weight:700;fill:var(--sa)">사 · 三退一進 (按 1 : 提 3)</text>
+      <rect x="60" y="50" width="285" height="66" class="s-l1"/>
+      <rect x="60" y="116" width="285" height="66" class="s-l2"/>
+      <rect x="60" y="182" width="285" height="66" class="s-l3"/>
+      <line x1="60" y1="50" x2="345" y2="50" class="s-skin"/>
+      <line x1="60" y1="40" x2="60" y2="262" class="s-ax"/>
+      <line x1="60" y1="262" x2="345" y2="262" class="s-ax"/>
+      <text x="8" y="54" class="s-mut">피부 0</text>
+      <text x="8" y="87" class="s-txt s-hz">天部</text>
+      <text x="8" y="153" class="s-txt s-hz">人部</text>
+      <text x="8" y="219" class="s-txt s-hz">地部</text>
+      <text x="345" y="280" text-anchor="end" class="s-mut">시간 →</text>
+      <text x="22" y="276" class="s-mut">깊이↓</text>
+      <!-- cycle 1 -->
+      <line x1="64" y1="64" x2="132" y2="244" class="s-sa thin"/>
+      <line x1="132" y1="244" x2="150" y2="244" class="s-sa" stroke-width="2"/>
+      <line x1="150" y1="244" x2="162" y2="182" class="s-sa" stroke-width="5"/>
+      <line x1="162" y1="182" x2="182" y2="182" class="s-sa" stroke-width="2"/>
+      <line x1="182" y1="182" x2="194" y2="116" class="s-sa" stroke-width="5"/>
+      <line x1="194" y1="116" x2="214" y2="116" class="s-sa" stroke-width="2"/>
+      <line x1="214" y1="116" x2="226" y2="64" class="s-sa" stroke-width="5"/>
+      <line x1="226" y1="64" x2="240" y2="64" class="s-sa" stroke-width="2"/>
+      <!-- cycle 2 -->
+      <line x1="240" y1="64" x2="308" y2="244" class="s-sa thin"/>
+      <line x1="308" y1="244" x2="322" y2="244" class="s-sa" stroke-width="2"/>
+      <line x1="322" y1="244" x2="334" y2="182" class="s-sa" stroke-width="5"/>
+      <text x="66" y="218" class="s-mut">천천히</text>
+      <text x="66" y="236" class="s-txt" style="fill:var(--sa);font-size:12px">按(一進)</text>
+      <text x="160" y="236" class="s-txt" style="fill:var(--sa);font-size:12px">提①</text>
+      <text x="190" y="170" class="s-txt" style="fill:var(--sa);font-size:12px">提②</text>
+      <text x="192" y="92" class="s-txt" style="fill:var(--sa);font-size:12px">提③</text>
+    </svg>
+  </div>
+</div>
+<p class="cap">굵은 선 = 빠르고 힘 있게(緊), 점선 = 느리고 가볍게(慢), 가는 수평선 = 해당 층에서 잠시 머묾. 통감의 서질 조 【안】은 후대에 “삼진일퇴”를 <span class="hz">徐而疾</span>(보), “삼퇴일진”을 <span class="hz">疾而徐</span>(사)로 삼아 서질 관계를 수량화했다고 설명한다.</p>
+
+<!-- 4 -->
+<h2><span class="no">4</span>퇴원진방 · 퇴방진원 — 침 구멍의 모양</h2>
+<p class="lead">보법 제4결 <span class="hz">退圓進方</span>, 사법 제4결 <span class="hz">退方進圓</span>. “원(圓)”은 침을 곧게 움직여 침 구멍에 틈이 없게 하는 것, “방(方)”은 기가 사방을 채우거나 침 구멍을 따라 새어 나가게 하는 것이다. 아래는 침 구멍 단면을 모식화한 해석도이다.</p>
+<div class="grid2">
+  <div class="card">
+    <svg viewBox="0 0 360 210" role="img" aria-label="보법 퇴원진방 모식도">
+      <defs><marker id="m4b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10z" class="f-bu"/></marker></defs>
+      <text x="180" y="20" text-anchor="middle" class="s-txt" style="font-weight:700;fill:var(--bu)">보 · 退圓進方</text>
+      <circle cx="95" cy="95" r="34" fill="none" class="s-bu" stroke-width="2.5"/>
+      <circle cx="95" cy="95" r="5" class="f-bu"/>
+      <text x="95" y="152" text-anchor="middle" class="s-txt">물러날 때 圓</text>
+      <text x="95" y="170" text-anchor="middle" class="s-mut">提針要直 · 침 구멍에 틈 없음</text>
+      <text x="95" y="186" text-anchor="middle" class="s-mut">→ 아래 기가 위로 새지 않음</text>
+      <rect x="236" y="61" width="68" height="68" fill="none" class="s-bu" stroke-width="2.5"/>
+      <circle cx="270" cy="95" r="5" class="f-bu"/>
+      <line x1="270" y1="95" x2="270" y2="70" class="s-bu" stroke-width="2" marker-end="url(#m4b)"/>
+      <line x1="270" y1="95" x2="270" y2="120" class="s-bu" stroke-width="2" marker-end="url(#m4b)"/>
+      <line x1="270" y1="95" x2="245" y2="95" class="s-bu" stroke-width="2" marker-end="url(#m4b)"/>
+      <line x1="270" y1="95" x2="295" y2="95" class="s-bu" stroke-width="2" marker-end="url(#m4b)"/>
+      <text x="270" y="152" text-anchor="middle" class="s-txt">나아갈 때 方</text>
+      <text x="270" y="170" text-anchor="middle" class="s-mut">氣填四周</text>
+      <text x="270" y="186" text-anchor="middle" class="s-mut">→ 위 기가 아래로 더해 들어감</text>
+    </svg>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 360 210" role="img" aria-label="사법 퇴방진원 모식도">
+      <defs><marker id="m4s" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10z" class="f-sa"/></marker></defs>
+      <text x="180" y="20" text-anchor="middle" class="s-txt" style="font-weight:700;fill:var(--sa)">사 · 退方進圓</text>
+      <circle cx="95" cy="95" r="34" fill="none" class="s-sa" stroke-width="2.5"/>
+      <circle cx="95" cy="95" r="5" class="f-sa"/>
+      <text x="95" y="152" text-anchor="middle" class="s-txt">나아갈 때 圓</text>
+      <text x="95" y="170" text-anchor="middle" class="s-mut">進針要直</text>
+      <text x="95" y="186" text-anchor="middle" class="s-mut">→ 위의 사기가 아래로 들지 않음</text>
+      <rect x="236" y="61" width="68" height="68" fill="none" class="s-sa" stroke-width="2.5"/>
+      <circle cx="270" cy="95" r="5" class="f-sa"/>
+      <line x1="270" y1="95" x2="270" y2="70" class="s-sa" stroke-width="2" marker-end="url(#m4s)"/>
+      <line x1="270" y1="95" x2="270" y2="120" class="s-sa" stroke-width="2" marker-end="url(#m4s)"/>
+      <line x1="270" y1="95" x2="245" y2="95" class="s-sa" stroke-width="2" marker-end="url(#m4s)"/>
+      <line x1="270" y1="95" x2="295" y2="95" class="s-sa" stroke-width="2" marker-end="url(#m4s)"/>
+      <text x="270" y="152" text-anchor="middle" class="s-txt">물러날 때 方</text>
+      <text x="270" y="170" text-anchor="middle" class="s-mut">退針要方</text>
+      <text x="270" y="186" text-anchor="middle" class="s-mut">→ 아래 사기가 침 구멍 따라 샘</text>
+    </svg>
+  </div>
+</div>
+<p class="cap">원문은 “이 결은 『내경』의 옛 법으로, 들어 올리고 누르는 수법을 행할 때 가장 유념해야 한다”고 한다. 원·방을 단면 모양으로 그린 것은 이해를 돕기 위한 해석이다. (보법 제4결 「曰故進方」은 「故曰進方」으로 읽음 — 통감 주[030-7])</p>
+
+<!-- 5 -->
+<h2><span class="no">5</span>제삽보사 시술 과정 흐름도</h2>
+<p class="lead">『영추』 관능의 보·사 서술, 『난경』 78난의 “득기 후”, 『침구요결여안마십법』 제3~5결을 시간 순서로 이어 붙인 종합 흐름이다.</p>
+<div class="flow">
+  <div class="step full"><div class="k">① 자입</div>혈위에 진침하여 천부에 둔다. <span class="note">(사법은 지부까지 한 번에 꽂는 방식 — 제5결)</span></div>
+  <div class="down full">↓</div>
+  <div class="step full"><div class="k">② 득기 <span class="hz">得氣</span></div>『난경』 78난: 제삽 보사는 <b>득기한 뒤</b> 시행한다. 먼저 비벼 돌려(搓轉) 기를 이끈다.</div>
+  <div class="down full">↓ 허실 판단</div>
+  <div class="step bu-s"><div class="k">③ 보 — 제3결 <span class="hz">慢提緊按</span></div>천천히 들고, 빠르게 세게 누른다. <br><span class="note">搓轉 뒤에 시행</span></div>
+  <div class="step sa-s"><div class="k">③ 사 — 제3결 <span class="hz">緊提慢按</span></div>빠르게 세게 들고, 천천히 누른다. <br><span class="note">搓轉을 조금 늦춘 뒤 시행</span></div>
+  <div class="step bu-s"><div class="k">④ 보 — 제4결 <span class="hz">退圓進方</span></div>들 때 곧게(틈 없이), 누를 때 사방을 채우듯.</div>
+  <div class="step sa-s"><div class="k">④ 사 — 제4결 <span class="hz">退方進圓</span></div>누를 때 곧게, 들 때 사방으로 열어 빼듯.</div>
+  <div class="step bu-s"><div class="k">⑤ 보 — 제5결 <span class="hz">入多出少 · 三進一退</span></div>천부로 한 번 들고 → 천→인→지로 세 번 누른다. 필요한 만큼 되풀이.</div>
+  <div class="step sa-s"><div class="k">⑤ 사 — 제5결 <span class="hz">出多入少 · 三退一進</span></div>지부로 한 번 꽂고 → 지→인→천으로 세 번 든다. 필요한 만큼 되풀이.</div>
+  <div class="step bu-s"><div class="k">⑥ 기대 반응</div>위의 기가 아래로 채워짐(從衛取氣). 한열 자법으로 확장하면 침 아래 열감.</div>
+  <div class="step sa-s"><div class="k">⑥ 기대 반응</div>지부의 기가 천부로 빠짐(從營置氣), 사기가 저절로 샘. 확장하면 서늘함.</div>
+  <div class="step bu-s"><div class="k">⑦ 출침 (『영추』 관능 보법)</div><span class="hz">氣下而疾出之，推其皮，蓋其外門</span> — 기가 내려오면 빨리 빼고 피부를 밀어 바깥 문을 덮는다.</div>
+  <div class="step sa-s"><div class="k">⑦ 출침 (『영추』 관능 사법)</div><span class="hz">伸而迎之，遙大其穴</span> — 끌어 올려 맞이하고 혈을 흔들어 크게 하여 기가 빨리 나가게 한다.</div>
+</div>
+<p class="cap">⑦은 제삽 조(9))가 아니라 같은 책 서질 조에 인용된 『영추』 「관능」의 보·사 서술에서 가져와 과정을 완결한 것이다. 개합(開闔) 보사와 겹치는 부분이다.</p>
+
+<!-- 6 -->
+<h2><span class="no">6</span>보·사 대조표</h2>
+<div class="tw">
+<table>
+  <thead><tr><th style="width:18%">항목</th><th class="bu" style="width:41%">보법 (補)</th><th class="sa">사법 (瀉)</th></tr></thead>
+  <tbody>
+    <tr><td>『영추』 관능</td><td class="hz">微內(旋)而徐推之</td><td class="hz">伸而迎之</td></tr>
+    <tr><td>『난경』 78난</td><td><span class="hz">推而納之</span> — 밀어 넣음</td><td><span class="hz">動而伸之</span> — 움직여 들어 올림</td></tr>
+    <tr><td>힘·속도 (제3결)</td><td><span class="hz">慢提緊按</span> 느리게 들고 세게 누름</td><td><span class="hz">緊提慢按</span> 세게 들고 느리게 누름</td></tr>
+    <tr><td>침 구멍 (제4결)</td><td><span class="hz">退圓進方</span></td><td><span class="hz">退方進圓</span></td></tr>
+    <tr><td>횟수 비 (제5결)</td><td><span class="hz">三進一退</span> (按3 : 提1), 천→인→지</td><td><span class="hz">三退一進</span> (按1 : 提3), 지→인→천</td></tr>
+    <tr><td>기의 방향</td><td><span class="hz">從衛取氣</span> 위→아래, 영분으로 더함</td><td><span class="hz">從營置氣</span> 지부→천부로 내보냄</td></tr>
+    <tr><td>서질과의 대응</td><td><span class="hz">徐而疾</span> (삼진일퇴)</td><td><span class="hz">疾而徐</span> (삼퇴일진)</td></tr>
+    <tr><td>현대 정의</td><td>얕→깊 강삽·경제 반복 (누씨) / 꽂을 때 힘 세게 (강씨)</td><td>깊→얕 강제·경삽 반복 (누씨) / 올릴 때 힘 세게 (강씨)</td></tr>
+    <tr><td>한열 자법으로 확장</td><td>소산화: 先淺後深, 九陽, <span class="hz">慢提緊按</span>, 열이 이르면 침 구멍을 막음</td><td>투천량: 先深後淺, 六陰, <span class="hz">緊提慢按</span>, 천천히 침을 듦</td></tr>
+  </tbody>
+</table>
+</div>
+
+<!-- 7 -->
+<h2><span class="no">7</span>확장: 소산화·투천량의 층별 진행</h2>
+<p class="lead">『금침부』·『침구대성』 「삼구양씨보사」에서 제삽 보사는 천·인·지 3층을 오가는 복합 수법으로 커진다. 통감은 『침구문대』의 “一退三飛”가 보법과 완전히 같다고 안(按)을 달았다.</p>
+<div class="grid2">
+  <div class="card">
+    <svg viewBox="0 0 360 240" role="img" aria-label="소산화 층별 진행">
+      <defs><marker id="m7b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10z" class="f-bu"/></marker></defs>
+      <text x="180" y="18" text-anchor="middle" class="s-txt" style="font-weight:700;fill:var(--bu)">燒山火 · 先淺後深 · 九陽</text>
+      <rect x="20" y="40" width="320" height="50" class="s-l1"/><rect x="20" y="90" width="320" height="50" class="s-l2"/><rect x="20" y="140" width="320" height="50" class="s-l3"/>
+      <text x="28" y="70" class="s-txt s-hz">天</text><text x="28" y="120" class="s-txt s-hz">人</text><text x="28" y="170" class="s-txt s-hz">地</text>
+      <g class="s-bu" stroke-width="3">
+        <line x1="70" y1="65" x2="70" y2="82" marker-end="url(#m7b)"/><line x1="82" y1="65" x2="82" y2="82" marker-end="url(#m7b)"/><line x1="94" y1="65" x2="94" y2="82" marker-end="url(#m7b)"/>
+        <line x1="150" y1="113" x2="150" y2="132" marker-end="url(#m7b)"/><line x1="162" y1="113" x2="162" y2="132" marker-end="url(#m7b)"/><line x1="174" y1="113" x2="174" y2="132" marker-end="url(#m7b)"/>
+        <line x1="230" y1="163" x2="230" y2="182" marker-end="url(#m7b)"/><line x1="242" y1="163" x2="242" y2="182" marker-end="url(#m7b)"/><line x1="254" y1="163" x2="254" y2="182" marker-end="url(#m7b)"/>
+      </g>
+      <path d="M100,74 L140,110" class="s-bu" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <path d="M180,124 L220,160" class="s-bu" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <path d="M262,178 C320,150 320,80 270,60" class="s-bu thin" marker-end="url(#m7b)"/>
+      <text x="312" y="124" class="s-mut">一退</text>
+      <text x="180" y="212" text-anchor="middle" class="s-mut">층마다 緊按 3회 → 지부에서 한 번에 천부로 물림</text>
+      <text x="180" y="230" text-anchor="middle" class="s-mut">3차례 반복 = 九陽 · 열이 이르면 침 구멍을 막음</text>
+    </svg>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 360 240" role="img" aria-label="투천량 층별 진행">
+      <defs><marker id="m7s" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10z" class="f-sa"/></marker></defs>
+      <text x="180" y="18" text-anchor="middle" class="s-txt" style="font-weight:700;fill:var(--sa)">透天涼 · 先深後淺 · 六陰</text>
+      <rect x="20" y="40" width="320" height="50" class="s-l1"/><rect x="20" y="90" width="320" height="50" class="s-l2"/><rect x="20" y="140" width="320" height="50" class="s-l3"/>
+      <text x="28" y="70" class="s-txt s-hz">天</text><text x="28" y="120" class="s-txt s-hz">人</text><text x="28" y="170" class="s-txt s-hz">地</text>
+      <path d="M60,50 C80,80 80,150 70,175" class="s-sa thin" marker-end="url(#m7s)"/>
+      <text x="84" y="110" class="s-mut">一進</text>
+      <g class="s-sa" stroke-width="3">
+        <line x1="120" y1="182" x2="120" y2="163" marker-end="url(#m7s)"/><line x1="132" y1="182" x2="132" y2="163" marker-end="url(#m7s)"/>
+        <line x1="200" y1="132" x2="200" y2="113" marker-end="url(#m7s)"/><line x1="212" y1="132" x2="212" y2="113" marker-end="url(#m7s)"/>
+        <line x1="280" y1="82" x2="280" y2="63" marker-end="url(#m7s)"/><line x1="292" y1="82" x2="292" y2="63" marker-end="url(#m7s)"/>
+      </g>
+      <path d="M140,166 L190,130" class="s-sa" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <path d="M220,116 L270,80" class="s-sa" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <text x="180" y="212" text-anchor="middle" class="s-mut">지부로 한 번에 꽂음 → 층마다 緊提 2회씩 천부로</text>
+      <text x="180" y="230" text-anchor="middle" class="s-mut">3차례 = 3進 6退 = 六陰 (『침구문대』 “一飛二退”)</text>
+    </svg>
+  </div>
+</div>
+<p class="cap">구양(九陽)·육음(六陰)의 층별 배분은 『침구문대』 조문(“이와 같이 3차례 하면 3번 물러나고 9번 나아감 / 3번 나아가고 6번 물러남”)에 따른 모식이다. 주치: 소산화 — 완마(頑麻)·냉비(冷痹), 투천량 — 기열(肌熱)·골증(骨蒸) (『금침부』).</p>
+
+<!-- 8 -->
+<h2><span class="no">8</span>현대 연구에서 보고된 효과 (통감 「현대 연구 동향」 요약)</h2>
+<div class="tw">
+<table>
+  <thead><tr><th style="width:16%">연구</th><th>관찰 내용</th><th style="width:30%">결과</th></tr></thead>
+  <tbody>
+    <tr><td>오씨 1980 [3]</td><td>제삽 보사법과 혈위 온도</td><td><span class="bu">보: 0.4–3.5℃ 상승</span>(수 분–10분 지속, 열감) · <span class="sa">사: 0.3–1.5℃ 하강</span>(2–4분, 서늘함)</td></tr>
+    <tr><td>하씨 1983 [4]</td><td>위·십이지장 궤양, 족삼리(우) 자침 → 양구·하거허 혈관 용적 맥파·장명음</td><td>보: 맥파 진폭 상승 68.4%, 장명음 약화 · 사: 맥파 하강 50.6%, 장명음 강화</td></tr>
+    <tr><td>하씨 1985 [5]</td><td>비위병 환자 위전도</td><td>주파수 차이 없음(P&gt;0.05), 진폭 차이 유의(P&lt;0.05) — 보 상승, 사 하강</td></tr>
+    <tr><td>사씨 1987 [6]</td><td>근전도기 개조로 국소 생체 전위 기록</td><td>득기 시 전위 변화 출현, 수법 중지 후 수 초 내 소실, 기지병소 시 병소에도 전위 변화</td></tr>
+    <tr><td>추씨 1990 [7]</td><td>뇌경색, 양경 6혈 제삽 보사 vs 카란편</td><td>유효율 93.75% vs 83.87% (P&lt;0.05), 혈액 유변학 지표 개선</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">번호는 통감 해당 절의 참고문헌 번호. 1980–90년대 소규모 연구로, 무작위 배정·맹검 등 설계 정보가 원문에 충분히 제시되어 있지 않아 근거 수준은 제한적이다.</p>
+
+<footer>
+  <b>근거 위치</b><br>
+  · 『중국침구자구법통감』 제3편 자법 고대편 — 2. 침자 보사 › (1) 보사 요소 › 9) 제삽 (원서 p.189–191), 1) 서질 (p.165–166), 6. 한열 자법 › (1) 한열 보사법·(2) 소산화·투천량 (p.223–227)<br>
+  · 원문 인용은 통감 번역본의 한문 원문을 그대로 옮겼고, 3푼 단위 층 구분·원/방 단면·그래프의 시간 축은 조문을 시각화하기 위한 모식이다.<br>
+  작성 2026-12-01
+</footer>
+</main>
+</body>
+</html>
