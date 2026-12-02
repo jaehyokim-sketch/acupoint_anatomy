@@ -162,7 +162,11 @@ def same_text_or_bytes(a: Path, b: Path) -> bool:
         x, y = a.read_bytes(), b.read_bytes()
     except OSError:
         return False
-    return x == y or x.replace(b"\r\n", b"\n") == y.replace(b"\r\n", b"\n")
+    if x == y:
+        return True
+    # 줄바꿈(CRLF/LF)과 파일 끝 개행 유무만 다르면 같은 내용으로 본다(2026-12-03: 역방향 점검 오탐 30건)
+    norm = lambda b: b.replace(b"\r\n", b"\n").rstrip(b"\r\n")
+    return norm(x) == norm(y)
 
 
 def backup(path: Path, label: str, stamp: str):
@@ -348,7 +352,8 @@ def drive_newer(repo_info, my_drive: Path):
             if not l.is_file():
                 continue
             ds, ls = d.stat(), l.stat()
-            if ds.st_mtime > ls.st_mtime + 2 and (ds.st_size != ls.st_size or not same_text_or_bytes(d, l)):
+            # 크기만으로 '다름'을 판정하지 않는다(줄바꿈 변환만으로도 크기가 달라짐) — 내용 비교로만 판단
+            if ds.st_mtime > ls.st_mtime + 2 and not same_text_or_bytes(d, l):
                 newer.append(str(rel))
     return newer
 
