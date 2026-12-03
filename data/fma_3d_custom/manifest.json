@@ -1,0 +1,495 @@
+{
+  "_metadata": {
+    "description": "Custom FMA-indexed 3D scalp vessel meshes generated in BodyParts3D mm coordinate frame (+X=left, -X=right, -Y=anterior, +Z=superior)",
+    "skull_reference": "FMA:46565",
+    "skin_reference": "SMPL-X male BMI 20.0"
+  },
+  "concepts": {
+    "49586": {
+      "fma_id": 49586,
+      "name": "Occipital artery",
+      "side": "bilateral",
+      "kind": "artery",
+      "ta_id": "A12.2.05.030",
+      "parent_fma": null,
+      "right_fma": 49587,
+      "left_fma": 49588,
+      "file": "FMA49586_occipital_artery.obj",
+      "verts": 5308,
+      "faces": 10584,
+      "area_mm2": 3335.62,
+      "volume_mm3": 1218.89,
+      "bbox_mm": [
+        [
+          -65.82,
+          -94.84,
+          1475.04
+        ],
+        [
+          65.02,
+          17.67,
+          1638.19
+        ]
+      ]
+    },
+    "49587": {
+      "fma_id": 49587,
+      "name": "Right occipital artery",
+      "side": "right",
+      "kind": "artery",
+      "ta_id": "A12.2.05.030",
+      "parent_fma": 49586,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA49587_right_occipital_artery.obj",
+      "verts": 2654,
+      "faces": 5292,
+      "area_mm2": 1668.12,
+      "volume_mm3": 611.57,
+      "bbox_mm": [
+        [
+          -65.82,
+          -94.84,
+          1475.04
+        ],
+        [
+          -5.79,
+          17.67,
+          1638.19
+        ]
+      ]
+    },
+    "49588": {
+      "fma_id": 49588,
+      "name": "Left occipital artery",
+      "side": "left",
+      "kind": "artery",
+      "ta_id": "A12.2.05.030",
+      "parent_fma": 49586,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA49588_left_occipital_artery.obj",
+      "verts": 2654,
+      "faces": 5292,
+      "area_mm2": 1667.51,
+      "volume_mm3": 607.32,
+      "bbox_mm": [
+        [
+          5.78,
+          -94.84,
+          1475.04
+        ],
+        [
+          65.02,
+          17.45,
+          1638.0
+        ]
+      ]
+    },
+    "50802": {
+      "fma_id": 50802,
+      "name": "Occipital vein",
+      "side": "bilateral",
+      "kind": "vein",
+      "ta_id": "A12.3.04.013",
+      "parent_fma": null,
+      "right_fma": 51489,
+      "left_fma": 51490,
+      "file": "FMA50802_occipital_vein.obj",
+      "verts": 3672,
+      "faces": 7328,
+      "area_mm2": 2892.11,
+      "volume_mm3": 1125.28,
+      "bbox_mm": [
+        [
+          -65.78,
+          -101.08,
+          1467.01
+        ],
+        [
+          65.02,
+          17.22,
+          1632.45
+        ]
+      ]
+    },
+    "51489": {
+      "fma_id": 51489,
+      "name": "Right occipital vein",
+      "side": "right",
+      "kind": "vein",
+      "ta_id": "A12.3.04.013",
+      "parent_fma": 50802,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA51489_right_occipital_vein.obj",
+      "verts": 1836,
+      "faces": 3664,
+      "area_mm2": 1454.5,
+      "volume_mm3": 563.89,
+      "bbox_mm": [
+        [
+          -65.78,
+          -101.04,
+          1467.21
+        ],
+        [
+          -22.03,
+          17.22,
+          1632.45
+        ]
+      ]
+    },
+    "51490": {
+      "fma_id": 51490,
+      "name": "Left occipital vein",
+      "side": "left",
+      "kind": "vein",
+      "ta_id": "A12.3.04.013",
+      "parent_fma": 50802,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA51490_left_occipital_vein.obj",
+      "verts": 1836,
+      "faces": 3664,
+      "area_mm2": 1437.61,
+      "volume_mm3": 561.39,
+      "bbox_mm": [
+        [
+          21.91,
+          -101.08,
+          1467.01
+        ],
+        [
+          65.02,
+          16.74,
+          1632.13
+        ]
+      ]
+    },
+    "49650": {
+      "fma_id": 49650,
+      "name": "Superficial temporal artery",
+      "side": "bilateral",
+      "kind": "artery",
+      "ta_id": "A12.2.05.045",
+      "parent_fma": null,
+      "right_fma": 49651,
+      "left_fma": 49652,
+      "file": "FMA49650_superficial_temporal_artery.obj",
+      "verts": 5564,
+      "faces": 11080,
+      "area_mm2": 3414.24,
+      "volume_mm3": 1147.67,
+      "bbox_mm": [
+        [
+          -75.39,
+          -158.18,
+          1515.76
+        ],
+        [
+          75.17,
+          12.68,
+          1631.3
+        ]
+      ]
+    },
+    "49651": {
+      "fma_id": 49651,
+      "name": "Right superficial temporal artery",
+      "side": "right",
+      "kind": "artery",
+      "ta_id": "A12.2.05.045",
+      "parent_fma": 49650,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA49651_right_superficial_temporal_artery.obj",
+      "verts": 2782,
+      "faces": 5540,
+      "area_mm2": 1734.28,
+      "volume_mm3": 579.16,
+      "bbox_mm": [
+        [
+          -75.39,
+          -158.18,
+          1515.76
+        ],
+        [
+          -23.12,
+          12.68,
+          1631.3
+        ]
+      ]
+    },
+    "49652": {
+      "fma_id": 49652,
+      "name": "Left superficial temporal artery",
+      "side": "left",
+      "kind": "artery",
+      "ta_id": "A12.2.05.045",
+      "parent_fma": 49650,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA49652_left_superficial_temporal_artery.obj",
+      "verts": 2782,
+      "faces": 5540,
+      "area_mm2": 1679.96,
+      "volume_mm3": 568.5,
+      "bbox_mm": [
+        [
+          23.03,
+          -158.18,
+          1515.76
+        ],
+        [
+          75.17,
+          12.15,
+          1630.98
+        ]
+      ]
+    },
+    "50932": {
+      "fma_id": 50932,
+      "name": "Superficial temporal vein",
+      "side": "bilateral",
+      "kind": "vein",
+      "ta_id": null,
+      "parent_fma": null,
+      "right_fma": 50933,
+      "left_fma": 50934,
+      "file": "FMA50932_superficial_temporal_vein.obj",
+      "verts": 5052,
+      "faces": 10064,
+      "area_mm2": 3332.58,
+      "volume_mm3": 1225.31,
+      "bbox_mm": [
+        [
+          -75.45,
+          -158.2,
+          1514.04
+        ],
+        [
+          77.18,
+          13.36,
+          1632.73
+        ]
+      ]
+    },
+    "50933": {
+      "fma_id": 50933,
+      "name": "Right superficial temporal vein",
+      "side": "right",
+      "kind": "vein",
+      "ta_id": null,
+      "parent_fma": 50932,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA50933_right_superficial_temporal_vein.obj",
+      "verts": 2526,
+      "faces": 5032,
+      "area_mm2": 1656.31,
+      "volume_mm3": 610.79,
+      "bbox_mm": [
+        [
+          -75.45,
+          -158.2,
+          1514.22
+        ],
+        [
+          -21.47,
+          13.36,
+          1632.73
+        ]
+      ]
+    },
+    "50934": {
+      "fma_id": 50934,
+      "name": "Left superficial temporal vein",
+      "side": "left",
+      "kind": "vein",
+      "ta_id": null,
+      "parent_fma": 50932,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA50934_left_superficial_temporal_vein.obj",
+      "verts": 2526,
+      "faces": 5032,
+      "area_mm2": 1676.27,
+      "volume_mm3": 614.52,
+      "bbox_mm": [
+        [
+          21.37,
+          -158.2,
+          1514.04
+        ],
+        [
+          77.18,
+          12.91,
+          1632.44
+        ]
+      ]
+    },
+    "49624": {
+      "fma_id": 49624,
+      "name": "Posterior auricular artery",
+      "side": "bilateral",
+      "kind": "artery",
+      "ta_id": "A12.2.05.037",
+      "parent_fma": null,
+      "right_fma": 49625,
+      "left_fma": 49626,
+      "file": "FMA49624_posterior_auricular_artery.obj",
+      "verts": 1372,
+      "faces": 2736,
+      "area_mm2": 867.76,
+      "volume_mm3": 266.83,
+      "bbox_mm": [
+        [
+          -75.18,
+          -91.15,
+          1497.27
+        ],
+        [
+          73.85,
+          -32.91,
+          1572.22
+        ]
+      ]
+    },
+    "49625": {
+      "fma_id": 49625,
+      "name": "Right posterior auricular artery",
+      "side": "right",
+      "kind": "artery",
+      "ta_id": "A12.2.05.037",
+      "parent_fma": 49624,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA49625_right_posterior_auricular_artery.obj",
+      "verts": 686,
+      "faces": 1368,
+      "area_mm2": 436.96,
+      "volume_mm3": 134.42,
+      "bbox_mm": [
+        [
+          -75.18,
+          -91.15,
+          1497.27
+        ],
+        [
+          -36.46,
+          -32.91,
+          1572.22
+        ]
+      ]
+    },
+    "49626": {
+      "fma_id": 49626,
+      "name": "Left posterior auricular artery",
+      "side": "left",
+      "kind": "artery",
+      "ta_id": "A12.2.05.037",
+      "parent_fma": 49624,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA49626_left_posterior_auricular_artery.obj",
+      "verts": 686,
+      "faces": 1368,
+      "area_mm2": 430.8,
+      "volume_mm3": 132.41,
+      "bbox_mm": [
+        [
+          36.46,
+          -91.15,
+          1497.27
+        ],
+        [
+          73.85,
+          -33.54,
+          1571.7
+        ]
+      ]
+    },
+    "50851": {
+      "fma_id": 50851,
+      "name": "Posterior auricular vein",
+      "side": "bilateral",
+      "kind": "vein",
+      "ta_id": "A12.3.05.046",
+      "parent_fma": null,
+      "right_fma": 50852,
+      "left_fma": 50853,
+      "file": "FMA50851_posterior_auricular_vein.obj",
+      "verts": 1300,
+      "faces": 2592,
+      "area_mm2": 899.25,
+      "volume_mm3": 299.4,
+      "bbox_mm": [
+        [
+          -75.21,
+          -100.14,
+          1489.35
+        ],
+        [
+          73.89,
+          -35.65,
+          1570.07
+        ]
+      ]
+    },
+    "50852": {
+      "fma_id": 50852,
+      "name": "Right posterior auricular vein",
+      "side": "right",
+      "kind": "vein",
+      "ta_id": "A12.3.05.046",
+      "parent_fma": 50851,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA50852_right_posterior_auricular_vein.obj",
+      "verts": 650,
+      "faces": 1296,
+      "area_mm2": 456.87,
+      "volume_mm3": 151.1,
+      "bbox_mm": [
+        [
+          -75.21,
+          -100.13,
+          1489.35
+        ],
+        [
+          -58.13,
+          -35.65,
+          1570.07
+        ]
+      ]
+    },
+    "50853": {
+      "fma_id": 50853,
+      "name": "Left posterior auricular vein",
+      "side": "left",
+      "kind": "vein",
+      "ta_id": "A12.3.05.046",
+      "parent_fma": 50851,
+      "right_fma": null,
+      "left_fma": null,
+      "file": "FMA50853_left_posterior_auricular_vein.obj",
+      "verts": 650,
+      "faces": 1296,
+      "area_mm2": 442.38,
+      "volume_mm3": 148.29,
+      "bbox_mm": [
+        [
+          58.12,
+          -100.14,
+          1489.37
+        ],
+        [
+          73.89,
+          -36.42,
+          1569.52
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,5835 @@
+{
+  "lower": [
+    {
+      "id": "genitofemoral_nerve",
+      "kr": "음부넙다리신경",
+      "en": "genitofemoral nerve",
+      "excel_matches": [
+        "genitofemoral nerve",
+        "음부넙다리신경"
+      ],
+      "pts": [
+        [
+          30,
+          -75,
+          930
+        ],
+        [
+          45,
+          -90,
+          890
+        ],
+        [
+          60,
+          -105,
+          850
+        ],
+        [
+          70,
+          -112,
+          815
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.4
+    },
+    {
+      "id": "lateral_femoral_cutaneous_nerve",
+      "kr": "가쪽넙다리피부신경",
+      "en": "lateral femoral cutaneous nerve",
+      "excel_matches": [
+        "lateral femoral cutaneous nerve",
+        "가쪽넙다리피부신경"
+      ],
+      "pts": [
+        [
+          40,
+          -72,
+          920
+        ],
+        [
+          90,
+          -100,
+          860
+        ],
+        [
+          118,
+          -110,
+          800
+        ],
+        [
+          125,
+          -105,
+          700
+        ],
+        [
+          120,
+          -100,
+          600
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "femoral_nerve",
+      "kr": "넙다리신경",
+      "en": "femoral nerve",
+      "excel_matches": [
+        "femoral nerve",
+        "넙다리신경"
+      ],
+      "pts": [
+        [
+          25,
+          -70,
+          940
+        ],
+        [
+          55,
+          -80,
+          880
+        ],
+        [
+          80,
+          -110,
+          840
+        ],
+        [
+          88,
+          -115,
+          820
+        ]
+      ],
+      "r0": 2.0,
+      "r1": 1.0
+    },
+    {
+      "id": "femoral_muscular_branch",
+      "kr": "넙다리신경의 근육가지",
+      "en": "muscular branch of the femoral nerve",
+      "excel_matches": [
+        "muscular branch of the femoral nerve",
+        "넙다리신경의 근육가지",
+        "muscular branch of the femoral n. from L2-L4",
+        "넙다리근육신경",
+        "anterior cutaneous & muscular branch of femoral nerve",
+        "넙다리신경의 앞쪽피부가지와 근육가지"
+      ],
+      "pts": [
+        [
+          88,
+          -115,
+          830
+        ],
+        [
+          105,
+          -105,
+          742
+        ],
+        [
+          100,
+          -108,
+          680
+        ],
+        [
+          95,
+          -112,
+          641
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "femoral_anterior_cutaneous_branch",
+      "kr": "넙다리신경의 앞쪽피부가지",
+      "en": "anterior cutaneous branch of the femoral nerve",
+      "excel_matches": [
+        "anterior cutaneous branch of the femoral nerve",
+        "넙다리신경의 앞쪽피부가지",
+        "anterior cutaneous br of femoral nerve",
+        "넙 다리신경의 앞쪽피부가지",
+        "anterior cutaneous & muscular branch of femoral nerve",
+        "넙다리신경의 앞쪽피부가지와 근육가지"
+      ],
+      "pts": [
+        [
+          88,
+          -118,
+          825
+        ],
+        [
+          100,
+          -120,
+          740
+        ],
+        [
+          95,
+          -120,
+          641
+        ],
+        [
+          85,
+          -118,
+          542
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "saphenous_nerve",
+      "kr": "두렁신경",
+      "en": "saphenous nerve",
+      "excel_matches": [
+        "saphenous nerve",
+        "두렁신경",
+        "saphenous vein"
+      ],
+      "pts": [
+        [
+          88,
+          -112,
+          820
+        ],
+        [
+          85,
+          -108,
+          640
+        ],
+        [
+          72,
+          -102,
+          480
+        ],
+        [
+          65,
+          -88,
+          340
+        ],
+        [
+          68,
+          -82,
+          180
+        ],
+        [
+          60,
+          -82,
+          55
+        ],
+        [
+          65,
+          -140,
+          -20
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.4
+    },
+    {
+      "id": "saphenous_infrapatellar_branch",
+      "kr": "두렁신경의 무릎아래가지",
+      "en": "infrapatellar branch of the saphenous nerve",
+      "excel_matches": [
+        "infrapatellar branch of the saphenous nerve",
+        "두렁신경의 무릎아래가지",
+        "infrapatellar branch saphenous nerve",
+        "두렁신경의 무릎아래분지"
+      ],
+      "pts": [
+        [
+          72,
+          -102,
+          480
+        ],
+        [
+          82,
+          -118,
+          450
+        ],
+        [
+          95,
+          -128,
+          425
+        ],
+        [
+          105,
+          -125,
+          405
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "saphenous_medial_crural_cutaneous",
+      "kr": "두렁신경의 안쪽종아리피부가지",
+      "en": "medial crural cutaneous branch of the saphenous nerve",
+      "excel_matches": [
+        "medial crural cutaneous branch of the saphenous nerve",
+        "두렁신경의 안쪽종아리피부가지"
+      ],
+      "pts": [
+        [
+          66,
+          -90,
+          360
+        ],
+        [
+          60,
+          -95,
+          280
+        ],
+        [
+          58,
+          -92,
+          180
+        ],
+        [
+          56,
+          -88,
+          90
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "obturator_nerve",
+      "kr": "폐쇄신경",
+      "en": "obturator nerve",
+      "excel_matches": [
+        "obturator nerve",
+        "폐쇄신경 의 앞쪽가지"
+      ],
+      "pts": [
+        [
+          25,
+          -68,
+          930
+        ],
+        [
+          30,
+          -80,
+          870
+        ],
+        [
+          38,
+          -95,
+          815
+        ],
+        [
+          45,
+          -93,
+          780
+        ]
+      ],
+      "r0": 1.6,
+      "r1": 0.9
+    },
+    {
+      "id": "obturator_anterior_branch",
+      "kr": "폐쇄신경의 앞쪽가지",
+      "en": "anterior branch of the obturator nerve",
+      "excel_matches": [
+        "anterior branch of the obturator nerve",
+        "폐쇄신경의 앞쪽가지",
+        "폐쇄신경 의 앞쪽가지"
+      ],
+      "pts": [
+        [
+          38,
+          -95,
+          815
+        ],
+        [
+          52,
+          -98,
+          720
+        ],
+        [
+          60,
+          -96,
+          620
+        ],
+        [
+          66,
+          -98,
+          540
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.4
+    },
+    {
+      "id": "obturator_posterior_branch",
+      "kr": "폐쇄신경의 뒤쪽가지",
+      "en": "posterior branch of the obturator nerve",
+      "excel_matches": [
+        "posterior branch of the obturator nerve",
+        "폐쇄신경의 뒤쪽가지"
+      ],
+      "pts": [
+        [
+          38,
+          -92,
+          812
+        ],
+        [
+          55,
+          -88,
+          720
+        ],
+        [
+          62,
+          -85,
+          620
+        ],
+        [
+          70,
+          -75,
+          500
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "superior_gluteal_nerve",
+      "kr": "위볼기신경",
+      "en": "superior gluteal nerve",
+      "excel_matches": [
+        "superior gluteal nerve",
+        "위볼기신경"
+      ],
+      "pts": [
+        [
+          35,
+          -60,
+          910
+        ],
+        [
+          60,
+          -35,
+          895
+        ],
+        [
+          90,
+          -30,
+          885
+        ],
+        [
+          115,
+          -45,
+          870
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "inferior_gluteal_nerve",
+      "kr": "아래볼기신경",
+      "en": "inferior gluteal nerve",
+      "excel_matches": [
+        "inferior gluteal nerve",
+        "아래볼기신경"
+      ],
+      "pts": [
+        [
+          40,
+          -55,
+          880
+        ],
+        [
+          60,
+          -35,
+          860
+        ],
+        [
+          80,
+          -25,
+          845
+        ],
+        [
+          95,
+          -20,
+          825
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "superior_cluneal_nerve",
+      "kr": "위볼기피부신경",
+      "en": "superior cluneal nerve",
+      "excel_matches": [
+        "superior cluneal nerve",
+        "superior gluteal cutaneous nerve",
+        "위볼기피부신경"
+      ],
+      "pts": [
+        [
+          30,
+          -10,
+          960
+        ],
+        [
+          55,
+          -5,
+          935
+        ],
+        [
+          80,
+          -5,
+          905
+        ],
+        [
+          100,
+          -10,
+          880
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "middle_cluneal_nerve",
+      "kr": "중간볼기피부신경",
+      "en": "middle cluneal nerve",
+      "excel_matches": [
+        "middle cluneal nerve",
+        "middle gluteal cutaneous nerve",
+        "중간볼기피부신경",
+        "middle cluneal n. from the 1st ~ 3rd sacral nerve",
+        "】중간볼기피부신경"
+      ],
+      "pts": [
+        [
+          25,
+          -20,
+          900
+        ],
+        [
+          40,
+          -5,
+          885
+        ],
+        [
+          60,
+          0,
+          870
+        ],
+        [
+          75,
+          -2,
+          855
+        ]
+      ],
+      "r0": 0.55,
+      "r1": 0.3
+    },
+    {
+      "id": "inferior_cluneal_nerve",
+      "kr": "아래볼기피부신경",
+      "en": "inferior cluneal nerve",
+      "excel_matches": [
+        "inferior cluneal nerve",
+        "아래볼기피부신경"
+      ],
+      "pts": [
+        [
+          65,
+          -30,
+          815
+        ],
+        [
+          70,
+          -15,
+          820
+        ],
+        [
+          80,
+          -5,
+          830
+        ],
+        [
+          95,
+          -8,
+          840
+        ]
+      ],
+      "r0": 0.55,
+      "r1": 0.3
+    },
+    {
+      "id": "posterior_femoral_cutaneous_nerve",
+      "kr": "뒤넙다리피부신경",
+      "en": "posterior femoral cutaneous nerve",
+      "excel_matches": [
+        "posterior femoral cutaneous nerve",
+        "뒤넙다리피부신경"
+      ],
+      "pts": [
+        [
+          45,
+          -50,
+          870
+        ],
+        [
+          65,
+          -35,
+          820
+        ],
+        [
+          85,
+          -30,
+          720
+        ],
+        [
+          88,
+          -38,
+          600
+        ],
+        [
+          80,
+          -45,
+          460
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.4
+    },
+    {
+      "id": "sciatic_nerve",
+      "kr": "궁둥신경",
+      "en": "sciatic nerve",
+      "excel_matches": [
+        "sciatic nerve",
+        "궁둥신경"
+      ],
+      "pts": [
+        [
+          30,
+          -60,
+          920
+        ],
+        [
+          65,
+          -45,
+          830
+        ],
+        [
+          92,
+          -52,
+          740
+        ],
+        [
+          95,
+          -58,
+          640
+        ],
+        [
+          88,
+          -62,
+          540
+        ]
+      ],
+      "r0": 2.0,
+      "r1": 1.0
+    },
+    {
+      "id": "tibial_nerve",
+      "kr": "정강신경",
+      "en": "tibial nerve",
+      "excel_matches": [
+        "tibial nerve",
+        "정강신경"
+      ],
+      "pts": [
+        [
+          88,
+          -62,
+          540
+        ],
+        [
+          77,
+          -65,
+          437
+        ],
+        [
+          85,
+          -55,
+          343
+        ],
+        [
+          90,
+          -52,
+          242
+        ],
+        [
+          86,
+          -54,
+          145
+        ],
+        [
+          62,
+          -72,
+          55
+        ]
+      ],
+      "r0": 1.8,
+      "r1": 0.9
+    },
+    {
+      "id": "tibial_articular_branch",
+      "kr": "정강신경의 관절가지",
+      "en": "articular branch of the tibial nerve",
+      "excel_matches": [
+        "articular branch of the tibial nerve",
+        "정강신경의 관절가지"
+      ],
+      "pts": [
+        [
+          78,
+          -65,
+          445
+        ],
+        [
+          72,
+          -72,
+          435
+        ],
+        [
+          66,
+          -80,
+          428
+        ],
+        [
+          62,
+          -86,
+          420
+        ]
+      ],
+      "r0": 0.5,
+      "r1": 0.3
+    },
+    {
+      "id": "medial_calcaneal_branch",
+      "kr": "정강신경의 안쪽발꿈치가지",
+      "en": "medial calcaneal branch of the tibial nerve",
+      "excel_matches": [
+        "medial calcaneal branch of the tibial nerve",
+        "정강신경의 안쪽발꿈치가지"
+      ],
+      "pts": [
+        [
+          66,
+          -68,
+          80
+        ],
+        [
+          64,
+          -62,
+          40
+        ],
+        [
+          68,
+          -55,
+          0
+        ],
+        [
+          75,
+          -55,
+          -50
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "medial_plantar_nerve",
+      "kr": "안쪽발바닥신경",
+      "en": "medial plantar nerve",
+      "excel_matches": [
+        "medial plantar nerve",
+        "안쪽발바닥신경"
+      ],
+      "pts": [
+        [
+          62,
+          -72,
+          55
+        ],
+        [
+          65,
+          -95,
+          -30
+        ],
+        [
+          72,
+          -125,
+          -60
+        ],
+        [
+          78,
+          -165,
+          -62
+        ],
+        [
+          82,
+          -205,
+          -62
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "lateral_plantar_nerve",
+      "kr": "가쪽발바닥신경",
+      "en": "lateral plantar nerve",
+      "excel_matches": [
+        "lateral plantar nerve",
+        "가쪽발바닥신경"
+      ],
+      "pts": [
+        [
+          62,
+          -72,
+          55
+        ],
+        [
+          70,
+          -90,
+          -35
+        ],
+        [
+          85,
+          -125,
+          -62
+        ],
+        [
+          100,
+          -160,
+          -62
+        ],
+        [
+          105,
+          -200,
+          -62
+        ]
+      ],
+      "r0": 1.1,
+      "r1": 0.5
+    },
+    {
+      "id": "lateral_plantar_deep_branch",
+      "kr": "가쪽발바닥신경의 깊은가지",
+      "en": "deep branch of the lateral plantar nerve",
+      "excel_matches": [
+        "deep branch of the lateral plantar nerve",
+        "가쪽발바닥신경의 깊은가지"
+      ],
+      "pts": [
+        [
+          98,
+          -155,
+          -58
+        ],
+        [
+          90,
+          -170,
+          -55
+        ],
+        [
+          82,
+          -180,
+          -55
+        ],
+        [
+          75,
+          -185,
+          -55
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.35
+    },
+    {
+      "id": "common_fibular_nerve",
+      "kr": "온종아리신경",
+      "en": "common fibular nerve",
+      "excel_matches": [
+        "common fibular nerve",
+        "온종아리신경"
+      ],
+      "pts": [
+        [
+          88,
+          -62,
+          540
+        ],
+        [
+          82,
+          -65,
+          435
+        ],
+        [
+          100,
+          -70,
+          425
+        ],
+        [
+          112,
+          -75,
+          415
+        ]
+      ],
+      "r0": 1.6,
+      "r1": 0.9
+    },
+    {
+      "id": "recurrent_articular_fibular",
+      "kr": "온종아리신경의 되돌이관절가지",
+      "en": "recurrent articular branch of the common fibular nerve",
+      "excel_matches": [
+        "recurrent articular branch of the common fibular nerve",
+        "온종아리신경의 되돌이가지",
+        "recurrent articular n. of common fibular nerve",
+        "온종아리신경의 되돌이관절 신 경"
+      ],
+      "pts": [
+        [
+          112,
+          -78,
+          410
+        ],
+        [
+          108,
+          -92,
+          405
+        ],
+        [
+          100,
+          -105,
+          415
+        ],
+        [
+          92,
+          -112,
+          425
+        ]
+      ],
+      "r0": 0.5,
+      "r1": 0.3
+    },
+    {
+      "id": "deep_fibular_nerve",
+      "kr": "깊은종아리신경",
+      "en": "deep fibular nerve",
+      "excel_matches": [
+        "deep fibular nerve",
+        "깊은종아리신경"
+      ],
+      "pts": [
+        [
+          112,
+          -80,
+          405
+        ],
+        [
+          100,
+          -95,
+          320
+        ],
+        [
+          92,
+          -100,
+          180
+        ],
+        [
+          85,
+          -105,
+          65
+        ],
+        [
+          95,
+          -145,
+          -15
+        ],
+        [
+          95,
+          -200,
+          -30
+        ]
+      ],
+      "r0": 1.1,
+      "r1": 0.45
+    },
+    {
+      "id": "superficial_fibular_nerve",
+      "kr": "얕은종아리신경",
+      "en": "superficial fibular nerve",
+      "excel_matches": [
+        "superficial fibular nerve",
+        "얕은종아리신경"
+      ],
+      "pts": [
+        [
+          112,
+          -75,
+          415
+        ],
+        [
+          114,
+          -85,
+          320
+        ],
+        [
+          105,
+          -92,
+          180
+        ],
+        [
+          95,
+          -98,
+          65
+        ],
+        [
+          105,
+          -135,
+          0
+        ]
+      ],
+      "r0": 1.1,
+      "r1": 0.5
+    },
+    {
+      "id": "medial_dorsal_cutaneous_nerve",
+      "kr": "얕은종아리신경의 안쪽등쪽피부가지",
+      "en": "medial dorsal cutaneous branch of superficial fibular nerve",
+      "excel_matches": [
+        "medial dorsal cutaneous br of superficial fibular nerve",
+        "얕은종아리신경의 안쪽등쪽 피부가지"
+      ],
+      "pts": [
+        [
+          95,
+          -98,
+          65
+        ],
+        [
+          90,
+          -130,
+          -5
+        ],
+        [
+          82,
+          -170,
+          -25
+        ],
+        [
+          75,
+          -210,
+          -32
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "intermediate_dorsal_cutaneous_nerve",
+      "kr": "중간발등피부신경",
+      "en": "intermediate dorsal cutaneous nerve",
+      "excel_matches": [
+        "intermediate dorsal cutaneous nerve",
+        "중간발등피부신경"
+      ],
+      "pts": [
+        [
+          95,
+          -98,
+          65
+        ],
+        [
+          105,
+          -145,
+          -15
+        ],
+        [
+          110,
+          -180,
+          -28
+        ],
+        [
+          110,
+          -210,
+          -32
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "lateral_sural_cutaneous_nerve",
+      "kr": "가쪽장딴지피부신경",
+      "en": "lateral sural cutaneous nerve",
+      "excel_matches": [
+        "lateral sural cutaneous nerve",
+        "lateral sural cutaneous n., L4-S3",
+        "가쪽장딴지피부신경"
+      ],
+      "pts": [
+        [
+          95,
+          -68,
+          430
+        ],
+        [
+          110,
+          -55,
+          380
+        ],
+        [
+          112,
+          -45,
+          300
+        ],
+        [
+          105,
+          -42,
+          220
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "medial_sural_cutaneous_nerve",
+      "kr": "안쪽장딴지피부신경",
+      "en": "medial sural cutaneous nerve",
+      "excel_matches": [
+        "medial sural cutaneous nerve",
+        "안쪽장딴지피부신경"
+      ],
+      "pts": [
+        [
+          77,
+          -65,
+          437
+        ],
+        [
+          80,
+          -45,
+          380
+        ],
+        [
+          85,
+          -35,
+          300
+        ],
+        [
+          90,
+          -38,
+          220
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.4
+    },
+    {
+      "id": "sural_nerve",
+      "kr": "장딴지신경",
+      "en": "sural nerve",
+      "excel_matches": [
+        "sural nerve",
+        "장딴지신경"
+      ],
+      "pts": [
+        [
+          90,
+          -38,
+          220
+        ],
+        [
+          100,
+          -42,
+          140
+        ],
+        [
+          110,
+          -55,
+          60
+        ],
+        [
+          115,
+          -80,
+          -20
+        ],
+        [
+          115,
+          -130,
+          -45
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "lateral_calcaneal_branch",
+      "kr": "장딴지신경의 가쪽발꿈치가지",
+      "en": "lateral calcaneal branch of the sural nerve",
+      "excel_matches": [
+        "lateral calcaneal branch of the sural nerve",
+        "장딴지신경의 가쪽발꿈치가지"
+      ],
+      "pts": [
+        [
+          108,
+          -52,
+          70
+        ],
+        [
+          110,
+          -45,
+          20
+        ],
+        [
+          105,
+          -45,
+          -20
+        ],
+        [
+          95,
+          -50,
+          -55
+        ]
+      ],
+      "r0": 0.5,
+      "r1": 0.3
+    },
+    {
+      "id": "lateral_dorsal_cutaneous_nerve",
+      "kr": "가쪽발등피부신경",
+      "en": "lateral dorsal cutaneous nerve",
+      "excel_matches": [
+        "lateral dorsal cutaneous nerve",
+        "가쪽발등피부신경"
+      ],
+      "pts": [
+        [
+          115,
+          -90,
+          -25
+        ],
+        [
+          118,
+          -130,
+          -45
+        ],
+        [
+          120,
+          -170,
+          -50
+        ],
+        [
+          118,
+          -205,
+          -50
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    }
+  ],
+  "head_neck": [
+    {
+      "id": "supraclavicular_nerve",
+      "kr": "빗장위신경",
+      "en": "supraclavicular nerve",
+      "excel_matches": [
+        "supraclavicular nerve",
+        "supraclavicular nerve (from C3-C4)",
+        "빗장위신경"
+      ],
+      "pts": [
+        [
+          -40,
+          -80,
+          1425
+        ],
+        [
+          -46,
+          -95,
+          1395
+        ],
+        [
+          -55,
+          -108,
+          1365
+        ],
+        [
+          -62,
+          -115,
+          1345
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "medial_supraclavicular_nerve",
+      "kr": "안쪽빗장위신경",
+      "en": "medial supraclavicular nerve",
+      "excel_matches": [
+        "medial supraclavicular nerve",
+        "안쪽빗장위신경"
+      ],
+      "pts": [
+        [
+          -40,
+          -82,
+          1420
+        ],
+        [
+          -36,
+          -100,
+          1390
+        ],
+        [
+          -30,
+          -112,
+          1365
+        ],
+        [
+          -24,
+          -120,
+          1345
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "lateral_supraclavicular_nerve",
+      "kr": "가쪽빗장위신경",
+      "en": "lateral supraclavicular nerve",
+      "excel_matches": [
+        "lateral supraclavicular nerve",
+        "가쪽빗장위신경"
+      ],
+      "pts": [
+        [
+          -42,
+          -80,
+          1420
+        ],
+        [
+          -55,
+          -90,
+          1395
+        ],
+        [
+          -66,
+          -100,
+          1365
+        ],
+        [
+          -72,
+          -108,
+          1345
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "transverse_cervical_nerve",
+      "kr": "가로목신경",
+      "en": "transverse cervical nerve",
+      "excel_matches": [
+        "transverse cervical nerve",
+        "가로목신경"
+      ],
+      "pts": [
+        [
+          -45,
+          -80,
+          1425
+        ],
+        [
+          -50,
+          -100,
+          1420
+        ],
+        [
+          -40,
+          -120,
+          1418
+        ],
+        [
+          -22,
+          -135,
+          1415
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "great_auricular_nerve",
+      "kr": "큰귓바퀴신경",
+      "en": "great auricular nerve",
+      "excel_matches": [
+        "great auricular nerve",
+        "큰귓바퀴신경"
+      ],
+      "pts": [
+        [
+          -45,
+          -78,
+          1428
+        ],
+        [
+          -54,
+          -85,
+          1450
+        ],
+        [
+          -62,
+          -90,
+          1475
+        ],
+        [
+          -66,
+          -92,
+          1500
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.5
+    },
+    {
+      "id": "great_auricular_nerve_posterior_branch",
+      "kr": "큰귓바퀴신경의 뒤가지",
+      "en": "posterior branch of the great auricular nerve",
+      "excel_matches": [
+        "posterior branch of the great auricular nerve",
+        "큰귓바퀴신경의 뒤가지"
+      ],
+      "pts": [
+        [
+          -62,
+          -88,
+          1475
+        ],
+        [
+          -66,
+          -80,
+          1495
+        ],
+        [
+          -68,
+          -72,
+          1512
+        ],
+        [
+          -66,
+          -66,
+          1525
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.35
+    },
+    {
+      "id": "lesser_occipital_nerve",
+      "kr": "작은뒤통수신경",
+      "en": "lesser occipital nerve",
+      "excel_matches": [
+        "lesser occipital nerve",
+        "작은뒤통수신경"
+      ],
+      "pts": [
+        [
+          -45,
+          -72,
+          1432
+        ],
+        [
+          -52,
+          -50,
+          1465
+        ],
+        [
+          -56,
+          -35,
+          1500
+        ],
+        [
+          -55,
+          -20,
+          1540
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "greater_occipital_nerve",
+      "kr": "큰뒤통수신경",
+      "en": "greater occipital nerve",
+      "excel_matches": [
+        "greater occipital nerve",
+        "great occipital nerve",
+        "큰뒤통수신경"
+      ],
+      "pts": [
+        [
+          -22,
+          6,
+          1470
+        ],
+        [
+          -26,
+          12,
+          1500
+        ],
+        [
+          -28,
+          14,
+          1535
+        ],
+        [
+          -27,
+          4,
+          1570
+        ],
+        [
+          -24,
+          -12,
+          1605
+        ]
+      ],
+      "r0": 1.4,
+      "r1": 0.5
+    },
+    {
+      "id": "third_occipital_nerve",
+      "kr": "셋째뒤통수신경",
+      "en": "3rd occipital nerve",
+      "excel_matches": [
+        "3rd occipital nerve",
+        "셋째뒤통수신경"
+      ],
+      "pts": [
+        [
+          -12,
+          0,
+          1450
+        ],
+        [
+          -10,
+          8,
+          1475
+        ],
+        [
+          -8,
+          12,
+          1500
+        ],
+        [
+          -6,
+          12,
+          1525
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "suboccipital_nerve",
+      "kr": "뒤통수밑신경",
+      "en": "suboccipital nerve",
+      "excel_matches": [
+        "suboccipital nerve",
+        "뒤통수밑신경"
+      ],
+      "pts": [
+        [
+          -15,
+          -20,
+          1480
+        ],
+        [
+          -22,
+          -10,
+          1482
+        ],
+        [
+          -28,
+          -2,
+          1484
+        ],
+        [
+          -32,
+          4,
+          1488
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.5
+    },
+    {
+      "id": "c7_8_dorsal_ramus_medial_branch",
+      "kr": "일곱째여덟째목신경 뒤가지의 안쪽가지",
+      "en": "medial branch of the dorsal ramus of C7-8",
+      "excel_matches": [
+        "medial branch of the dorsal ramus of C7-8",
+        "일곱째여덟째목신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -30,
+          1360
+        ],
+        [
+          -18,
+          -15,
+          1358
+        ],
+        [
+          -10,
+          0,
+          1356
+        ],
+        [
+          -5,
+          8,
+          1355
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "accessory_nerve",
+      "kr": "더부신경",
+      "en": "accessory nerve",
+      "excel_matches": [
+        "accessory nerve",
+        "external branch of the accessory nerve",
+        "external branch of accessory nerve",
+        "더부신경",
+        "더부신경의 가쪽가지",
+        "부신경의 가쪽가지"
+      ],
+      "pts": [
+        [
+          -35,
+          -60,
+          1490
+        ],
+        [
+          -45,
+          -62,
+          1465
+        ],
+        [
+          -50,
+          -55,
+          1435
+        ],
+        [
+          -55,
+          -40,
+          1400
+        ],
+        [
+          -60,
+          -25,
+          1365
+        ]
+      ],
+      "r0": 1.3,
+      "r1": 0.6
+    },
+    {
+      "id": "vagus_nerve",
+      "kr": "미주신경",
+      "en": "vagus nerve",
+      "excel_matches": [
+        "vagus nerve",
+        "미주신경"
+      ],
+      "pts": [
+        [
+          -28,
+          -62,
+          1495
+        ],
+        [
+          -30,
+          -70,
+          1465
+        ],
+        [
+          -28,
+          -80,
+          1430
+        ],
+        [
+          -25,
+          -85,
+          1395
+        ],
+        [
+          -22,
+          -88,
+          1350
+        ]
+      ],
+      "r0": 2.0,
+      "r1": 1.0
+    },
+    {
+      "id": "glossopharyngeal_nerve",
+      "kr": "혀인두신경",
+      "en": "glossopharyngeal nerve",
+      "excel_matches": [
+        "glossopharyngeal nerve",
+        "혀인두신경"
+      ],
+      "pts": [
+        [
+          -28,
+          -62,
+          1497
+        ],
+        [
+          -32,
+          -75,
+          1480
+        ],
+        [
+          -28,
+          -92,
+          1465
+        ],
+        [
+          -20,
+          -105,
+          1458
+        ]
+      ],
+      "r0": 1.1,
+      "r1": 0.5
+    },
+    {
+      "id": "hypoglossal_nerve",
+      "kr": "혀밑신경",
+      "en": "hypoglossal nerve",
+      "excel_matches": [
+        "hypoglossal nerve",
+        "혀밑신경"
+      ],
+      "pts": [
+        [
+          -24,
+          -58,
+          1490
+        ],
+        [
+          -32,
+          -72,
+          1460
+        ],
+        [
+          -34,
+          -95,
+          1440
+        ],
+        [
+          -26,
+          -120,
+          1440
+        ],
+        [
+          -16,
+          -140,
+          1445
+        ]
+      ],
+      "r0": 1.5,
+      "r1": 0.7
+    },
+    {
+      "id": "lingual_nerve",
+      "kr": "혀신경",
+      "en": "lingual nerve",
+      "excel_matches": [
+        "lingual nerve",
+        "혀신경"
+      ],
+      "pts": [
+        [
+          -40,
+          -90,
+          1490
+        ],
+        [
+          -36,
+          -115,
+          1465
+        ],
+        [
+          -30,
+          -135,
+          1450
+        ],
+        [
+          -20,
+          -150,
+          1450
+        ]
+      ],
+      "r0": 1.4,
+      "r1": 0.6
+    },
+    {
+      "id": "facial_nerve",
+      "kr": "얼굴신경",
+      "en": "facial nerve",
+      "excel_matches": [
+        "facial nerve",
+        "얼굴신경"
+      ],
+      "pts": [
+        [
+          -40,
+          -70,
+          1506
+        ],
+        [
+          -44,
+          -74,
+          1500
+        ],
+        [
+          -50,
+          -79,
+          1496
+        ],
+        [
+          -56,
+          -86,
+          1492
+        ],
+        [
+          -60,
+          -96,
+          1488
+        ]
+      ],
+      "r0": 1.8,
+      "r1": 1.0
+    },
+    {
+      "id": "facial_temporal_branch",
+      "kr": "얼굴신경의 관자가지",
+      "en": "temporal branch of the facial nerve",
+      "excel_matches": [
+        "temporal branch of the facial nerve",
+        "얼굴신경의 관자가지"
+      ],
+      "pts": [
+        [
+          -60,
+          -96,
+          1488
+        ],
+        [
+          -65,
+          -105,
+          1497
+        ],
+        [
+          -68.5,
+          -113,
+          1506
+        ],
+        [
+          -67,
+          -124,
+          1520
+        ],
+        [
+          -61,
+          -135,
+          1535
+        ],
+        [
+          -58,
+          -143,
+          1550
+        ],
+        [
+          -52,
+          -150,
+          1565
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "facial_zygomatic_branch",
+      "kr": "얼굴신경의 광대가지",
+      "en": "zygomatic branch of the facial nerve",
+      "excel_matches": [
+        "zygomatic branch of the facial nerve",
+        "zygomatic branch & buccal branch of the facial nerve",
+        "얼굴신경의 광대가지",
+        "얼굴신경의 광대가지 & 볼가지"
+      ],
+      "pts": [
+        [
+          -60,
+          -96,
+          1488
+        ],
+        [
+          -63,
+          -110,
+          1500
+        ],
+        [
+          -64,
+          -125,
+          1506
+        ],
+        [
+          -56,
+          -140,
+          1510
+        ],
+        [
+          -48,
+          -152,
+          1513
+        ],
+        [
+          -42,
+          -162,
+          1515
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "facial_buccal_branch",
+      "kr": "얼굴신경의 볼가지",
+      "en": "buccal branch of the facial nerve",
+      "excel_matches": [
+        "buccal branch of the facial nerve",
+        "zygomatic branch & buccal branch of the facial nerve",
+        "얼굴신경의 볼가지",
+        "얼굴신경의 광대가지 & 볼가지"
+      ],
+      "pts": [
+        [
+          -60,
+          -96,
+          1488
+        ],
+        [
+          -59,
+          -112,
+          1482
+        ],
+        [
+          -53,
+          -130,
+          1476
+        ],
+        [
+          -44,
+          -150,
+          1470
+        ],
+        [
+          -36,
+          -165,
+          1467
+        ],
+        [
+          -32,
+          -172,
+          1465
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "facial_mandibular_branch",
+      "kr": "얼굴신경의 아래턱가지",
+      "en": "marginal mandibular branch of the facial nerve",
+      "excel_matches": [
+        "mandibular branch of the face nerve",
+        "mandibular branch of CN VII",
+        "mandibular branch of the facial nerve",
+        "얼굴신경의 아래턱뼈가지",
+        "얼굴신경의 아래턱가지"
+      ],
+      "pts": [
+        [
+          -58,
+          -94,
+          1484
+        ],
+        [
+          -52,
+          -104,
+          1455
+        ],
+        [
+          -46,
+          -115,
+          1424
+        ],
+        [
+          -38,
+          -132,
+          1419
+        ],
+        [
+          -26,
+          -150,
+          1418
+        ],
+        [
+          -16,
+          -158,
+          1420
+        ],
+        [
+          -12,
+          -170,
+          1432
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "facial_cervical_branch",
+      "kr": "얼굴신경의 목가지",
+      "en": "cervical branch of the facial nerve",
+      "excel_matches": [
+        "cervical branch of the facial nerve",
+        "얼굴신경의 목가지"
+      ],
+      "pts": [
+        [
+          -58,
+          -92,
+          1484
+        ],
+        [
+          -54,
+          -100,
+          1460
+        ],
+        [
+          -50,
+          -106,
+          1436
+        ],
+        [
+          -46,
+          -112,
+          1412
+        ],
+        [
+          -40,
+          -120,
+          1395
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "posterior_auricular_nerve",
+      "kr": "뒤귓바퀴신경",
+      "en": "posterior auricular nerve",
+      "excel_matches": [
+        "posterior auricular nerve (from the facial nerve)",
+        "posterior auricular n. of facial nerve",
+        "posterior auricular nerve",
+        "posterior auricular n. from CN7",
+        "뒤귓바퀴신경",
+        "얼굴신경의 뒤귓바퀴신경"
+      ],
+      "pts": [
+        [
+          -44,
+          -74,
+          1500
+        ],
+        [
+          -52,
+          -68,
+          1501
+        ],
+        [
+          -58,
+          -62,
+          1506
+        ],
+        [
+          -61,
+          -58,
+          1514
+        ],
+        [
+          -60,
+          -54,
+          1525
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "masseteric_nerve",
+      "kr": "깨물근신경",
+      "en": "masseteric nerve",
+      "excel_matches": [
+        "masseteric nerve (from the mandibular nerve)",
+        "깨물근신경"
+      ],
+      "pts": [
+        [
+          -40,
+          -92,
+          1512
+        ],
+        [
+          -50,
+          -100,
+          1510
+        ],
+        [
+          -56,
+          -110,
+          1495
+        ],
+        [
+          -58,
+          -118,
+          1475
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "buccal_nerve",
+      "kr": "볼신경",
+      "en": "buccal nerve",
+      "excel_matches": [
+        "buccal nerve",
+        "buccal n. from mandibular n. from trigeminal nerve",
+        "mandibular nerve",
+        "볼신경",
+        "아랫턱신경 의 볼신경(buccal n.)"
+      ],
+      "pts": [
+        [
+          -40,
+          -92,
+          1505
+        ],
+        [
+          -45,
+          -115,
+          1490
+        ],
+        [
+          -45,
+          -135,
+          1475
+        ],
+        [
+          -38,
+          -155,
+          1465
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.45
+    },
+    {
+      "id": "mental_nerve_mental_branch",
+      "kr": "턱끝신경의 턱끝가지",
+      "en": "mental branch of the mental nerve",
+      "excel_matches": [
+        "mental branch of mental n. from facial nerve",
+        "턱끝신경의 턱끝가지"
+      ],
+      "pts": [
+        [
+          -28,
+          -170,
+          1435
+        ],
+        [
+          -22,
+          -175,
+          1430
+        ],
+        [
+          -16,
+          -180,
+          1426
+        ],
+        [
+          -10,
+          -183,
+          1424
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "mental_nerve_inferior_labial_branch",
+      "kr": "턱끝신경의 아래입술가지",
+      "en": "inferior labial branch of the mental nerve",
+      "excel_matches": [
+        "inferior labial branch of the mental nerve",
+        "턱끝신경의 아래입술가지"
+      ],
+      "pts": [
+        [
+          -28,
+          -170,
+          1435
+        ],
+        [
+          -22,
+          -176,
+          1440
+        ],
+        [
+          -16,
+          -180,
+          1444
+        ],
+        [
+          -12,
+          -182,
+          1448
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "infraorbital_nerve",
+      "kr": "눈확아래신경",
+      "en": "infraorbital nerve",
+      "excel_matches": [
+        "infraorbital nerve",
+        "infraorbital n. of trigeminal nerve",
+        "눈확아래신경",
+        "삼차신경의 눈확아래신경"
+      ],
+      "pts": [
+        [
+          -28.5,
+          -156,
+          1511
+        ],
+        [
+          -29,
+          -162,
+          1509
+        ],
+        [
+          -29.5,
+          -169.5,
+          1506.5
+        ],
+        [
+          -29.5,
+          -174,
+          1503
+        ],
+        [
+          -28.5,
+          -177,
+          1499
+        ],
+        [
+          -27,
+          -179,
+          1495
+        ]
+      ],
+      "r0": 1.6,
+      "r1": 0.9
+    },
+    {
+      "id": "infraorbital_superior_labial_branch",
+      "kr": "눈확아래신경의 위입술가지",
+      "en": "superior labial branch of the infraorbital nerve",
+      "excel_matches": [
+        "superior labial branch of the infraorbital nerve",
+        "눈확아래신경의 위입술가지"
+      ],
+      "pts": [
+        [
+          -27,
+          -179,
+          1495
+        ],
+        [
+          -25,
+          -181,
+          1488
+        ],
+        [
+          -21,
+          -183,
+          1481
+        ],
+        [
+          -17,
+          -184,
+          1475
+        ],
+        [
+          -14,
+          -185,
+          1470
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "infraorbital_external_nasal_branch",
+      "kr": "아래눈확신경의 바깥코가지",
+      "en": "external nasal branch of the infraorbital nerve",
+      "excel_matches": [
+        "external nasal branch of the infraorbital nerve",
+        "아래눈확신경의 바깥코가지"
+      ],
+      "pts": [
+        [
+          -27,
+          -179,
+          1495
+        ],
+        [
+          -23,
+          -181,
+          1495
+        ],
+        [
+          -19,
+          -183,
+          1494
+        ],
+        [
+          -15,
+          -185,
+          1492
+        ],
+        [
+          -12,
+          -186,
+          1490
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "anterior_ethmoidal_external_nasal_branch",
+      "kr": "앞벌집신경의 바깥코가지",
+      "en": "external nasal branch of the anterior ethmoidal nerve",
+      "excel_matches": [
+        "external nasal branch of the anterior ethmoidal nerve",
+        "앞벌집신경의 바깥코가지"
+      ],
+      "pts": [
+        [
+          -5,
+          -178,
+          1505
+        ],
+        [
+          -6,
+          -184,
+          1495
+        ],
+        [
+          -7,
+          -188,
+          1485
+        ],
+        [
+          -6,
+          -190,
+          1478
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "supraorbital_nerve",
+      "kr": "눈확위신경",
+      "en": "supraorbital nerve",
+      "excel_matches": [
+        "supraorbital nerve",
+        "supraorbital nerve; CN5",
+        "supraorbital nerve from the frontal nerve",
+        "위눈확신경",
+        "눈확위신경"
+      ],
+      "pts": [
+        [
+          -22.8,
+          -148,
+          1537
+        ],
+        [
+          -26.3,
+          -160,
+          1538.5
+        ],
+        [
+          -27.8,
+          -171,
+          1544
+        ],
+        [
+          -28.3,
+          -179.5,
+          1553
+        ],
+        [
+          -28.8,
+          -177.5,
+          1563
+        ],
+        [
+          -28.8,
+          -179.5,
+          1573
+        ],
+        [
+          -27.8,
+          -175.5,
+          1584
+        ],
+        [
+          -25.8,
+          -165,
+          1596
+        ],
+        [
+          -21.3,
+          -150,
+          1612
+        ]
+      ],
+      "r0": 1.3,
+      "r1": 0.5
+    },
+    {
+      "id": "supratrochlear_nerve",
+      "kr": "도르래위신경",
+      "en": "supratrochlear nerve",
+      "excel_matches": [
+        "supratrochlear nerve",
+        "supratrochlear n.; CN5",
+        "위도르래신경",
+        "도르래위신경"
+      ],
+      "pts": [
+        [
+          -18,
+          -160,
+          1532
+        ],
+        [
+          -15,
+          -174,
+          1536
+        ],
+        [
+          -14,
+          -180,
+          1538
+        ],
+        [
+          -13,
+          -176,
+          1560
+        ],
+        [
+          -12,
+          -170,
+          1585
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.4
+    },
+    {
+      "id": "infratrochlear_nerve",
+      "kr": "도르래아래신경",
+      "en": "infratrochlear nerve",
+      "excel_matches": [
+        "infratrochlear nerve",
+        "ophthalmic n.; CN5",
+        "도르래아래신경",
+        "눈신경 의 도르래아래신경(infratrochlear n.)"
+      ],
+      "pts": [
+        [
+          -20,
+          -155,
+          1520
+        ],
+        [
+          -16,
+          -170,
+          1522
+        ],
+        [
+          -13,
+          -178,
+          1520
+        ],
+        [
+          -11,
+          -182,
+          1515
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "nasociliary_palpebral_branch",
+      "kr": "코섬모체신경의 눈꺼풀가지",
+      "en": "palpebral branch of nasociliary nerve",
+      "excel_matches": [
+        "palpebral branch of nasociliary n.; CN5",
+        "코섬모체신경의 눈꺼풀가지"
+      ],
+      "pts": [
+        [
+          -16,
+          -172,
+          1520
+        ],
+        [
+          -20,
+          -176,
+          1524
+        ],
+        [
+          -24,
+          -178,
+          1526
+        ],
+        [
+          -28,
+          -178,
+          1527
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "zygomaticotemporal_nerve",
+      "kr": "삼차신경의 광대관자가지",
+      "en": "zygomaticotemporal branch of the trigeminal nerve",
+      "excel_matches": [
+        "zygomaticotemporal branch of the trigeminal nerve",
+        "삼차신경의 광대관자가지"
+      ],
+      "pts": [
+        [
+          -46,
+          -150,
+          1520
+        ],
+        [
+          -57,
+          -147,
+          1528
+        ],
+        [
+          -59,
+          -143,
+          1545
+        ],
+        [
+          -60,
+          -142,
+          1560
+        ],
+        [
+          -56,
+          -145,
+          1578
+        ],
+        [
+          -49,
+          -143,
+          1590
+        ],
+        [
+          -40,
+          -142,
+          1598
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "maxillary_nerve",
+      "kr": "위턱신경",
+      "en": "maxillary nerve",
+      "excel_matches": [
+        "maxillary nerve",
+        "위턱신경",
+        "maxillary nerve (CN V2)"
+      ],
+      "pts": [
+        [
+          -22,
+          -108,
+          1516
+        ],
+        [
+          -24,
+          -118,
+          1516
+        ],
+        [
+          -25,
+          -128,
+          1515.5
+        ],
+        [
+          -26,
+          -138,
+          1515
+        ],
+        [
+          -27.5,
+          -148,
+          1513
+        ],
+        [
+          -28.5,
+          -156,
+          1511
+        ]
+      ],
+      "r0": 2.0,
+      "r1": 1.6
+    },
+    {
+      "id": "auriculotemporal_nerve",
+      "kr": "귓바퀴관자신경",
+      "en": "auriculotemporal nerve",
+      "excel_matches": [
+        "auriculotemporal nerve",
+        "귓바퀴관자신경"
+      ],
+      "pts": [
+        [
+          -40,
+          -92,
+          1494
+        ],
+        [
+          -50,
+          -86,
+          1498
+        ],
+        [
+          -62,
+          -88,
+          1502
+        ],
+        [
+          -68,
+          -95,
+          1512
+        ],
+        [
+          -69,
+          -96,
+          1530
+        ],
+        [
+          -74,
+          -96,
+          1550
+        ],
+        [
+          -71,
+          -104,
+          1566
+        ],
+        [
+          -67,
+          -112,
+          1580
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.5
+    },
+    {
+      "id": "auriculotemporal_frontal_branch",
+      "kr": "귓바퀴관자신경 이마가지(관자신경)",
+      "en": "frontal/temporal branch of auriculotemporal nerve",
+      "excel_matches": [
+        "temporal nerve",
+        "auriculotemporal nerve frontal branch"
+      ],
+      "pts": [
+        [
+          -67,
+          -112,
+          1580
+        ],
+        [
+          -66,
+          -120,
+          1592
+        ],
+        [
+          -58,
+          -128,
+          1605
+        ],
+        [
+          -49,
+          -134,
+          1610
+        ],
+        [
+          -38,
+          -142,
+          1614
+        ],
+        [
+          -29,
+          -148,
+          1617
+        ],
+        [
+          -22,
+          -152,
+          1620
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    }
+  ],
+  "upper": [
+    {
+      "id": "brachial_plexus",
+      "kr": "팔신경얼기",
+      "en": "brachial plexus",
+      "excel_matches": [
+        "brachial plexus",
+        "팔신경얼기"
+      ],
+      "pts": [
+        [
+          -45,
+          -95,
+          1355
+        ],
+        [
+          -80,
+          -95,
+          1340
+        ],
+        [
+          -115,
+          -95,
+          1325
+        ],
+        [
+          -140,
+          -90,
+          1310
+        ],
+        [
+          -165,
+          -85,
+          1295
+        ]
+      ],
+      "r0": 2.0,
+      "r1": 1.0
+    },
+    {
+      "id": "lateral_pectoral_nerve",
+      "kr": "가쪽가슴근신경",
+      "en": "lateral pectoral nerve",
+      "excel_matches": [
+        "lateral pectoral nerve",
+        "가쪽가슴근신경",
+        "lateral pectoral n. = lateral anterior thoracic n. from C5- C7",
+        "lateral pectoral n. = lateral anterior thoracic n. from C5-C7",
+        "가쪽가슴근신경/가쪽앞쪽가슴신경",
+        "lateral anterior thoracic n.(lateral pectoral nerve",
+        "가쪽앞쪽가슴신경 from C5-C7)"
+      ],
+      "pts": [
+        [
+          -110,
+          -100,
+          1325
+        ],
+        [
+          -100,
+          -130,
+          1310
+        ],
+        [
+          -88,
+          -160,
+          1290
+        ],
+        [
+          -75,
+          -185,
+          1265
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.4
+    },
+    {
+      "id": "medial_pectoral_nerve",
+      "kr": "안쪽가슴근신경",
+      "en": "medial pectoral nerve",
+      "excel_matches": [
+        "medial pectoral nerve",
+        "안쪽가슴근신경",
+        "medial perctoral nerve"
+      ],
+      "pts": [
+        [
+          -120,
+          -95,
+          1315
+        ],
+        [
+          -110,
+          -125,
+          1300
+        ],
+        [
+          -95,
+          -160,
+          1280
+        ],
+        [
+          -80,
+          -180,
+          1260
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.4
+    },
+    {
+      "id": "long_thoracic_nerve",
+      "kr": "긴가슴신경",
+      "en": "long thoracic nerve",
+      "excel_matches": [
+        "long thoracic nerve",
+        "긴가슴신경"
+      ],
+      "pts": [
+        [
+          -110,
+          -100,
+          1325
+        ],
+        [
+          -125,
+          -85,
+          1280
+        ],
+        [
+          -132,
+          -75,
+          1235
+        ],
+        [
+          -132,
+          -70,
+          1190
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.4
+    },
+    {
+      "id": "subclavian_nerve",
+      "kr": "빗장밑신경",
+      "en": "subclavian nerve",
+      "excel_matches": [
+        "subclavian nerve",
+        "빗장밑신경"
+      ],
+      "pts": [
+        [
+          -80,
+          -95,
+          1340
+        ],
+        [
+          -95,
+          -110,
+          1335
+        ],
+        [
+          -105,
+          -125,
+          1328
+        ],
+        [
+          -110,
+          -135,
+          1322
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "intercostal_nerves_t2_t4",
+      "kr": "갈비사이신경 앞쪽피부가지",
+      "en": "anterior cutaneous branches of intercostal nerves T2-T4",
+      "excel_matches": [
+        "intercostal n. of the 4th thoracic nerve",
+        "intercostal n. of the 3rd thoracic nerve",
+        "intercostal n. of the 2nd thoracic nerve",
+        "넷째 가슴신경의 갈비사이신경 의앞쪽피부가지 안쪽가슴근신경(medial pectoral nerve)",
+        "셋째 가슴신경의 갈비사이신경 의앞쪽피부가지 안쪽가슴근신경(medial pectoral nerve)",
+        "둘째 가슴신경의 갈비사이신경 의앞쪽피부가지 안쪽가슴근신경(medial pectoral nerve)"
+      ],
+      "pts": [
+        [
+          -132,
+          -70,
+          1270
+        ],
+        [
+          -120,
+          -120,
+          1265
+        ],
+        [
+          -100,
+          -160,
+          1265
+        ],
+        [
+          -75,
+          -185,
+          1265
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.4
+    },
+    {
+      "id": "intercostobrachial_nerve",
+      "kr": "갈비사이위팔신경",
+      "en": "intercostobrachial nerve",
+      "excel_matches": [
+        "intercostobrachial nerve",
+        "갈비사이위팔신경"
+      ],
+      "pts": [
+        [
+          -132,
+          -70,
+          1250
+        ],
+        [
+          -155,
+          -75,
+          1265
+        ],
+        [
+          -185,
+          -75,
+          1255
+        ],
+        [
+          -215,
+          -72,
+          1235
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "axillary_nerve",
+      "kr": "겨드랑신경",
+      "en": "axillary nerve",
+      "excel_matches": [
+        "axillary nerve",
+        "겨드랑신경",
+        "axillary artery",
+        "muscular branch of the axillary nerve",
+        "겨드랑신경의 근육가지"
+      ],
+      "pts": [
+        [
+          -162,
+          -79,
+          1310
+        ],
+        [
+          -180,
+          -70,
+          1298
+        ],
+        [
+          -198,
+          -62,
+          1285
+        ],
+        [
+          -218,
+          -75,
+          1286
+        ]
+      ],
+      "r0": 1.5,
+      "r1": 0.7
+    },
+    {
+      "id": "superior_lateral_brachial_cutaneous_nerve",
+      "kr": "위가쪽위팔피부신경",
+      "en": "superior lateral brachial cutaneous nerve",
+      "excel_matches": [
+        "superior lateral cutaneous nerve",
+        "superior lateral brachial cutaneous nerve",
+        "superior lateral brachial cutaneous nerve (from the axillary nerve)",
+        "superior lateral brachial cutaneous nerve from the axillary nerve",
+        "위가쪽위팔피부신경",
+        "위가쪽피부신경"
+      ],
+      "pts": [
+        [
+          -198,
+          -62,
+          1285
+        ],
+        [
+          -215,
+          -55,
+          1270
+        ],
+        [
+          -228,
+          -58,
+          1250
+        ],
+        [
+          -238,
+          -65,
+          1230
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "musculocutaneous_nerve",
+      "kr": "근육피부신경",
+      "en": "musculocutaneous nerve",
+      "excel_matches": [
+        "musculocutaneous nerve",
+        "근육피부신경"
+      ],
+      "pts": [
+        [
+          -165,
+          -85,
+          1295
+        ],
+        [
+          -200,
+          -90,
+          1260
+        ],
+        [
+          -240,
+          -88,
+          1210
+        ],
+        [
+          -290,
+          -82,
+          1150
+        ],
+        [
+          -325,
+          -78,
+          1110
+        ]
+      ],
+      "r0": 1.5,
+      "r1": 0.7
+    },
+    {
+      "id": "lateral_antebrachial_cutaneous_nerve",
+      "kr": "가쪽아래팔피부신경",
+      "en": "lateral antebrachial cutaneous nerve",
+      "excel_matches": [
+        "lateral antebrachial cutaneous nerve",
+        "가쪽아래팔피부신경",
+        "lateral antebrachial cutaneous n. from C5-C7",
+        "anterior branch of the lateral antebrachial cutaneous nerve",
+        "가쪽아래팔피부신경의 앞가지",
+        "dorsal antebrachial cutaneous n., C5-6",
+        "등쪽 아래팔 피부신경"
+      ],
+      "pts": [
+        [
+          -325,
+          -78,
+          1110
+        ],
+        [
+          -350,
+          -90,
+          1080
+        ],
+        [
+          -400,
+          -100,
+          1020
+        ],
+        [
+          -445,
+          -112,
+          965
+        ],
+        [
+          -470,
+          -122,
+          940
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.35
+    },
+    {
+      "id": "medial_brachial_cutaneous_nerve",
+      "kr": "안쪽위팔피부신경",
+      "en": "medial brachial cutaneous nerve",
+      "excel_matches": [
+        "medial brachial cutaneous nerve",
+        "안쪽위팔피부신경",
+        "medial antebrachial cutaneous nerve from T1"
+      ],
+      "pts": [
+        [
+          -165,
+          -85,
+          1295
+        ],
+        [
+          -200,
+          -80,
+          1255
+        ],
+        [
+          -240,
+          -75,
+          1205
+        ],
+        [
+          -285,
+          -70,
+          1150
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "medial_antebrachial_cutaneous_nerve",
+      "kr": "안쪽아래팔피부신경",
+      "en": "medial antebrachial cutaneous nerve",
+      "excel_matches": [
+        "medial antebrachial cutaneous nerve",
+        "안쪽아래팔피부신경",
+        "posterior branch of the medial antebrachial cutaneous nerve",
+        "안쪽아래팔피부신경의 뒤쪽가지"
+      ],
+      "pts": [
+        [
+          -165,
+          -85,
+          1295
+        ],
+        [
+          -230,
+          -80,
+          1210
+        ],
+        [
+          -320,
+          -78,
+          1110
+        ],
+        [
+          -390,
+          -95,
+          1025
+        ],
+        [
+          -460,
+          -112,
+          945
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.35
+    },
+    {
+      "id": "posterior_cutaneous_c7_c8",
+      "kr": "목신경의 뒷안쪽 피부가지",
+      "en": "posterior medial cutaneous branch of C7-C8 nerves",
+      "excel_matches": [
+        "posterior medial cutaneous branch of the C8 nerve",
+        "posterior medial cutaneous branch of C7~8 nerve",
+        "여덟째목신경의 뒷안쪽 피부가지",
+        "일곱째~여덟째목신경의 뒷안쪽 피부가지"
+      ],
+      "pts": [
+        [
+          -45,
+          -60,
+          1355
+        ],
+        [
+          -90,
+          -55,
+          1330
+        ],
+        [
+          -140,
+          -55,
+          1300
+        ],
+        [
+          -180,
+          -58,
+          1270
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "radial_nerve",
+      "kr": "노신경",
+      "en": "radial nerve",
+      "excel_matches": [
+        "radial nerve",
+        "노신경",
+        "radial artery",
+        "muscular branch of the radial nerve",
+        "노신경의 근육가지"
+      ],
+      "pts": [
+        [
+          -165,
+          -85,
+          1295
+        ],
+        [
+          -200,
+          -62,
+          1250
+        ],
+        [
+          -250,
+          -55,
+          1200
+        ],
+        [
+          -300,
+          -62,
+          1145
+        ],
+        [
+          -335,
+          -72,
+          1100
+        ]
+      ],
+      "r0": 2.0,
+      "r1": 1.0
+    },
+    {
+      "id": "posterior_brachial_cutaneous_nerve",
+      "kr": "뒤위팔피부신경",
+      "en": "posterior brachial cutaneous nerve",
+      "excel_matches": [
+        "posterior brachial cutaneous nerve",
+        "뒤위팔피부신경"
+      ],
+      "pts": [
+        [
+          -185,
+          -70,
+          1275
+        ],
+        [
+          -210,
+          -58,
+          1250
+        ],
+        [
+          -235,
+          -52,
+          1220
+        ],
+        [
+          -255,
+          -52,
+          1195
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "inferior_lateral_brachial_cutaneous_nerve",
+      "kr": "아래가쪽위팔피부신경",
+      "en": "inferior lateral brachial cutaneous nerve",
+      "excel_matches": [
+        "inferior lateral brachial cutaneous nerve (from the radial nerve)",
+        "inferior lateral brachial cutaneous nerve",
+        "아래가쪽위팔피부신경"
+      ],
+      "pts": [
+        [
+          -260,
+          -55,
+          1190
+        ],
+        [
+          -280,
+          -55,
+          1165
+        ],
+        [
+          -300,
+          -60,
+          1140
+        ],
+        [
+          -320,
+          -65,
+          1115
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "posterior_antebrachial_cutaneous_nerve",
+      "kr": "뒤아래팔피부신경",
+      "en": "posterior antebrachial cutaneous nerve",
+      "excel_matches": [
+        "posterior antebrachial cutaneous nerve",
+        "posterior antebrachial cutaneous nerve (from the radial nerve)",
+        "뒤아래팔피부신경",
+        "뒤쪽아래팔피부신경"
+      ],
+      "pts": [
+        [
+          -265,
+          -55,
+          1185
+        ],
+        [
+          -320,
+          -58,
+          1110
+        ],
+        [
+          -380,
+          -68,
+          1040
+        ],
+        [
+          -440,
+          -88,
+          965
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.3
+    },
+    {
+      "id": "superficial_branch_radial_nerve",
+      "kr": "노신경의 얕은가지",
+      "en": "superficial branch of the radial nerve",
+      "excel_matches": [
+        "superficial branch of the radial nerve",
+        "superficial branch of radial nerve",
+        "노신경의 얕은가지"
+      ],
+      "pts": [
+        [
+          -335,
+          -72,
+          1100
+        ],
+        [
+          -380,
+          -88,
+          1050
+        ],
+        [
+          -430,
+          -100,
+          990
+        ],
+        [
+          -470,
+          -112,
+          945
+        ],
+        [
+          -495,
+          -125,
+          920
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "dorsal_digital_nerves_radial",
+      "kr": "노신경의 등쪽손가락신경",
+      "en": "dorsal digital nerves of the radial nerve",
+      "excel_matches": [
+        "dorsal digital nerve (from the radial nerve)",
+        "radial nerve, dorsal digital nerve",
+        "radial n., dorsal digital nerve",
+        "radial n., dorsal digital n",
+        "dorsal digital nerve",
+        "등쪽손가락신경",
+        "노신경의 등 쪽손가락신경",
+        "노신경의 등쪽손가락신경",
+        "노 신경의 등쪽손가락신경",
+        "등쪽손가락 신경"
+      ],
+      "pts": [
+        [
+          -495,
+          -125,
+          920
+        ],
+        [
+          -520,
+          -130,
+          885
+        ],
+        [
+          -545,
+          -145,
+          850
+        ],
+        [
+          -565,
+          -155,
+          830
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "deep_branch_radial_nerve",
+      "kr": "노신경의 깊은가지",
+      "en": "deep branch of the radial nerve (posterior interosseous nerve)",
+      "excel_matches": [
+        "deep branch of the radial nerve",
+        "노신경의 깊은가지",
+        "posterior interosseous nerve",
+        "뒤뼈사이신경"
+      ],
+      "pts": [
+        [
+          -335,
+          -72,
+          1100
+        ],
+        [
+          -365,
+          -68,
+          1065
+        ],
+        [
+          -405,
+          -75,
+          1015
+        ],
+        [
+          -445,
+          -90,
+          965
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "median_nerve",
+      "kr": "정중신경",
+      "en": "median nerve",
+      "excel_matches": [
+        "median nerve",
+        "정중신경"
+      ],
+      "pts": [
+        [
+          -165,
+          -85,
+          1295
+        ],
+        [
+          -230,
+          -85,
+          1215
+        ],
+        [
+          -330,
+          -80,
+          1100
+        ],
+        [
+          -405,
+          -95,
+          1020
+        ],
+        [
+          -471,
+          -115,
+          938
+        ]
+      ],
+      "r0": 2.0,
+      "r1": 1.0
+    },
+    {
+      "id": "anterior_interosseous_nerve",
+      "kr": "앞뼈사이신경",
+      "en": "anterior interosseous nerve",
+      "excel_matches": [
+        "anterior interosseous nerve of the forearm",
+        "아래팔의 앞뼈사이신경"
+      ],
+      "pts": [
+        [
+          -345,
+          -80,
+          1090
+        ],
+        [
+          -380,
+          -85,
+          1050
+        ],
+        [
+          -420,
+          -92,
+          1000
+        ],
+        [
+          -455,
+          -100,
+          960
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "palmar_cutaneous_branch_median",
+      "kr": "정중신경의 손바닥피부가지",
+      "en": "palmar cutaneous branch of the median nerve",
+      "excel_matches": [
+        "palmar cutaneous branch of the median nerve",
+        "palmar cutaneous brs. From median nerve",
+        "정중신경의 손바닥피부가지",
+        "정중신경의 손바닥피부신경"
+      ],
+      "pts": [
+        [
+          -445,
+          -108,
+          970
+        ],
+        [
+          -465,
+          -115,
+          945
+        ],
+        [
+          -485,
+          -128,
+          920
+        ],
+        [
+          -500,
+          -140,
+          900
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "recurrent_branch_median",
+      "kr": "정중신경의 되돌이가지",
+      "en": "recurrent branch of the median nerve",
+      "excel_matches": [
+        "median nerve, recurrent branch",
+        "정중신경의 되돌 이가지"
+      ],
+      "pts": [
+        [
+          -490,
+          -130,
+          910
+        ],
+        [
+          -505,
+          -145,
+          890
+        ],
+        [
+          -515,
+          -155,
+          870
+        ],
+        [
+          -525,
+          -160,
+          860
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "common_palmar_digital_median",
+      "kr": "정중신경의 온바닥쪽손가락신경",
+      "en": "common palmar digital nerves of the median nerve",
+      "excel_matches": [
+        "common palmar digital branch of the median nerve",
+        "median nerve, common palmar digital nerve",
+        "common palmar digital branches of the median nerve",
+        "common palmar digital n. from median nerve",
+        "온바닥쪽손가락신경",
+        "정중신경의 온바닥쪽손가락신경",
+        "정중신경의 온바닥쪽손가락가지"
+      ],
+      "pts": [
+        [
+          -475,
+          -118,
+          935
+        ],
+        [
+          -500,
+          -135,
+          905
+        ],
+        [
+          -525,
+          -150,
+          875
+        ],
+        [
+          -545,
+          -158,
+          860
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.5
+    },
+    {
+      "id": "proper_palmar_digital_median",
+      "kr": "정중신경의 고유바닥쪽손가락신경",
+      "en": "proper palmar digital nerves of the median nerve",
+      "excel_matches": [
+        "proper palmar digital nerve (from the median nerve)",
+        "median nerve, proper palmar digital nerve",
+        "median n., proper palmar digital nerve",
+        "proper palmar digital branches of the median nerve",
+        "proper palmar digital branch of the median nerve",
+        "dorsal branch of the proper palmar digital nerve (from the median nerve)",
+        "고유바닥쪽손가락신경",
+        "정중신경의 고유바닥쪽손가락신경",
+        "정중신경의 고유손바닥가지",
+        "정중신경의 고유바닥쪽손가락가지",
+        "고유바닥쪽손가락신경의 등쪽가지"
+      ],
+      "pts": [
+        [
+          -545,
+          -158,
+          860
+        ],
+        [
+          -560,
+          -162,
+          850
+        ],
+        [
+          -575,
+          -165,
+          845
+        ],
+        [
+          -585,
+          -165,
+          845
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "ulnar_nerve",
+      "kr": "자신경",
+      "en": "ulnar nerve",
+      "excel_matches": [
+        "ulnar nerve",
+        "자신경"
+      ],
+      "pts": [
+        [
+          -165,
+          -85,
+          1295
+        ],
+        [
+          -240,
+          -90,
+          1200
+        ],
+        [
+          -325,
+          -95,
+          1095
+        ],
+        [
+          -400,
+          -105,
+          1020
+        ],
+        [
+          -466,
+          -115,
+          945
+        ]
+      ],
+      "r0": 2.0,
+      "r1": 1.0
+    },
+    {
+      "id": "dorsal_branch_ulnar",
+      "kr": "자신경의 등쪽가지",
+      "en": "dorsal branch of the ulnar nerve",
+      "excel_matches": [
+        "dorsal branch of the ulnar nerve",
+        "자신경의 등쪽가지"
+      ],
+      "pts": [
+        [
+          -430,
+          -105,
+          985
+        ],
+        [
+          -455,
+          -100,
+          955
+        ],
+        [
+          -480,
+          -112,
+          925
+        ],
+        [
+          -500,
+          -118,
+          905
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.4
+    },
+    {
+      "id": "dorsal_digital_ulnar",
+      "kr": "자신경의 등쪽손가락가지",
+      "en": "dorsal digital branches of the ulnar nerve",
+      "excel_matches": [
+        "dorsal digital branch of the ulnar nerve",
+        "dorsal digital br of ulnar nerve",
+        "dorsal digital nerve (from the ulnar nerve)",
+        "자신경의 등쪽손가락가지",
+        "자신경의 등쪽손가락 가지"
+      ],
+      "pts": [
+        [
+          -500,
+          -118,
+          905
+        ],
+        [
+          -525,
+          -125,
+          885
+        ],
+        [
+          -550,
+          -135,
+          870
+        ],
+        [
+          -570,
+          -145,
+          860
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "palmar_branch_ulnar",
+      "kr": "자신경의 손바닥가지",
+      "en": "palmar branch of the ulnar nerve",
+      "excel_matches": [
+        "palmar branch of ulnar nerve",
+        "palmar branch of the ulnar nerve",
+        "자신경의 손바닥 가지"
+      ],
+      "pts": [
+        [
+          -445,
+          -110,
+          970
+        ],
+        [
+          -462,
+          -118,
+          950
+        ],
+        [
+          -480,
+          -128,
+          925
+        ],
+        [
+          -495,
+          -135,
+          910
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "superficial_branch_ulnar",
+      "kr": "자신경의 얕은가지",
+      "en": "superficial branch of the ulnar nerve",
+      "excel_matches": [
+        "superficial branch of the ulnar nerve",
+        "자신경의 얕은가지"
+      ],
+      "pts": [
+        [
+          -470,
+          -118,
+          940
+        ],
+        [
+          -485,
+          -125,
+          920
+        ],
+        [
+          -498,
+          -130,
+          905
+        ],
+        [
+          -505,
+          -130,
+          895
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.5
+    },
+    {
+      "id": "common_palmar_digital_ulnar",
+      "kr": "자신경의 온바닥쪽손가락가지",
+      "en": "common palmar digital branch of the ulnar nerve",
+      "excel_matches": [
+        "common palmar digital branch of the ulnar nerve",
+        "common palmar digital nerve",
+        "자신경의 온바닥쪽손가락가지",
+        "온바닥쪽손가락신경"
+      ],
+      "pts": [
+        [
+          -505,
+          -130,
+          895
+        ],
+        [
+          -525,
+          -140,
+          880
+        ],
+        [
+          -545,
+          -150,
+          865
+        ],
+        [
+          -560,
+          -155,
+          858
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.4
+    },
+    {
+      "id": "proper_palmar_digital_ulnar",
+      "kr": "자신경의 고유바닥쪽손가락가지",
+      "en": "proper palmar digital branches of the ulnar nerve",
+      "excel_matches": [
+        "proper palmar digital branch of the ulnar nerve",
+        "proper palmar digital nerve",
+        "proper palmar digital nerve (from the ulnar nerve)",
+        "dorsal branch of the proper palmar digital nerve (from the ulnar nerve)",
+        "자신경의 고유바닥쪽손가락가지",
+        "고유바닥쪽손가락신경",
+        "고유바닥쪽손가락신경의 등쪽가지"
+      ],
+      "pts": [
+        [
+          -560,
+          -155,
+          858
+        ],
+        [
+          -570,
+          -160,
+          852
+        ],
+        [
+          -580,
+          -163,
+          848
+        ],
+        [
+          -585,
+          -165,
+          845
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "deep_branch_ulnar",
+      "kr": "자신경의 깊은가지",
+      "en": "deep branch of the ulnar nerve",
+      "excel_matches": [
+        "deep branch of the ulnar nerve",
+        "deep branch of ulnar nerve",
+        "deep palmar branch of ulnar nerve",
+        "자신경의 깊은가지",
+        "자신경의 깊은분지",
+        "자신경의깊은손바닥가지"
+      ],
+      "pts": [
+        [
+          -475,
+          -118,
+          935
+        ],
+        [
+          -495,
+          -140,
+          905
+        ],
+        [
+          -515,
+          -150,
+          880
+        ],
+        [
+          -535,
+          -160,
+          855
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.45
+    },
+    {
+      "id": "misc_nonupper_entries",
+      "kr": "기타 비상지 신경(분류오류)",
+      "en": "misc. non-upper-limb nerves listed in region",
+      "excel_matches": [
+        "inferior rectal nerve",
+        "아래곧창자신경",
+        "auriculotemporal nerve",
+        "귓바퀴관자신경",
+        "auriculotemporal n. from CN5",
+        "superficial temporal branch of the auriculotemporal nerve",
+        "귓바퀴관자신경의 얕은관자가지",
+        "temporal nerve",
+        "관자신경",
+        "zygomaticotemporal nerve",
+        "광대관자신경",
+        "zygomaticotemporal n. from CN5",
+        "삼차신경의 광대관자신경",
+        "dorsal digital nerve from the superficial fibular nerve",
+        "얕은종아리신경의 등쪽발가락신경",
+        "proper plantar digital nerve",
+        "고유바닥쪽발가락신경",
+        "branch of superficial peroneal nerve",
+        "얕은종아리신경의 가지 의등쪽발가락신경(dorsal digital n. of foot)",
+        "proper plantar digital branch of the lateral plantar nerve",
+        "가쪽발바닥신경의 고유바닥쪽발가락가지",
+        "common plantar digital branch of the medial plantar nerve",
+        "안쪽발바닥신경의 온바닥쪽발가락가지"
+      ],
+      "pts": [
+        [
+          -45,
+          -95,
+          1355
+        ],
+        [
+          -80,
+          -95,
+          1340
+        ],
+        [
+          -115,
+          -95,
+          1325
+        ],
+        [
+          -140,
+          -90,
+          1310
+        ]
+      ],
+      "r0": 0.45,
+      "r1": 0.3
+    }
+  ],
+  "trunk": [
+    {
+      "id": "intercostal_n_1",
+      "kr": "첫째갈비사이신경",
+      "en": "1st intercostal nerve",
+      "excel_matches": [
+        "1st intercostal nerve",
+        "첫째갈비사이신경",
+        "anterior cutaneous branch of the 1st intercostal nerve",
+        "첫째 갈비사이신경의 앞쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1340
+        ],
+        [
+          -80,
+          -60,
+          1335
+        ],
+        [
+          -115,
+          -110,
+          1325
+        ],
+        [
+          -70,
+          -190,
+          1318
+        ],
+        [
+          -20,
+          -205,
+          1315
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "intercostal_n_2",
+      "kr": "둘째갈비사이신경",
+      "en": "2nd intercostal nerve",
+      "excel_matches": [
+        "2nd intercostal nerve",
+        "둘째갈비사이신경",
+        "anterior cutaneous branch of the 2nd intercostal nerve",
+        "둘째 갈비사이신경의 앞쪽피부가지",
+        "lateral cutaneous branch of the 2nd intercostal nerve",
+        "둘째갈비사이신경의 가쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1315
+        ],
+        [
+          -90,
+          -60,
+          1310
+        ],
+        [
+          -128,
+          -85,
+          1300
+        ],
+        [
+          -80,
+          -190,
+          1293
+        ],
+        [
+          -20,
+          -205,
+          1290
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "intercostal_n_3",
+      "kr": "셋째갈비사이신경",
+      "en": "3rd intercostal nerve",
+      "excel_matches": [
+        "3rd intercostal nerve",
+        "셋째갈비사이신경",
+        "anterior cutaneous branch of the 3rd intercostal nerve",
+        "셋째 갈비사이신경의 앞쪽피부가지",
+        "lateral cutaneous branch of the 3rd intercostal nerve",
+        "셋째갈비사이신경의 가쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1290
+        ],
+        [
+          -90,
+          -60,
+          1285
+        ],
+        [
+          -128,
+          -85,
+          1275
+        ],
+        [
+          -80,
+          -190,
+          1268
+        ],
+        [
+          -20,
+          -205,
+          1265
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "intercostal_n_4",
+      "kr": "넷째 갈비사이신경",
+      "en": "4th intercostal nerve",
+      "excel_matches": [
+        "4th intercostal nerve",
+        "넷째 갈비사이신경",
+        "anterior cutaneous branch of the 4th intercostal nerve",
+        "넷째 갈비사이신경의 앞쪽피부가지",
+        "lateral cutaneous branch of the 4th intercostal nerve",
+        "넷째갈비사이신경의 가쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1265
+        ],
+        [
+          -90,
+          -60,
+          1260
+        ],
+        [
+          -128,
+          -85,
+          1250
+        ],
+        [
+          -80,
+          -190,
+          1243
+        ],
+        [
+          -20,
+          -205,
+          1240
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "intercostal_n_5",
+      "kr": "다섯째갈비사이신경",
+      "en": "5th intercostal nerve",
+      "excel_matches": [
+        "5th intercostal nerve",
+        "다섯째갈비사이신경",
+        "anterior cutaneous branch of the 5th intercostal nerve",
+        "다섯째 갈비사이신경의 앞쪽피부가지",
+        "intercostal n. of the 5th thoracic nerve",
+        "다섯째 가슴신경의 갈비사이신경 의앞쪽피부가지",
+        "lateral cutaneous branch of the 5th intercostal nerve",
+        "다섯째 갈비사이신경의 가쪽피부가지",
+        "lateral cutaneous branch of the intercostal nerve",
+        "갈비사이신경의 가쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1240
+        ],
+        [
+          -90,
+          -60,
+          1235
+        ],
+        [
+          -128,
+          -85,
+          1225
+        ],
+        [
+          -80,
+          -190,
+          1218
+        ],
+        [
+          -20,
+          -205,
+          1215
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "intercostal_n_6",
+      "kr": "여섯째 갈비사이신경",
+      "en": "6th intercostal nerve",
+      "excel_matches": [
+        "6th intercostal nerve",
+        "여섯째 갈비사이신경",
+        "lateral cutaneous branch of the 6th intercostal nerve",
+        "여섯째 갈비사이신경의 가쪽피부가지",
+        "6th-8th intercostal nerve",
+        "여섯째여덟째 갈비사이신경",
+        "anterior cutaneous branch of 6th-8th intercostal nerve",
+        "여섯째여덟째 갈비사이신경의 앞쪽피부가지",
+        "lateral cutaneous branch of the 6th-8th intercostal nerve",
+        "여섯째여덟째 갈비사이신경의 가쪽피부가지",
+        "lateral cutaneous branch of T6-T8 intercostal nerve",
+        "여섯째-여덟째 갈비사이신경의 가쪽피부신경"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1215
+        ],
+        [
+          -90,
+          -60,
+          1210
+        ],
+        [
+          -128,
+          -85,
+          1200
+        ],
+        [
+          -80,
+          -185,
+          1193
+        ],
+        [
+          -20,
+          -205,
+          1190
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "intercostal_n_7",
+      "kr": "일곱째 갈비사이신경",
+      "en": "7th intercostal nerve",
+      "excel_matches": [
+        "the 7th intercostal nerve",
+        "일곱째 갈비사이신경",
+        "7th-9th intercostal nerve",
+        "일곱째아홉째 갈비사이신경",
+        "anterior cutaneous branch of 7th-9th intercostal nerve",
+        "일곱째아홉째 갈비사이신경의 앞쪽피부가지",
+        "lateral and anterior cutaneous branch of the 7th-9th intercostal nerve",
+        "일곱째아홉째 갈비사이신경의 가쪽 및 앞쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1190
+        ],
+        [
+          -90,
+          -60,
+          1185
+        ],
+        [
+          -128,
+          -85,
+          1175
+        ],
+        [
+          -85,
+          -180,
+          1168
+        ],
+        [
+          -20,
+          -205,
+          1165
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "intercostal_n_8",
+      "kr": "여덟째 갈비사이신경",
+      "en": "8th intercostal nerve",
+      "excel_matches": [
+        "8th-10th intercostal nerve",
+        "여덟째열째 갈비사이신경",
+        "anterior cutaneous branch of 8th-10th intercostal nerve",
+        "여덟째열째 갈비사이신경의 앞쪽피부가지",
+        "anterior cutaneous branch of 8th-9th intercostal nerve",
+        "여덟째아홉째 갈비사이신경의 앞쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1165
+        ],
+        [
+          -90,
+          -60,
+          1160
+        ],
+        [
+          -128,
+          -85,
+          1150
+        ],
+        [
+          -85,
+          -175,
+          1143
+        ],
+        [
+          -20,
+          -200,
+          1140
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "intercostal_n_9",
+      "kr": "아홉째 갈비사이신경",
+      "en": "9th intercostal nerve",
+      "excel_matches": [
+        "9th-11th intercostal nerve",
+        "아홉째열한째 갈비사이신경",
+        "anterior cutaneous branch of 9th-11th intercostal nerve",
+        "아홉째열한째 갈비사이신경의 앞쪽피부가지",
+        "lateral and anterior cutaneous branch of the 9th-11th intercostal nerve",
+        "아홉째열한째 갈비사이신경의 가쪽 및 앞쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1140
+        ],
+        [
+          -90,
+          -60,
+          1135
+        ],
+        [
+          -128,
+          -85,
+          1125
+        ],
+        [
+          -85,
+          -170,
+          1118
+        ],
+        [
+          -20,
+          -195,
+          1115
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "intercostal_n_10",
+      "kr": "열째 갈비사이신경",
+      "en": "10th intercostal nerve",
+      "excel_matches": [
+        "열째 갈비사이신경",
+        "10th-11th intercostal nerve",
+        "열째열한째 갈비사이신경",
+        "anterior cutaneous branch of 10th-11th intercostal nerve",
+        "열째열한째 갈비사이신경의 앞쪽피부가지",
+        "lateral and anterior cutaneous branch of the 10th-11th intercostal nerve",
+        "열째열한째 갈비사이신경의 가쪽 및 앞쪽피부가지",
+        "anterior cutaneous branch of 10th-11th intercostal nerve and subcostal nerve",
+        "열째열한째 갈비사이신경갈비밑신경의 앞쪽피부가지",
+        "anterior cutaneous branch of 10th intercostal nerve and subcostal nerve"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1115
+        ],
+        [
+          -90,
+          -60,
+          1110
+        ],
+        [
+          -128,
+          -88,
+          1100
+        ],
+        [
+          -85,
+          -165,
+          1093
+        ],
+        [
+          -20,
+          -190,
+          1090
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "intercostal_n_11",
+      "kr": "열한째 갈비사이신경",
+      "en": "11th intercostal nerve",
+      "excel_matches": [
+        "11th intercostal nerve",
+        "열한째 갈비사이신경",
+        "anterior cutaneous branch of 11th intercostal nerve",
+        "열한째 갈비사이신경의 앞쪽피부가지",
+        "anterior cutaneous branch of 11th intercostal nerve and subcostal nerve",
+        "열한째 갈비사이신경갈비밑신경의 앞쪽피부가지",
+        "lateral cutaneous branch of the 11th intercostal nerve",
+        "열한째 갈비사이신경의 가쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -45,
+          1095
+        ],
+        [
+          -90,
+          -60,
+          1090
+        ],
+        [
+          -128,
+          -90,
+          1080
+        ],
+        [
+          -85,
+          -160,
+          1073
+        ],
+        [
+          -20,
+          -185,
+          1070
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "subcostal_n",
+      "kr": "갈비밑신경",
+      "en": "subcostal nerve",
+      "excel_matches": [
+        "subcostal nerve",
+        "갈비밑신경",
+        "anterior cutaneous branch of the subcostal nerve",
+        "갈비밑신경의 앞쪽피부가지",
+        "lateral and anterior cutaneous branch of the subcostal nerve",
+        "갈비밑신경의 가쪽 및 앞쪽피부가지",
+        "lateral cutaneous branch of the subcostal nerve",
+        "갈비밑신경의 가쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -55,
+          1070
+        ],
+        [
+          -90,
+          -65,
+          1055
+        ],
+        [
+          -128,
+          -95,
+          1030
+        ],
+        [
+          -90,
+          -150,
+          1010
+        ],
+        [
+          -25,
+          -180,
+          1000
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "iliohypogastric_n",
+      "kr": "엉덩아랫배신경",
+      "en": "iliohypogastric nerve",
+      "excel_matches": [
+        "iliohypogastric nerve",
+        "엉덩아랫배신경",
+        "anterior cutaneous branch of the iliohypogastric nerve",
+        "엉덩아랫배신경의 앞쪽피부가지",
+        "lateral cutaneous branch of the iliohypogastric nerve",
+        "엉덩아랫배신경의 가쪽피부가지"
+      ],
+      "pts": [
+        [
+          -25,
+          -55,
+          1040
+        ],
+        [
+          -90,
+          -65,
+          1010
+        ],
+        [
+          -128,
+          -95,
+          965
+        ],
+        [
+          -90,
+          -140,
+          915
+        ],
+        [
+          -55,
+          -165,
+          880
+        ]
+      ],
+      "r0": 1.1,
+      "r1": 0.45
+    },
+    {
+      "id": "ilioinguinal_n",
+      "kr": "엉덩샅굴신경",
+      "en": "ilioinguinal nerve",
+      "excel_matches": [
+        "ilioinguinal nerve",
+        "엉덩샅굴신경"
+      ],
+      "pts": [
+        [
+          -25,
+          -55,
+          1020
+        ],
+        [
+          -90,
+          -65,
+          990
+        ],
+        [
+          -125,
+          -95,
+          935
+        ],
+        [
+          -90,
+          -140,
+          890
+        ],
+        [
+          -55,
+          -165,
+          855
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.4
+    },
+    {
+      "id": "post_ramus_c8",
+      "kr": "여덟째 목신경 뒤가지의 안쪽가지",
+      "en": "medial branch of posterior ramus of C8",
+      "excel_matches": [
+        "medial branch of posterior ramus of C8",
+        "여덟째 목신경 뒤가지의 안쪽가지",
+        "medial branch of the dorsal ramus of C8",
+        "여덟째목신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -30,
+          -28,
+          1355
+        ],
+        [
+          -25,
+          -22,
+          1352
+        ],
+        [
+          -18,
+          -18,
+          1348
+        ],
+        [
+          -10,
+          -15,
+          1345
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t1",
+      "kr": "첫째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T1",
+      "excel_matches": [
+        "posterior ramus of T1",
+        "첫째 가슴신경의 뒤가지",
+        "poeterior branch of the 1st thoracic nerve",
+        "medial branch of posterior ramus of T1",
+        "첫째 등신경 뒤가지의 안쪽가지",
+        "lateral branch of the posterior ramus of T1",
+        "첫째 가슴신경 후지의 가쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1340
+        ],
+        [
+          -28,
+          -24,
+          1336
+        ],
+        [
+          -22,
+          -20,
+          1332
+        ],
+        [
+          -18,
+          -18,
+          1328
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t2",
+      "kr": "둘째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T2",
+      "excel_matches": [
+        "posterior ramus of T2",
+        "둘째 가슴신경의 뒤가지",
+        "posterior ramus of the T2",
+        "posterior ramus of T2-T3",
+        "둘째셋째 가슴신경의 뒤가지",
+        "medial branch of the dorsal ramus of T2",
+        "둘째등신경 뒤가지의 안쪽가지",
+        "T2 dorsal ramus, medial branch",
+        "둘째등신경 뒤안피부가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1315
+        ],
+        [
+          -28,
+          -24,
+          1311
+        ],
+        [
+          -22,
+          -20,
+          1307
+        ],
+        [
+          -18,
+          -18,
+          1303
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t3",
+      "kr": "셋째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T3",
+      "excel_matches": [
+        "posterior ramus of T3",
+        "셋째 가슴신경의 뒤가지",
+        "posterior ramus of the 3rd thoracic nerve",
+        "셋째 가슴신경의 뒷가지",
+        "posterior ramus of T3-T4",
+        "셋째넷째 가슴신경의 뒤가지",
+        "medial branch of posterior ramus of T3",
+        "셋째 등신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1290
+        ],
+        [
+          -28,
+          -24,
+          1286
+        ],
+        [
+          -22,
+          -20,
+          1282
+        ],
+        [
+          -18,
+          -18,
+          1278
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t4",
+      "kr": "넷째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T4",
+      "excel_matches": [
+        "posterior ramus of T4",
+        "넷째 가슴신경의 뒤가지",
+        "posterior ramus of the 4th thoracic nerve",
+        "넷째 가슴신경의 뒷가지",
+        "posterior ramus of T4-T5",
+        "넷째다섯째 가슴신경의 뒤가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1265
+        ],
+        [
+          -28,
+          -24,
+          1261
+        ],
+        [
+          -22,
+          -20,
+          1257
+        ],
+        [
+          -18,
+          -18,
+          1253
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t5",
+      "kr": "다섯째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T5",
+      "excel_matches": [
+        "posterior ramus of T5",
+        "다섯째 가슴신경의 뒤가지",
+        "posterior ramus of the 5th thoracic nerve",
+        "다섯째 가슴신경의 뒷가지",
+        "medial branch of posterior ramus of T5",
+        "다섯째 등신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1240
+        ],
+        [
+          -28,
+          -24,
+          1236
+        ],
+        [
+          -22,
+          -20,
+          1232
+        ],
+        [
+          -18,
+          -18,
+          1228
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t6",
+      "kr": "여섯째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T6",
+      "excel_matches": [
+        "posterior ramus of T6",
+        "여섯째 가슴신경의 뒤가지",
+        "posterior ramus of the 6th thoracic nerve",
+        "여섯째 가슴신경의 뒷가지",
+        "posterior ramus of T6-T7",
+        "여섯째일곱째 가슴신경의 뒤가지",
+        "medial branch of posterior ramus of T6-T7",
+        "여섯째일곱째 등신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1215
+        ],
+        [
+          -28,
+          -24,
+          1211
+        ],
+        [
+          -22,
+          -20,
+          1207
+        ],
+        [
+          -18,
+          -18,
+          1203
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t7",
+      "kr": "일곱째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T7",
+      "excel_matches": [
+        "posterior ramus of T7",
+        "일곱째 가슴신경의 뒤가지",
+        "posterior ramus of the 7th thoracic nerve",
+        "일곱째 가슴신경의 뒷가지",
+        "posterior ramus of T7-T8",
+        "일곱째여덟째 가슴신경의 뒤가지",
+        "medial branch of posterior ramus of T7-T8",
+        "일곱째여덟째 등신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1190
+        ],
+        [
+          -28,
+          -24,
+          1186
+        ],
+        [
+          -22,
+          -20,
+          1182
+        ],
+        [
+          -18,
+          -18,
+          1178
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t9",
+      "kr": "아홉째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T9",
+      "excel_matches": [
+        "posterior ramus of T9",
+        "아홉째 가슴신경의 뒤가지",
+        "posterior ramus of the 9th thoracic nerve",
+        "아홉째 가슴신경의 뒷가지",
+        "posterior ramus of T9-T10",
+        "아홉째열째 가슴신경의 뒤가지",
+        "medial branch of posterior ramus of T9",
+        "아홉째 등신경 뒤가지의 안쪽가지",
+        "medial branch of posterior ramus of T9-T10",
+        "아홉째열째 등신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1140
+        ],
+        [
+          -28,
+          -24,
+          1136
+        ],
+        [
+          -22,
+          -20,
+          1132
+        ],
+        [
+          -18,
+          -18,
+          1128
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t10",
+      "kr": "열째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T10",
+      "excel_matches": [
+        "posterior ramus of T10",
+        "열째 가슴신경의 뒤가지",
+        "posterior ramus of the 10th thoracic nerve",
+        "열째 가슴신경의 뒷가지",
+        "posterior ramus of T10-T11",
+        "열째열한째 가슴신경의 뒤가지",
+        "medial branch of posterior ramus of T10-T11",
+        "열째열한째 등신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1115
+        ],
+        [
+          -28,
+          -24,
+          1111
+        ],
+        [
+          -22,
+          -20,
+          1107
+        ],
+        [
+          -18,
+          -18,
+          1103
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t11",
+      "kr": "열한째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T11",
+      "excel_matches": [
+        "posterior ramus of T11",
+        "열한째 가슴신경의 뒤가지",
+        "posterior ramus of the 11th thoracic nerve",
+        "열한째 가슴신경의 뒷가지",
+        "posterior ramus of T11-T12",
+        "열한째열두째 가슴신경의 뒤가지",
+        "medial branch of posterior ramus of T11-T12",
+        "열한째열두째 등신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1095
+        ],
+        [
+          -28,
+          -24,
+          1091
+        ],
+        [
+          -22,
+          -20,
+          1087
+        ],
+        [
+          -18,
+          -18,
+          1083
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_t12",
+      "kr": "열두째 가슴신경의 뒤가지",
+      "en": "posterior ramus of T12",
+      "excel_matches": [
+        "posterior ramus of T12",
+        "열두째 가슴신경의 뒤가지",
+        "posterior ramus of the 12th thoracic nerve",
+        "열두째 가슴신경의 뒷가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -28,
+          1075
+        ],
+        [
+          -28,
+          -24,
+          1071
+        ],
+        [
+          -22,
+          -20,
+          1067
+        ],
+        [
+          -18,
+          -18,
+          1063
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_l1",
+      "kr": "첫째 허리신경의 뒤가지",
+      "en": "posterior ramus of L1",
+      "excel_matches": [
+        "posterior ramus of L1",
+        "첫째 허리신경의 뒤가지",
+        "posterior ramus of the 1st lumbar nerve",
+        "첫째 허리신경 의 뒷가지",
+        "posterior ramus of L1-L2",
+        "첫째둘째 허리신경의 뒤가지",
+        "posterior ramus of the 1st ~ 2nd lumbar nerve",
+        "첫째~둘째 허리신경의 뒷가지",
+        "medial branch of posterior ramus of L1",
+        "첫째 허리신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -30,
+          1045
+        ],
+        [
+          -28,
+          -25,
+          1040
+        ],
+        [
+          -22,
+          -21,
+          1035
+        ],
+        [
+          -18,
+          -18,
+          1030
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "post_ramus_l2",
+      "kr": "둘째 허리신경의 뒤가지",
+      "en": "posterior ramus of L2",
+      "excel_matches": [
+        "posterior ramus of L2-L3",
+        "둘째셋째 허리신경의 뒤가지",
+        "medial branch of posterior ramus of L2",
+        "둘째 허리신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -30,
+          1010
+        ],
+        [
+          -28,
+          -25,
+          1005
+        ],
+        [
+          -22,
+          -21,
+          1000
+        ],
+        [
+          -18,
+          -18,
+          995
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "post_ramus_l3",
+      "kr": "셋째 허리신경의 뒤가지",
+      "en": "posterior ramus of L3",
+      "excel_matches": [
+        "posterior ramus of L3-L4",
+        "셋째넷째 허리신경의 뒤가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -30,
+          975
+        ],
+        [
+          -28,
+          -25,
+          970
+        ],
+        [
+          -22,
+          -21,
+          965
+        ],
+        [
+          -18,
+          -18,
+          960
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "post_ramus_l4",
+      "kr": "넷째 허리신경의 뒤가지",
+      "en": "posterior ramus of L4",
+      "excel_matches": [
+        "posterior ramus of L4-L5",
+        "넷째다섯째 허리신경의 뒤가지",
+        "posterior ramus of the 4th ~ 5th lumbar nerve",
+        "넷째~다섯째 허리신경의 뒷가지",
+        "medial branch of posterior ramus of L4",
+        "넷째 허리신경 뒤가지의 안쪽가지"
+      ],
+      "pts": [
+        [
+          -32,
+          -30,
+          945
+        ],
+        [
+          -28,
+          -25,
+          940
+        ],
+        [
+          -22,
+          -21,
+          935
+        ],
+        [
+          -18,
+          -18,
+          930
+        ]
+      ],
+      "r0": 0.9,
+      "r1": 0.4
+    },
+    {
+      "id": "post_ramus_s1",
+      "kr": "첫째엉치신경의 뒷가지",
+      "en": "posterior ramus of S1",
+      "excel_matches": [
+        "posterior ramus of S1",
+        "첫째엉치신경의 뒷가지"
+      ],
+      "pts": [
+        [
+          -28,
+          -30,
+          885
+        ],
+        [
+          -25,
+          -26,
+          880
+        ],
+        [
+          -22,
+          -22,
+          875
+        ],
+        [
+          -18,
+          -20,
+          870
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_s2",
+      "kr": "둘째엉치신경의 뒷가지",
+      "en": "posterior ramus of S2",
+      "excel_matches": [
+        "posterior ramus of S2",
+        "둘째엉치신경의 뒷가지"
+      ],
+      "pts": [
+        [
+          -26,
+          -32,
+          860
+        ],
+        [
+          -24,
+          -28,
+          855
+        ],
+        [
+          -21,
+          -24,
+          850
+        ],
+        [
+          -18,
+          -22,
+          845
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "post_ramus_s3",
+      "kr": "셋째엉치신경의 뒷가지",
+      "en": "posterior ramus of S3",
+      "excel_matches": [
+        "posterior ramus of S3",
+        "셋째엉치신경의 뒷가지"
+      ],
+      "pts": [
+        [
+          -24,
+          -34,
+          835
+        ],
+        [
+          -22,
+          -30,
+          830
+        ],
+        [
+          -20,
+          -26,
+          825
+        ],
+        [
+          -18,
+          -24,
+          820
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "post_ramus_s4",
+      "kr": "넷째엉치신경의 뒷가지",
+      "en": "posterior ramus of S4",
+      "excel_matches": [
+        "posterior ramus of S4",
+        "넷째엉치신경의 뒷가지"
+      ],
+      "pts": [
+        [
+          -22,
+          -36,
+          810
+        ],
+        [
+          -20,
+          -32,
+          805
+        ],
+        [
+          -18,
+          -28,
+          800
+        ],
+        [
+          -16,
+          -26,
+          795
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "sacral_n",
+      "kr": "엉치신경",
+      "en": "sacral nerve",
+      "excel_matches": [
+        "sacral nerve",
+        "엉치신경"
+      ],
+      "pts": [
+        [
+          -22,
+          -45,
+          860
+        ],
+        [
+          -26,
+          -50,
+          830
+        ],
+        [
+          -28,
+          -52,
+          800
+        ],
+        [
+          -30,
+          -55,
+          770
+        ]
+      ],
+      "r0": 2.0,
+      "r1": 1.0
+    },
+    {
+      "id": "perforating_cutaneous_n",
+      "kr": "관통피부신경",
+      "en": "perforating cutaneous nerve",
+      "excel_matches": [
+        "perforating cutaneous nerve (from S2-S3)",
+        "관통피부신경"
+      ],
+      "pts": [
+        [
+          -22,
+          -45,
+          845
+        ],
+        [
+          -28,
+          -50,
+          815
+        ],
+        [
+          -32,
+          -45,
+          790
+        ],
+        [
+          -35,
+          -35,
+          765
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "coccygeal_n",
+      "kr": "꼬리신경",
+      "en": "coccygeal nerve",
+      "excel_matches": [
+        "coccygeal nerve",
+        "꼬리신경"
+      ],
+      "pts": [
+        [
+          -15,
+          -40,
+          800
+        ],
+        [
+          -18,
+          -45,
+          790
+        ],
+        [
+          -20,
+          -50,
+          780
+        ],
+        [
+          -22,
+          -55,
+          775
+        ]
+      ],
+      "r0": 0.7,
+      "r1": 0.3
+    },
+    {
+      "id": "anococcygeal_n",
+      "kr": "항문꼬리신경",
+      "en": "anococcygeal nerve",
+      "excel_matches": [
+        "anococcygeal nerve",
+        "항문꼬리신경"
+      ],
+      "pts": [
+        [
+          -22,
+          -45,
+          800
+        ],
+        [
+          -25,
+          -50,
+          785
+        ],
+        [
+          -28,
+          -53,
+          770
+        ],
+        [
+          -30,
+          -55,
+          755
+        ]
+      ],
+      "r0": 0.6,
+      "r1": 0.3
+    },
+    {
+      "id": "thoracodorsal_n",
+      "kr": "가슴등신경",
+      "en": "thoracodorsal nerve",
+      "excel_matches": [
+        "thoracodorsal nerve",
+        "가슴등신경",
+        "thoracodorsal n. from C6-C8"
+      ],
+      "pts": [
+        [
+          -90,
+          -60,
+          1330
+        ],
+        [
+          -105,
+          -55,
+          1290
+        ],
+        [
+          -115,
+          -50,
+          1240
+        ],
+        [
+          -120,
+          -45,
+          1190
+        ],
+        [
+          -118,
+          -40,
+          1150
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.5
+    },
+    {
+      "id": "lower_subscapular_n",
+      "kr": "아래쪽어깨밑신경",
+      "en": "lower subscapular nerve",
+      "excel_matches": [
+        "lower subscapular nerve",
+        "아래쪽어깨밑신경"
+      ],
+      "pts": [
+        [
+          -90,
+          -60,
+          1330
+        ],
+        [
+          -100,
+          -55,
+          1300
+        ],
+        [
+          -108,
+          -50,
+          1270
+        ],
+        [
+          -112,
+          -45,
+          1245
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.45
+    },
+    {
+      "id": "suprascapular_n",
+      "kr": "어깨위신경",
+      "en": "suprascapular nerve",
+      "excel_matches": [
+        "suprascapular nerve",
+        "어깨위신경"
+      ],
+      "pts": [
+        [
+          -60,
+          -50,
+          1370
+        ],
+        [
+          -85,
+          -45,
+          1365
+        ],
+        [
+          -105,
+          -35,
+          1355
+        ],
+        [
+          -120,
+          -30,
+          1340
+        ]
+      ],
+      "r0": 1.5,
+      "r1": 0.7
+    },
+    {
+      "id": "dorsal_scapular_n",
+      "kr": "등쪽어깨신경",
+      "en": "dorsal scapular nerve",
+      "excel_matches": [
+        "dorsal scapular nerve",
+        "등쪽어깨신경"
+      ],
+      "pts": [
+        [
+          -45,
+          -40,
+          1370
+        ],
+        [
+          -60,
+          -32,
+          1335
+        ],
+        [
+          -70,
+          -28,
+          1290
+        ],
+        [
+          -72,
+          -28,
+          1240
+        ]
+      ],
+      "r0": 1.0,
+      "r1": 0.45
+    },
+    {
+      "id": "phrenic_n",
+      "kr": "가로막신경",
+      "en": "phrenic nerve",
+      "excel_matches": [
+        "phrenic nerve",
+        "가로막신경"
+      ],
+      "pts": [
+        [
+          -40,
+          -80,
+          1360
+        ],
+        [
+          -45,
+          -100,
+          1300
+        ],
+        [
+          -55,
+          -110,
+          1240
+        ],
+        [
+          -60,
+          -120,
+          1180
+        ],
+        [
+          -60,
+          -125,
+          1130
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.6
+    },
+    {
+      "id": "oculomotor_n",
+      "kr": "눈돌림신경",
+      "en": "oculomotor nerve",
+      "excel_matches": [
+        "oculomotor nerve",
+        "눈돌림신경"
+      ],
+      "pts": [
+        [
+          -5,
+          -60,
+          1555
+        ],
+        [
+          -12,
+          -70,
+          1560
+        ],
+        [
+          -20,
+          -85,
+          1565
+        ],
+        [
+          -28,
+          -100,
+          1570
+        ]
+      ],
+      "r0": 1.2,
+      "r1": 0.6
+    },
+    {
+      "id": "masseteric_n",
+      "kr": "깨물근신경",
+      "en": "masseteric nerve",
+      "excel_matches": [
+        "masseteric nerve",
+        "깨물근신경"
+      ],
+      "pts": [
+        [
+          -35,
+          -75,
+          1530
+        ],
+        [
+          -45,
+          -80,
+          1525
+        ],
+        [
+          -52,
+          -85,
+          1515
+        ],
+        [
+          -55,
+          -88,
+          1505
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    },
+    {
+      "id": "nasociliary_n",
+      "kr": "코섬모체신경",
+      "en": "nasociliary nerve",
+      "excel_matches": [
+        "nasociliary nerve",
+        "코섬모체신경"
+      ],
+      "pts": [
+        [
+          -25,
+          -95,
+          1575
+        ],
+        [
+          -22,
+          -110,
+          1578
+        ],
+        [
+          -18,
+          -125,
+          1580
+        ],
+        [
+          -15,
+          -135,
+          1580
+        ]
+      ],
+      "r0": 0.8,
+      "r1": 0.35
+    }
+  ]
+}
