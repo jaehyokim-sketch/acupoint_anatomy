@@ -22,6 +22,7 @@ import sys
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_JSON = os.path.join(REPO, "data", "master_361_acupoints_dataset.json")
 SRC_EXTRA_JSON = os.path.join(REPO, "data", "extra_acupoints_merged.json")
+SRC_TIER_JSON = os.path.join(REPO, "data", "acupoint_priority_tier.json")
 DEST_HTML = os.path.join(REPO, "tools", "acupoint-handbook.html")
 DEST_EN_HTML = os.path.join(REPO, "tools", "acupoint-handbook-en.html")
 EN_BUILDER = os.path.join(REPO, "scripts", "handbook_portal_en", "build_handbook_portal_en.py")
@@ -43,7 +44,22 @@ if os.path.exists(SRC_EXTRA_JSON):
         extra_points = json.load(f)
     points.extend(extra_points)
 
+tier_map = {}
+if os.path.exists(SRC_TIER_JSON):
+    with open(SRC_TIER_JSON, "r", encoding="utf-8") as f:
+        tier_map = json.load(f)
+for p in points:
+    t = tier_map.get(p["code"])
+    if t:
+        p["priority_tier"] = t
+
+tier_any_count = sum(1 for p in points if p.get("priority_tier"))
+tier_req_count = sum(1 for p in points if (p.get("priority_tier") or {}).get("required"))
+tier_pri_count = sum(1 for p in points if (p.get("priority_tier") or {}).get("priority"))
+tier_both_count = sum(1 for p in points if (p.get("priority_tier") or {}).get("required") and (p.get("priority_tier") or {}).get("priority"))
+
 print(f"Loaded {len(points)} points ({len(points) - len(extra_points)} regular + {len(extra_points)} extra).")
+print(f"Priority tiers: any={tier_any_count}, required={tier_req_count}, priority={tier_pri_count}, both={tier_both_count}")
 
 # Meridian metadata
 meridians = [
@@ -383,6 +399,28 @@ html_template = """<!DOCTYPE html>
       padding: 0.1rem 0.4rem;
       border-radius: 4px;
       font-weight: 600;
+    }
+    .tier-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.2rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.12rem 0.48rem;
+      border-radius: 9999px;
+      line-height: 1.3;
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+    .tier-badge.tier-req {
+      background: #fef2f2;
+      color: #b91c1c;
+      border: 1px solid #fca5a5;
+    }
+    .tier-badge.tier-pri {
+      background: #fffbeb;
+      color: #b45309;
+      border: 1px solid #fcd34d;
     }
     .aliases-row {
       font-size: 0.8rem;
@@ -877,6 +915,7 @@ html_template = """<!DOCTYPE html>
         <div class="header-badges">
           <span class="page-view-counter" style="display:inline-flex;align-items:center;margin:0 4px;vertical-align:middle;" title="Views 열람 횟수"><a href="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/tools/acupoint-handbook.html/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;"><img src="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/tools/acupoint-handbook.html.svg?style=flat-square&label=%EC%A1%B0%ED%9A%8C%EC%88%98&color=2563eb&labelColor=0f172a" alt="Views" style="height:20px;vertical-align:middle;border-radius:3px;" /></a></span>
           <span class="badge gold">14경맥 %%REGULAR_COUNT%%혈 + 표준 경외기혈 %%EXTRA_COUNT%%혈</span>
+          <span class="badge">★ 필수 %%TIER_REQ_COUNT%% · ◆ 중요(우선순위) %%TIER_PRI_COUNT%%</span>
           <span class="badge">7대 문헌군 자침깊이</span>
           <span class="badge">황룡상 침구법 &amp; KCD-8</span>
           <span class="badge rose">⚠️ 본명-이명 혼동주의 35쌍 경보</span>
@@ -902,6 +941,10 @@ html_template = """<!DOCTYPE html>
         </select>
         <select class="filter-select" id="specialFilter">
           <option value="ALL">전체 혈위 (모든 항목)</option>
+          <option value="tier_any">★ 필수 · ◆ 중요(우선순위) 전체 (%%TIER_ANY_COUNT%%혈)</option>
+          <option value="tier_both">★◆ 필수 + 중요(우선순위) 모두 해당 (%%TIER_BOTH_COUNT%%혈)</option>
+          <option value="tier_req">★ 필수 혈위 (%%TIER_REQ_COUNT%%혈)</option>
+          <option value="tier_pri">◆ 중요(우선순위) 혈위 (%%TIER_PRI_COUNT%%혈)</option>
           <option value="extra">✨ 표준 경외기혈만 (%%EXTRA_COUNT%%혈 · 《통고》·《혈위통감》)</option>
           <option value="homonym">⚠️ 본명-이명 혼동주의 (34혈)</option>
           <option value="muscle">근육(Muscles) 포함</option>
@@ -948,7 +991,7 @@ html_template = """<!DOCTYPE html>
 
   <footer>
     <p><strong>원광대학교 한의과대학 경혈학 핸드북 포털 (Wonkwang Univ. College of Korean Med. Acupoint Handbook Portal) v1.3</strong></p>
-    <p>학술 고증 및 데이터 출처: 《핸드북(한 영) 한글판》 (원광대학교 한의과대학 경혈학교실 &amp; 최수빈(KMD)) · 《침구문헌별 자침깊이 정리_AI 분석용》 (황제명당경·침구갑을경·침구경험방·동의보감·경락수혈학·침구의학·침구수혈통고) · 《김재효 수업_경혈_해부구조_데이터셋》 · 《경혈학공통교재 해부구조 데이터셋》 · 《경혈별 주치증 정리 V2》 (황룡상 교수 고증 침구법 &amp; KCD-8 질병코드 연계) · 《경혈명_비교_정리_KJH》 (표준 한자명·이명 및 본명-이명 일치 Case A 경보) · 《침구수혈통고(下)》 및 《중국침구혈위통감(下) 제1편 표준화 경외혈》 표준 경외기혈 %%EXTRA_COUNT%%혈 (명칭·이명·부위·취혈·자침법·주치증·국소해부 개조식 정본)</p>
+    <p>학술 고증 및 데이터 출처: 《핸드북(한 영) 한글판》 (원광대학교 한의과대학 경혈학교실 &amp; 최수빈(KMD)) · 《침구문헌별 자침깊이 정리_AI 분석용》 (황제명당경·침구갑을경·침구경험방·동의보감·경락수혈학·침구의학·침구수혈통고) · 《김재효 수업_경혈_해부구조_데이터셋》 · 《경혈학공통교재 해부구조 데이터셋》 · 《경혈별 주치증 정리 V2》 (황룡상 교수 고증 침구법 &amp; KCD-8 질병코드 연계) · 《경혈명_비교_정리_KJH》 (표준 한자명·이명 및 본명-이명 일치 Case A 경보) · 《경혈학 경혈 및 경외기혈 표기본》 (필수·중요(우선순위) 구분) · 《침구수혈통고(下)》 및 《중국침구혈위통감(下) 제1편 표준화 경외혈》 표준 경외기혈 %%EXTRA_COUNT%%혈 (명칭·이명·부위·취혈·자침법·주치증·국소해부 개조식 정본)</p>
     <p style="margin-top: 0.5rem;">© 2026 Jae-Hyo Kim. All Rights Reserved. Hosted via GitHub Pages.</p>
   </footer>
 
@@ -1028,7 +1071,15 @@ html_template = """<!DOCTYPE html>
         }
 
         // Special filter
-        if (selectedSpecial === 'extra') {
+        if (selectedSpecial === 'tier_any') {
+          if (!p.priority_tier) return false;
+        } else if (selectedSpecial === 'tier_both') {
+          if (!p.priority_tier || !p.priority_tier.required || !p.priority_tier.priority) return false;
+        } else if (selectedSpecial === 'tier_req') {
+          if (!p.priority_tier || !p.priority_tier.required) return false;
+        } else if (selectedSpecial === 'tier_pri') {
+          if (!p.priority_tier || !p.priority_tier.priority) return false;
+        } else if (selectedSpecial === 'extra') {
           if (!p.is_extra) return false;
         } else if (selectedSpecial === 'homonym') {
           if (!p.homonym_matches || p.homonym_matches.length === 0) return false;
@@ -1056,6 +1107,9 @@ html_template = """<!DOCTYPE html>
         const matchAliases = (p.aliases || '').toLowerCase().includes(q);
         const matchLoc = (p.handbook.location || '').toLowerCase().includes(q);
         const matchFind = (p.handbook.find_method || '').toLowerCase().includes(q);
+        const matchTier = p.priority_tier
+          ? ((p.priority_tier.gubun || '') + (p.priority_tier.priority ? ' 중요 우선순위' : '') + (p.priority_tier.required ? ' 필수' : '')).toLowerCase().includes(q)
+          : false;
         const matchExtraMeta = p.extra_meta
           ? ((p.extra_meta.region || '') + ' ' + (p.extra_meta.source_classic || '') + ' ' + (p.extra_meta.source_books || '') + ' ' + (p.extra_meta.anatomy_summary || '') + ' ' + (p.extra_meta.scholarly_note || '')).toLowerCase().includes(q)
           : false;
@@ -1096,7 +1150,7 @@ html_template = """<!DOCTYPE html>
           }
         }
 
-        return matchCode || matchName || matchHanja || matchSlideHanja || matchAliases || matchHomonym || matchLoc || matchFind || matchExtraMeta || matchAnatKjh || matchDepth || matchInd;
+        return matchCode || matchName || matchHanja || matchSlideHanja || matchAliases || matchHomonym || matchLoc || matchFind || matchTier || matchExtraMeta || matchAnatKjh || matchDepth || matchInd;
       });
 
       filteredCount.textContent = filtered.length;
@@ -1316,6 +1370,12 @@ html_template = """<!DOCTYPE html>
             </div>
         `;
 
+        const tier = p.priority_tier || null;
+        const tierBadgesHtml = tier ? (
+          (tier.required ? '<span class="tier-badge tier-req" title="경혈학 표기본: 필수 혈위">★ 필수</span>' : '') +
+          (tier.priority ? '<span class="tier-badge tier-pri" title="경혈학 표기본: 중요(우선순위) 혈위">◆ 중요(우선순위)</span>' : '')
+        ) : '';
+
         card.innerHTML = `
           <div class="card-header">
             <div class="card-title-group">
@@ -1324,6 +1384,7 @@ html_template = """<!DOCTYPE html>
                 <span class="point-name">${escapeHtml(p.name)}</span>
                 <span class="point-hanja">${escapeHtml(p.hanja)}</span>
                 ${slideHanja && slideHanja !== p.hanja ? `<span class="slide-hanja-badge" title="강의슬라이드 표기 한자">교재: ${escapeHtml(slideHanja)}</span>` : ''}
+                ${tierBadgesHtml}
               </div>
               ${aliasesText ? `
                 <div class="aliases-row">
@@ -1422,6 +1483,10 @@ final_html = final_html.replace("%%MERIDIANS%%", json.dumps(meridians, ensure_as
 final_html = final_html.replace("%%TOTAL_COUNT%%", str(total_count))
 final_html = final_html.replace("%%REGULAR_COUNT%%", str(regular_count))
 final_html = final_html.replace("%%EXTRA_COUNT%%", str(extra_count))
+final_html = final_html.replace("%%TIER_ANY_COUNT%%", str(tier_any_count))
+final_html = final_html.replace("%%TIER_BOTH_COUNT%%", str(tier_both_count))
+final_html = final_html.replace("%%TIER_REQ_COUNT%%", str(tier_req_count))
+final_html = final_html.replace("%%TIER_PRI_COUNT%%", str(tier_pri_count))
 
 
 

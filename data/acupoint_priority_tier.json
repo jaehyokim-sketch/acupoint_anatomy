@@ -1,0 +1,1292 @@
+{
+  "CV01": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "CV02": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "CV03": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "CV05": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "CV06": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "CV07": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "CV08": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "CV09": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "CV10": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "CV11": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "CV12": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "CV13": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "CV14": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "CV15": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "CV17": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "CV19": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "CV21": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "CV22": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "CV23": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "CV24": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GV01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GV03": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GV04": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GV07": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GV08": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GV09": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GV10": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GV11": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GV12": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GV13": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GV14": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GV15": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GV16": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GV20": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GV21": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GV23": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GV24": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GV25": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "GV26": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LU01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LU02": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "LU05": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LU06": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LU07": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LU09": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LU10": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LU11": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LI01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LI03": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "LI04": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LI05": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LI06": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LI07": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "LI08": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "LI09": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "LI10": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LI11": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LI14": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LI15": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LI16": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "LI18": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "LI19": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "LI20": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST02": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST04": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST05": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST06": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST07": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST08": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST09": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST10": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST11": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST12": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST17": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST18": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST19": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST20": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST21": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST22": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST23": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST25": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST26": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST27": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST28": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST29": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST30": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST31": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST32": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST33": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST34": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST35": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "ST36": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST37": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST38": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "ST39": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST40": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST41": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST44": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "ST45": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "SP01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SP02": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "SP03": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SP04": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SP06": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SP08": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SP09": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SP10": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SP14": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "SP15": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SP21": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "HT01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "HT04": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "HT05": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "HT06": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "HT07": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "HT09": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "SI01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SI03": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SI04": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SI05": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "SI06": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "SI07": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SI08": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SI09": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "SI11": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "SI12": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "SI14": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "SI18": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "SI19": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL02": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL07": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL10": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL11": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL12": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL13": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL14": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL15": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL17": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL18": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL19": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL20": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL21": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL22": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL23": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL24": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL25": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL26": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL27": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL28": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL30": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL31": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL32": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL36": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL37": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL39": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL40": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL42": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL43": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL52": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL54": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL56": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL57": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL58": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "BL60": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL62": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL65": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "BL66": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "BL67": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "KI01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "KI02": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "KI03": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "KI04": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "KI05": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "KI06": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "KI07": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "KI10": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "KI11": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "KI12": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "KI13": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "KI21": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "KI27": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "PC01": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "PC03": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "PC04": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "PC05": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "PC06": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "PC07": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "PC08": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "PC09": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "TE01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "TE03": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "TE04": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "TE05": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "TE06": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "TE10": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "TE14": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "TE17": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "TE21": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "TE23": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB02": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB06": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GB08": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GB10": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GB13": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GB14": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB15": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "GB20": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB21": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB24": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB25": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GB26": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB30": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB31": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB34": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB35": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GB37": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB39": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB40": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB41": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB42": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "GB43": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "GB44": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "LR01": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LR02": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LR03": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LR04": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "LR05": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "LR06": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "LR07": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "LR08": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LR13": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "LR14": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-HN1": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-HN3": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-HN5": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-HN7": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-HN4": {
+    "gubun": "우선순위",
+    "required": false,
+    "priority": true
+  },
+  "EX-HN12": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-HN13": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-HN14": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-B1": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-B2": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-B3": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "EX-B7": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-UE9": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-UE10": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-UE11": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-UE8": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "EX-UE7": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "EX-UE2": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "EX-LE2": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "EX-LE5": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-LE6": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  },
+  "EX-LE7": {
+    "gubun": "필수 / 우선순위",
+    "required": true,
+    "priority": true
+  },
+  "EX-LE10": {
+    "gubun": "필수",
+    "required": true,
+    "priority": false
+  }
+}
