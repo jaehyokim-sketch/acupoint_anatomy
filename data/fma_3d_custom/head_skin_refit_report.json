@@ -1,0 +1,1935 @@
+{
+ "generated": "2026-12-04 16:33",
+ "script": "scripts/fma/refine_atlas_head_skin.py",
+ "dry_run": false,
+ "method": {
+  "summary": "기존 SMPL-X 피부의 국소 비강체 변형(정점 수·면·순서 불변). 머리·목 구조 정점(Z ≥ 1365)이 피부 안쪽 최소 두께 t를 갖도록 부족량을 최근접 피부 삼각형 꼭짓점에 씨앗으로 놓고 가우스 최대 확산 → 정점 법선 방향 밀기(반복당 ≤ 4 mm) → 움직인 영역 Taubin 평활을 반복, 이어서 평활 없는 밀기·마무리 Taubin·재밀기.",
+  "thickness_mm": {
+   "머리뼈·목뼈·뇌(skeleton_axial·brain·nerve[CNS])": 5.0,
+   "근육(4종+체간·상지 Z≥1365)": 2.5,
+   "코 연골": 1.5,
+   "귓바퀴 연골": 1.0,
+   "후두 연골": 2.5,
+   "두피 혈관·신경·동정맥계": 1.5,
+   "얼굴 앞면 구역 뼈": "clip(현재 깊이, 1.0, 5.0)",
+   "얼굴 앞면 구역 근육": "clip(현재 깊이, 0.5, 2.5)",
+   "치아(입술)": "clip(현재 깊이, 1.0, 2.0)"
+  },
+  "sigma_mm": {
+   "기본": 8.0,
+   "얼굴 앞면": 5.0,
+   "코": 4.0,
+   "치아": 4.0,
+   "귀": 3.0
+  },
+  "face_mask": "SMPL-X 얼굴 기준점 51개(lmk_faces_idx·lmk_bary_coords)에서 거리 ≤ 10 mm 가중치 1, 25 mm에서 0. 받는 정점 가중치가 씨앗보다 크면 차이만큼 확산 감쇠, 얼굴 앞면은 평활 제외",
+  "fade_z_mm": [
+   1300.0,
+   1350.0
+  ],
+  "z_drive_mm": 1365.0,
+  "z_measure_mm": 1380.0,
+  "outlier_mm": 30.0,
+  "measure": "Z > 1380 구조 정점, 피부(skin_bmi20 전체 = 몸통 + 눈알 두 성분)를 R.Solid로 묶어 연결성분별 감김수 > 0.5 이면 안, 밖 거리 = 피부 삼각형 최근접 거리(open3d). 감독자 진단(probe.py)과 같은 판정.",
+  "why_not_shape_refit": "SMPL-X 형상 계수 재적합은 몸 전체를 바꾸므로 쓰지 않음(지시서 4절)."
+ },
+ "drivers": {
+  "brain": {
+   "n": 8996,
+   "t_mm": [
+    5.0,
+    5.0,
+    5.0
+   ],
+   "need_gt0": 1142,
+   "need_p50_p90_max": [
+    4.75,
+    10.03,
+    16.16
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": -7.632
+  },
+  "cartilage_ear": {
+   "n": 1774,
+   "t_mm": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "need_gt0": 842,
+   "need_p50_p90_max": [
+    3.45,
+    8.05,
+    11.29
+   ],
+   "driving": false,
+   "need_after_gt0.05": 399,
+   "need_after_max": 6.803
+  },
+  "cartilage_larynx": {
+   "n": 7925,
+   "t_mm": [
+    2.5,
+    2.5,
+    2.5
+   ],
+   "need_gt0": 0,
+   "need_p50_p90_max": null,
+   "need_after_gt0.05": 0,
+   "need_after_max": -9.552
+  },
+  "cartilage_nose": {
+   "n": 1440,
+   "t_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "need_gt0": 521,
+   "need_p50_p90_max": [
+    1.84,
+    3.72,
+    5.83
+   ],
+   "driving": false,
+   "need_after_gt0.05": 11,
+   "need_after_max": 0.748
+  },
+  "muscle_face": {
+   "n": 23732,
+   "t_mm": [
+    0.5,
+    2.5,
+    2.5
+   ],
+   "need_gt0": 2156,
+   "need_p50_p90_max": [
+    4.53,
+    7.48,
+    10.25
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": 0.011
+  },
+  "muscle_neck_anterior": {
+   "n": 34629,
+   "t_mm": [
+    2.5,
+    2.5,
+    2.5
+   ],
+   "need_gt0": 2345,
+   "need_p50_p90_max": [
+    4.65,
+    13.3,
+    28.23
+   ],
+   "need_after_gt0.05": 3,
+   "need_after_max": 0.545
+  },
+  "muscle_neck_posterior": {
+   "n": 9853,
+   "t_mm": [
+    2.5,
+    2.5,
+    2.5
+   ],
+   "need_gt0": 6661,
+   "need_p50_p90_max": [
+    10.1,
+    24.24,
+    39.21
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": 0.013
+  },
+  "muscle_scalp": {
+   "n": 21525,
+   "t_mm": [
+    2.5,
+    2.5,
+    2.5
+   ],
+   "need_gt0": 12869,
+   "need_p50_p90_max": [
+    8.25,
+    18.18,
+    26.38
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": 0.013
+  },
+  "muscle_trunk": {
+   "n": 66,
+   "t_mm": [
+    2.5,
+    2.5,
+    2.5
+   ],
+   "need_gt0": 42,
+   "need_p50_p90_max": [
+    17.67,
+    22.72,
+    24.45
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": -13.026
+  },
+  "muscle_upper": {
+   "n": 26,
+   "t_mm": [
+    2.5,
+    2.5,
+    2.5
+   ],
+   "need_gt0": 26,
+   "need_p50_p90_max": [
+    24.88,
+    28.3,
+    29.23
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": -8.522
+  },
+  "nerve": {
+   "n": 9003,
+   "t_mm": [
+    5.0,
+    5.0,
+    5.0
+   ],
+   "need_gt0": 1134,
+   "need_p50_p90_max": [
+    4.82,
+    9.92,
+    16.16
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": -7.78
+  },
+  "nerve_head_neck": {
+   "n": 32545,
+   "t_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "need_gt0": 11510,
+   "need_p50_p90_max": [
+    2.13,
+    20.22,
+    29.09
+   ],
+   "need_after_gt0.05": 14,
+   "need_after_max": 0.923
+  },
+  "occipital_artery": {
+   "n": 5177,
+   "t_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "need_gt0": 4181,
+   "need_p50_p90_max": [
+    13.76,
+    21.93,
+    24.65
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": -1.799
+  },
+  "occipital_vein": {
+   "n": 3656,
+   "t_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "need_gt0": 3084,
+   "need_p50_p90_max": [
+    13.64,
+    21.88,
+    24.58
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": -1.655
+  },
+  "posterior_auricular_artery": {
+   "n": 1372,
+   "t_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "need_gt0": 877,
+   "need_p50_p90_max": [
+    7.44,
+    9.81,
+    10.94
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": -3.691
+  },
+  "posterior_auricular_vein": {
+   "n": 1300,
+   "t_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "need_gt0": 861,
+   "need_p50_p90_max": [
+    7.33,
+    9.37,
+    10.51
+   ],
+   "need_after_gt0.05": 10,
+   "need_after_max": 0.71
+  },
+  "skeleton_axial": {
+   "n": 11955,
+   "t_mm": [
+    5.0,
+    5.0,
+    5.0
+   ],
+   "need_gt0": 3251,
+   "need_p50_p90_max": [
+    9.48,
+    19.72,
+    29.14
+   ],
+   "need_after_gt0.05": 30,
+   "need_after_max": 5.362
+  },
+  "superficial_temporal_artery": {
+   "n": 4888,
+   "t_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "need_gt0": 2241,
+   "need_p50_p90_max": [
+    4.9,
+    16.4,
+    21.01
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": -2.464
+  },
+  "superficial_temporal_vein": {
+   "n": 4338,
+   "t_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "need_gt0": 2280,
+   "need_p50_p90_max": [
+    4.23,
+    16.64,
+    21.12
+   ],
+   "need_after_gt0.05": 0,
+   "need_after_max": 0.043
+  },
+  "teeth": {
+   "n": 8491,
+   "t_mm": [
+    1.0,
+    2.0,
+    2.0
+   ],
+   "need_gt0": 94,
+   "need_p50_p90_max": [
+    0.95,
+    1.55,
+    2.01
+   ],
+   "driving": false,
+   "need_after_gt0.05": 93,
+   "need_after_max": 2.005
+  }
+ },
+ "drivers_excluded_nerve_vessel": {
+  "_untrusted_skin_vertices": 2547,
+  "occipital_artery": {
+   "outlier_gt30mm": 0,
+   "face_zone_outside_skin": 0,
+   "face_zone_total": 0,
+   "trusted_zone_outside_skin_not_driving": 0,
+   "floating_gt8mm_from_structures": 3,
+   "floating_and_outside_skin": 3,
+   "trusted_zone_outside_max_mm": -7.3,
+   "outlier_max_mm": null,
+   "outlier_bbox": null
+  },
+  "occipital_vein": {
+   "outlier_gt30mm": 0,
+   "face_zone_outside_skin": 0,
+   "face_zone_total": 0,
+   "trusted_zone_outside_skin_not_driving": 0,
+   "floating_gt8mm_from_structures": 11,
+   "floating_and_outside_skin": 0,
+   "trusted_zone_outside_max_mm": -8.0,
+   "outlier_max_mm": null,
+   "outlier_bbox": null
+  },
+  "superficial_temporal_artery": {
+   "outlier_gt30mm": 0,
+   "face_zone_outside_skin": 0,
+   "face_zone_total": 0,
+   "trusted_zone_outside_skin_not_driving": 0,
+   "floating_gt8mm_from_structures": 0,
+   "floating_and_outside_skin": 0,
+   "trusted_zone_outside_max_mm": -9.2,
+   "outlier_max_mm": null,
+   "outlier_bbox": null
+  },
+  "superficial_temporal_vein": {
+   "outlier_gt30mm": 0,
+   "face_zone_outside_skin": 0,
+   "face_zone_total": 0,
+   "trusted_zone_outside_skin_not_driving": 0,
+   "floating_gt8mm_from_structures": 0,
+   "floating_and_outside_skin": 0,
+   "trusted_zone_outside_max_mm": -8.6,
+   "outlier_max_mm": null,
+   "outlier_bbox": null
+  },
+  "posterior_auricular_artery": {
+   "outlier_gt30mm": 0,
+   "face_zone_outside_skin": 0,
+   "face_zone_total": 0,
+   "trusted_zone_outside_skin_not_driving": 0,
+   "floating_gt8mm_from_structures": 0,
+   "floating_and_outside_skin": 0,
+   "trusted_zone_outside_max_mm": null,
+   "outlier_max_mm": null,
+   "outlier_bbox": null
+  },
+  "posterior_auricular_vein": {
+   "outlier_gt30mm": 0,
+   "face_zone_outside_skin": 0,
+   "face_zone_total": 0,
+   "trusted_zone_outside_skin_not_driving": 0,
+   "floating_gt8mm_from_structures": 0,
+   "floating_and_outside_skin": 0,
+   "trusted_zone_outside_max_mm": null,
+   "outlier_max_mm": null,
+   "outlier_bbox": null
+  },
+  "nerve_head_neck": {
+   "outlier_gt30mm": 859,
+   "face_zone_outside_skin": 0,
+   "face_zone_total": 0,
+   "trusted_zone_outside_skin_not_driving": 412,
+   "floating_gt8mm_from_structures": 5054,
+   "floating_and_outside_skin": 4307,
+   "trusted_zone_outside_max_mm": 6.3,
+   "outlier_max_mm": 40.1,
+   "outlier_bbox": [
+    [
+     -27.0,
+     -1.0,
+     1450.0
+    ],
+    [
+     26.0,
+     13.0,
+     1497.0
+    ]
+   ]
+  },
+  "_face_zone_not_driving": {
+   "skeleton_axial": {
+    "n": 3590,
+    "outside_skin": 4,
+    "outside_mm_max": 0.96
+   },
+   "brain": {
+    "n": 268,
+    "outside_skin": 0,
+    "outside_mm_max": -18.37
+   },
+   "nerve": {
+    "n": 264,
+    "outside_skin": 0,
+    "outside_mm_max": -18.96
+   },
+   "teeth": {
+    "n": 11606,
+    "outside_skin": 1491,
+    "outside_mm_max": 3.95
+   },
+   "muscle_scalp": {
+    "n": 1387,
+    "outside_skin": 0,
+    "outside_mm_max": -0.97
+   },
+   "muscle_face": {
+    "n": 16089,
+    "outside_skin": 56,
+    "outside_mm_max": 2.69
+   },
+   "muscle_neck_anterior": {
+    "n": 285,
+    "outside_skin": 18,
+    "outside_mm_max": 3.95
+   },
+   "muscle_neck_posterior": {
+    "n": 0,
+    "outside_skin": 0,
+    "outside_mm_max": null
+   },
+   "muscle_trunk": {
+    "n": 0,
+    "outside_skin": 0,
+    "outside_mm_max": null
+   },
+   "muscle_upper": {
+    "n": 0,
+    "outside_skin": 0,
+    "outside_mm_max": null
+   },
+   "occipital_artery": {
+    "n": 0,
+    "outside_skin": 0,
+    "outside_mm_max": null
+   },
+   "occipital_vein": {
+    "n": 0,
+    "outside_skin": 0,
+    "outside_mm_max": null
+   },
+   "superficial_temporal_artery": {
+    "n": 326,
+    "outside_skin": 0,
+    "outside_mm_max": -0.81
+   },
+   "superficial_temporal_vein": {
+    "n": 322,
+    "outside_skin": 0,
+    "outside_mm_max": -0.55
+   },
+   "posterior_auricular_artery": {
+    "n": 0,
+    "outside_skin": 0,
+    "outside_mm_max": null
+   },
+   "posterior_auricular_vein": {
+    "n": 0,
+    "outside_skin": 0,
+    "outside_mm_max": null
+   },
+   "nerve_head_neck": {
+    "n": 8606,
+    "outside_skin": 934,
+    "outside_mm_max": 6.27
+   }
+  }
+ },
+ "nose_wrap": {
+  "chosen": {
+   "sigma": 3.5,
+   "relax": 0.35,
+   "it": 21,
+   "outside": 0,
+   "need_gt0.05": 11,
+   "out_max_mm": -0.75,
+   "flips": 0,
+   "disp_max": 10.39
+  },
+  "tried": [
+   {
+    "sigma": 3.0,
+    "relax": 0.5,
+    "it": 10,
+    "outside": 1,
+    "need_gt0.05": 22,
+    "out_max_mm": 0.06,
+    "flips": 1,
+    "disp_max": 9.05
+   },
+   {
+    "sigma": 3.0,
+    "relax": 0.35,
+    "it": 27,
+    "outside": 0,
+    "need_gt0.05": 15,
+    "out_max_mm": -0.16,
+    "flips": 1,
+    "disp_max": 10.21
+   },
+   {
+    "sigma": 3.5,
+    "relax": 0.35,
+    "it": 30,
+    "outside": 0,
+    "need_gt0.05": 12,
+    "out_max_mm": -0.82,
+    "flips": 0,
+    "disp_max": 11.39
+   }
+  ]
+ },
+ "iterations": [
+  {
+   "it": 0,
+   "viol_n": 54524,
+   "viol_max": 39.208,
+   "dropped_inconsistent": 111,
+   "step_max": 4.0,
+   "n_moved": 2071,
+   "phase": "반복"
+  },
+  {
+   "it": 1,
+   "viol_n": 35974,
+   "viol_max": 35.251,
+   "dropped_inconsistent": 37,
+   "step_max": 4.0,
+   "n_moved": 1974,
+   "phase": "반복"
+  },
+  {
+   "it": 2,
+   "viol_n": 25245,
+   "viol_max": 31.268,
+   "dropped_inconsistent": 27,
+   "step_max": 4.0,
+   "n_moved": 1875,
+   "phase": "반복"
+  },
+  {
+   "it": 3,
+   "viol_n": 16320,
+   "viol_max": 27.247,
+   "dropped_inconsistent": 30,
+   "step_max": 4.0,
+   "n_moved": 1561,
+   "phase": "반복"
+  },
+  {
+   "it": 4,
+   "viol_n": 9904,
+   "viol_max": 23.196,
+   "dropped_inconsistent": 25,
+   "step_max": 4.0,
+   "n_moved": 1435,
+   "phase": "반복"
+  },
+  {
+   "it": 5,
+   "viol_n": 5307,
+   "viol_max": 19.181,
+   "dropped_inconsistent": 21,
+   "step_max": 4.0,
+   "n_moved": 1306,
+   "phase": "반복"
+  },
+  {
+   "it": 6,
+   "viol_n": 1535,
+   "viol_max": 15.186,
+   "dropped_inconsistent": 17,
+   "step_max": 4.0,
+   "n_moved": 1242,
+   "phase": "반복"
+  },
+  {
+   "it": 7,
+   "viol_n": 861,
+   "viol_max": 11.177,
+   "dropped_inconsistent": 14,
+   "step_max": 4.0,
+   "n_moved": 1178,
+   "phase": "반복"
+  },
+  {
+   "it": 8,
+   "viol_n": 573,
+   "viol_max": 7.193,
+   "dropped_inconsistent": 12,
+   "step_max": 4.0,
+   "n_moved": 1145,
+   "phase": "반복"
+  },
+  {
+   "it": 9,
+   "viol_n": 437,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 11,
+   "step_max": 2.99,
+   "n_moved": 1116,
+   "phase": "반복"
+  },
+  {
+   "it": 10,
+   "viol_n": 392,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 9,
+   "step_max": 1.12,
+   "n_moved": 1076,
+   "phase": "반복"
+  },
+  {
+   "it": 11,
+   "viol_n": 341,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 8,
+   "step_max": 1.04,
+   "n_moved": 1037,
+   "phase": "반복"
+  },
+  {
+   "it": 12,
+   "viol_n": 315,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 10,
+   "step_max": 0.97,
+   "n_moved": 991,
+   "phase": "반복"
+  },
+  {
+   "it": 13,
+   "viol_n": 296,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 11,
+   "step_max": 0.91,
+   "n_moved": 956,
+   "phase": "반복"
+  },
+  {
+   "it": 14,
+   "viol_n": 269,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 8,
+   "step_max": 0.86,
+   "n_moved": 932,
+   "phase": "반복"
+  },
+  {
+   "it": 15,
+   "viol_n": 254,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 9,
+   "step_max": 0.81,
+   "n_moved": 904,
+   "phase": "반복"
+  },
+  {
+   "it": 16,
+   "viol_n": 233,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 9,
+   "step_max": 0.76,
+   "n_moved": 867,
+   "phase": "반복"
+  },
+  {
+   "it": 17,
+   "viol_n": 223,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 8,
+   "step_max": 0.72,
+   "n_moved": 830,
+   "phase": "반복"
+  },
+  {
+   "it": 18,
+   "viol_n": 210,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 1,
+   "step_max": 0.68,
+   "n_moved": 811,
+   "phase": "반복"
+  },
+  {
+   "it": 19,
+   "viol_n": 193,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 1,
+   "step_max": 0.65,
+   "n_moved": 784,
+   "phase": "반복"
+  },
+  {
+   "it": 20,
+   "viol_n": 183,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 5,
+   "step_max": 0.61,
+   "n_moved": 749,
+   "phase": "반복"
+  },
+  {
+   "it": 21,
+   "viol_n": 179,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 5,
+   "step_max": 0.58,
+   "n_moved": 733,
+   "phase": "반복"
+  },
+  {
+   "it": 22,
+   "viol_n": 173,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 5,
+   "step_max": 0.55,
+   "n_moved": 694,
+   "phase": "반복"
+  },
+  {
+   "it": 23,
+   "viol_n": 171,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 4,
+   "step_max": 0.52,
+   "n_moved": 679,
+   "phase": "반복"
+  },
+  {
+   "it": 24,
+   "viol_n": 166,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 2,
+   "step_max": 0.5,
+   "n_moved": 656,
+   "phase": "밀기"
+  },
+  {
+   "it": 25,
+   "viol_n": 123,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 1,
+   "step_max": 0.33,
+   "n_moved": 440,
+   "phase": "밀기"
+  },
+  {
+   "it": 26,
+   "viol_n": 106,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 1,
+   "step_max": 0.3,
+   "n_moved": 364,
+   "phase": "밀기"
+  },
+  {
+   "it": 27,
+   "viol_n": 102,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 1,
+   "step_max": 0.28,
+   "n_moved": 346,
+   "phase": "밀기"
+  },
+  {
+   "it": 28,
+   "viol_n": 101,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 1,
+   "step_max": 0.26,
+   "n_moved": 333,
+   "phase": "밀기"
+  },
+  {
+   "it": 29,
+   "viol_n": 98,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 3,
+   "step_max": 0.24,
+   "n_moved": 315,
+   "phase": "밀기"
+  },
+  {
+   "it": 30,
+   "viol_n": 97,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 3,
+   "step_max": 0.22,
+   "n_moved": 300,
+   "phase": "밀기"
+  },
+  {
+   "it": 31,
+   "viol_n": 94,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 3,
+   "step_max": 0.21,
+   "n_moved": 283,
+   "phase": "밀기"
+  },
+  {
+   "it": 32,
+   "viol_n": 94,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 4,
+   "step_max": 0.19,
+   "n_moved": 273,
+   "phase": "밀기"
+  },
+  {
+   "it": 33,
+   "viol_n": 94,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 4,
+   "step_max": 0.18,
+   "n_moved": 264,
+   "phase": "밀기"
+  },
+  {
+   "phase": "뒤집힘 풀기",
+   "round": 0,
+   "flips_fixed_iters": 60,
+   "flips_left": 1
+  },
+  {
+   "it": 34,
+   "viol_n": 137,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.52,
+   "n_moved": 600,
+   "phase": "마무리"
+  },
+  {
+   "it": 35,
+   "viol_n": 93,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.22,
+   "n_moved": 392,
+   "phase": "마무리"
+  },
+  {
+   "it": 36,
+   "viol_n": 76,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.19,
+   "n_moved": 311,
+   "phase": "마무리"
+  },
+  {
+   "it": 37,
+   "viol_n": 73,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.17,
+   "n_moved": 289,
+   "phase": "마무리"
+  },
+  {
+   "it": 38,
+   "viol_n": 72,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.15,
+   "n_moved": 277,
+   "phase": "마무리"
+  },
+  {
+   "it": 39,
+   "viol_n": 72,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.14,
+   "n_moved": 261,
+   "phase": "마무리"
+  },
+  {
+   "it": 40,
+   "viol_n": 72,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.12,
+   "n_moved": 252,
+   "phase": "마무리"
+  },
+  {
+   "it": 41,
+   "viol_n": 72,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.11,
+   "n_moved": 237,
+   "phase": "마무리"
+  },
+  {
+   "it": 42,
+   "viol_n": 70,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.1,
+   "n_moved": 221,
+   "phase": "마무리"
+  },
+  {
+   "it": 43,
+   "viol_n": 68,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.1,
+   "n_moved": 211,
+   "phase": "마무리"
+  },
+  {
+   "phase": "뒤집힘 풀기",
+   "round": 1,
+   "flips_fixed_iters": 60,
+   "flips_left": 1
+  },
+  {
+   "it": 44,
+   "viol_n": 67,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.2,
+   "n_moved": 256,
+   "phase": "마무리"
+  },
+  {
+   "it": 45,
+   "viol_n": 67,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.18,
+   "n_moved": 243,
+   "phase": "마무리"
+  },
+  {
+   "it": 46,
+   "viol_n": 66,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.16,
+   "n_moved": 226,
+   "phase": "마무리"
+  },
+  {
+   "it": 47,
+   "viol_n": 63,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.14,
+   "n_moved": 213,
+   "phase": "마무리"
+  },
+  {
+   "it": 48,
+   "viol_n": 63,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.13,
+   "n_moved": 198,
+   "phase": "마무리"
+  },
+  {
+   "it": 49,
+   "viol_n": 63,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.12,
+   "n_moved": 191,
+   "phase": "마무리"
+  },
+  {
+   "it": 50,
+   "viol_n": 64,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.11,
+   "n_moved": 181,
+   "phase": "마무리"
+  },
+  {
+   "it": 51,
+   "viol_n": 64,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.1,
+   "n_moved": 171,
+   "phase": "마무리"
+  },
+  {
+   "it": 52,
+   "viol_n": 64,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.09,
+   "n_moved": 167,
+   "phase": "마무리"
+  },
+  {
+   "it": 53,
+   "viol_n": 64,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.08,
+   "n_moved": 159,
+   "phase": "마무리"
+  },
+  {
+   "phase": "뒤집힘 풀기",
+   "round": 2,
+   "flips_fixed_iters": 60,
+   "flips_left": 1
+  },
+  {
+   "it": 54,
+   "viol_n": 64,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.17,
+   "n_moved": 219,
+   "phase": "마무리"
+  },
+  {
+   "it": 55,
+   "viol_n": 60,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.15,
+   "n_moved": 209,
+   "phase": "마무리"
+  },
+  {
+   "it": 56,
+   "viol_n": 61,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.14,
+   "n_moved": 201,
+   "phase": "마무리"
+  },
+  {
+   "it": 57,
+   "viol_n": 61,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.12,
+   "n_moved": 193,
+   "phase": "마무리"
+  },
+  {
+   "it": 58,
+   "viol_n": 61,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.11,
+   "n_moved": 185,
+   "phase": "마무리"
+  },
+  {
+   "it": 59,
+   "viol_n": 60,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.1,
+   "n_moved": 179,
+   "phase": "마무리"
+  },
+  {
+   "it": 60,
+   "viol_n": 60,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.09,
+   "n_moved": 171,
+   "phase": "마무리"
+  },
+  {
+   "it": 61,
+   "viol_n": 60,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.09,
+   "n_moved": 167,
+   "phase": "마무리"
+  },
+  {
+   "it": 62,
+   "viol_n": 60,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.08,
+   "n_moved": 162,
+   "phase": "마무리"
+  },
+  {
+   "it": 63,
+   "viol_n": 60,
+   "viol_max": 5.362,
+   "dropped_inconsistent": 0,
+   "step_max": 0.07,
+   "n_moved": 151,
+   "phase": "마무리"
+  },
+  {
+   "phase": "뒤집힘 풀기(최종, 국소 수축 허용)",
+   "flips_fixed_iters": 61,
+   "flips_left": 0
+  }
+ ],
+ "outside_skin_z1380": {
+  "before": {
+   "skeleton_axial": {
+    "n": 14913,
+    "outside": 2244,
+    "outside_pct": 15.047,
+    "out_mm_p50_p90_max": [
+     7.88,
+     15.5,
+     21.08
+    ]
+   },
+   "cartilage": {
+    "n": 11002,
+    "outside": 1024,
+    "outside_pct": 9.307,
+    "out_mm_p50_p90_max": [
+     2.09,
+     6.8,
+     10.29
+    ],
+    "nose": {
+     "n": 1440,
+     "outside": 316,
+     "outside_pct": 21.944,
+     "out_mm_p50_p90_max": [
+      0.89,
+      2.89,
+      4.33
+     ]
+    },
+    "ear": {
+     "n": 1774,
+     "outside": 708,
+     "outside_pct": 39.91,
+     "out_mm_p50_p90_max": [
+      3.32,
+      7.35,
+      10.29
+     ]
+    },
+    "larynx_other": {
+     "n": 7788,
+     "outside": 0,
+     "outside_pct": 0.0,
+     "out_mm_p50_p90_max": null
+    }
+   },
+   "muscle_scalp": {
+    "n": 22912,
+    "outside": 9186,
+    "outside_pct": 40.093,
+    "out_mm_p50_p90_max": [
+     8.93,
+     17.15,
+     23.88
+    ]
+   },
+   "muscle_face": {
+    "n": 39821,
+    "outside": 2048,
+    "outside_pct": 5.143,
+    "out_mm_p50_p90_max": [
+     4.21,
+     7.02,
+     9.75
+    ]
+   },
+   "muscle_neck_posterior": {
+    "n": 8704,
+    "outside": 5006,
+    "outside_pct": 57.514,
+    "out_mm_p50_p90_max": [
+     9.07,
+     20.72,
+     35.13
+    ]
+   },
+   "muscle_neck_anterior": {
+    "n": 33148,
+    "outside": 1154,
+    "outside_pct": 3.481,
+    "out_mm_p50_p90_max": [
+     3.08,
+     8.28,
+     17.71
+    ]
+   },
+   "occipital_artery": {
+    "n": 5308,
+    "outside": 4029,
+    "outside_pct": 75.904,
+    "out_mm_p50_p90_max": [
+     12.52,
+     20.53,
+     23.15
+    ]
+   },
+   "occipital_vein": {
+    "n": 3672,
+    "outside": 3006,
+    "outside_pct": 81.863,
+    "out_mm_p50_p90_max": [
+     12.31,
+     20.46,
+     23.08
+    ]
+   },
+   "superficial_temporal_artery": {
+    "n": 5564,
+    "outside": 1933,
+    "outside_pct": 34.741,
+    "out_mm_p50_p90_max": [
+     3.99,
+     15.41,
+     19.51
+    ]
+   },
+   "superficial_temporal_vein": {
+    "n": 5052,
+    "outside": 1976,
+    "outside_pct": 39.113,
+    "out_mm_p50_p90_max": [
+     3.27,
+     15.66,
+     19.62
+    ]
+   },
+   "posterior_auricular_artery": {
+    "n": 1372,
+    "outside": 822,
+    "outside_pct": 59.913,
+    "out_mm_p50_p90_max": [
+     6.13,
+     8.34,
+     9.44
+    ]
+   },
+   "posterior_auricular_vein": {
+    "n": 1300,
+    "outside": 789,
+    "outside_pct": 60.692,
+    "out_mm_p50_p90_max": [
+     6.11,
+     7.91,
+     9.01
+    ]
+   },
+   "nerve_head_neck": {
+    "n": 49020,
+    "outside": 11337,
+    "outside_pct": 23.127,
+    "out_mm_p50_p90_max": [
+     8.96,
+     27.91,
+     40.06
+    ]
+   },
+   "teeth": {
+    "n": 20097,
+    "outside": 1323,
+    "outside_pct": 6.583,
+    "out_mm_p50_p90_max": [
+     1.12,
+     2.73,
+     5.21
+    ]
+   },
+   "brain": {
+    "n": 9264,
+    "outside": 541,
+    "outside_pct": 5.84,
+    "out_mm_p50_p90_max": [
+     2.74,
+     7.3,
+     11.16
+    ]
+   },
+   "nerve": {
+    "n": 9267,
+    "outside": 543,
+    "outside_pct": 5.86,
+    "out_mm_p50_p90_max": [
+     2.77,
+     7.24,
+     11.16
+    ]
+   },
+   "artery": {
+    "n": 23091,
+    "outside": 3043,
+    "outside_pct": 13.178,
+    "out_mm_p50_p90_max": [
+     3.26,
+     8.63,
+     17.22
+    ]
+   },
+   "vein": {
+    "n": 14309,
+    "outside": 2483,
+    "outside_pct": 17.353,
+    "out_mm_p50_p90_max": [
+     3.19,
+     13.4,
+     19.34
+    ]
+   }
+  },
+  "after": {
+   "skeleton_axial": {
+    "n": 14913,
+    "outside": 3,
+    "outside_pct": 0.02,
+    "out_mm_p50_p90_max": [
+     0.93,
+     1.2,
+     1.27
+    ]
+   },
+   "cartilage": {
+    "n": 11002,
+    "outside": 329,
+    "outside_pct": 2.99,
+    "out_mm_p50_p90_max": [
+     2.26,
+     4.65,
+     5.8
+    ],
+    "nose": {
+     "n": 1440,
+     "outside": 0,
+     "outside_pct": 0.0,
+     "out_mm_p50_p90_max": null
+    },
+    "ear": {
+     "n": 1774,
+     "outside": 329,
+     "outside_pct": 18.546,
+     "out_mm_p50_p90_max": [
+      2.26,
+      4.65,
+      5.8
+     ]
+    },
+    "larynx_other": {
+     "n": 7788,
+     "outside": 0,
+     "outside_pct": 0.0,
+     "out_mm_p50_p90_max": null
+    }
+   },
+   "muscle_scalp": {
+    "n": 22912,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "muscle_face": {
+    "n": 39821,
+    "outside": 50,
+    "outside_pct": 0.126,
+    "out_mm_p50_p90_max": [
+     0.4,
+     0.72,
+     1.26
+    ]
+   },
+   "muscle_neck_posterior": {
+    "n": 8704,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "muscle_neck_anterior": {
+    "n": 33148,
+    "outside": 7,
+    "outside_pct": 0.021,
+    "out_mm_p50_p90_max": [
+     4.99,
+     5.84,
+     5.96
+    ]
+   },
+   "occipital_artery": {
+    "n": 5308,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "occipital_vein": {
+    "n": 3672,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "superficial_temporal_artery": {
+    "n": 5564,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "superficial_temporal_vein": {
+    "n": 5052,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "posterior_auricular_artery": {
+    "n": 1372,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "posterior_auricular_vein": {
+    "n": 1300,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "nerve_head_neck": {
+    "n": 49020,
+    "outside": 3682,
+    "outside_pct": 7.511,
+    "out_mm_p50_p90_max": [
+     3.13,
+     15.68,
+     20.93
+    ]
+   },
+   "teeth": {
+    "n": 20097,
+    "outside": 1323,
+    "outside_pct": 6.583,
+    "out_mm_p50_p90_max": [
+     1.12,
+     2.73,
+     5.21
+    ]
+   },
+   "brain": {
+    "n": 9264,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "nerve": {
+    "n": 9267,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "artery": {
+    "n": 23091,
+    "outside": 1275,
+    "outside_pct": 5.522,
+    "out_mm_p50_p90_max": [
+     1.57,
+     4.64,
+     8.42
+    ]
+   },
+   "vein": {
+    "n": 14309,
+    "outside": 770,
+    "outside_pct": 5.381,
+    "out_mm_p50_p90_max": [
+     2.2,
+     5.02,
+     8.04
+    ]
+   }
+  }
+ },
+ "goals": {
+  "skeleton_axial": {
+   "after_pct": 0.02,
+   "goal": "≤ 0.5%",
+   "met": true
+  },
+  "muscle_scalp": {
+   "after_pct": 0.0,
+   "goal": "≤ 0.5%",
+   "met": true
+  },
+  "muscle_neck_posterior": {
+   "after_pct": 0.0,
+   "goal": "≤ 0.5%",
+   "met": true
+  },
+  "muscle_face": {
+   "after_pct": 0.126,
+   "goal": "≤ 0.5%",
+   "met": true
+  },
+  "muscle_neck_anterior": {
+   "after_pct": 0.021,
+   "goal": "≤ 0.5%",
+   "met": true
+  },
+  "cartilage_nose": {
+   "after_outside": 0,
+   "goal": "0",
+   "met": true
+  }
+ },
+ "muscle_layers_all_vertices": {
+  "before": {
+   "muscle_scalp": {
+    "n": 22912,
+    "outside_pct_all": 40.093,
+    "outside_pct_procedural": 40.079,
+    "outside_pct_z1380": 40.093
+   },
+   "muscle_face": {
+    "n": 39821,
+    "outside_pct_all": 5.143,
+    "outside_pct_BP3D": 0.0,
+    "outside_pct_procedural": 6.757,
+    "outside_pct_z1380": 5.143
+   },
+   "muscle_neck_anterior": {
+    "n": 40700,
+    "outside_pct_all": 12.005,
+    "outside_pct_BP3D": 12.844,
+    "outside_pct_procedural": 0.575,
+    "outside_pct_z1380": 3.481
+   },
+   "muscle_neck_posterior": {
+    "n": 13851,
+    "outside_pct_all": 62.927,
+    "outside_pct_BP3D": 60.579,
+    "outside_pct_procedural": 86.677,
+    "outside_pct_z1380": 57.514
+   }
+  },
+  "after": {
+   "muscle_scalp": {
+    "n": 22912,
+    "outside_pct_all": 0.0,
+    "outside_pct_procedural": 0.0,
+    "outside_pct_z1380": 0.0
+   },
+   "muscle_face": {
+    "n": 39821,
+    "outside_pct_all": 0.126,
+    "outside_pct_BP3D": 0.0,
+    "outside_pct_procedural": 0.165,
+    "outside_pct_z1380": 0.126
+   },
+   "muscle_neck_anterior": {
+    "n": 40700,
+    "outside_pct_all": 5.663,
+    "outside_pct_BP3D": 6.079,
+    "outside_pct_procedural": 0.0,
+    "outside_pct_z1380": 0.021
+   },
+   "muscle_neck_posterior": {
+    "n": 13851,
+    "outside_pct_all": 14.252,
+    "outside_pct_BP3D": 15.66,
+    "outside_pct_procedural": 0.0,
+    "outside_pct_z1380": 0.0
+   }
+  }
+ },
+ "skin_displacement": {
+  "all_p50_p90_max_mm": [
+   4.1,
+   11.85,
+   41.67
+  ],
+  "n_moved_gt0.1mm": 2700,
+  "by_region": {
+   "코": {
+    "n": 342,
+    "p50_p90_max_mm": [
+     3.36,
+     7.45,
+     10.39
+    ],
+    "moved_gt0.5mm": 253
+   },
+   "얼굴 앞면": {
+    "n": 1371,
+    "p50_p90_max_mm": [
+     0.0,
+     0.0,
+     8.46
+    ],
+    "moved_gt0.5mm": 81
+   },
+   "귀": {
+    "n": 992,
+    "p50_p90_max_mm": [
+     7.09,
+     7.09,
+     12.82
+    ],
+    "moved_gt0.5mm": 992
+   },
+   "정수리": {
+    "n": 164,
+    "p50_p90_max_mm": [
+     1.93,
+     10.45,
+     20.5
+    ],
+    "moved_gt0.5mm": 146
+   },
+   "뒤통수": {
+    "n": 107,
+    "p50_p90_max_mm": [
+     20.22,
+     26.73,
+     30.28
+    ],
+    "moved_gt0.5mm": 107
+   },
+   "목 뒤": {
+    "n": 307,
+    "p50_p90_max_mm": [
+     4.86,
+     30.2,
+     41.67
+    ],
+    "moved_gt0.5mm": 256
+   },
+   "목 앞": {
+    "n": 288,
+    "p50_p90_max_mm": [
+     6.47,
+     16.12,
+     28.82
+    ],
+    "moved_gt0.5mm": 244
+   },
+   "관자": {
+    "n": 426,
+    "p50_p90_max_mm": [
+     3.66,
+     7.09,
+     13.49
+    ],
+    "moved_gt0.5mm": 417
+   },
+   "이마·기타": {
+    "n": 157,
+    "p50_p90_max_mm": [
+     0.75,
+     3.15,
+     15.93
+    ],
+    "moved_gt0.5mm": 84
+   }
+  }
+ },
+ "face_preservation": {
+  "landmarks_51_max_mm_excl_nose_tip": 3.76,
+  "landmarks_51_p50_mm": 0.0,
+  "nose_tip_lmk13_mm": 1.216,
+  "by_group_max_mm": {
+   "눈썹": 0.0,
+   "코": 3.76,
+   "눈": 0.0,
+   "입": 0.0
+  },
+  "landmarks_mm": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.058,
+   0.941,
+   1.216,
+   3.062,
+   2.524,
+   1.429,
+   2.777,
+   3.76,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "eye_center_shift_mm": [
+   0.0,
+   0.0
+  ],
+  "mouth_corner_shift_mm": [
+   0.0,
+   0.0
+  ]
+ },
+ "mesh_quality": {
+  "face_flips": 0,
+  "self_intersect_pairs_head_before": 361,
+  "self_intersect_pairs_head_after": 363,
+  "area_mm2": [
+   1740870.0,
+   1764306.0
+  ],
+  "volume_mm3_mouth_capped": [
+   57630114.0,
+   59217363.0
+  ],
+  "volume_change_pct": 2.754,
+  "vertices": 10475,
+  "faces": 20908
+ },
+ "skin_bone_thickness": {
+  "이마(정중, Z≈1595)": {
+   "bone_pt": [
+    -1.5,
+    -165.0,
+    1595.5
+   ],
+   "dir": [
+    0.0,
+    -0.97,
+    0.24
+   ],
+   "before_mm": 17.9,
+   "after_mm": 17.9
+  },
+  "정수리(머리뼈 최고점)": {
+   "bone_pt": [
+    1.0,
+    -76.5,
+    1636.4
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "before_mm": 11.2,
+   "after_mm": 13.3
+  },
+  "바깥뒤통수융기(inion)": {
+   "bone_pt": [
+    3.7,
+    18.1,
+    1545.7
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "before_mm": null,
+   "after_mm": 11.2
+  },
+  "오른쪽 꼭지돌기": {
+   "bone_pt": [
+    -42.9,
+    -84.7,
+    1483.0
+   ],
+   "dir": [
+    -0.75,
+    0.35,
+    -0.55
+   ],
+   "before_mm": 15.1,
+   "after_mm": 26.6
+  },
+  "왼쪽 꼭지돌기": {
+   "bone_pt": [
+    42.2,
+    -63.4,
+    1485.8
+   ],
+   "dir": [
+    0.75,
+    0.35,
+    -0.55
+   ],
+   "before_mm": 11.4,
+   "after_mm": 22.0
+  },
+  "C7 가시돌기": {
+   "bone_pt": [
+    -0.2,
+    -17.6,
+    1352.5
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "before_mm": null,
+   "after_mm": 7.7
+  },
+  "C2 가시돌기": {
+   "bone_pt": [
+    -0.5,
+    -36.8,
+    1436.1
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "before_mm": null,
+   "after_mm": 16.0
+  }
+ },
+ "html_check": {
+  "layers": 46,
+  "skin_v": 10475,
+  "skin_f": 20908,
+  "pos_b64_len": 167600,
+  "max_abs_diff_mm": 3.04847203551617e-05,
+  "other_layers_unchanged": true,
+  "idx_unchanged": true,
+  "html_mb": 45.97
+ }
+}

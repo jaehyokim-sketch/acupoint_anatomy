@@ -3514,5 +3514,144 @@
   "problems": [],
   "size_bytes": 45971869,
   "size_before": 40729799
+ },
+ "after_skin_refit": {
+  "date": "2026-12-04",
+  "script": "scripts/fma/refine_atlas_head_skin.py",
+  "note": "skin_bmi20 머리·목 재정합 후 재측정(피부 = 표시 skin_bmi20 감김수). 기존 키의 신뢰/불신뢰 구역 구분은 재정합 전 피부 기준.",
+  "outside_skin_z1380": {
+   "muscle_scalp": {
+    "n": 22912,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   },
+   "muscle_face": {
+    "n": 39821,
+    "outside": 50,
+    "outside_pct": 0.126,
+    "out_mm_p50_p90_max": [
+     0.4,
+     0.72,
+     1.26
+    ]
+   },
+   "muscle_neck_anterior": {
+    "n": 33148,
+    "outside": 7,
+    "outside_pct": 0.021,
+    "out_mm_p50_p90_max": [
+     4.99,
+     5.84,
+     5.96
+    ]
+   },
+   "muscle_neck_posterior": {
+    "n": 8704,
+    "outside": 0,
+    "outside_pct": 0.0,
+    "out_mm_p50_p90_max": null
+   }
+  },
+  "outside_skin_z1380_before": {
+   "muscle_scalp": {
+    "n": 22912,
+    "outside": 9186,
+    "outside_pct": 40.093,
+    "out_mm_p50_p90_max": [
+     8.93,
+     17.15,
+     23.88
+    ]
+   },
+   "muscle_face": {
+    "n": 39821,
+    "outside": 2048,
+    "outside_pct": 5.143,
+    "out_mm_p50_p90_max": [
+     4.21,
+     7.02,
+     9.75
+    ]
+   },
+   "muscle_neck_anterior": {
+    "n": 33148,
+    "outside": 1154,
+    "outside_pct": 3.481,
+    "out_mm_p50_p90_max": [
+     3.08,
+     8.28,
+     17.71
+    ]
+   },
+   "muscle_neck_posterior": {
+    "n": 8704,
+    "outside": 5006,
+    "outside_pct": 57.514,
+    "out_mm_p50_p90_max": [
+     9.07,
+     20.72,
+     35.13
+    ]
+   }
+  },
+  "outside_skin_all_vertices_by_src": {
+   "muscle_scalp": {
+    "n": 22912,
+    "outside_pct_all": 0.0,
+    "outside_pct_procedural": 0.0,
+    "outside_pct_z1380": 0.0
+   },
+   "muscle_face": {
+    "n": 39821,
+    "outside_pct_all": 0.126,
+    "outside_pct_BP3D": 0.0,
+    "outside_pct_procedural": 0.165,
+    "outside_pct_z1380": 0.126
+   },
+   "muscle_neck_anterior": {
+    "n": 40700,
+    "outside_pct_all": 5.663,
+    "outside_pct_BP3D": 6.079,
+    "outside_pct_procedural": 0.0,
+    "outside_pct_z1380": 0.021
+   },
+   "muscle_neck_posterior": {
+    "n": 13851,
+    "outside_pct_all": 14.252,
+    "outside_pct_BP3D": 15.66,
+    "outside_pct_procedural": 0.0,
+    "outside_pct_z1380": 0.0
+   }
+  },
+  "outside_skin_all_vertices_by_src_before": {
+   "muscle_scalp": {
+    "n": 22912,
+    "outside_pct_all": 40.093,
+    "outside_pct_procedural": 40.079,
+    "outside_pct_z1380": 40.093
+   },
+   "muscle_face": {
+    "n": 39821,
+    "outside_pct_all": 5.143,
+    "outside_pct_BP3D": 0.0,
+    "outside_pct_procedural": 6.757,
+    "outside_pct_z1380": 5.143
+   },
+   "muscle_neck_anterior": {
+    "n": 40700,
+    "outside_pct_all": 12.005,
+    "outside_pct_BP3D": 12.844,
+    "outside_pct_procedural": 0.575,
+    "outside_pct_z1380": 3.481
+   },
+   "muscle_neck_posterior": {
+    "n": 13851,
+    "outside_pct_all": 62.927,
+    "outside_pct_BP3D": 60.579,
+    "outside_pct_procedural": 86.677,
+    "outside_pct_z1380": 57.514
+   }
+  }
  }
 }
