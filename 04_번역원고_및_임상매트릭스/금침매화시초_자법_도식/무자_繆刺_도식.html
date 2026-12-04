@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무자·산자 도식</title>
+<style>
+:root{
+  --bg:#f5f0e6; --paper:#fffdf8; --ink:#2b2622; --muted:#6e655a; --line:#d8cdbb;
+  --accent:#b23a2a; --accent-soft:#f3dcd5; --blue:#2f64a3; --blue-soft:#dde7f3; --green:#3d7a52;
+  --skin:#f2dcc6; --skin2:#e9c9aa; --steel:#5d646c; --gold:#b88a1e;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1c1a17; --paper:#262320; --ink:#ece5d8; --muted:#a99f90; --line:#45403a;
+    --accent:#e0705c; --accent-soft:#4a2a24; --blue:#78a8e0; --blue-soft:#24324a; --green:#7cc196;
+    --skin:#6b5543; --skin2:#7d6450; --steel:#b9c0c8; --gold:#e0b84a;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1c1a17; --paper:#262320; --ink:#ece5d8; --muted:#a99f90; --line:#45403a;
+  --accent:#e0705c; --accent-soft:#4a2a24; --blue:#78a8e0; --blue-soft:#24324a; --green:#7cc196;
+  --skin:#6b5543; --skin2:#7d6450; --steel:#b9c0c8; --gold:#e0b84a;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo",serif;line-height:1.7;font-size:16px}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 16px 64px}
+header{border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:28px}
+header .kicker{font-size:13px;letter-spacing:.12em;color:var(--muted)}
+h1{font-size:34px;margin:4px 0 6px;font-weight:700}
+h1 span{color:var(--accent)}
+header p{margin:6px 0 0;color:var(--muted);font-size:15px}
+h2{font-size:22px;margin:40px 0 14px;padding-left:12px;border-left:4px solid var(--accent)}
+.note{font-size:14px;color:var(--muted)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}
+.panel svg{width:100%;height:auto;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.jing{background:var(--bg);border-left:3px solid var(--ink);padding:8px 12px;margin:10px 0 0;font-size:14.5px}
+.jing .han{display:block;font-size:15px}
+.jing .src{color:var(--muted);font-size:12.5px}
+svg text{font-family:inherit;fill:var(--ink)}
+.t-s{font-size:11px}.t-m{font-size:13px}.t-l{font-size:15px;font-weight:700}.t-xl{font-size:18px;font-weight:700}
+.t-mu{fill:var(--muted)}.t-ac{fill:var(--accent)}.t-bl{fill:var(--blue)}.t-gd{fill:var(--gold)}
+.sk{fill:var(--skin)}
+.body{fill:var(--skin);stroke:var(--ink);stroke-width:1.2}
+.paper{fill:var(--paper)}
+.ol{fill:none;stroke:var(--ink);stroke-width:1.4}
+.olm{fill:none;stroke:var(--muted);stroke-width:1}
+.dash{fill:none;stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 3}
+.needle{stroke:var(--steel);stroke-width:2.2;stroke-linecap:round}
+.pt{fill:var(--accent);stroke:var(--paper);stroke-width:1.5}
+.pt-b{fill:var(--blue);stroke:var(--paper);stroke-width:1.5}
+.box-ac{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5}
+.box-bl{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.5}
+.box{fill:var(--paper);stroke:var(--line);stroke-width:1.2}
+.arw{fill:none;stroke:var(--accent);stroke-width:1.8}
+.arw-b{fill:none;stroke:var(--blue);stroke-width:1.8}
+.arw-m{fill:none;stroke:var(--muted);stroke-width:1.5}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.rc{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.rc .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rc .n{font-weight:700;color:var(--accent);font-size:15px}
+.rc .mer{font-size:13px;border:1px solid var(--blue);color:var(--blue);border-radius:4px;padding:0 7px}
+.rc .sym{font-size:14px;line-height:1.6}
+.rc .pts{font-size:14px;background:var(--accent-soft);border-radius:6px;padding:5px 9px}
+.rc .pts b{color:var(--accent)}
+.rc .fn{font-size:12.5px;color:var(--muted)}
+.tbl-wrap{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:700;white-space:nowrap}
+td:first-child{white-space:nowrap;font-weight:700}
+tr:last-child td{border-bottom:0}
+footer{margin-top:40px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:760px){ .two{grid-template-columns:1fr} h1{font-size:27px} }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--accent)"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--blue)"/></marker>
+    <marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker>
+  </defs>
+</svg>
+<div class="wrap">
+
+<header>
+  <div class="kicker">金針梅花詩鈔 · 上篇 鍼道 · 第二章 刺法</div>
+  <h1>제4절 무자 <span>繆刺</span> · 제5절 산자 <span>散刺</span> 도식</h1>
+<div class="header-counter-bar" style="margin:6px 0;"><span class="page-view-counter" style="display:inline-flex;align-items:center;margin:0 4px;vertical-align:middle;" title="Views 열람 횟수"><a href="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/04_%EB%B2%88%EC%97%AD%EC%9B%90%EA%B3%A0_%EB%B0%8F_%EC%9E%84%EC%83%81%EB%A7%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4/%EA%B8%88%EC%B9%A8%EB%A7%A4%ED%99%94%EC%8B%9C%EC%B4%88_%EC%9E%90%EB%B2%95_%EB%8F%84%EC%8B%9D/%EB%AC%B4%EC%9E%90_%E7%B9%86%E5%88%BA_%EB%8F%84%EC%8B%9D.html/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;"><img src="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/04_%EB%B2%88%EC%97%AD%EC%9B%90%EA%B3%A0_%EB%B0%8F_%EC%9E%84%EC%83%81%EB%A7%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4/%EA%B8%88%EC%B9%A8%EB%A7%A4%ED%99%94%EC%8B%9C%EC%B4%88_%EC%9E%90%EB%B2%95_%EB%8F%84%EC%8B%9D/%EB%AC%B4%EC%9E%90_%E7%B9%86%E5%88%BA_%EB%8F%84%EC%8B%9D.html.svg?style=flat-square&label=%EC%A1%B0%ED%9A%8C%EC%88%98&color=2563eb&labelColor=0f172a" alt="Views" style="height:20px;vertical-align:middle;border-radius:3px;" /></a></span></div>
+  <p>무자는 사기가 <b>낙맥(絡)</b>에 머물러 경맥에 들어가지 않았을 때, 왼쪽 병은 오른쪽을, 오른쪽 병은 왼쪽을 취하되 손발 끝의 정혈과 피부의 혈락을 찌르는 자법이다. 『소문(素問)』 「무자론(繆刺論)」에 전문 편이 있다. 『금침매화시초』 본문과 「표 1 무자 각법 편람」을 바탕으로 그림으로 정리하였다. 이어서 경혈에 구애되지 않고 통처를 찌르는 산자(散刺)를 덧붙였다.</p>
+</header>
+
+<h2>1. 무자의 원리: 사기가 대락에 깃들면</h2>
+<div class="panel">
+  <svg viewBox="0 0 1000 420" role="img" aria-label="사기가 대락에 깃들어 좌우로 흘러 사지 말단에 퍼지고, 반대쪽 손발 끝의 정혈과 혈락을 찌름">
+    <!-- figure -->
+    <circle cx="300" cy="60" r="30" class="body"/>
+    <path class="body" d="M252 96 Q300 84 348 96 L392 238 L372 246 L344 160 L344 260 L352 400 L316 400 L300 280 L284 400 L248 400 L256 260 L256 160 L228 246 L208 238 Z"/>
+    <line x1="300" y1="92" x2="300" y2="280" stroke="var(--ink)" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="226" y="30" class="t-s t-mu">환자의 右</text><text x="340" y="30" class="t-s t-mu">환자의 左</text>
+    <!-- main meridian lines (經) -->
+    <line x1="270" y1="100" x2="270" y2="396" stroke="var(--blue)" stroke-width="2" opacity=".35"/>
+    <line x1="330" y1="100" x2="330" y2="396" stroke="var(--blue)" stroke-width="2" opacity=".35"/>
+    <!-- 大絡 crossing flow -->
+    <path d="M330 150 C 300 170, 290 190, 270 210" class="arw" stroke-dasharray="5 3" marker-end="url(#ah)"/>
+    <path d="M270 230 C 300 250, 310 270, 330 290" class="arw" stroke-dasharray="5 3" marker-end="url(#ah)"/>
+    <!-- 四末 spread -->
+    <path d="M344 190 L376 240" class="arw" marker-end="url(#ah)"/>
+    <path d="M330 320 L338 392" class="arw" marker-end="url(#ah)"/>
+    <!-- pain left side -->
+    <circle cx="352" cy="190" r="22" fill="var(--accent)" opacity=".2"/>
+    <text x="352" y="194" text-anchor="middle" class="t-s t-ac">痛</text>
+    <!-- needle on right finger/toe -->
+    <circle cx="214" cy="244" r="6" class="pt"/>
+    <circle cx="264" cy="398" r="6" class="pt"/>
+    <line x1="180" y1="226" x2="210" y2="241" class="needle"/>
+    <text x="150" y="216" class="t-s t-ac">반대쪽 손끝 井穴</text>
+    <text x="150" y="414" class="t-s t-ac">반대쪽 발끝 井穴</text>
+    <!-- legend / steps -->
+    <g transform="translate(470,30)">
+      <rect width="510" height="360" rx="10" class="box"/>
+      <text x="24" y="36" class="t-l t-ac">「무자론」의 병리 → 치법</text>
+      <g font-size="13">
+        <rect x="24" y="54" width="460" height="40" rx="6" class="box-bl"/>
+        <text x="40" y="79" class="t-m">① 邪客於大絡 — 사기가 큰 낙맥에 깃듦</text>
+        <rect x="24" y="104" width="460" height="40" rx="6" class="box-bl"/>
+        <text x="40" y="129" class="t-m">② 左注右，右注左 — 좌우로 엇갈려 흘러듦 (붉은 점선)</text>
+        <rect x="24" y="154" width="460" height="40" rx="6" class="box-bl"/>
+        <text x="40" y="179" class="t-m">③ 上下左右，與經相干而布於四末 — 사지 말단에 퍼짐</text>
+        <rect x="24" y="204" width="460" height="40" rx="6" class="box-bl"/>
+        <text x="40" y="229" class="t-m">④ 其氣無常處，不入於經兪 — 일정한 곳 없고 경수에 들지 않음</text>
+        <path d="M254 250 L254 270" class="arw" marker-end="url(#ah)"/>
+        <rect x="24" y="276" width="460" height="64" rx="6" class="box-ac"/>
+        <text x="40" y="302" class="t-l">→ 繆刺: 반대쪽의 정혈·피부 혈락을 찌름</text>
+        <text x="40" y="326" class="t-s t-mu">통증이 경맥과 어긋난 곳(繆處)에 있으므로 「繆」라 이름함</text>
+      </g>
+    </g>
+  </svg>
+  <div class="jing"><span class="han">故絡病者其痛與經脈繆處，故命曰繆刺。</span><span class="src">— 『소문』 「무자론」</span></div>
+</div>
+
+<h2>2. 거자(巨刺)와 무자(繆刺)의 갈림길</h2>
+<div class="panel">
+  <svg viewBox="0 0 1000 400" role="img" aria-label="통증이 있을 때 경맥 또는 구후 맥의 병 유무에 따라 거자와 무자로 나뉘는 흐름도">
+    <rect x="390" y="16" width="220" height="44" rx="22" class="box"/>
+    <text x="500" y="44" text-anchor="middle" class="t-l">몸에 통증이 있다</text>
+    <path d="M500 60 L500 86" class="arw-m" marker-end="url(#ahm)"/>
+    <path d="M500 90 L640 140 L500 190 L360 140 Z" class="box" />
+    <text x="500" y="136" text-anchor="middle" class="t-m">경맥·구후(九候)의</text>
+    <text x="500" y="154" text-anchor="middle" class="t-m">맥에 병이 나타나는가?</text>
+    <!-- yes branch -->
+    <path d="M360 140 L210 140 L210 196" class="arw-b" marker-end="url(#ahb)"/>
+    <text x="280" y="130" text-anchor="middle" class="t-m t-bl">예 (左盛則右病)</text>
+    <rect x="40" y="200" width="340" height="180" rx="10" class="box-bl"/>
+    <text x="210" y="230" text-anchor="middle" class="t-xl t-bl">巨刺 — 사기가 經에</text>
+    <g font-size="13">
+      <text x="60" y="260" class="t-m">· 왼쪽이 성하면 오른쪽이 병듦, 옮겨 가기도 함</text>
+      <text x="60" y="284" class="t-m">· <tspan font-weight="700">반드시 그 경맥에 맞힘</tspan>(必中其經)</text>
+      <text x="60" y="308" class="t-m">· 대경(大經)의 수혈을 위주로</text>
+      <text x="60" y="332" class="t-m">· 구자 제8 · 경맥을 조절</text>
+      <text x="60" y="360" class="t-s t-mu">非絡脈也</text>
+    </g>
+    <!-- no branch -->
+    <path d="M640 140 L790 140 L790 196" class="arw" marker-end="url(#ah)"/>
+    <text x="720" y="130" text-anchor="middle" class="t-m t-ac">아니오 (有痛而經不病)</text>
+    <rect x="620" y="200" width="340" height="180" rx="10" class="box-ac"/>
+    <text x="790" y="230" text-anchor="middle" class="t-xl t-ac">繆刺 — 사기가 絡에</text>
+    <g font-size="13">
+      <text x="640" y="260" class="t-m">· 사지 말단에 퍼지고 일정한 곳이 없음</text>
+      <text x="640" y="284" class="t-m">· <tspan font-weight="700">수혈을 가리지 않고</tspan> 찌름 (고무)</text>
+      <text x="640" y="308" class="t-m">· 손발 끝 정혈, 피부(皮部)의 혈락</text>
+      <text x="640" y="332" class="t-m">· 혈락이 보이면 모두 취함(盡取)</text>
+      <text x="640" y="360" class="t-s t-mu">身形有痛，九候莫病 → 繆刺</text>
+    </g>
+    <!-- common -->
+    <text x="500" y="300" text-anchor="middle" class="t-m">공통</text>
+    <text x="500" y="320" text-anchor="middle" class="t-s">左病取右</text>
+    <text x="500" y="336" text-anchor="middle" class="t-s">右病取左</text>
+    <path d="M440 316 L388 316" class="arw-m" marker-end="url(#ahm)"/>
+    <path d="M560 316 L612 316" class="arw-m" marker-end="url(#ahm)"/>
+  </svg>
+  <div class="two" style="margin-top:4px">
+    <div class="jing"><span class="han">有痛而經不病者，繆刺之，因視其皮部有血絡者盡取之。</span><span class="src">— 『소문』 「무자론」</span></div>
+    <div class="jing"><span class="han">經病者治其經，絡病者治其絡……奇邪之脈則繆刺之。</span><span class="src">— 『소문』 「삼부구후론」</span></div>
+  </div>
+</div>
+
+<h2>3. 또 하나의 쓰임: 조궐(躁厥)</h2>
+<div class="panel">
+  <svg viewBox="0 0 1000 200" role="img" aria-label="형육이 빠지고 기가 적은데 맥이 조급한 조궐에는 무자로 흩어진 기를 거두고 모인 기를 편다">
+    <rect x="20" y="40" width="200" height="56" rx="8" class="box"/><text x="120" y="66" text-anchor="middle" class="t-m">형육이 이미 빠짐</text><text x="120" y="84" text-anchor="middle" class="t-s t-mu">形肉已脫</text>
+    <rect x="20" y="110" width="200" height="56" rx="8" class="box"/><text x="120" y="136" text-anchor="middle" class="t-m">기가 적음</text><text x="120" y="154" text-anchor="middle" class="t-s t-mu">少氣</text>
+    <rect x="250" y="75" width="200" height="56" rx="8" class="box"/><text x="350" y="101" text-anchor="middle" class="t-m">그런데 맥이 조급함</text><text x="350" y="119" text-anchor="middle" class="t-s t-mu">脈又躁</text>
+    <path d="M220 68 L248 96" class="arw-m" marker-end="url(#ahm)"/><path d="M220 138 L248 112" class="arw-m" marker-end="url(#ahm)"/>
+    <path d="M450 103 L490 103" class="arw" marker-end="url(#ah)"/>
+    <rect x="494" y="70" width="160" height="66" rx="8" class="box-ac"/><text x="574" y="100" text-anchor="middle" class="t-l">躁厥</text><text x="574" y="120" text-anchor="middle" class="t-s">→ 반드시 繆刺</text>
+    <path d="M654 103 L694 103" class="arw" marker-end="url(#ah)"/>
+    <g transform="translate(700,30)">
+      <rect width="280" height="146" rx="10" class="box"/>
+      <circle cx="70" cy="70" r="40" class="dash"/>
+      <g class="pt"><circle cx="40" cy="44" r="4"/><circle cx="104" cy="50" r="4"/><circle cx="36" cy="98" r="4"/><circle cx="100" cy="100" r="4"/></g>
+      <path d="M48 52 L62 64 M96 56 L80 66 M44 92 L60 80 M94 94 L80 80" class="arw" marker-end="url(#ah)"/>
+      <text x="70" y="134" text-anchor="middle" class="t-s">散氣可收</text>
+      <circle cx="210" cy="70" r="10" fill="var(--blue)" opacity=".5"/>
+      <path d="M220 62 L244 46 M222 74 L248 84 M200 62 L180 46 M200 78 L178 92" class="arw-b" marker-end="url(#ahb)"/>
+      <text x="210" y="134" text-anchor="middle" class="t-s">聚氣可布</text>
+      <text x="140" y="20" text-anchor="middle" class="t-s t-mu">흩어진 기는 거두고 · 모인 기는 편다</text>
+    </g>
+  </svg>
+  <div class="jing"><span class="han">形肉已脫，少氣而脈又躁，躁厥者必爲繆刺之。散氣可收，聚氣可布。</span><span class="src">— 『영추』 「종시」</span></div>
+</div>
+
+<h2>4. 무자 취혈 지도 (표 1 편람)</h2>
+<p class="note">「무자론」의 무자 혈은 대부분 손발 끝의 정혈(井穴)이다. 표 1의 혈을 손과 발 위에 찍었다. 모두 <b>병의 반대쪽</b>에서 취한다.</p>
+<div class="two">
+  <div class="panel">
+    <svg viewBox="0 0 460 420" role="img" aria-label="손등에 표시한 무자 정혈: 상양, 중충, 관충">
+      <text x="370" y="24" text-anchor="middle" class="t-l">손 (오른손 손등)</text>
+      <!-- palm/back -->
+      <path class="body" d="M140 400 L140 250 Q138 220 150 200 L320 200 Q334 220 332 250 L332 400 Z"/>
+      <!-- fingers: thumb left (radial) for right hand dorsum? right hand dorsal view: thumb on left side of viewer -->
+      <rect x="306" y="80" width="30" height="130" rx="15" class="body"/>   <!-- little finger -->
+      <rect x="266" y="56" width="34" height="150" rx="17" class="body"/>  <!-- ring -->
+      <rect x="222" y="44" width="36" height="160" rx="18" class="body"/>  <!-- middle -->
+      <rect x="178" y="56" width="36" height="150" rx="18" class="body"/>  <!-- index -->
+      <path class="body" d="M150 270 Q100 240 84 190 Q78 170 94 162 Q110 158 118 176 Q132 214 160 228 Z"/> <!-- thumb -->
+      <!-- nails -->
+      <g class="olm"><rect x="186" y="62" width="20" height="18" rx="6"/><rect x="230" y="50" width="20" height="18" rx="6"/><rect x="274" y="62" width="18" height="18" rx="6"/><rect x="312" y="86" width="18" height="16" rx="6"/></g>
+      <!-- points -->
+      <circle cx="182" cy="78" r="7" class="pt"/>
+      <circle cx="240" cy="40" r="7" class="pt"/>
+      <circle cx="296" cy="78" r="7" class="pt"/>
+      <g class="t-m">
+        <path d="M176 82 L120 110" class="arw-m"/><text x="34" y="116" class="t-m t-ac">商陽</text><text x="34" y="132" class="t-s t-mu">수양명 · 검지 요측</text>
+        <path d="M234 38 L160 32" class="arw-m"/><text x="70" y="30" class="t-m t-ac">中衝</text><text x="70" y="46" class="t-s t-mu">수궐음 · 중지 끝</text>
+        <path d="M302 74 L370 50" class="arw-m"/><text x="372" y="48" class="t-m t-ac">關衝</text><text x="372" y="64" class="t-s t-mu">수소양</text><text x="372" y="78" class="t-s t-mu">약지 척측</text>
+      </g>
+      <g transform="translate(20,300)">
+        <rect width="110" height="104" rx="8" class="box"/>
+        <text x="10" y="20" class="t-s t-ac">쓰임</text>
+        <text x="10" y="40" class="t-s">商陽: 흉만·천식,</text>
+        <text x="10" y="56" class="t-s">　귀먹음(+中衝)</text>
+        <text x="10" y="76" class="t-s">關衝: 후비·설권,</text>
+        <text x="10" y="92" class="t-s">　팔 바깥 통증</text>
+      </g>
+    </svg>
+  </div>
+  <div class="panel">
+    <svg viewBox="0 0 460 420" role="img" aria-label="발에 표시한 무자 혈: 대돈, 여태, 규음, 지음, 충양, 신맥, 금문, 연곡, 용천">
+      <text x="230" y="24" text-anchor="middle" class="t-l">발 (오른발 발등 · 안쪽 · 바깥쪽)</text>
+      <!-- dorsal foot -->
+      <path class="body" d="M150 400 Q130 300 140 220 Q144 170 160 150 L300 150 Q320 170 318 230 Q314 320 290 400 Z"/>
+      <ellipse cx="168" cy="122" rx="24" ry="34" class="body"/>  <!-- big toe -->
+      <ellipse cx="212" cy="112" rx="15" ry="26" class="body"/>
+      <ellipse cx="246" cy="116" rx="14" ry="24" class="body"/>
+      <ellipse cx="276" cy="124" rx="13" ry="22" class="body"/>
+      <ellipse cx="302" cy="140" rx="12" ry="19" class="body"/>
+      <!-- points dorsal -->
+      <circle cx="182" cy="96" r="7" class="pt"/>   <!-- 大敦 lateral big toe -->
+      <circle cx="222" cy="92" r="6" class="pt"/>   <!-- 厲兌 2nd toe lateral -->
+      <circle cx="286" cy="106" r="6" class="pt"/>  <!-- 竅陰 4th toe lateral -->
+      <circle cx="312" cy="126" r="6" class="pt"/>  <!-- 至陰 5th lateral -->
+      <circle cx="230" cy="226" r="7" class="pt"/>  <!-- 衝陽 -->
+      <g>
+        <path d="M176 92 L120 70" class="arw-m"/><text x="54" y="66" class="t-m t-ac">大敦</text><text x="54" y="82" class="t-s t-mu">족궐음</text>
+        <path d="M222 86 L210 52" class="arw-m"/><text x="180" y="46" class="t-m t-ac">厲兌</text><text x="216" y="46" class="t-s t-mu">족양명</text>
+        <path d="M290 100 L320 64" class="arw-m"/><text x="300" y="58" class="t-m t-ac">竅陰</text><text x="336" y="58" class="t-s t-mu">족소양</text>
+        <path d="M318 124 L360 104" class="arw-m"/><text x="362" y="102" class="t-m t-ac">至陰</text><text x="362" y="118" class="t-s t-mu">족태양</text>
+        <path d="M236 230 L340 230" class="arw-m"/><text x="344" y="226" class="t-m t-ac">衝陽</text><text x="344" y="242" class="t-s t-mu">족양명 원혈</text>
+      </g>
+      <!-- side boxes -->
+      <g transform="translate(14,250)">
+        <rect width="124" height="150" rx="8" class="box"/>
+        <text x="62" y="20" text-anchor="middle" class="t-s t-ac">발 안쪽 · 발바닥</text>
+        <circle cx="20" cy="46" r="6" class="pt-b"/><text x="32" y="50" class="t-m">然谷</text>
+        <text x="20" y="68" class="t-s t-mu">안쪽 아치 · 족소음</text>
+        <circle cx="20" cy="94" r="6" class="pt-b"/><text x="32" y="98" class="t-m">涌泉</text>
+        <text x="20" y="116" class="t-s t-mu">발바닥 · 족소음</text>
+        <text x="20" y="138" class="t-s">(然谷 대신 涌泉도)</text>
+      </g>
+      <g transform="translate(330,280)">
+        <rect width="120" height="120" rx="8" class="box"/>
+        <text x="60" y="20" text-anchor="middle" class="t-s t-ac">발 바깥쪽</text>
+        <circle cx="18" cy="46" r="6" class="pt-b"/><text x="30" y="50" class="t-m">申脈</text>
+        <text x="18" y="68" class="t-s t-mu">바깥복사 아래 · 양교</text>
+        <circle cx="18" cy="92" r="6" class="pt-b"/><text x="30" y="96" class="t-m">金門</text>
+        <text x="18" y="112" class="t-s t-mu">족태양 극혈</text>
+      </g>
+    </svg>
+  </div>
+</div>
+<p class="note">몸통·엉덩이의 혈: 環跳(족소양, 협통·넓적다리), 下髎·腰兪(족태음 낙, 요통이 소복까지 당김). 혈 위치 표시는 학습용 모식이다.</p>
+
+<h2>5. 증상별 무자 카드 (표 1)</h2>
+<div class="grid">
+  <div class="rc"><div class="top"><span class="n">① 족소음 낙</span><span class="mer">足少陰之絡</span></div>
+    <div class="sym">졸심통, 폭창, 흉협지만, 목구멍이 붓고 아파 음식·침을 넘기지 못함, 까닭 없이 화를 잘 냄, 기가 위로 치달음</div>
+    <div class="pts">취혈 <b>然谷</b> 출혈 (또는 涌泉)</div></div>
+  <div class="rc"><div class="top"><span class="n">② 족소양 낙</span><span class="mer">足少陽之絡</span></div>
+    <div class="sym">협통으로 숨을 쉬지 못함, 기침하며 땀남, 추중(樞中)이 아프고 넓적다리를 들지 못함</div>
+    <div class="pts">취혈 <b>竅陰 · 環跳</b></div></div>
+  <div class="rc"><div class="top"><span class="n">③ 수소양 낙</span><span class="mer">手少陽之絡</span></div>
+    <div class="sym">후비, 설권, 목구멍이 마름, 심번, 팔 바깥쪽 통증, 손이 머리에 닿지 못함</div>
+    <div class="pts">취혈 <b>關衝</b></div>
+    <div class="fn">역주 3: 원서 「足少阳」은 「手少陽」의 오식으로 바로잡음</div></div>
+  <div class="rc"><div class="top"><span class="n">④ 족궐음 낙</span><span class="mer">足厥陰之絡</span></div>
+    <div class="sym">졸산폭통(卒疝暴痛)</div>
+    <div class="pts">취혈 <b>大敦</b></div></div>
+  <div class="rc"><div class="top"><span class="n">⑤ 족태양 낙</span><span class="mer">足太陽之絡</span></div>
+    <div class="sym">머리·목덜미·어깨 통증, 구련하고 등이 당기며 옆구리까지 당김</div>
+    <div class="pts">취혈 <b>至陰 · 金門</b></div></div>
+  <div class="rc"><div class="top"><span class="n">⑥ 수양명 낙</span><span class="mer">手陽明之絡</span></div>
+    <div class="sym">기가 가슴에 그득함, 숨이 차고 옆구리가 버티는 듯함, 가슴속의 열</div>
+    <div class="pts">취혈 <b>商陽</b></div>
+    <div class="fn">역주 4: 원서 「手阳蹻」는 「手陽明」의 오식으로 바로잡음</div></div>
+  <div class="rc"><div class="top"><span class="n">⑦ 족양교 맥</span><span class="mer">足陽蹻之脈</span></div>
+    <div class="sym">눈의 통증이 내안각에서 시작됨</div>
+    <div class="pts">취혈 <b>申脈</b></div></div>
+  <div class="rc"><div class="top"><span class="n">⑧ 추락 손상</span><span class="mer">厥陰脈 · 少陰絡</span></div>
+    <div class="sym">떨어져 다쳐 악혈이 안에 머물러 배가 창만하고 대소변을 보지 못함</div>
+    <div class="pts">먼저 이약(利藥)으로 공하 → <b>然谷</b> 취혈, <b>衝陽</b> 출혈 → 낫지 않으면 <b>大敦</b></div></div>
+  <div class="rc"><div class="top"><span class="n">⑨ 수양명 낙</span><span class="mer">手陽明之絡</span></div>
+    <div class="sym">귀먹음, 때로 소리가 들리지 않음, 귓속에 바람 소리</div>
+    <div class="pts">취혈 <b>商陽 · 中衝</b></div></div>
+  <div class="rc"><div class="top"><span class="n">⑩ 족양명 낙</span><span class="mer">足陽明之絡</span></div>
+    <div class="sym">비뉵(코피), 윗니가 시림</div>
+    <div class="pts">취혈 <b>厲兌</b></div></div>
+  <div class="rc"><div class="top"><span class="n">⑪ 족태음 낙</span><span class="mer">足太陰之絡</span></div>
+    <div class="sym">요통이 소복까지 당기고 계협의 무른 곳(䏚)까지 끌려 젖히거나 숨쉬지 못함</div>
+    <div class="pts">취혈 <b>下髎 · 腰兪</b></div></div>
+</div>
+<p class="note">모든 카드 공통: 왼쪽 병은 오른쪽, 오른쪽 병은 왼쪽에서 취한다.</p>
+
+
+<h2>6. 제5절 산자(散刺): 통처가 곧 혈</h2>
+<div class="panel">
+  <svg viewBox="0 0 1000 420" role="img" aria-label="산자: 경혈 유주에 구애되지 않고 손으로 눌러 찾아 환자가 아시라고 하는 통처에 침을 놓음">
+    <!-- left: 經穴 fixed on meridian -->
+    <text x="170" y="28" text-anchor="middle" class="t-l">경혈 취혈 (流注에 따름)</text>
+    <rect x="30" y="50" width="280" height="250" rx="12" class="sk" opacity=".7"/>
+    <path d="M60 280 C 120 230, 150 150, 290 70" fill="none" stroke="var(--blue)" stroke-width="3"/>
+    <g class="pt-b"><circle cx="96" cy="250" r="7"/><circle cx="150" cy="190" r="7"/><circle cx="206" cy="128" r="7"/><circle cx="262" cy="86" r="7"/></g>
+    <text x="170" y="326" text-anchor="middle" class="t-m">경맥 위의 정해진 자리</text>
+    <text x="170" y="344" text-anchor="middle" class="t-s t-mu">定穴 · 이름과 위치가 있음</text>
+    <!-- arrow -->
+    <text x="380" y="168" text-anchor="middle" class="t-m t-ac">구애되지 않음</text>
+    <text x="380" y="186" text-anchor="middle" class="t-s t-mu">初不拘於流注</text>
+    <path d="M330 200 L430 200" class="arw" marker-end="url(#ah)"/>
+    <!-- right: 散刺 search -->
+    <text x="680" y="28" text-anchor="middle" class="t-l t-ac">산자 (병처를 따름)</text>
+    <rect x="460" y="50" width="440" height="250" rx="12" class="sk" opacity=".7"/>
+    <path d="M490 280 C 550 230, 580 150, 720 70" fill="none" stroke="var(--blue)" stroke-width="2" opacity=".25"/>
+    <!-- search path -->
+    <path d="M520 110 C 580 90, 640 140, 600 180 S 700 230, 760 170" class="dash" marker-end="url(#ahm)"/>
+    <text x="520" y="96" class="t-s t-mu">① 捫按探尋 — 문지르고 눌러 찾음</text>
+    <!-- finger pressing -->
+    <ellipse cx="790" cy="140" rx="16" ry="30" class="body" fill="var(--skin2)" transform="rotate(25 790 140)"/>
+    <circle cx="780" cy="172" r="26" fill="var(--accent)" opacity=".22"/>
+    <circle cx="780" cy="172" r="7" class="pt"/>
+    <!-- speech bubble -->
+    <path d="M820 220 h80 a10 10 0 0 1 10 10 v30 a10 10 0 0 1 -10 10 h-56 l-14 14 l2 -14 h-12 a10 10 0 0 1 -10 -10 v-30 a10 10 0 0 1 10 -10z" class="box-ac"/>
+    <text x="860" y="250" text-anchor="middle" class="t-l t-ac">“阿是!”</text>
+    <text x="680" y="230" class="t-s">② 짚이는 곳에서</text>
+    <text x="680" y="246" class="t-s">환자가 스스로 「아시」</text>
+    <!-- needle -->
+    <line x1="740" y1="62" x2="776" y2="166" class="needle"/>
+    <text x="660" y="62" class="t-s t-ac">③ 그 자리에 진침</text>
+    <text x="680" y="326" text-anchor="middle" class="t-m">天應穴 = 阿是穴 = 不定穴</text>
+    <text x="680" y="344" text-anchor="middle" class="t-s t-mu">잡병에 따라 혈을 흩어 씀(散用其穴)</text>
+    <!-- bottom lineage -->
+    <g transform="translate(30,364)">
+      <rect width="940" height="44" rx="8" class="box"/>
+      <text x="20" y="27" class="t-m">근원: 『내경』 <tspan font-weight="700">以痛爲腧</tspan> (통처를 수혈로 삼음)</text>
+      <text x="400" y="27" class="t-m">명칭: 아시 — 『천금』 · 『자생경』</text>
+      <text x="680" y="27" class="t-m">비교: 선혈 절 「得手應心」</text>
+    </g>
+  </svg>
+  <div class="jing"><span class="han">散刺者。散鍼也，因雜病而散用其穴，隨病之所在而鍼之，初不拘於流注，即天應穴，『資生經』所謂阿是穴是也。</span><span class="src">— 『의학입문』</span></div>
+</div>
+<div class="two" style="margin-top:14px">
+  <div class="panel">
+    <svg viewBox="0 0 460 210" role="img" aria-label="무자와 산자의 공통점과 차이점">
+      <text x="230" y="22" text-anchor="middle" class="t-l">무자와 산자: 경수에 매이지 않는 두 법</text>
+      <circle cx="160" cy="112" r="78" fill="var(--blue)" opacity=".12" stroke="var(--blue)"/>
+      <circle cx="300" cy="112" r="78" fill="var(--accent)" opacity=".12" stroke="var(--accent)"/>
+      <text x="120" y="96" text-anchor="middle" class="t-m t-bl">繆刺</text>
+      <text x="120" y="116" text-anchor="middle" class="t-s">반대쪽에서</text>
+      <text x="120" y="132" text-anchor="middle" class="t-s">정혈·혈락</text>
+      <text x="340" y="96" text-anchor="middle" class="t-m t-ac">散刺</text>
+      <text x="340" y="116" text-anchor="middle" class="t-s">같은 자리,</text>
+      <text x="340" y="132" text-anchor="middle" class="t-s">통처에 직접</text>
+      <text x="230" y="104" text-anchor="middle" class="t-s">수혈을</text>
+      <text x="230" y="120" text-anchor="middle" class="t-s">가리지 않음</text>
+    </svg>
+  </div>
+  <div class="panel">
+    <svg viewBox="0 0 460 210" role="img" aria-label="산자에 이어지는 제자와 양자 등 천응혈 자법">
+      <text x="230" y="22" text-anchor="middle" class="t-l">천응혈에서 함께 쓰는 자법</text>
+      <g font-size="12">
+        <rect x="20" y="44" width="200" height="70" rx="8" class="box"/>
+        <text x="120" y="70" text-anchor="middle" class="t-m">齊刺 (십이절자)</text>
+        <text x="120" y="92" text-anchor="middle" class="t-s t-mu">천응혈에 많이 씀 · 세 침</text>
+        <rect x="240" y="44" width="200" height="70" rx="8" class="box"/>
+        <text x="340" y="70" text-anchor="middle" class="t-m">揚刺·傍鍼刺</text>
+        <text x="340" y="92" text-anchor="middle" class="t-s t-mu">병에 따라 진침 · 경혈 불구</text>
+        <rect x="20" y="126" width="420" height="64" rx="8" class="box-ac"/>
+        <text x="230" y="152" text-anchor="middle" class="t-m">偶刺·報刺도 통처(痛所)를 겨눔</text>
+        <text x="230" y="174" text-anchor="middle" class="t-s t-mu">산자의 정신 — 병이 있는 곳이 곧 찌를 곳</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<h2>7. 거자·무자·산자 비교표</h2>
+<div class="tbl-wrap">
+<table>
+  <thead><tr><th>구분</th><th>거자 巨刺</th><th>무자 繆刺</th><th>산자 散刺</th></tr></thead>
+  <tbody>
+    <tr><td>사기·병의 자리</td><td>경맥(經)</td><td>낙맥(絡) — 대락에 깃듦</td><td>잡병, 병이 있는 곳</td></tr>
+    <tr><td>병의 양상</td><td>좌가 성하면 우가 병듦, 옮겨 가기도 함</td><td>사지 말단에 퍼지고 일정한 곳이 없음</td><td>눌러서 짚이는 통처가 있음</td></tr>
+    <tr><td>판별</td><td>구후·경맥에 병이 나타남</td><td>통증은 있으나 경맥·구후에 병이 없음</td><td>捫按探尋, 환자가 「아시」라 함</td></tr>
+    <tr><td>취혈</td><td>반대쪽 대경의 수혈, 반드시 경맥에 맞힘</td><td>반대쪽 정혈·피부 혈락(수혈 불구)</td><td>같은 쪽 통처 그 자리(천응혈·아시혈)</td></tr>
+    <tr><td>좌우</td><td>左病取右，右病取左</td><td>左病取右，右病取左</td><td>병처를 그대로 취함</td></tr>
+    <tr><td>원전</td><td>『영추』 「관침」, 『소문』 「조경론」</td><td>『소문』 「무자론」 등, 『영추』 「종시」</td><td>『의학입문』, 『천금』, 『자생경』, 『내경』 以痛爲腧</td></tr>
+  </tbody>
+</table>
+</div>
+
+<footer>
+  출전: 『소문』 「무자론」 등 및 『금침매화시초(金針梅花詩鈔)』 상편 제2장 제4절 「무자」·제5절 「산자」와 「표 1 증부 『소문』 「무자론」 무자 각법 편람」을 요약·도식화함. 인체도·혈 위치는 이해를 돕기 위한 모식이며 원문 표현이 아니다. 개인 학습용.
+</footer>
+
+</div>
+</body>
+</html>

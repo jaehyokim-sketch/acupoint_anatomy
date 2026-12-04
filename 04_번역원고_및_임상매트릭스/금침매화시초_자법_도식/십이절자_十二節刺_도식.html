@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>십이절자 十二節刺 도식</title>
+<style>
+:root{
+  --bg:#f5f0e6; --paper:#fffdf8; --ink:#2b2622; --muted:#6e655a; --line:#d8cdbb;
+  --accent:#b23a2a; --accent-soft:#f3dcd5; --blue:#2f64a3; --green:#3d7a52;
+  --skin:#f2dcc6; --skin2:#e9c9aa; --muscle:#d79a8b; --muscle2:#c47d6d; --fat:#f6e7b8;
+  --bone:#e6dfcf; --steel:#5d646c; --organ:#c9a3b8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1c1a17; --paper:#262320; --ink:#ece5d8; --muted:#a99f90; --line:#45403a;
+    --accent:#e0705c; --accent-soft:#4a2a24; --blue:#78a8e0; --green:#7cc196;
+    --skin:#6b5543; --skin2:#7d6450; --muscle:#94574b; --muscle2:#a8685a; --fat:#7a6a3e;
+    --bone:#5a554c; --steel:#b9c0c8; --organ:#7a5a6c;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1c1a17; --paper:#262320; --ink:#ece5d8; --muted:#a99f90; --line:#45403a;
+  --accent:#e0705c; --accent-soft:#4a2a24; --blue:#78a8e0; --green:#7cc196;
+  --skin:#6b5543; --skin2:#7d6450; --muscle:#94574b; --muscle2:#a8685a; --fat:#7a6a3e;
+  --bone:#5a554c; --steel:#b9c0c8; --organ:#7a5a6c;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo",serif;line-height:1.7;font-size:16px}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 16px 64px}
+header{border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:28px}
+header .kicker{font-size:13px;letter-spacing:.12em;color:var(--muted)}
+h1{font-size:34px;margin:4px 0 6px;font-weight:700}
+h1 span{color:var(--accent)}
+header p{margin:6px 0 0;color:var(--muted);font-size:15px}
+h2{font-size:22px;margin:40px 0 14px;padding-left:12px;border-left:4px solid var(--accent)}
+.note{font-size:14px;color:var(--muted)}
+.overview{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.group{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.group h3{margin:0 0 4px;font-size:16px}
+.group p{margin:0 0 10px;font-size:13.5px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips a{text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:13.5px;background:var(--bg)}
+.chips a:hover{border-color:var(--accent);color:var(--accent)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:22px 0;overflow:hidden}
+.card-h{display:flex;align-items:baseline;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.num{font-size:28px;font-weight:700;color:var(--accent);min-width:34px}
+.card-h h3{margin:0;font-size:21px}
+.card-h h3 small{font-size:15px;color:var(--muted);font-weight:400;margin-left:6px}
+.card-h .tag{margin-left:auto;font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:4px;padding:1px 8px;white-space:nowrap}
+.card-b{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.fig{padding:14px;border-right:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.fig svg{width:100%;height:auto;max-width:460px}
+.txt{padding:16px 20px}
+.jing{background:var(--bg);border-left:3px solid var(--ink);padding:8px 12px;margin:0 0 12px;font-size:14.5px}
+.jing .han{display:block;font-size:15.5px}
+.jing .src{color:var(--muted);font-size:12.5px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14.5px}
+dt{color:var(--accent);font-weight:700;white-space:nowrap}
+dd{margin:0}
+svg text{font-family:inherit;fill:var(--ink)}
+.t-s{font-size:11px}.t-m{font-size:13px}.t-l{font-size:15px;font-weight:700}
+.t-mu{fill:var(--muted)}.t-ac{fill:var(--accent)}.t-bl{fill:var(--blue)}.t-gr{fill:var(--green)}
+.sk{fill:var(--skin)}.sk2{fill:var(--skin2)}.ms{fill:var(--muscle)}.ms2{fill:var(--muscle2)}.ft{fill:var(--fat)}.bn{fill:var(--bone)}.og{fill:var(--organ)}
+.ol{fill:none;stroke:var(--ink);stroke-width:1.4}
+.olm{fill:none;stroke:var(--muted);stroke-width:1}
+.dash{fill:none;stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 3}
+.ac-s{stroke:var(--accent)}.ac-f{fill:var(--accent)}
+.bl-s{stroke:var(--blue)}.bl-f{fill:var(--blue)}
+.gr-s{stroke:var(--green)}.gr-f{fill:var(--green)}
+.needle{stroke:var(--steel);stroke-width:2.2;stroke-linecap:round}
+.handle{fill:var(--steel)}
+.body{fill:var(--skin);stroke:var(--ink);stroke-width:1.2}
+.paper{fill:var(--paper)}
+.arw{fill:none;stroke:var(--accent);stroke-width:1.6}
+.tbl-wrap{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:780px;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:700;white-space:nowrap}
+td:first-child{white-space:nowrap;font-weight:700}
+tr:last-child td{border-bottom:0}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px}
+.panel svg{width:100%;height:auto}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+footer{margin-top:40px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:760px){
+  .overview,.two{grid-template-columns:1fr}
+  .card-b{grid-template-columns:1fr}
+  .fig{border-right:0;border-bottom:1px solid var(--line)}
+  h1{font-size:27px}
+  .card-h .tag{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--accent)"/></marker>
+    <marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker>
+  </defs>
+</svg>
+<div class="wrap">
+
+<header>
+  <div class="kicker">金針梅花詩鈔 · 上篇 鍼道 · 第二章 刺法</div>
+  <h1>제2절 십이절자 <span>十二節刺</span> 도식</h1>
+<div class="header-counter-bar" style="margin:6px 0;"><span class="page-view-counter" style="display:inline-flex;align-items:center;margin:0 4px;vertical-align:middle;" title="Views 열람 횟수"><a href="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/04_%EB%B2%88%EC%97%AD%EC%9B%90%EA%B3%A0_%EB%B0%8F_%EC%9E%84%EC%83%81%EB%A7%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4/%EA%B8%88%EC%B9%A8%EB%A7%A4%ED%99%94%EC%8B%9C%EC%B4%88_%EC%9E%90%EB%B2%95_%EB%8F%84%EC%8B%9D/%EC%8B%AD%EC%9D%B4%EC%A0%88%EC%9E%90_%E5%8D%81%E4%BA%8C%E7%AF%80%E5%88%BA_%EB%8F%84%EC%8B%9D.html/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;"><img src="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/04_%EB%B2%88%EC%97%AD%EC%9B%90%EA%B3%A0_%EB%B0%8F_%EC%9E%84%EC%83%81%EB%A7%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4/%EA%B8%88%EC%B9%A8%EB%A7%A4%ED%99%94%EC%8B%9C%EC%B4%88_%EC%9E%90%EB%B2%95_%EB%8F%84%EC%8B%9D/%EC%8B%AD%EC%9D%B4%EC%A0%88%EC%9E%90_%E5%8D%81%E4%BA%8C%E7%AF%80%E5%88%BA_%EB%8F%84%EC%8B%9D.html.svg?style=flat-square&label=%EC%A1%B0%ED%9A%8C%EC%88%98&color=2563eb&labelColor=0f172a" alt="Views" style="height:20px;vertical-align:middle;border-radius:3px;" /></a></span></div>
+  <p>『영추(靈樞)』 「관침(官鍼)」의 십이절자는 십이경(十二經)에 응하는 열두 가지 자법이다. 『금침매화시초』 본문 설명을 바탕으로 침의 수·방향·깊이·조작을 그림으로 정리하였다.</p>
+</header>
+
+<h2>한눈에 보기: 세 갈래로 나누어 보기</h2>
+<div class="overview">
+  <div class="group">
+    <h3>Ⅰ. 여러 침을 배열</h3>
+    <p>직침과 방침(곁침)을 몇 개, 어떻게 놓는가</p>
+    <div class="chips"><a href="#c1">1 우자</a><a href="#c4">4 제자</a><a href="#c5">5 양자</a><a href="#c11">11 방침자</a><a href="#c10">10 음자</a></div>
+  </div>
+  <div class="group">
+    <h3>Ⅱ. 침의 각도</h3>
+    <p>피부를 따라 눕히거나 비스듬히 넣는 와침법</p>
+    <div class="chips"><a href="#c6">6 직침자</a><a href="#c9">9 부자</a></div>
+  </div>
+  <div class="group">
+    <h3>Ⅲ. 침체 조작·깊이 변화</h3>
+    <p>흔들기, 제삽, 점심·점천, 뼈 문지르기, 재자</p>
+    <div class="chips"><a href="#c2">2 보자</a><a href="#c3">3 회자</a><a href="#c7">7 수자</a><a href="#c8">8 단자</a><a href="#c12">12 찬자</a></div>
+  </div>
+</div>
+
+<h2>열두 자법 도해</h2>
+
+<!-- 1 偶刺 -->
+<article class="card" id="c1">
+  <div class="card-h"><span class="num">1</span><h3>우자<small>偶刺</small></h3><span class="tag">앞뒤 짝 · 심비</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="우자: 가슴 앞과 등 뒤에서 통처를 마주 보고 한 침씩 비스듬히 찌름">
+        <text x="150" y="20" text-anchor="middle" class="t-m">가슴 가로 단면(위에서 봄)</text>
+        <ellipse cx="150" cy="148" rx="120" ry="92" class="sk" stroke="var(--ink)" stroke-width="1.2"/>
+        <ellipse cx="150" cy="148" rx="102" ry="76" class="ms" opacity=".55"/>
+        <ellipse cx="150" cy="148" rx="80" ry="56" class="paper" opacity=".7"/>
+        <ellipse cx="160" cy="148" rx="30" ry="24" class="og"/>
+        <text x="160" y="152" text-anchor="middle" class="t-s">心</text>
+        <circle cx="150" cy="226" r="8" class="bn" stroke="var(--muted)"/>
+        <text x="150" y="20" class="t-s"></text>
+        <text x="150" y="70" text-anchor="middle" class="t-s t-mu">앞(胸)</text>
+        <text x="150" y="255" text-anchor="middle" class="t-s t-mu">뒤(背) · 척추</text>
+        <!-- front needle oblique -->
+        <line x1="96" y1="32" x2="132" y2="68" class="needle"/><rect x="88" y="22" width="10" height="16" rx="2" class="handle" transform="rotate(-45 93 30)"/>
+        <!-- back needle oblique -->
+        <line x1="96" y1="270" x2="130" y2="230" class="needle"/>
+        <line x1="150" y1="66" x2="150" y2="230" class="dash"/>
+        <text x="40" y="150" class="t-s t-ac">통처를</text><text x="40" y="164" class="t-s t-ac">앞뒤로 맞춤</text>
+        <!-- example box -->
+        <g transform="translate(290,60)">
+          <rect width="140" height="150" rx="8" class="paper" stroke="var(--line)"/>
+          <text x="70" y="22" text-anchor="middle" class="t-s t-ac">후세 수모(兪募) 배혈</text>
+          <text x="70" y="44" text-anchor="middle" class="t-s">예: 위(胃)의 병</text>
+          <rect x="20" y="56" width="100" height="26" rx="4" fill="var(--accent-soft)"/>
+          <text x="70" y="73" text-anchor="middle" class="t-s">앞: 中脘 (모혈)</text>
+          <path d="M70 84 L70 100" class="arw" marker-start="url(#ah)" marker-end="url(#ah)"/>
+          <rect x="20" y="102" width="100" height="26" rx="4" fill="var(--accent-soft)"/>
+          <text x="70" y="119" text-anchor="middle" class="t-s">뒤: 胃兪 (배수혈)</text>
+          <text x="70" y="143" text-anchor="middle" class="t-s t-mu">옛 우자법에 뿌리</text>
+        </g>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">偶刺者，以手直心若背，直痛所，一刺前，一刺後，以治心痹，刺此者傍鍼之也。</span><span class="src">— 『영추』 「관침」</span></p>
+      <dl>
+        <dt>방법</dt><dd>한 손은 가슴 앞, 한 손은 등 뒤를 눌러 통처에 맞추고 <b>앞뒤로 한 침씩</b> 놓는다. 경혈에 구애되지 않는 듯하다.</dd>
+        <dt>각도</dt><dd>방침(傍鍼): <b>비스듬히</b> 놓아 내장을 찌르지 않게 한다.</dd>
+        <dt>주치</dt><dd>심비(心痹): 맥이 통하지 않고, 명치 아래가 뛰며, 숨이 차고 목이 마르며 트림을 잘함</dd>
+        <dt>계승</dt><dd>장부 수모 취혈법의 원형. 모혈은 가슴·배, 수혈은 등에 있어 앞뒤로 마주 본다.</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 2 報刺 -->
+<article class="card" id="c2">
+  <div class="card-h"><span class="num">2</span><h3>보자<small>報刺</small></h3><span class="tag">옮겨 다니는 통증</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="보자: 곧게 찔러 유침하고 왼손으로 병처를 따라 누르다가 빼서 다시 찌름">
+        <!-- limb -->
+        <rect x="30" y="150" width="380" height="70" rx="35" class="sk" stroke="var(--ink)" stroke-width="1.2"/>
+        <!-- pain spots -->
+        <circle cx="110" cy="180" r="16" fill="var(--accent)" opacity=".25"/>
+        <circle cx="300" cy="186" r="16" fill="var(--accent)" opacity=".25"/>
+        <circle cx="210" cy="176" r="12" fill="var(--accent)" opacity=".12"/>
+        <path d="M128 200 C 180 230, 250 230, 286 202" class="dash" marker-end="url(#ahm)"/>
+        <text x="206" y="246" text-anchor="middle" class="t-s t-mu">통처가 위아래로 옮겨 다님 (行痹)</text>
+        <!-- needle 1 retained -->
+        <line x1="110" y1="80" x2="110" y2="178" class="needle"/><rect x="104" y="68" width="12" height="20" rx="2" class="handle"/>
+        <text x="110" y="58" text-anchor="middle" class="t-s">① 곧게 찔러 유침</text>
+        <text x="110" y="44" text-anchor="middle" class="t-s t-mu">(直內無拔鍼)</text>
+        <!-- hand pressing -->
+        <path d="M190 150 Q190 112 206 104 Q222 112 222 150 Z" class="sk2" stroke="var(--ink)" stroke-width="1"/>
+        <text x="206" y="134" text-anchor="middle" class="t-s">左</text>
+        <text x="206" y="92" text-anchor="middle" class="t-s">② 왼손으로</text>
+        <text x="206" y="78" text-anchor="middle" class="t-s">병처 따라 누름</text>
+        <!-- needle 2 -->
+        <line x1="300" y1="86" x2="300" y2="184" class="needle"/><rect x="294" y="74" width="12" height="20" rx="2" class="handle"/>
+        <text x="320" y="58" text-anchor="middle" class="t-s">③ 빼서 다시 찌름</text>
+        <text x="320" y="44" text-anchor="middle" class="t-s t-mu">(出鍼復刺)</text>
+        <path d="M130 96 C 180 40, 250 40, 288 92" class="arw" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">報刺者，刺痛無常處也。上下行者，直內無拔鍼，以左手隨病所按之，乃出鍼復刺之也。</span><span class="src">— 『영추』 「관침」</span></p>
+      <dl>
+        <dt>대상</dt><dd>풍기가 성한 <b>행비(行痹)</b>: 통처가 일정하지 않고 위아래로 옮겨 다님</dd>
+        <dt>방법</dt><dd>통처에 곧게 넣어 오래 유침하고, 왼손으로 병처를 따라 문지른다. 낫지 않으면 침을 뽑아 다른 통처에 다시 놓는다.</dd>
+        <dt>이름</dt><dd>報 = 다시 응하여 찌른다는 뜻</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 3 恢刺 -->
+<article class="card" id="c3">
+  <div class="card-h"><span class="num">3</span><h3>회자<small>恢刺</small></h3><span class="tag">근급 · 근비</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="회자: 구련한 근에 곧게 깊이 찌르고 사방으로 흔들고 위아래로 들어 올려 침 구멍을 넓힘">
+        <rect x="20" y="60" width="400" height="18" class="sk"/>
+        <rect x="20" y="78" width="400" height="182" class="ms" opacity=".55"/>
+        <!-- tense tendon -->
+        <path d="M30 170 C 120 150, 160 190, 220 170 S 330 150, 410 172" fill="none" stroke="var(--muscle2)" stroke-width="16" stroke-linecap="round"/>
+        <path d="M60 162 l6 -4 l6 8 l6 -8 l6 8 l6 -4" fill="none" stroke="var(--ink)" stroke-width="1"/>
+        <text x="350" y="206" class="t-s">구련한 근(筋急)</text>
+        <!-- fan of needle positions -->
+        <g opacity=".35">
+          <line x1="180" y1="22" x2="220" y2="170" class="needle"/>
+          <line x1="260" y1="22" x2="220" y2="170" class="needle"/>
+        </g>
+        <line x1="220" y1="20" x2="220" y2="170" class="needle"/>
+        <rect x="214" y="8" width="12" height="20" rx="2" class="handle"/>
+        <!-- motion arrows -->
+        <path d="M170 60 Q220 40 270 60" class="arw" marker-start="url(#ah)" marker-end="url(#ah)"/>
+        <text x="296" y="56" class="t-s t-ac">傍之: 사방으로 흔듦</text>
+        <path d="M236 96 L236 136" class="arw" marker-start="url(#ah)" marker-end="url(#ah)"/>
+        <text x="244" y="120" class="t-s t-ac">擧之: 위아래 제도</text>
+        <!-- widened hole -->
+        <path d="M206 160 Q220 192 234 160" fill="var(--accent)" opacity=".18"/>
+        <text x="110" y="236" text-anchor="middle" class="t-s">① 곧게 깊이 찌름(直刺)</text>
+        <text x="300" y="236" text-anchor="middle" class="t-s">② 침 구멍을 넓혀 사기를 냄</text>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">恢刺者，直刺傍之舉之，前後恢筋急，以治筋痹也。</span><span class="src">— 『영추』 「관침」</span></p>
+      <dl>
+        <dt>방법</dt><dd>근맥이 구련한 곳에 <b>깊이 곧게</b> 찌른 뒤, 곁으로(傍之) 사방 흔들고, 들어 올려(擧之) 위아래로 제도(提搗)한다.</dd>
+        <dt>목적</dt><dd>침 구멍을 넓혀 사기를 내보내고 근급을 넓게 풀어 줌(恢)</dd>
+        <dt>주치</dt><dd>근비(筋痹), 근급으로 펴지 못함</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 4 齊刺 -->
+<article class="card" id="c4">
+  <div class="card-h"><span class="num">4</span><h3>제자<small>齊刺</small></h3><span class="tag">직1 + 방2 · 삼자</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="제자: 한가운데 1침을 곧게, 양옆 2침을 비스듬히 넣어 침 끝은 모이고 자루는 벌어짐">
+        <rect x="20" y="100" width="400" height="18" class="sk"/>
+        <rect x="20" y="118" width="400" height="140" class="ms" opacity=".6"/>
+        <circle cx="220" cy="200" r="22" fill="var(--accent)" opacity=".22"/>
+        <text x="220" y="246" text-anchor="middle" class="t-s t-ac">寒氣小深: 사기가 들어갔으나 아직 깊지 않음</text>
+        <line x1="220" y1="40" x2="220" y2="196" class="needle"/><rect x="214" y="28" width="12" height="20" rx="2" class="handle"/>
+        <line x1="130" y1="50" x2="208" y2="196" class="needle"/><rect x="122" y="36" width="12" height="20" rx="2" class="handle" transform="rotate(-28 128 46)"/>
+        <line x1="310" y1="50" x2="232" y2="196" class="needle"/><rect x="306" y="36" width="12" height="20" rx="2" class="handle" transform="rotate(28 312 46)"/>
+        <text x="220" y="20" text-anchor="middle" class="t-s">直入一</text>
+        <text x="96" y="34" class="t-s">傍入</text><text x="330" y="34" class="t-s">傍入</text>
+        <path d="M150 74 L290 74" class="dash"/>
+        <text x="220" y="88" text-anchor="middle" class="t-s t-mu">자루는 서로 멀고</text>
+        <text x="270" y="216" class="t-s t-mu">끝은 서로 가까움</text>
+        <!-- top view -->
+        <g transform="translate(360,150)">
+          <text x="30" y="-10" text-anchor="middle" class="t-s t-mu">위에서</text>
+          <circle cx="8" cy="20" r="5" class="ac-f"/><circle cx="30" cy="20" r="5" class="ac-f"/><circle cx="52" cy="20" r="5" class="ac-f"/>
+          <text x="30" y="44" text-anchor="middle" class="t-s">일자 배열</text>
+        </g>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">齊刺者，直入一、傍入二，以治寒氣小深者，或曰三刺。三刺者，治痹氣小深者也。</span><span class="src">— 『영추』 「관침」 (『갑을경』: 寒熱氣小深者)</span></p>
+      <dl>
+        <dt>방법</dt><dd>한가운데 1침을 곧게, 양옆 2침을 비스듬히 넣어 <b>세 침을 일자</b>로 벌인다. 침 끝은 서로 가깝고 자루는 서로 멀다.</dd>
+        <dt>부위</dt><dd>경혈에 구애되지 않고 병처를 따른다. 천응혈(天應穴)에 많이 쓴다.</dd>
+        <dt>주치</dt><dd>비기가 조금 깊고 한사가 심하지 않은 것</dd>
+        <dt>구별</dt><dd>오자의 합곡자도 세 침이지만, 제자는 양옆 침 끝이 <b>안쪽</b>, 합곡자는 <b>바깥쪽</b>을 향한다.</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 5 揚刺 -->
+<article class="card" id="c5">
+  <div class="card-h"><span class="num">5</span><h3>양자<small>揚刺</small></h3><span class="tag">직1 + 방4 · 얕게</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="양자: 한가운데 1침, 사방 4침을 얕게 띄워 넓고 큰 한기를 다스림">
+        <text x="110" y="22" text-anchor="middle" class="t-m">위에서 본 배열</text>
+        <circle cx="110" cy="138" r="92" fill="var(--accent)" opacity=".1"/>
+        <circle cx="110" cy="138" r="92" class="dash"/>
+        <text x="110" y="248" text-anchor="middle" class="t-s t-ac">寒氣博大: 넓고 큰 범위</text>
+        <circle cx="110" cy="138" r="8" class="ac-f"/>
+        <g class="bl-f"><circle cx="110" cy="72" r="6"/><circle cx="110" cy="204" r="6"/><circle cx="44" cy="138" r="6"/><circle cx="176" cy="138" r="6"/></g>
+        <g class="arw" stroke="var(--blue)">
+          <path d="M110 80 L110 124" marker-end="url(#ah)"/><path d="M110 196 L110 152" marker-end="url(#ah)"/>
+          <path d="M52 138 L96 138" marker-end="url(#ah)"/><path d="M168 138 L124 138" marker-end="url(#ah)"/>
+        </g>
+        <text x="122" y="132" class="t-s">正內一</text>
+        <text x="120" y="66" class="t-s t-bl">傍內四</text>
+        <!-- side view -->
+        <text x="330" y="22" text-anchor="middle" class="t-m">옆에서 본 단면</text>
+        <rect x="230" y="130" width="200" height="16" class="sk"/>
+        <rect x="230" y="146" width="200" height="80" class="ms" opacity=".6"/>
+        <line x1="330" y1="60" x2="330" y2="160" class="needle"/><rect x="324" y="48" width="12" height="20" rx="2" class="handle"/>
+        <line x1="256" y1="96" x2="300" y2="144" stroke="var(--blue)" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="404" y1="96" x2="360" y2="144" stroke="var(--blue)" stroke-width="2.2" stroke-linecap="round"/>
+        <text x="330" y="246" text-anchor="middle" class="t-s">곁침은 얕게 띄움(而浮之)</text>
+        <text x="330" y="262" text-anchor="middle" class="t-s t-mu">제자보다 곁침 2개 더</text>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">揚刺者，正內一、傍內四而浮之，以治寒氣之博大者也。</span><span class="src">— 『영추』 「관침」 (『소문』 「장자절론」은 陽刺)</span></p>
+      <dl>
+        <dt>방법</dt><dd>한가운데 1침을 곧게, <b>사방 4침을 비스듬히 얕게</b> 넣는다. 경혈에 구애되지 않는다.</dd>
+        <dt>주치</dt><dd>한기가 깊고 넓어 생긴 마목·동통, 완고한 마비와 비통</dd>
+        <dt>비교</dt><dd>제자(곁 2) → 양자(곁 4): 범위가 넓을수록 곁침을 늘린다.</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 6 直鍼刺 -->
+<article class="card" id="c6">
+  <div class="card-h"><span class="num">6</span><h3>직침자<small>直鍼刺</small></h3><span class="tag">피부 집어 횡자 · 투자</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="직침자: 왼손으로 피부를 집어 올리고 피부를 따라 침을 눕혀 곧게 찌름">
+        <!-- skin pinched -->
+        <path d="M20 170 L150 170 Q190 170 200 130 Q220 90 240 130 Q250 170 290 170 L420 170 L420 186 L20 186 Z" class="sk" stroke="var(--ink)" stroke-width="1"/>
+        <rect x="20" y="186" width="400" height="70" class="ms" opacity=".6"/>
+        <!-- fingers -->
+        <ellipse cx="186" cy="102" rx="14" ry="26" class="sk2" stroke="var(--ink)" transform="rotate(-20 186 102)"/>
+        <ellipse cx="254" cy="102" rx="14" ry="26" class="sk2" stroke="var(--ink)" transform="rotate(20 254 102)"/>
+        <text x="220" y="62" text-anchor="middle" class="t-s">① 왼손으로 피부를 집어 올림(引皮)</text>
+        <!-- needle horizontal -->
+        <rect x="70" y="140" width="22" height="10" rx="2" class="handle"/>
+        <line x1="90" y1="145" x2="300" y2="145" class="needle"/>
+        <text x="80" y="128" class="t-s">② 피부를 따라 눕혀 곧게 찌름</text>
+        <text x="220" y="210" text-anchor="middle" class="t-s t-mu">침은 길게 · 깊이 찌르지 않음</text>
+        <!-- transfixion -->
+        <g transform="translate(20,228)">
+          <text x="0" y="12" class="t-s t-ac">한 침으로 두 혈(透刺):</text>
+          <text x="0" y="30" class="t-s">地倉→頰車 · 攢竹→魚腰 · 曲鬢→聽宮 · 膻中→中庭 · 關元→中極 · 意舍→脾兪</text>
+        </g>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">直鍼刺者，引皮乃刺之，以治寒氣之淺者也。</span><span class="src">— 『영추』 「관침」</span></p>
+      <dl>
+        <dt>방법</dt><dd>왼손으로 피부를 집어 올리고, 오른손으로 피부를 따라 침을 <b>옆으로 눕혀 곧게</b> 찌른다.</dd>
+        <dt>주치</dt><dd>한기가 얕은 것, 병기가 깊지 않은 것</dd>
+        <dt>확장</dt><dd>『난경』 71난 「양분에는 침을 눕혀 찌른다」. 두면부·살이 얇은 곳, 한 침으로 두 혈을 꿰는 투자에 많이 쓴다.</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 7 輸刺 -->
+<article class="card" id="c7">
+  <div class="card-h"><span class="num">7</span><h3>수자<small>輸刺</small></h3><span class="tag">드물게 놀리며 점점 깊이 · 사법</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="수자: 수직으로 넣고 드물게 놀리며 점점 깊이 들어갔다가 곧게 뺌, 다진소퇴 보법과 비교">
+        <text x="220" y="20" text-anchor="middle" class="t-m">침 끝 깊이의 시간 변화</text>
+        <line x1="50" y1="40" x2="50" y2="240" class="ol"/><line x1="50" y1="40" x2="420" y2="40" class="olm"/>
+        <text x="44" y="44" text-anchor="end" class="t-s">피부</text>
+        <text x="44" y="236" text-anchor="end" class="t-s">깊음</text>
+        <text x="410" y="258" text-anchor="end" class="t-s t-mu">시간 →</text>
+        <!-- 輸刺 path: few lifts, steadily deeper, straight out -->
+        <path d="M60 40 L90 100 L130 100 L136 90 L170 150 L210 150 L216 140 L250 200 L300 200 L304 40" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linejoin="round"/>
+        <text x="294" y="150" text-anchor="end" class="t-s t-ac">直出</text>
+        <text x="60" y="76" class="t-s t-ac">直入</text>
+        <text x="190" y="226" class="t-s t-ac">輸刺: 稀發鍼而深之</text>
+        <text x="190" y="240" class="t-s t-mu">끌어올림은 적게, 점차 깊이 → 사기를 밖으로</text>
+        <!-- 多進少退 compare -->
+        <path d="M60 40 L70 60 L74 54 L84 74 L88 68 L98 88 L102 82 L112 102 L116 96 L126 116" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-dasharray="3 2" transform="translate(270,90)"/>
+        <text x="326" y="106" class="t-s t-bl">비교: 多進少退 보법</text>
+        <text x="326" y="120" class="t-s t-mu">자주 놀려 기를 들임</text>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">輸刺者，直出直入，稀發鍼而深之，以治氣盛而熱者也。</span><span class="src">— 『영추』 「관침」 (『갑을경』: 腧刺)</span></p>
+      <dl>
+        <dt>방법</dt><dd>수직으로 넣고 잠시 기다렸다가 수직으로 뺀다. 끌어올리는 횟수는 적게, 넣을 때는 <b>점차 깊이</b>.</dd>
+        <dt>주치</dt><dd>기가 성하여 열이 나는 것 → 사기를 없애고 열을 물림</dd>
+        <dt>구별</dt><dd>후세 다진소퇴 보법은 자주 놀려 기를 들이고, 수자는 드물게 놀려 사기를 끌어내므로 <b>사법</b>에 속한다. 구자의 수자(혈 선택)와는 다른 법이다.</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 8 短刺 -->
+<article class="card" id="c8">
+  <div class="card-h"><span class="num">8</span><h3>단자<small>短刺</small></h3><span class="tag">뼈에 이르러 문지름 · 골비</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="단자: 조금씩 흔들며 깊이 넣어 침 끝이 뼈에 닿으면 위아래로 뼈를 문지름">
+        <rect x="20" y="60" width="400" height="16" class="sk"/>
+        <rect x="20" y="76" width="400" height="80" class="ms" opacity=".6"/>
+        <rect x="20" y="156" width="400" height="60" rx="6" class="bn" stroke="var(--muted)"/>
+        <text x="380" y="192" text-anchor="end" class="t-m">뼈 (骨)</text>
+        <!-- needle reaching bone -->
+        <line x1="200" y1="14" x2="200" y2="156" class="needle"/><rect x="194" y="4" width="12" height="20" rx="2" class="handle"/>
+        <!-- wiggle path -->
+        <path d="M222 70 q6 6 0 12 q-6 6 0 12 q6 6 0 12 q-6 6 0 12" fill="none" stroke="var(--accent)" stroke-width="1.6"/>
+        <path d="M222 122 L222 136" class="arw" marker-end="url(#ah)"/>
+        <text x="232" y="96" class="t-s t-ac">① 조금씩 흔들며</text>
+        <text x="232" y="110" class="t-s t-ac">　 조금씩 넣음(稍搖而深之)</text>
+        <!-- rub -->
+        <path d="M168 150 Q200 166 232 150" class="arw" marker-start="url(#ah)" marker-end="url(#ah)"/>
+        <text x="200" y="236" text-anchor="middle" class="t-s t-ac">② 침 끝으로 뼈 표면을 오가며 문지름(摩骨)</text>
+        <text x="200" y="256" text-anchor="middle" class="t-s t-mu">뼈에 닿으면 멈추므로 깊이가 깊지 않아 “短”</text>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">短刺者，刺骨痹，稍搖而深之，致鍼骨所，以上下摩骨也。</span><span class="src">— 『영추』 「관침」</span></p>
+      <dl>
+        <dt>방법</dt><dd>병처에 진침하여 조금씩 흔들며 들어가고, 침 끝이 뼈에 닿으면 침체를 흔들어 <b>뼈 표면을 문지른다</b>.</dd>
+        <dt>주치</dt><dd>골비(骨痹)</dd>
+        <dt>이름</dt><dd>골격은 체표에서 만져 찾을 수 있고 뼈에 닿으면 멈추니, 찌르는 깊이가 짧다.</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 9 浮刺 -->
+<article class="card" id="c9">
+  <div class="card-h"><span class="num">9</span><h3>부자<small>浮刺</small></h3><span class="tag">곁에서 비스듬히</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="부자와 직침자 비교: 부자는 피부를 집지 않고 비스듬히, 직침자는 피부를 집어 눕혀 찌름">
+        <!-- left: 浮刺 -->
+        <text x="110" y="22" text-anchor="middle" class="t-m t-ac">浮刺</text>
+        <rect x="10" y="120" width="200" height="16" class="sk"/>
+        <rect x="10" y="136" width="200" height="90" class="ms" opacity=".6"/>
+        <line x1="40" y1="70" x2="150" y2="180" class="needle"/>
+        <rect x="30" y="56" width="12" height="20" rx="2" class="handle" transform="rotate(-45 36 66)"/>
+        <path d="M70 120 A40 40 0 0 1 84 104" class="olm"/>
+        <text x="92" y="108" class="t-s t-mu">사선</text>
+        <text x="110" y="246" text-anchor="middle" class="t-s">피부를 집지 않고 비스듬히</text>
+        <text x="110" y="262" text-anchor="middle" class="t-s t-ac">浮 ≠ 얕음 · 띄워서 깊이</text>
+        <line x1="220" y1="30" x2="220" y2="262" stroke="var(--line)"/>
+        <!-- right: 直鍼刺 -->
+        <text x="330" y="22" text-anchor="middle" class="t-m">(비교) 直鍼刺</text>
+        <path d="M230 136 L300 136 Q316 136 322 112 Q330 90 338 112 Q344 136 360 136 L430 136 L430 152 L230 152 Z" class="sk" stroke="var(--ink)" stroke-width="1"/>
+        <rect x="230" y="152" width="200" height="74" class="ms" opacity=".6"/>
+        <line x1="250" y1="122" x2="400" y2="122" class="needle"/>
+        <ellipse cx="316" cy="86" rx="9" ry="16" class="sk2" stroke="var(--ink)" transform="rotate(-20 316 86)"/>
+        <ellipse cx="344" cy="86" rx="9" ry="16" class="sk2" stroke="var(--ink)" transform="rotate(20 344 86)"/>
+        <text x="330" y="246" text-anchor="middle" class="t-s">피부를 집어 옆으로 눕힘</text>
+        <text x="330" y="262" text-anchor="middle" class="t-s t-mu">橫(눕힘) vs 斜(비스듬)</text>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">浮刺者，旁入而浮之，以治肌急而寒者也。</span><span class="src">— 『영추』 「관침」</span></p>
+      <dl>
+        <dt>방법</dt><dd>곧게 넣지 않고 <b>곁에서 비스듬히</b> 진침하는 와침법</dd>
+        <dt>주치</dt><dd>기육이 당기고 찬 것(肌急而寒)</dd>
+        <dt>구별</dt><dd>직침자는 피부를 집어 옆으로 눕혀 넣고, 부자는 피부를 집지 않고 비스듬히 넣는다. 「浮」를 얕음으로 오인하지 말 것: 띄워서 깊이 들어가야 한다.</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 10 陰刺 -->
+<article class="card" id="c10">
+  <div class="card-h"><span class="num">10</span><h3>음자<small>陰刺</small></h3><span class="tag">좌우 태계 · 한궐</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="음자: 한궐에 좌우 양쪽 안쪽 복사뼈 뒤 태계혈을 모두 찌름">
+        <!-- two feet medial view, mirrored -->
+        <g transform="translate(20,40)">
+          <path class="body" d="M60 0 L100 0 L104 120 Q110 150 170 160 Q190 164 190 182 L190 192 L30 192 Q20 192 22 176 L40 130 Z"/>
+          <circle cx="88" cy="130" r="13" class="sk2" stroke="var(--ink)"/>
+          <text x="88" y="134" text-anchor="middle" class="t-s">踝</text>
+          <circle cx="62" cy="136" r="6" class="ac-f"/>
+          <line x1="20" y1="110" x2="58" y2="132" class="needle"/>
+          <text x="100" y="216" text-anchor="middle" class="t-s">왼발 안쪽</text>
+        </g>
+        <g transform="translate(420,40) scale(-1,1)">
+          <path class="body" d="M60 0 L100 0 L104 120 Q110 150 170 160 Q190 164 190 182 L190 192 L30 192 Q20 192 22 176 L40 130 Z"/>
+          <circle cx="88" cy="130" r="13" class="sk2" stroke="var(--ink)"/>
+          <circle cx="62" cy="136" r="6" class="ac-f"/>
+          <line x1="20" y1="110" x2="58" y2="132" class="needle"/>
+        </g>
+        <text x="332" y="174" text-anchor="middle" class="t-s">踝</text>
+        <text x="320" y="256" text-anchor="middle" class="t-s">오른발 안쪽</text>
+        <text x="220" y="24" text-anchor="middle" class="t-m t-ac">左右悉刺 — 太谿 (족소음 원혈)</text>
+        <text x="220" y="272" text-anchor="middle" class="t-s t-mu">발 복사뼈 뒤 소음 · 음으로 음을 다스림</text>
+        <!-- cold indicators -->
+        <g class="t-s t-bl"><text x="200" y="110" text-anchor="middle">❄ 手足厥冷</text><text x="220" y="130" text-anchor="middle">脈不至</text></g>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">陰刺者，左右悉刺之，以治寒厥。中寒厥、足踝後少陰也。</span><span class="src">— 『영추』 「관침」</span></p>
+      <dl>
+        <dt>방법</dt><dd><b>좌우 양쪽을 모두</b> 찌른다. 발 안쪽 복사뼈 뒤 족소음경의 <b>태계</b>를 취한다.</dd>
+        <dt>주치</dt><dd>한궐(寒厥): 병이 소음에 들어 손발이 차고 맥이 이르지 않음</dd>
+        <dt>이름</dt><dd>음경(소음)의 혈로 음병을 다스리므로 음자라 한다.</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 11 傍鍼刺 -->
+<article class="card" id="c11">
+  <div class="card-h"><span class="num">11</span><h3>방침자<small>傍鍼刺</small></h3><span class="tag">직1 + 방1 · 유비</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="방침자: 병처에 곧게 1침, 곁에서 비스듬히 1침">
+        <rect x="20" y="110" width="400" height="18" class="sk"/>
+        <rect x="20" y="128" width="400" height="130" class="ms" opacity=".6"/>
+        <circle cx="220" cy="200" r="24" fill="var(--accent)" opacity=".22"/>
+        <text x="220" y="246" text-anchor="middle" class="t-s t-ac">留痹久居: 오래 머문 비증</text>
+        <line x1="220" y1="40" x2="220" y2="196" class="needle"/><rect x="214" y="28" width="12" height="20" rx="2" class="handle"/>
+        <line x1="110" y1="60" x2="208" y2="198" class="needle"/><rect x="102" y="46" width="12" height="20" rx="2" class="handle" transform="rotate(-35 108 56)"/>
+        <text x="232" y="34" class="t-s">直刺 1</text>
+        <text x="60" y="44" class="t-s">傍刺 1</text>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">傍鍼刺者，直刺傍刺各一，以治留痹久居者也。</span><span class="src">— 『영추』 「관침」 (『갑을경』: 傍刺)</span></p>
+      <dl>
+        <dt>방법</dt><dd>병처에 1침을 곧게 넣고, 곁에서 1침을 비스듬히 찌른다.</dd>
+        <dt>주치</dt><dd>오래 머문 유비(留痹)</dd>
+        <dt>계열</dt><dd>곧은 침과 곁침의 개수로 자법 이름이 갈린다 → 아래 「직침·방침 계열」 그림</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<!-- 12 贊刺 -->
+<article class="card" id="c12">
+  <div class="card-h"><span class="num">12</span><h3>찬자<small>贊刺</small></h3><span class="tag">점점 얕게 · 출혈 · 옹종</span></div>
+  <div class="card-b">
+    <div class="fig">
+      <svg viewBox="0 0 440 280" role="img" aria-label="찬자: 붉게 부은 곳에 곧게 넣고 빼기를 자주 하며 깊은 데서 얕은 데로 옮겨 피를 냄">
+        <!-- swelling -->
+        <path d="M60 130 Q160 70 260 130 Z" fill="var(--accent)" opacity=".25" stroke="var(--accent)"/>
+        <rect x="20" y="130" width="280" height="16" class="sk"/>
+        <rect x="20" y="146" width="280" height="110" class="ms" opacity=".6"/>
+        <text x="24" y="84" class="t-s t-ac">붉게 부은 곳</text><text x="24" y="98" class="t-s t-ac">(癰腫 초기)</text>
+        <!-- multiple insertions decreasing depth -->
+        <g>
+          <line x1="110" y1="40" x2="110" y2="220" class="needle" opacity=".35"/>
+          <line x1="140" y1="40" x2="140" y2="190" class="needle" opacity=".55"/>
+          <line x1="170" y1="40" x2="170" y2="164" class="needle" opacity=".75"/>
+          <line x1="200" y1="40" x2="200" y2="140" class="needle"/>
+        </g>
+        <path d="M100 236 L210 160" class="arw" marker-end="url(#ah)"/>
+        <text x="60" y="262" class="t-s t-ac">깊은 데서 얕은 데로(漸刺漸淺)</text>
+        <circle cx="200" cy="124" r="3" class="ac-f"/><circle cx="170" cy="122" r="3" class="ac-f"/>
+        <!-- mini graph -->
+        <g transform="translate(316,40)">
+          <rect width="116" height="180" rx="8" class="paper" stroke="var(--line)"/>
+          <text x="58" y="18" text-anchor="middle" class="t-s">깊이 변화</text>
+          <line x1="14" y1="30" x2="14" y2="150" class="olm"/>
+          <path d="M20 140 L36 40 L40 120 L56 40 L60 96 L76 40 L80 72 L96 40" fill="none" stroke="var(--accent)" stroke-width="1.8"/>
+          <text x="58" y="168" text-anchor="middle" class="t-s t-mu">數發鍼而淺之</text>
+        </g>
+      </svg>
+    </div>
+    <div class="txt">
+      <p class="jing"><span class="han">贊刺者，直入直出，數發鍼而淺之出血，是謂治癰腫也。</span><span class="src">— 『영추』 「관침」</span></p>
+      <dl>
+        <dt>방법</dt><dd>곧게 넣고 곧게 빼기를 자주 하면서 <b>깊은 데서 얕은 데로</b> 옮겨 악혈을 낸다.</dd>
+        <dt>주치</dt><dd>옹종이 막 형성될 때 그 소산을 도움(贊 = 돕다)</dd>
+        <dt>구별</dt><dd>낙자는 푸른 낙맥을 보고 찌르고, 찬자는 붉게 부은 곳을 찌른다. 수자는 점점 깊이, 찬자는 점점 얕게.</dd>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<h2>직침·방침 계열: 곁침 개수로 이름이 바뀐다</h2>
+<div class="panel">
+  <svg viewBox="0 0 1000 250" role="img" aria-label="직침과 방침의 개수에 따른 부자, 방침자, 제자, 양자 비교">
+    <g font-size="13">
+    <!-- 浮刺 -->
+    <g transform="translate(20,0)">
+      <rect x="0" y="20" width="220" height="210" rx="10" class="paper" stroke="var(--line)"/>
+      <text x="110" y="46" text-anchor="middle" class="t-l t-ac">浮刺</text>
+      <text x="110" y="66" text-anchor="middle" class="t-s">직 0 + 방 1</text>
+      <rect x="20" y="150" width="180" height="12" class="sk"/><rect x="20" y="162" width="180" height="40" class="ms" opacity=".6"/>
+      <line x1="60" y1="90" x2="140" y2="180" class="needle"/>
+      <text x="110" y="222" text-anchor="middle" class="t-s t-mu">기육 당기고 찬 것</text>
+    </g>
+    <!-- 傍鍼刺 -->
+    <g transform="translate(265,0)">
+      <rect x="0" y="20" width="220" height="210" rx="10" class="paper" stroke="var(--line)"/>
+      <text x="110" y="46" text-anchor="middle" class="t-l t-ac">傍鍼刺</text>
+      <text x="110" y="66" text-anchor="middle" class="t-s">직 1 + 방 1</text>
+      <rect x="20" y="150" width="180" height="12" class="sk"/><rect x="20" y="162" width="180" height="40" class="ms" opacity=".6"/>
+      <line x1="120" y1="86" x2="120" y2="186" class="needle"/>
+      <line x1="56" y1="96" x2="114" y2="186" class="needle"/>
+      <text x="110" y="222" text-anchor="middle" class="t-s t-mu">오래 머문 유비</text>
+    </g>
+    <!-- 齊刺 -->
+    <g transform="translate(510,0)">
+      <rect x="0" y="20" width="220" height="210" rx="10" class="paper" stroke="var(--line)"/>
+      <text x="110" y="46" text-anchor="middle" class="t-l t-ac">齊刺</text>
+      <text x="110" y="66" text-anchor="middle" class="t-s">직 1 + 방 2</text>
+      <rect x="20" y="150" width="180" height="12" class="sk"/><rect x="20" y="162" width="180" height="40" class="ms" opacity=".6"/>
+      <line x1="110" y1="86" x2="110" y2="186" class="needle"/>
+      <line x1="50" y1="96" x2="104" y2="186" class="needle"/>
+      <line x1="170" y1="96" x2="116" y2="186" class="needle"/>
+      <text x="110" y="222" text-anchor="middle" class="t-s t-mu">한기·비기가 조금 깊은 것</text>
+    </g>
+    <!-- 揚刺 -->
+    <g transform="translate(755,0)">
+      <rect x="0" y="20" width="225" height="210" rx="10" class="paper" stroke="var(--line)"/>
+      <text x="112" y="46" text-anchor="middle" class="t-l t-ac">揚刺</text>
+      <text x="112" y="66" text-anchor="middle" class="t-s">직 1 + 방 4 (얕게)</text>
+      <circle cx="112" cy="140" r="54" class="dash"/>
+      <circle cx="112" cy="140" r="7" class="ac-f"/>
+      <g class="bl-f"><circle cx="112" cy="94" r="6"/><circle cx="112" cy="186" r="6"/><circle cx="66" cy="140" r="6"/><circle cx="158" cy="140" r="6"/></g>
+      <text x="112" y="222" text-anchor="middle" class="t-s t-mu">넓고 큰 한기 (위에서 봄)</text>
+    </g>
+    </g>
+  </svg>
+  <p class="note" style="margin:6px 4px 0">원서: 一傍一直刺名傍，二傍名齊四號揚，單傍不直名浮刺 — 곧게 할지 곁으로 할지는 판단에 달렸다.</p>
+</div>
+
+<h2>깊이 변화로 구별하기</h2>
+<div class="two">
+  <div class="panel">
+    <svg viewBox="0 0 480 220" role="img" aria-label="수자와 찬자의 깊이 변화 비교">
+      <text x="240" y="20" text-anchor="middle" class="t-m">輸刺 ↘ 점점 깊이 &nbsp;vs&nbsp; 贊刺 ↗ 점점 얕게</text>
+      <line x1="40" y1="40" x2="40" y2="200" class="ol"/><line x1="40" y1="40" x2="460" y2="40" class="olm"/>
+      <text x="34" y="44" text-anchor="end" class="t-s">표</text><text x="34" y="200" text-anchor="end" class="t-s">심</text>
+      <path d="M50 40 L80 90 L110 90 L114 82 L144 130 L174 130 L178 122 L208 180 L228 180 L232 40" fill="none" stroke="var(--accent)" stroke-width="2.4"/>
+      <text x="120" y="210" class="t-s t-ac">輸刺 (사열)</text>
+      <path d="M260 40 L280 180 L290 40 L310 140 L320 40 L340 100 L350 40 L370 70 L380 40" fill="none" stroke="var(--blue)" stroke-width="2.4"/>
+      <text x="300" y="210" class="t-s t-bl">贊刺 (옹종 출혈)</text>
+    </svg>
+  </div>
+  <div class="panel">
+    <svg viewBox="0 0 480 220" role="img" aria-label="뼈와 근을 대상으로 하는 단자와 회자 비교">
+      <text x="240" y="20" text-anchor="middle" class="t-m">조직별: 근(筋) → 恢刺 · 뼈(骨) → 短刺</text>
+      <rect x="20" y="50" width="440" height="12" class="sk"/>
+      <rect x="20" y="62" width="440" height="90" class="ms" opacity=".55"/>
+      <rect x="20" y="152" width="440" height="40" class="bn"/>
+      <path d="M30 110 C 100 96, 160 124, 230 108" fill="none" stroke="var(--muscle2)" stroke-width="12" stroke-linecap="round"/>
+      <line x1="130" y1="30" x2="130" y2="110" class="needle"/>
+      <path d="M104 78 Q130 66 156 78" class="arw" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text x="130" y="212" text-anchor="middle" class="t-s">恢刺: 근에 이르러 흔들고 제삽</text>
+      <line x1="350" y1="30" x2="350" y2="152" class="needle"/>
+      <path d="M326 148 Q350 160 374 148" class="arw" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text x="350" y="212" text-anchor="middle" class="t-s">短刺: 뼈에 이르러 문지름</text>
+    </svg>
+  </div>
+</div>
+
+<h2>십이절자 요약표</h2>
+<div class="tbl-wrap">
+<table>
+  <thead><tr><th>자법</th><th>「관침」 핵심 구절</th><th>침 수·방향</th><th>깊이·조작</th><th>주치</th><th>요점</th></tr></thead>
+  <tbody>
+    <tr><td>1 우자 偶刺</td><td>一刺前，一刺後</td><td>앞뒤 각 1, 비스듬히</td><td>방침으로 내장 피함</td><td>심비</td><td>수모 배혈의 원형</td></tr>
+    <tr><td>2 보자 報刺</td><td>直內無拔鍼…出鍼復刺</td><td>직 1 → 다시 1</td><td>유침 + 왼손 안마</td><td>행비(통처 무상)</td><td>통처 따라 재자</td></tr>
+    <tr><td>3 회자 恢刺</td><td>直刺傍之舉之</td><td>직 1</td><td>깊이, 흔들고 제도</td><td>근비·근급</td><td>침 구멍 넓혀 사기 배출</td></tr>
+    <tr><td>4 제자 齊刺</td><td>直入一、傍入二</td><td>직 1 + 방 2 (끝 안쪽)</td><td>병처 따라</td><td>한기·비기 소심</td><td>삼자, 천응혈</td></tr>
+    <tr><td>5 양자 揚刺</td><td>正內一、傍內四而浮之</td><td>직 1 + 방 4</td><td>곁침 얕게</td><td>한기 박대</td><td>범위 넓은 마목·비통</td></tr>
+    <tr><td>6 직침자 直鍼刺</td><td>引皮乃刺之</td><td>1, 피부 따라 눕힘</td><td>얕게, 긴 침</td><td>한기 얕은 것</td><td>투자(한 침 두 혈)</td></tr>
+    <tr><td>7 수자 輸刺</td><td>直出直入，稀發鍼而深之</td><td>직 1</td><td>드물게 놀리며 점점 깊이</td><td>기성이열</td><td>사법, 다진소퇴와 반대</td></tr>
+    <tr><td>8 단자 短刺</td><td>稍搖而深之…上下摩骨</td><td>직 1</td><td>흔들며 뼈까지, 마골</td><td>골비</td><td>뼈에서 멈춤 → 短</td></tr>
+    <tr><td>9 부자 浮刺</td><td>旁入而浮之</td><td>1, 비스듬히</td><td>피부 집지 않음</td><td>기급이한</td><td>浮 ≠ 얕음</td></tr>
+    <tr><td>10 음자 陰刺</td><td>左右悉刺之</td><td>좌우 각 1</td><td>태계(족소음)</td><td>한궐</td><td>음으로 음을 다스림</td></tr>
+    <tr><td>11 방침자 傍鍼刺</td><td>直刺傍刺各一</td><td>직 1 + 방 1</td><td>병처</td><td>유비 구거</td><td>제자·양자·부자와 계열</td></tr>
+    <tr><td>12 찬자 贊刺</td><td>數發鍼而淺之出血</td><td>직 1, 반복</td><td>깊은 데서 얕은 데로, 출혈</td><td>옹종 초기</td><td>붉게 부은 곳 (≠ 낙자)</td></tr>
+  </tbody>
+</table>
+</div>
+
+<footer>
+  출전: 『영추』 「관침」 및 『금침매화시초(金針梅花詩鈔)』 상편 제2장 제2절 「십이절자」의 설명을 요약·도식화함. 깊이 변화 그래프와 단면도는 이해를 돕기 위한 모식도이며 원문 표현이 아니다. 개인 학습용.
+</footer>
+
+</div>
+</body>
+</html>
