@@ -21,7 +21,7 @@ import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_JSON = os.path.join(REPO, "data", "master_361_acupoints_dataset.json")
-SRC_EXTRA_JSON = os.path.join(REPO, "data", "extra_acupoints_tongkao.json")
+SRC_EXTRA_JSON = os.path.join(REPO, "data", "extra_acupoints_merged.json")
 DEST_HTML = os.path.join(REPO, "tools", "acupoint-handbook.html")
 DEST_EN_HTML = os.path.join(REPO, "tools", "acupoint-handbook-en.html")
 EN_BUILDER = os.path.join(REPO, "scripts", "handbook_portal_en", "build_handbook_portal_en.py")
@@ -75,8 +75,8 @@ html_template = """<!DOCTYPE html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>원광대학교 한의과대학 경혈학 핸드북 포털 (Wonkwang Univ. College of Korean Med. Acupoint Handbook Portal) — 14경맥 361경혈 · 경외기혈 17종 정본</title>
-  <meta name="description" content="14경맥 361종 표준 경혈 및 《침구수혈통고》 경외기혈 17종 핸드북 포털: 김재효 수업자료 및 경혈학 공통교재 해부구조 데이터셋, 문헌별 자침깊이(명당경·갑을경·경험방·동의보감·공통교재·통고), 황룡상 고증 침구법, 표준 KCD 질병코드 연계, KJH 경혈명 비교정리 및 본명-이명 혼동주의 경보">
+  <title>원광대학교 한의과대학 경혈학 핸드북 포털 (Wonkwang Univ. College of Korean Med. Acupoint Handbook Portal) — 14경맥 %%REGULAR_COUNT%%경혈 · 표준 경외기혈 %%EXTRA_COUNT%%혈 정본</title>
+  <meta name="description" content="14경맥 %%REGULAR_COUNT%%종 표준 경혈 및 《침구수혈통고》·《중국침구혈위통감》 표준 경외기혈 %%EXTRA_COUNT%%혈 핸드북 포털: 김재효 수업자료 및 경혈학 공통교재 해부구조 데이터셋, 문헌별 자침깊이(명당경·갑을경·경험방·동의보감·공통교재·통고), 황룡상 고증 침구법, 표준 KCD 질병코드 연계, KJH 경혈명 비교정리 및 본명-이명 혼동주의 경보">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700;800&family=Noto+Serif+KR:wght@500;700;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
@@ -491,6 +491,30 @@ html_template = """<!DOCTYPE html>
       line-height: 1.55;
     }
 
+    /* Extra Acupoint Bulleted List (개조식) */
+    .ex-subblock {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+    .ex-subblock + .ex-subblock {
+      margin-top: 0.55rem;
+    }
+    .ex-bullets {
+      margin: 0.2rem 0 0 0;
+      padding-left: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.22rem;
+    }
+    .ex-bullets li {
+      line-height: 1.5;
+      color: #1e293b;
+    }
+    .caution-box .ex-bullets li {
+      color: #92400e;
+    }
+
     /* Puncture & Moxa Specifications */
     .puncture-summary {
       background: #f8fafc;
@@ -848,11 +872,11 @@ html_template = """<!DOCTYPE html>
             <span>원광대학교 한의과대학 경혈학 핸드북 포털</span>
             <span style="font-size: 1rem; font-weight: 500; opacity: 0.8;">Wonkwang Univ. College of Korean Med. Acupoint Handbook Portal</span>
           </h1>
-          <p>14경맥 361종 표준 경혈 + 《침구수혈통고》 경외기혈 17종 정본: 원광대 한의과대학 핸드북 · 7대 문헌군 자침깊이 · 황룡상 고증 침구법 · KCD-8 질병코드 · KJH 경혈명 및 이명 대조</p>
+          <p>14경맥 %%REGULAR_COUNT%%종 표준 경혈 + 《침구수혈통고》·《중국침구혈위통감》 표준 경외기혈 %%EXTRA_COUNT%%혈 정본: 원광대 한의과대학 핸드북 · 7대 문헌군 자침깊이 · 황룡상 고증 침구법 · KCD-8 질병코드 · KJH 경혈명 및 이명 대조</p>
         </div>
         <div class="header-badges">
           <span class="page-view-counter" style="display:inline-flex;align-items:center;margin:0 4px;vertical-align:middle;" title="Views 열람 횟수"><a href="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/tools/acupoint-handbook.html/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;"><img src="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/tools/acupoint-handbook.html.svg?style=flat-square&label=%EC%A1%B0%ED%9A%8C%EC%88%98&color=2563eb&labelColor=0f172a" alt="Views" style="height:20px;vertical-align:middle;border-radius:3px;" /></a></span>
-          <span class="badge gold">14경맥 361혈 + 경외기혈 17종</span>
+          <span class="badge gold">14경맥 %%REGULAR_COUNT%%혈 + 표준 경외기혈 %%EXTRA_COUNT%%혈</span>
           <span class="badge">7대 문헌군 자침깊이</span>
           <span class="badge">황룡상 침구법 &amp; KCD-8</span>
           <span class="badge rose">⚠️ 본명-이명 혼동주의 35쌍 경보</span>
@@ -878,7 +902,7 @@ html_template = """<!DOCTYPE html>
         </select>
         <select class="filter-select" id="specialFilter">
           <option value="ALL">전체 혈위 (모든 항목)</option>
-          <option value="extra">✨ 경외기혈만 (《침구수혈통고》 17종)</option>
+          <option value="extra">✨ 표준 경외기혈만 (%%EXTRA_COUNT%%혈 · 《통고》·《혈위통감》)</option>
           <option value="homonym">⚠️ 본명-이명 혼동주의 (34혈)</option>
           <option value="muscle">근육(Muscles) 포함</option>
           <option value="nerve">신경(Nerves) 포함</option>
@@ -896,11 +920,11 @@ html_template = """<!DOCTYPE html>
       </div>
       <div class="stat-card">
         <span class="label">수록 혈위수</span>
-        <span class="value">378 <span style="font-size:0.85rem;font-weight:500;color:var(--text-muted);">(정경 361 · 기혈 17)</span></span>
+        <span class="value">%%TOTAL_COUNT%% <span style="font-size:0.85rem;font-weight:500;color:var(--text-muted);">(정경 %%REGULAR_COUNT%% · 기혈 %%EXTRA_COUNT%%)</span></span>
       </div>
       <div class="stat-card">
         <span class="label">검색된 경혈</span>
-        <span class="value" id="filteredCount">378</span>
+        <span class="value" id="filteredCount">%%TOTAL_COUNT%%</span>
       </div>
       <div class="stat-card">
         <span class="label">본명-이명 혼동주의</span>
@@ -910,7 +934,7 @@ html_template = """<!DOCTYPE html>
 
     <!-- Meridian Pills -->
     <div class="meridian-tabs" id="meridianTabs">
-      <button class="meridian-pill active" data-meridian="ALL">전체 <span class="pill-count">378</span></button>
+      <button class="meridian-pill active" data-meridian="ALL">전체 <span class="pill-count">%%TOTAL_COUNT%%</span></button>
     </div>
 
     <!-- Points Grid -->
@@ -923,8 +947,8 @@ html_template = """<!DOCTYPE html>
   </button>
 
   <footer>
-    <p><strong>원광대학교 한의과대학 경혈학 핸드북 포털 (Wonkwang Univ. College of Korean Med. Acupoint Handbook Portal) v1.2</strong></p>
-    <p>학술 고증 및 데이터 출처: 《핸드북(한 영) 한글판》 (원광대학교 한의과대학 경혈학교실 &amp; 최수빈(KMD)) · 《침구문헌별 자침깊이 정리_AI 분석용》 (황제명당경·침구갑을경·침구경험방·동의보감·경락수혈학·침구의학·침구수혈통고) · 《김재효 수업_경혈_해부구조_데이터셋》 · 《경혈학공통교재 해부구조 데이터셋》 · 《경혈별 주치증 정리 V2》 (황룡상 교수 고증 침구법 &amp; KCD-8 질병코드 연계) · 《경혈명_비교_정리_KJH》 (표준 한자명·이명 및 본명-이명 일치 Case A 경보) · 《침구수혈통고(下)》 경외기혈 17종 (황룡상 저 · 명칭·이명·부위·취혈·자침법·주치증 정본)</p>
+    <p><strong>원광대학교 한의과대학 경혈학 핸드북 포털 (Wonkwang Univ. College of Korean Med. Acupoint Handbook Portal) v1.3</strong></p>
+    <p>학술 고증 및 데이터 출처: 《핸드북(한 영) 한글판》 (원광대학교 한의과대학 경혈학교실 &amp; 최수빈(KMD)) · 《침구문헌별 자침깊이 정리_AI 분석용》 (황제명당경·침구갑을경·침구경험방·동의보감·경락수혈학·침구의학·침구수혈통고) · 《김재효 수업_경혈_해부구조_데이터셋》 · 《경혈학공통교재 해부구조 데이터셋》 · 《경혈별 주치증 정리 V2》 (황룡상 교수 고증 침구법 &amp; KCD-8 질병코드 연계) · 《경혈명_비교_정리_KJH》 (표준 한자명·이명 및 본명-이명 일치 Case A 경보) · 《침구수혈통고(下)》 및 《중국침구혈위통감(下) 제1편 표준화 경외혈》 표준 경외기혈 %%EXTRA_COUNT%%혈 (명칭·이명·부위·취혈·자침법·주치증·국소해부 개조식 정본)</p>
     <p style="margin-top: 0.5rem;">© 2026 Jae-Hyo Kim. All Rights Reserved. Hosted via GitHub Pages.</p>
   </footer>
 
@@ -1009,11 +1033,17 @@ html_template = """<!DOCTYPE html>
         } else if (selectedSpecial === 'homonym') {
           if (!p.homonym_matches || p.homonym_matches.length === 0) return false;
         } else if (selectedSpecial === 'muscle') {
-          if (!p.anatomy.kjh.muscle_ko || p.anatomy.kjh.muscle_ko.length === 0) return false;
+          const hasKjh = p.anatomy.kjh.muscle_ko && p.anatomy.kjh.muscle_ko.length > 0;
+          const hasEx = p.is_extra && p.extra_meta && p.extra_meta.anatomy_summary && /근|인대|건막|조직층/.test(p.extra_meta.anatomy_summary);
+          if (!hasKjh && !hasEx) return false;
         } else if (selectedSpecial === 'nerve') {
-          if (!p.anatomy.kjh.nerve_ko || p.anatomy.kjh.nerve_ko.length === 0) return false;
+          const hasKjh = p.anatomy.kjh.nerve_ko && p.anatomy.kjh.nerve_ko.length > 0;
+          const hasEx = p.is_extra && p.extra_meta && p.extra_meta.anatomy_summary && /신경/.test(p.extra_meta.anatomy_summary);
+          if (!hasKjh && !hasEx) return false;
         } else if (selectedSpecial === 'vessel') {
-          if (!p.anatomy.kjh.vessel_ko || p.anatomy.kjh.vessel_ko.length === 0) return false;
+          const hasKjh = p.anatomy.kjh.vessel_ko && p.anatomy.kjh.vessel_ko.length > 0;
+          const hasEx = p.is_extra && p.extra_meta && p.extra_meta.anatomy_summary && /동맥|정맥|혈관/.test(p.extra_meta.anatomy_summary);
+          if (!hasKjh && !hasEx) return false;
         }
 
         if (!q) return true;
@@ -1027,7 +1057,7 @@ html_template = """<!DOCTYPE html>
         const matchLoc = (p.handbook.location || '').toLowerCase().includes(q);
         const matchFind = (p.handbook.find_method || '').toLowerCase().includes(q);
         const matchExtraMeta = p.extra_meta
-          ? ((p.extra_meta.region || '') + ' ' + (p.extra_meta.source_classic || '') + ' ' + (p.extra_meta.scholarly_note || '')).toLowerCase().includes(q)
+          ? ((p.extra_meta.region || '') + ' ' + (p.extra_meta.source_classic || '') + ' ' + (p.extra_meta.source_books || '') + ' ' + (p.extra_meta.anatomy_summary || '') + ' ' + (p.extra_meta.scholarly_note || '')).toLowerCase().includes(q)
           : false;
 
         const matchAnatKjh = (p.anatomy.kjh.muscle_bilingual + ' ' + p.anatomy.kjh.nerve_bilingual + ' ' + p.anatomy.kjh.vessel_bilingual).toLowerCase().includes(q);
@@ -1144,17 +1174,39 @@ html_template = """<!DOCTYPE html>
         }
 
         const extraMeta = p.extra_meta || null;
+        const locationSectionHtml = p.is_extra ? `
+            <div class="section-content">
+              <div class="ex-subblock">
+                <strong>[부위]</strong>
+                ${renderBullets(p.handbook.location || '위치 기술 준비 중')}
+              </div>
+              ${p.handbook.find_method ? `
+                <div class="ex-subblock">
+                  <strong>[취혈]</strong>
+                  ${renderBullets(p.handbook.find_method)}
+                </div>
+              ` : ''}
+            </div>
+        ` : `
+            <div class="section-content">
+              <strong>[부위]</strong> ${escapeHtml(p.handbook.location || '위치 기술 준비 중')}<br>
+              ${p.handbook.find_method ? `<strong>[취혈]</strong> ${escapeHtml(p.handbook.find_method)}` : ''}
+            </div>
+        `;
+
         const punctureSectionHtml = p.is_extra ? `
-            <!-- Extra Acupoint Needling Method (《침구수혈통고》) -->
+            <!-- Extra Acupoint Needling Method (개조식) -->
             <div class="puncture-summary">
               <div class="puncture-row-top">
                 ${extraMeta && extraMeta.region ? `<span><strong>부위구분:</strong> <span class="puncture-val-badge">${escapeHtml(extraMeta.region)}</span></span>` : ''}
                 ${extraMeta && extraMeta.source_classic ? `<span><strong>출전:</strong> <span class="puncture-val-badge">${escapeHtml(extraMeta.source_classic)}</span></span>` : ''}
+                ${extraMeta && extraMeta.source_books ? `<span><strong>수록 문헌:</strong> <span class="puncture-val-badge">${escapeHtml(extraMeta.source_books)}</span></span>` : ''}
                 ${dl.tongkao_range ? `<span><strong>핵심 자침:</strong> <span class="method-tag">${escapeHtml(dl.tongkao_range)}</span></span>` : ''}
                 <span><strong>뜸법:</strong> <span class="puncture-val-badge">${escapeHtml(p.indications.moxa_huanglongxiang || '-')}</span></span>
               </div>
-              <div style="margin-top: 0.65rem; padding-top: 0.65rem; border-top: 1px dashed #cbd5e1; font-size: 0.88rem; line-height: 1.65; color: var(--text-main);">
-                <strong>[자침법]</strong> ${escapeHtml(dl.tongkao_method || '-')}
+              <div style="margin-top: 0.65rem; padding-top: 0.65rem; border-top: 1px dashed #cbd5e1; font-size: 0.88rem; color: var(--text-main);">
+                <strong>[자침법]</strong>
+                ${renderBullets(dl.tongkao_method || '-')}
               </div>
             </div>
         ` : `
@@ -1196,16 +1248,25 @@ html_template = """<!DOCTYPE html>
         `;
 
         const anatomyOrScholarlyHtml = p.is_extra ? (
-          extraMeta && extraMeta.scholarly_note ? `
+          extraMeta && (extraMeta.anatomy_summary || extraMeta.scholarly_note) ? `
             <div class="anatomy-box">
               <div class="anatomy-header" onclick="toggleAccordion(this)">
-                <span>《침구수혈통고》 명실고 · 문헌고증 요약</span>
+                <span>${extraMeta.anatomy_summary ? '국소해부 · 문헌고증 요약' : '문헌고증 요약'} (${escapeHtml(extraMeta.source_books || '《통고》·《혈위통감》')})</span>
                 <span style="font-size: 0.75rem; color: var(--primary);">상세보기 ▼</span>
               </div>
               <div class="anatomy-body" style="display: none;">
-                <div style="font-size: 0.86rem; line-height: 1.7; color: var(--text-main);">
-                  ${escapeHtml(extraMeta.scholarly_note)}
-                </div>
+                ${extraMeta.anatomy_summary ? `
+                  <div>
+                    <div class="anatomy-group-title">국소해부 (Local Anatomy · 《중국침구혈위통감》)</div>
+                    ${renderBullets(extraMeta.anatomy_summary)}
+                  </div>
+                ` : ''}
+                ${extraMeta.scholarly_note ? `
+                  <div>
+                    <div class="anatomy-group-title">문헌고증 · 임상 의의</div>
+                    ${renderBullets(extraMeta.scholarly_note)}
+                  </div>
+                ` : ''}
               </div>
             </div>
           ` : ''
@@ -1283,10 +1344,7 @@ html_template = """<!DOCTYPE html>
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
                 위치 및 취혈 (Location & Method)
               </span>
-              <div class="section-content">
-                <strong>[부위]</strong> ${escapeHtml(p.handbook.location || '위치 기술 준비 중')}<br>
-                ${p.handbook.find_method ? `<strong>[취혈]</strong> ${escapeHtml(p.handbook.find_method)}` : ''}
-              </div>
+              ${locationSectionHtml}
             </div>
 
             ${punctureSectionHtml}
@@ -1295,7 +1353,7 @@ html_template = """<!DOCTYPE html>
             ${p.handbook.caution ? `
               <div class="caution-box">
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
-                <div><strong>Caution:</strong> ${escapeHtml(p.handbook.caution)}</div>
+                <div><strong>Caution:</strong> ${p.is_extra ? renderBullets(p.handbook.caution) : escapeHtml(p.handbook.caution)}</div>
               </div>
             ` : ''}
 
@@ -1330,6 +1388,16 @@ html_template = """<!DOCTYPE html>
       }
     }
 
+    function renderBullets(text) {
+      if (!text) return '';
+      const lines = String(text)
+        .split(/\\r?\\n/)
+        .map(s => s.trim().replace(/^[•·\\-\\*]\\s*/, ''))
+        .filter(Boolean);
+      if (lines.length === 0) return '';
+      return `<ul class="ex-bullets">${lines.map(l => `<li>${escapeHtml(l)}</li>`).join('')}</ul>`;
+    }
+
     function escapeHtml(str) {
       if (!str) return '';
       return String(str)
@@ -1346,8 +1414,15 @@ html_template = """<!DOCTYPE html>
 </html>
 """
 
+regular_count = len(points) - len(extra_points)
+extra_count = len(extra_points)
+total_count = len(points)
+
 final_html = html_template.replace("%%POINTS_DATA%%", json.dumps(points, ensure_ascii=False))
 final_html = final_html.replace("%%MERIDIANS%%", json.dumps(meridians, ensure_ascii=False))
+final_html = final_html.replace("%%TOTAL_COUNT%%", str(total_count))
+final_html = final_html.replace("%%REGULAR_COUNT%%", str(regular_count))
+final_html = final_html.replace("%%EXTRA_COUNT%%", str(extra_count))
 
 
 
