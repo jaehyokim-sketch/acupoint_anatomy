@@ -462,7 +462,45 @@
 
 ---
 
+## Part 4. 편집 PC 인계 및 후속 작업 안내 (2026-12-04 기준)
+
+### 4.1 현재 완료 상태 및 커밋 기준 (`GOYANGSOON` → 편집 PC `김재효연구실`)
+- **현재 정본 상태**: `tools/fma-3d-acupoint-atlas-bmi25.html` (`44.52 MB`, **50개 레이어**, `node --check` 및 3회 재실행 바이트 일치 검증 완료)
+- **반영 완료 커밋 (`origin/main`)**:
+  - `4cd242d`: 목·어깨 선형 근섬유 레이어 2종 추가 (`muscle_neck_linear` 24근육 53부위 190가닥 + `muscle_shoulder_linear` 17근육 48부위 194가닥 = 41근육 101부위 384가닥, 레이어 46 → 48, 3.9절)
+  - `aa63da9`: 어깨·앞가슴·윗등 BP3D 4.0 부피 근육 레이어 2종 추가 (`muscle_shoulder_anterior` 11근육 22부위 + `muscle_shoulder_posterior` 10근육 20부위 = 21근육 42부위, 28° 벌림 위팔뼈 정합 p50 `0.84 mm`, `muscle_trunk`·`muscle_upper` 중복 제거, 선형 레이어 2종 유지, 레이어 48 → 50, 3.10절)
+- **편집 PC에서 작업 이어받기**:
+  ```powershell
+  cd C:\workspace
+  git -C acupoint_anatomy pull --ff-only
+  python acupoint_anatomy\scripts\workspace_sync.py status
+  ```
+  - Google Drive(`G:\내 드라이브\도서 번역\acupoint_anatomy\`)에도 `tools/fma-3d-acupoint-atlas-bmi25.html`, 이 지침서, `scripts/fma/build_neck_shoulder_linear_muscles.py`·`build_shoulder_fma_muscles.py`, `data/fma_3d_custom/neck_shoulder_linear_*`·`shoulder_fma_*` 전체를 배포해 두었다.
+
+### 4.2 편집 PC 재실행 시 주의사항
+1. **멱등 스크립트 (3.9·3.10절)**:
+   - `scripts/fma/build_neck_shoulder_linear_muscles.py`는 50레이어 HTML에서 그대로 재실행해도 `muscle_neck_linear`·`muscle_shoulder_linear` 2개 레이어만 제자리 교체한다.
+   - `scripts/fma/build_shoulder_fma_muscles.py`는 최초 실행 시 `%TEMP%\acupoint_shoulder_fma_cache\layers_before_shoulder_fma.json`에 정리 전 `muscle_trunk`·`muscle_upper`를 저장한다. 편집 PC에는 이 로컬 캐시가 없으므로, **편집 PC에서 3.10절 스크립트를 처음 재실행할 때는** 아래처럼 48레이어 커밋(`4cd242d`)의 `muscle_trunk`·`muscle_upper` 원본을 기준으로 두거나 `--dry-run`으로 먼저 확인한 뒤 본 실행한다:
+     - `git -C C:\workspace\acupoint_anatomy show 4cd242d:tools/fma-3d-acupoint-atlas-bmi25.html`로 정리 전 기준본 확보 가능.
+2. **중복 실행 금지 스크립트 (3.5~3.8절)**:
+   - `build_head_neck_muscles.py`, `refine_atlas_head_skin.py`, `refine_atlas_upper_nerves.py`, `refine_atlas_nerve_bone_clearance.py`는 이미 반영된 50레이어 HTML에 그대로 다시 돌리지 않는다(각 절의 한계·재실행 조건 참조).
+
+### 4.3 편집 PC에서 이어갈 후속 작업 후보 (우선순위순)
+1. **상지(팔)·체간·하지 근육 개별 클릭 부위(`parts`) 분리 및 BP3D 누락 근육 보강**:
+   - `muscle_upper` (현재 23,994면, `parts=0`): 위팔두갈래근·위팔세갈래근·원엎침근·자쪽손목굽힘근 등 BP3D 4.0 미수록 근육 절차 생성 보강 + 기존 상지 근육 개별 `parts` 부여.
+   - `muscle_trunk` (현재 67,322면, `parts=0`): 등·가슴·복부·골반 근육(`data/근육 명칭.xlsx` 기준) 개별 `parts` 부여.
+   - `muscle_shoulder_posterior`의 **넓은등근** 확장: 현재 상부 섬유판(T7~T10 → 위팔)만 구성되어 있으며 우측 자기교차 10쌍 잔존 → 하부(T11~L5·엉덩뼈능선·등허리근막) 확장 및 자기교차 0 해소.
+   - `muscle_lower` (`parts=0`): 하지 근육 개별 `parts` 분리 및 우측 하지 자세(`pose_right_leg_soft`) 정합 유지.
+2. **체간·상지·손 SMPL-X 피부 재정합 (3.7절 후속)**:
+   - 현재 머리·목(`Z > 1365`)만 재정합 완료. 체간·위팔(`nerve_upper` 피하 신경 14.9% 피부 밖)·손(골 정점 47% 피부 밖) 피부 재정합 후 `nerve_upper` 피하 신경 깊이 재보정.
+3. **선형 근섬유 세부 보정 및 확장 (선택)**:
+   - `muscle_neck_linear`·`muscle_shoulder_linear`의 부착점 인접 급꺾임 18가닥(45° 초과) 완화.
+   - 필요 시 상지·체간·하지 근육의 선형 근섬유 레이어 확장.
+
+---
+
 ## 변경 이력
+- 2026-12-04: Part 4 편집 PC 인계 및 후속 작업 안내 추가(커밋 `4cd242d`·`aa63da9` 기준 수신 방법, `SHF_CACHE` 재실행 주의사항, 상지·체간·하지 근육 분리 및 피부 재정합 후속 과제 정리) 및 Google Drive 배포.
 - 2026-12-04: 어깨·가슴·윗등 BP3D 4.0 부피 근육 레이어 2종 추가(3.10절, `muscle_shoulder_anterior`·`muscle_shoulder_posterior`, `muscle_neck_posterior` 뒤, 레이어 48 → 50). `muscle_trunk`(위뒤톱니근 제외)·`muscle_upper`(어깨·가슴 근육 11종 제외) 중복 제거. Part 2 표(16·17행 추가, 이후 번호 +2, 9·10행 갱신), 머리말 HTML 크기(44.52 MB)·레이어 수·스크립트 항목 갱신. 머리말의 깨진 중복 줄 3개(`eck_shoulder…`, 역슬래시 이스케이프 손상) 삭제.
 - 2026-12-04: 목·어깨 근육 선형 근섬유 레이어 2종 추가(3.9절, `muscle_neck_linear`·`muscle_shoulder_linear`, `muscle_neck_posterior` 뒤, 레이어 46 → 48). Part 2 표(16·17행 추가, 이후 번호 +2), 머리말 HTML 크기(43.79 MB)·레이어 수 갱신.
 - 2026-12-04: 팔 신경 골격 기준점 재구성(3.8절, `nerve_upper` 레이어만 변경, `excel_nerve_specs.json`의 `upper` 항목에 `route_basis`·`branches` 추가). Part 2 `nerve_upper` 행, 머리말 HTML 크기(41.92 MB) 갱신.
