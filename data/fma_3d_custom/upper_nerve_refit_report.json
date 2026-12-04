@@ -1,0 +1,2991 @@
+{
+ "date": "2026-12-04",
+ "script": "scripts/fma/refine_atlas_upper_nerves.py",
+ "basis": "HTML 표시 골격(skeleton_axial·upper·hand, 어깨벌림 28°) 감김수 판정, 골 이격 = 링 반지름 + 1.2 mm, 피부 클램핑 없음",
+ "landmarks": {
+  "A": {
+   "humeral_head_center": [
+    -161.6,
+    -75.4,
+    1315.2
+   ],
+   "greater_tubercle": [
+    -188.7,
+    -80.8,
+    1322.4
+   ],
+   "lesser_tubercle": [
+    -165.0,
+    -100.4,
+    1315.7
+   ],
+   "surgical_neck_center": [
+    -174.0,
+    -75.8,
+    1295.3
+   ],
+   "surgical_neck_posterior": [
+    -172.9,
+    -64.7,
+    1297.3
+   ],
+   "surgical_neck_lateral": [
+    -183.6,
+    -64.8,
+    1301.8
+   ],
+   "surgical_neck_medial": [
+    -165.9,
+    -70.3,
+    1292.9
+   ],
+   "surgical_neck_anterior": [
+    -178.2,
+    -89.3,
+    1298.4
+   ],
+   "medial_epicondyle": [
+    -301.4,
+    -68.3,
+    1086.1
+   ],
+   "lateral_epicondyle": [
+    -354.8,
+    -60.7,
+    1120.7
+   ],
+   "medial_epicondyle_posterior": [
+    -304.4,
+    -62.2,
+    1091.8
+   ],
+   "t_epicondyle": [
+    288.9,
+    44.9,
+    309.2
+   ],
+   "radial_groove": [
+    [
+     -200.8,
+     -69.0,
+     1268.5
+    ],
+    [
+     -212.9,
+     -65.6,
+     1259.6
+    ],
+    [
+     -236.1,
+     -60.9,
+     1239.5
+    ],
+    [
+     -244.9,
+     -59.6,
+     1229.6
+    ],
+    [
+     -249.9,
+     -59.0,
+     1223.0
+    ],
+    [
+     -260.8,
+     -58.0,
+     1208.2
+    ],
+    [
+     -277.9,
+     -56.3,
+     1189.7
+    ],
+    [
+     -282.7,
+     -58.0,
+     1187.2
+    ]
+   ],
+   "lateral_septum_point": [
+    -284.1,
+    -61.0,
+    1185.9
+   ],
+   "lateral_supracondylar_anterior": [
+    -327.3,
+    -54.7,
+    1143.4
+   ],
+   "humerus_anterior_distal": [
+    -314.8,
+    -74.0,
+    1106.5
+   ],
+   "humerus_mid_medial": [
+    -242.8,
+    -72.3,
+    1213.9
+   ],
+   "humerus_mid_center": [
+    -256.9,
+    -68.6,
+    1217.2
+   ],
+   "deltoid_region_lateral": [
+    -222.3,
+    -67.6,
+    1270.6
+   ],
+   "elbow_center": [
+    -328.1,
+    -64.5,
+    1103.4
+   ],
+   "wrist_center": [
+    -483.8,
+    -115.0,
+    910.7
+   ],
+   "olecranon": [
+    -326.9,
+    -48.0,
+    1095.1
+   ],
+   "radial_head_center": [
+    -355.7,
+    -72.4,
+    1096.1
+   ],
+   "radial_neck_center": [
+    -364.0,
+    -74.1,
+    1089.5
+   ],
+   "radial_neck_lateral": [
+    -368.0,
+    -73.4,
+    1093.1
+   ],
+   "radial_neck_posterior": [
+    -360.0,
+    -66.7,
+    1084.7
+   ],
+   "radial_neck_anterior": [
+    -360.7,
+    -81.1,
+    1090.1
+   ],
+   "radial_head_anterior": [
+    -355.8,
+    -81.6,
+    1097.5
+   ],
+   "radial_styloid": [
+    -502.9,
+    -118.8,
+    919.7
+   ],
+   "ulnar_styloid": [
+    -467.0,
+    -112.6,
+    900.1
+   ],
+   "ulna_distal_medial": [
+    -449.5,
+    -106.8,
+    919.5
+   ],
+   "ulna_distal_posterior": [
+    -462.5,
+    -107.2,
+    908.2
+   ],
+   "radius_distal_lateral": [
+    -450.5,
+    -94.2,
+    984.2
+   ],
+   "interosseous_membrane": [
+    [
+     -362.5,
+     -69.8,
+     1072.0
+    ],
+    [
+     -384.1,
+     -76.4,
+     1043.2
+    ],
+    [
+     -409.0,
+     -87.4,
+     1008.3
+    ],
+    [
+     -433.1,
+     -96.1,
+     970.7
+    ],
+    [
+     -451.0,
+     -105.3,
+     943.8
+    ],
+    [
+     -469.2,
+     -117.1,
+     918.7
+    ]
+   ],
+   "scaphoid_tubercle": [
+    -497.1,
+    -126.7,
+    915.2
+   ],
+   "scaphoid_center": [
+    -490.9,
+    -119.0,
+    912.2
+   ],
+   "trapezium_tubercle": [
+    -499.7,
+    -134.4,
+    908.7
+   ],
+   "trapezium_center": [
+    -503.0,
+    -128.3,
+    909.6
+   ],
+   "pisiform": [
+    -472.0,
+    -137.7,
+    890.0
+   ],
+   "pisiform_center": [
+    -472.1,
+    -133.3,
+    890.6
+   ],
+   "hamate_hook": [
+    -481.6,
+    -133.8,
+    891.6
+   ],
+   "hamate_center": [
+    -482.2,
+    -121.5,
+    890.0
+   ],
+   "capitate_anterior": [
+    -491.8,
+    -127.3,
+    898.2
+   ],
+   "capitate_center": [
+    -489.7,
+    -119.6,
+    899.5
+   ],
+   "lunate_anterior": [
+    -476.4,
+    -127.0,
+    905.4
+   ],
+   "lunate_center": [
+    -475.5,
+    -118.3,
+    902.0
+   ],
+   "mc3_head": [
+    -534.5,
+    -139.0,
+    841.5
+   ],
+   "carpal_tunnel_proximal": [
+    -481.3,
+    -130.1,
+    903.7
+   ],
+   "carpal_tunnel_distal": [
+    -491.1,
+    -131.4,
+    899.4
+   ],
+   "guyon_proximal": [
+    -475.5,
+    -140.4,
+    894.5
+   ],
+   "guyon_distal": [
+    -479.1,
+    -135.9,
+    889.4
+   ],
+   "thumb_mc_head": [
+    -548.1,
+    -148.1,
+    895.0
+   ],
+   "thumb_mc_base": [
+    -507.3,
+    -128.5,
+    908.5
+   ],
+   "thumb_dp_tip": [
+    -583.2,
+    -171.5,
+    864.9
+   ],
+   "thumb_pp_mid": [
+    -557.3,
+    -154.1,
+    886.2
+   ],
+   "thumb_dp_mid": [
+    -574.2,
+    -166.4,
+    871.7
+   ],
+   "index_mc_head": [
+    -551.7,
+    -138.6,
+    847.8
+   ],
+   "index_mc_base": [
+    -503.7,
+    -123.3,
+    898.3
+   ],
+   "index_dp_tip": [
+    -597.3,
+    -186.3,
+    807.8
+   ],
+   "index_pp_mid": [
+    -564.9,
+    -146.2,
+    837.6
+   ],
+   "index_mp_mid": [
+    -584.3,
+    -162.7,
+    820.8
+   ],
+   "index_dp_mid": [
+    -593.8,
+    -178.8,
+    812.0
+   ],
+   "middle_mc_head": [
+    -532.8,
+    -137.7,
+    839.7
+   ],
+   "middle_mc_base": [
+    -495.4,
+    -117.3,
+    892.4
+   ],
+   "middle_dp_tip": [
+    -574.1,
+    -195.1,
+    785.9
+   ],
+   "middle_pp_mid": [
+    -544.2,
+    -150.4,
+    826.2
+   ],
+   "middle_mp_mid": [
+    -561.4,
+    -170.4,
+    802.3
+   ],
+   "middle_dp_mid": [
+    -571.2,
+    -187.5,
+    790.0
+   ],
+   "ring_mc_head": [
+    -514.0,
+    -136.1,
+    834.6
+   ],
+   "ring_mc_base": [
+    -488.8,
+    -120.3,
+    886.9
+   ],
+   "ring_dp_tip": [
+    -545.0,
+    -193.9,
+    783.6
+   ],
+   "ring_pp_mid": [
+    -522.7,
+    -149.5,
+    820.2
+   ],
+   "ring_mp_mid": [
+    -536.5,
+    -169.8,
+    795.8
+   ],
+   "ring_dp_mid": [
+    -542.9,
+    -187.0,
+    785.6
+   ],
+   "little_mc_head": [
+    -495.7,
+    -140.4,
+    832.7
+   ],
+   "little_mc_base": [
+    -480.2,
+    -123.6,
+    884.7
+   ],
+   "little_dp_tip": [
+    -514.4,
+    -181.3,
+    780.3
+   ],
+   "little_pp_mid": [
+    -499.8,
+    -149.7,
+    819.7
+   ],
+   "little_mp_mid": [
+    -507.0,
+    -164.3,
+    797.9
+   ],
+   "little_dp_mid": [
+    -512.5,
+    -175.6,
+    785.4
+   ],
+   "clavicle_mid": [
+    -75.2,
+    -113.7,
+    1334.3
+   ],
+   "clavicle_mid_posterior": [
+    -81.0,
+    -96.3,
+    1336.5
+   ],
+   "clavicle_mid_inferior": [
+    -74.5,
+    -122.2,
+    1326.4
+   ],
+   "first_rib_lateral_top": [
+    -55.2,
+    -78.9,
+    1353.2
+   ],
+   "first_rib_superior": [
+    -58.5,
+    -79.1,
+    1350.0
+   ],
+   "coracoid_tip": [
+    -132.3,
+    -102.8,
+    1324.0
+   ]
+  },
+  "B": {
+   "humeral_head_center": [
+    161.6,
+    -75.4,
+    1315.1
+   ],
+   "greater_tubercle": [
+    181.6,
+    -78.2,
+    1333.9
+   ],
+   "lesser_tubercle": [
+    166.3,
+    -100.1,
+    1315.5
+   ],
+   "surgical_neck_center": [
+    181.8,
+    -79.4,
+    1296.6
+   ],
+   "surgical_neck_posterior": [
+    179.6,
+    -64.9,
+    1296.2
+   ],
+   "surgical_neck_lateral": [
+    197.1,
+    -85.4,
+    1304.5
+   ],
+   "surgical_neck_medial": [
+    169.9,
+    -74.5,
+    1291.0
+   ],
+   "surgical_neck_anterior": [
+    181.9,
+    -88.2,
+    1296.6
+   ],
+   "medial_epicondyle": [
+    300.7,
+    -68.0,
+    1087.3
+   ],
+   "lateral_epicondyle": [
+    354.6,
+    -61.2,
+    1120.8
+   ],
+   "medial_epicondyle_posterior": [
+    304.9,
+    -62.1,
+    1093.4
+   ],
+   "t_epicondyle": [
+    287.9,
+    46.9,
+    308.9
+   ],
+   "radial_groove": [
+    [
+     200.6,
+     -70.6,
+     1267.6
+    ],
+    [
+     221.2,
+     -64.0,
+     1252.7
+    ],
+    [
+     235.3,
+     -61.0,
+     1240.3
+    ],
+    [
+     245.7,
+     -62.0,
+     1237.4
+    ],
+    [
+     254.8,
+     -58.8,
+     1219.6
+    ],
+    [
+     265.6,
+     -58.3,
+     1205.9
+    ],
+    [
+     279.7,
+     -56.6,
+     1189.1
+    ],
+    [
+     282.5,
+     -58.4,
+     1187.8
+    ]
+   ],
+   "lateral_septum_point": [
+    282.5,
+    -58.4,
+    1187.8
+   ],
+   "lateral_supracondylar_anterior": [
+    328.6,
+    -54.8,
+    1142.5
+   ],
+   "humerus_anterior_distal": [
+    327.2,
+    -70.3,
+    1117.1
+   ],
+   "humerus_mid_medial": [
+    242.4,
+    -71.7,
+    1213.5
+   ],
+   "humerus_mid_center": [
+    256.0,
+    -70.5,
+    1216.1
+   ],
+   "deltoid_region_lateral": [
+    221.7,
+    -69.3,
+    1272.9
+   ],
+   "elbow_center": [
+    327.7,
+    -64.6,
+    1104.1
+   ],
+   "wrist_center": [
+    483.4,
+    -114.7,
+    910.3
+   ],
+   "olecranon": [
+    326.8,
+    -47.7,
+    1093.7
+   ],
+   "radial_head_center": [
+    354.9,
+    -73.1,
+    1096.7
+   ],
+   "radial_neck_center": [
+    365.9,
+    -79.1,
+    1080.8
+   ],
+   "radial_neck_lateral": [
+    373.6,
+    -74.7,
+    1081.8
+   ],
+   "radial_neck_posterior": [
+    370.4,
+    -71.0,
+    1083.3
+   ],
+   "radial_neck_anterior": [
+    365.1,
+    -84.3,
+    1080.4
+   ],
+   "radial_head_anterior": [
+    355.2,
+    -81.7,
+    1097.9
+   ],
+   "radial_styloid": [
+    502.9,
+    -118.5,
+    920.2
+   ],
+   "ulnar_styloid": [
+    467.5,
+    -112.5,
+    900.1
+   ],
+   "ulna_distal_medial": [
+    451.9,
+    -108.3,
+    916.2
+   ],
+   "ulna_distal_posterior": [
+    461.5,
+    -107.4,
+    907.8
+   ],
+   "radius_distal_lateral": [
+    450.4,
+    -93.9,
+    984.4
+   ],
+   "interosseous_membrane": [
+    [
+     362.4,
+     -70.3,
+     1071.4
+    ],
+    [
+     391.1,
+     -82.4,
+     1033.2
+    ],
+    [
+     406.7,
+     -87.8,
+     1012.2
+    ],
+    [
+     430.6,
+     -96.7,
+     974.8
+    ],
+    [
+     451.4,
+     -105.8,
+     944.0
+    ],
+    [
+     470.2,
+     -117.7,
+     917.1
+    ]
+   ],
+   "scaphoid_tubercle": [
+    496.8,
+    -126.2,
+    912.3
+   ],
+   "scaphoid_center": [
+    489.7,
+    -118.0,
+    910.4
+   ],
+   "trapezium_tubercle": [
+    500.3,
+    -134.5,
+    908.7
+   ],
+   "trapezium_center": [
+    504.1,
+    -127.4,
+    907.9
+   ],
+   "pisiform": [
+    472.6,
+    -137.7,
+    889.3
+   ],
+   "pisiform_center": [
+    471.0,
+    -132.5,
+    890.8
+   ],
+   "hamate_hook": [
+    483.0,
+    -133.9,
+    890.6
+   ],
+   "hamate_center": [
+    482.1,
+    -122.0,
+    890.1
+   ],
+   "capitate_anterior": [
+    496.6,
+    -126.5,
+    895.2
+   ],
+   "capitate_center": [
+    489.9,
+    -118.6,
+    898.0
+   ],
+   "lunate_anterior": [
+    477.1,
+    -127.2,
+    904.9
+   ],
+   "lunate_center": [
+    476.5,
+    -119.3,
+    901.9
+   ],
+   "mc3_head": [
+    535.7,
+    -137.9,
+    842.0
+   ],
+   "carpal_tunnel_proximal": [
+    481.7,
+    -130.0,
+    902.4
+   ],
+   "carpal_tunnel_distal": [
+    493.6,
+    -131.1,
+    897.8
+   ],
+   "guyon_proximal": [
+    476.2,
+    -140.3,
+    893.7
+   ],
+   "guyon_distal": [
+    480.5,
+    -136.0,
+    888.4
+   ],
+   "thumb_mc_head": [
+    547.8,
+    -149.4,
+    896.0
+   ],
+   "thumb_mc_base": [
+    507.4,
+    -127.5,
+    908.7
+   ],
+   "thumb_dp_tip": [
+    583.2,
+    -171.4,
+    864.6
+   ],
+   "thumb_pp_mid": [
+    557.0,
+    -154.6,
+    886.9
+   ],
+   "thumb_dp_mid": [
+    574.2,
+    -166.7,
+    872.0
+   ],
+   "index_mc_head": [
+    552.0,
+    -138.2,
+    848.2
+   ],
+   "index_mc_base": [
+    503.7,
+    -123.4,
+    897.6
+   ],
+   "index_dp_tip": [
+    597.7,
+    -186.2,
+    807.9
+   ],
+   "index_pp_mid": [
+    564.6,
+    -146.6,
+    837.1
+   ],
+   "index_mp_mid": [
+    583.7,
+    -162.5,
+    820.6
+   ],
+   "index_dp_mid": [
+    593.7,
+    -178.6,
+    812.0
+   ],
+   "middle_mc_head": [
+    533.0,
+    -137.1,
+    839.3
+   ],
+   "middle_mc_base": [
+    495.3,
+    -116.5,
+    892.8
+   ],
+   "middle_dp_tip": [
+    574.1,
+    -194.9,
+    786.1
+   ],
+   "middle_pp_mid": [
+    543.6,
+    -150.5,
+    825.7
+   ],
+   "middle_mp_mid": [
+    561.9,
+    -170.0,
+    802.2
+   ],
+   "middle_dp_mid": [
+    571.2,
+    -187.4,
+    790.0
+   ],
+   "ring_mc_head": [
+    513.9,
+    -136.3,
+    834.1
+   ],
+   "ring_mc_base": [
+    488.8,
+    -119.2,
+    886.9
+   ],
+   "ring_dp_tip": [
+    545.3,
+    -194.1,
+    783.6
+   ],
+   "ring_pp_mid": [
+    522.7,
+    -149.6,
+    820.4
+   ],
+   "ring_mp_mid": [
+    536.3,
+    -169.7,
+    795.8
+   ],
+   "ring_dp_mid": [
+    542.9,
+    -186.8,
+    785.9
+   ],
+   "little_mc_head": [
+    495.9,
+    -139.9,
+    832.6
+   ],
+   "little_mc_base": [
+    480.7,
+    -123.3,
+    884.5
+   ],
+   "little_dp_tip": [
+    514.2,
+    -181.5,
+    780.3
+   ],
+   "little_pp_mid": [
+    501.0,
+    -149.5,
+    820.0
+   ],
+   "little_mp_mid": [
+    507.0,
+    -164.3,
+    798.0
+   ],
+   "little_dp_mid": [
+    512.1,
+    -175.6,
+    785.2
+   ],
+   "clavicle_mid": [
+    75.6,
+    -111.6,
+    1334.4
+   ],
+   "clavicle_mid_posterior": [
+    81.2,
+    -94.9,
+    1336.4
+   ],
+   "clavicle_mid_inferior": [
+    75.1,
+    -121.0,
+    1327.3
+   ],
+   "first_rib_lateral_top": [
+    53.9,
+    -78.6,
+    1353.4
+   ],
+   "first_rib_superior": [
+    58.5,
+    -82.1,
+    1349.2
+   ],
+   "coracoid_tip": [
+    132.3,
+    -102.8,
+    1323.0
+   ]
+  }
+ },
+ "landmark_method": {
+  "bone_labels": "BP3D 원본 뼈 요소(FJ obj)에 abduct_arm_vertices(강체, 우 +28°/좌 −28°)를 적용해 표시 정점 최근접 라벨(중앙 0.3~0.5 mm)",
+  "humerus": "축 = 위 8%·아래 8% 정점 중심 연결. 머리 = 몸쪽 12% 안쪽 절반 구 적합, 큰결절 = 몸쪽 12% 가장 가쪽, 작은결절 = 3~12% 가장 앞, 외과목 = 10~32% 단면 폭이 몸통(45%) 폭의 1.25배 이하가 되는 첫 높이, 위관절융기 = 먼쪽 15% 가장 안쪽/가쪽, 자신경고랑 = 안쪽위관절융기 10 mm 안 가장 뒤 정점, 노신경고랑 = 30~58% 단면에서 −50°→+50°(뒤 0°, 가쪽 +90°) 방향 표면점",
+  "forearm": "축 = 위관절융기 중점 → 노·자뼈 먼쪽 3% 중심 중점. 노뼈목 = 위 8~26 mm 중 단면 폭 최소, 붓돌기 = 먼쪽 끝, 뼈사이막 = 노뼈 안쪽면·자뼈 가쪽면 중점",
+  "hand": "손목뼈 결절 = 각 뼈의 가장 앞(−Y) 정점(손바닥 = 앞: 해부학 자세의 BP3D 손을 강체 회전만 했으므로 Y 보존). 손 좌표계: 달뼈 중심 → 셋째 손허리뼈 중심(먼쪽), 가쪽 = 첫째 − 다섯째 손허리뼈. 손가락뼈마다 PCA 축, 노쪽 s = 손 가쪽축의 축 직교 성분, 바닥쪽 p = 축 × s(손허리뼈에서 앞쪽이 되게, 굽은 손가락을 따라 회전). 엄지는 바닥쪽 = 검지 쪽(해부학 자세에서 엄지 손톱은 가쪽)",
+  "carpal_tunnel": "지붕 = 손배뼈·큰마름뼈 결절과 콩알뼈·갈고리뼈 갈고리, 바닥 = 달뼈·알머리뼈 앞면; 몸쪽/먼쪽 입구 = 지붕 중점에서 바닥 쪽 40%",
+  "guyon": "몸쪽 = 콩알뼈 앞점 + 가쪽 6 mm + 앞 2 mm, 먼쪽 = 갈고리 앞점 − 가쪽 3 mm + 앞 2.5 mm",
+  "axial": "빗장뼈·제1갈비뼈·어깨뼈 BP3D 요소(자세 미적용, 표시와 중앙 1.2~1.6 mm) 라벨. 빗장뼈 중간 = X 중앙값 근처 40정점 평균, 부리돌기 = 어깨뼈 가장 앞",
+  "arm_subcutaneous_depth": "위팔 근육(두갈래·세갈래·어깨세모근)은 BP3D 메쉬가 없고 SMPL-X 위팔 피부는 위팔뼈 기준 안쪽으로 약 20 mm 어긋남(위팔 중간: 가쪽 15 mm·안쪽 59 mm). 위팔 피하 신경 깊이 = 같은 높이 노쪽·자쪽피부정맥(표시 vein)의 위팔뼈 축 거리 평균 − 3 mm"
+ },
+ "routes_meta": {
+  "pectoralis_minor_covered_axillary_artery_s_mm": {
+   "A": [
+    15.1,
+    60.1
+   ],
+   "B": [
+    15.1,
+    60.1
+   ]
+  }
+ },
+ "skeletal_relations": {
+  "A": {
+   "before": {
+    "ulnar_to_medial_epicondyle_posterior_mm": 33.1,
+    "ulnar_posterior_of_medial_epicondyle": false,
+    "radial_on_posterior_humeral_shaft_len_mm": 67.1,
+    "axillary_to_surgical_neck_posterior_mm": 2.4,
+    "deep_radial_to_radial_neck_mm": 7.5,
+    "median_in_carpal_tunnel": false,
+    "median_tunnel_pos": {
+     "lat_from_ulnar_wall_mm": 28.7,
+     "tunnel_width_mm": 29.3,
+     "depth_below_roof_mm": 9.9,
+     "tunnel_depth_mm": 5.2
+    },
+    "ulnar_lateral_to_pisiform": true,
+    "ulnar_medial_to_hamate_hook": false,
+    "ulnar_guyon_dist_mm": 55.4,
+    "proper_digital_tips": {
+     "thumb": {
+      "n_within_5mm": 0,
+      "nearest_mm": [
+       20.2,
+       20.6
+      ]
+     },
+     "index": {
+      "n_within_5mm": 0,
+      "nearest_mm": [
+       46.0,
+       46.9
+      ]
+     },
+     "middle": {
+      "n_within_5mm": 0,
+      "nearest_mm": [
+       67.4,
+       68.1
+      ]
+     },
+     "ring": {
+      "n_within_5mm": 0,
+      "nearest_mm": [
+       78.0,
+       78.4
+      ]
+     },
+     "little": {
+      "n_within_5mm": 0,
+      "nearest_mm": [
+       88.6,
+       93.9
+      ]
+     }
+    }
+   },
+   "after": {
+    "ulnar_to_medial_epicondyle_posterior_mm": 3.8,
+    "ulnar_posterior_of_medial_epicondyle": true,
+    "radial_on_posterior_humeral_shaft_len_mm": 132.5,
+    "axillary_to_surgical_neck_posterior_mm": 3.9,
+    "deep_radial_to_radial_neck_mm": 3.8,
+    "median_in_carpal_tunnel": true,
+    "median_tunnel_pos": {
+     "lat_from_ulnar_wall_mm": 13.5,
+     "tunnel_width_mm": 29.3,
+     "depth_below_roof_mm": 2.3,
+     "tunnel_depth_mm": 5.2
+    },
+    "ulnar_lateral_to_pisiform": true,
+    "ulnar_medial_to_hamate_hook": true,
+    "ulnar_guyon_dist_mm": 2.7,
+    "proper_digital_tips": {
+     "thumb": {
+      "n_within_5mm": 2,
+      "nearest_mm": [
+       3.1,
+       3.7
+      ]
+     },
+     "index": {
+      "n_within_5mm": 2,
+      "nearest_mm": [
+       3.3,
+       3.7
+      ]
+     },
+     "middle": {
+      "n_within_5mm": 2,
+      "nearest_mm": [
+       3.6,
+       3.7
+      ]
+     },
+     "ring": {
+      "n_within_5mm": 2,
+      "nearest_mm": [
+       3.1,
+       3.3
+      ]
+     },
+     "little": {
+      "n_within_5mm": 2,
+      "nearest_mm": [
+       3.5,
+       3.7
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "before": {
+    "ulnar_to_medial_epicondyle_posterior_mm": 36.0,
+    "ulnar_posterior_of_medial_epicondyle": false,
+    "radial_on_posterior_humeral_shaft_len_mm": 71.1,
+    "axillary_to_surgical_neck_posterior_mm": 3.0,
+    "deep_radial_to_radial_neck_mm": 7.8,
+    "median_in_carpal_tunnel": false,
+    "median_tunnel_pos": {
+     "lat_from_ulnar_wall_mm": 28.2,
+     "tunnel_width_mm": 28.4,
+     "depth_below_roof_mm": 10.5,
+     "tunnel_depth_mm": 5.9
+    },
+    "ulnar_lateral_to_pisiform": true,
+    "ulnar_medial_to_hamate_hook": false,
+    "ulnar_guyon_dist_mm": 56.4,
+    "proper_digital_tips": {
+     "thumb": {
+      "n_within_5mm": 0,
+      "nearest_mm": [
+       19.9,
+       20.3
+      ]
+     },
+     "index": {
+      "n_within_5mm": 0,
+      "nearest_mm": [
+       45.9,
+       46.8
+      ]
+     },
+     "middle": {
+      "n_within_5mm": 0,
+      "nearest_mm": [
+       67.2,
+       67.8
+      ]
+     },
+     "ring": {
+      "n_within_5mm": 0,
+      "nearest_mm": [
+       77.9,
+       78.3
+      ]
+     },
+     "little": {
+      "n_within_5mm": 0,
+      "nearest_mm": [
+       88.7,
+       94.1
+      ]
+     }
+    }
+   },
+   "after": {
+    "ulnar_to_medial_epicondyle_posterior_mm": 3.4,
+    "ulnar_posterior_of_medial_epicondyle": true,
+    "radial_on_posterior_humeral_shaft_len_mm": 132.0,
+    "axillary_to_surgical_neck_posterior_mm": 3.7,
+    "deep_radial_to_radial_neck_mm": 3.3,
+    "median_in_carpal_tunnel": true,
+    "median_tunnel_pos": {
+     "lat_from_ulnar_wall_mm": 13.9,
+     "tunnel_width_mm": 28.4,
+     "depth_below_roof_mm": 2.7,
+     "tunnel_depth_mm": 5.9
+    },
+    "ulnar_lateral_to_pisiform": true,
+    "ulnar_medial_to_hamate_hook": true,
+    "ulnar_guyon_dist_mm": 2.8,
+    "proper_digital_tips": {
+     "thumb": {
+      "n_within_5mm": 2,
+      "nearest_mm": [
+       3.1,
+       3.8
+      ]
+     },
+     "index": {
+      "n_within_5mm": 2,
+      "nearest_mm": [
+       3.4,
+       3.8
+      ]
+     },
+     "middle": {
+      "n_within_5mm": 2,
+      "nearest_mm": [
+       3.1,
+       3.4
+      ]
+     },
+     "ring": {
+      "n_within_5mm": 2,
+      "nearest_mm": [
+       3.1,
+       3.6
+      ]
+     },
+     "little": {
+      "n_within_5mm": 2,
+      "nearest_mm": [
+       3.5,
+       3.9
+      ]
+     }
+    }
+   }
+  }
+ },
+ "separation": {
+  "before": {
+   "위팔 중간": {
+    "present": [
+     "median_nerve",
+     "ulnar_nerve",
+     "radial_nerve",
+     "musculocutaneous_nerve"
+    ],
+    "pair_mm": {
+     "median_nerve~ulnar_nerve": 3.0,
+     "median_nerve~radial_nerve": 29.9,
+     "median_nerve~musculocutaneous_nerve": 5.4,
+     "ulnar_nerve~radial_nerve": 32.8,
+     "ulnar_nerve~musculocutaneous_nerve": 5.7,
+     "radial_nerve~musculocutaneous_nerve": 32.7
+    },
+    "min_pair_mm": 3.0,
+    "pos_lat_ant_mm": {
+     "median_nerve": [
+      -22.2,
+      16.1
+     ],
+     "ulnar_nerve": [
+      -23.5,
+      18.9
+     ],
+     "radial_nerve": [
+      -17.5,
+      -13.4
+     ],
+     "musculocutaneous_nerve": [
+      -17.8,
+      19.3
+     ]
+    }
+   },
+   "아래팔 중간": {
+    "present": [
+     "median_nerve",
+     "ulnar_nerve",
+     "superficial_branch_radial_nerve",
+     "deep_branch_radial_nerve",
+     "lateral_antebrachial_cutaneous_nerve",
+     "anterior_interosseous_nerve"
+    ],
+    "pair_mm": {
+     "median_nerve~ulnar_nerve": 10.3,
+     "median_nerve~superficial_branch_radial_nerve": 1.1,
+     "median_nerve~deep_branch_radial_nerve": 20.5,
+     "median_nerve~lateral_antebrachial_cutaneous_nerve": 6.7,
+     "median_nerve~anterior_interosseous_nerve": 6.0,
+     "ulnar_nerve~superficial_branch_radial_nerve": 11.2,
+     "ulnar_nerve~deep_branch_radial_nerve": 29.9,
+     "ulnar_nerve~lateral_antebrachial_cutaneous_nerve": 4.5,
+     "ulnar_nerve~anterior_interosseous_nerve": 15.6,
+     "superficial_branch_radial_nerve~deep_branch_radial_nerve": 19.4,
+     "superficial_branch_radial_nerve~lateral_antebrachial_cutaneous_nerve": 7.4,
+     "superficial_branch_radial_nerve~anterior_interosseous_nerve": 4.9,
+     "deep_branch_radial_nerve~lateral_antebrachial_cutaneous_nerve": 25.4,
+     "deep_branch_radial_nerve~anterior_interosseous_nerve": 14.5,
+     "lateral_antebrachial_cutaneous_nerve~anterior_interosseous_nerve": 11.3
+    },
+    "min_pair_mm": 1.1,
+    "pos_lat_ant_mm": {
+     "median_nerve": [
+      3.4,
+      8.6
+     ],
+     "ulnar_nerve": [
+      -0.0,
+      18.2
+     ],
+     "superficial_branch_radial_nerve": [
+      3.2,
+      7.5
+     ],
+     "deep_branch_radial_nerve": [
+      -0.0,
+      -11.6
+     ],
+     "lateral_antebrachial_cutaneous_nerve": [
+      -0.7,
+      13.8
+     ],
+     "anterior_interosseous_nerve": [
+      1.9,
+      2.8
+     ]
+    }
+   },
+   "손목": {
+    "present": [
+     "superficial_branch_radial_nerve"
+    ],
+    "pair_mm": {},
+    "min_pair_mm": null,
+    "pos_lat_ant_mm": {
+     "superficial_branch_radial_nerve": [
+      11.5,
+      6.2
+     ]
+    }
+   }
+  },
+  "after": {
+   "위팔 중간": {
+    "present": [
+     "median_nerve",
+     "ulnar_nerve",
+     "radial_nerve",
+     "musculocutaneous_nerve"
+    ],
+    "pair_mm": {
+     "median_nerve~ulnar_nerve": 18.1,
+     "median_nerve~radial_nerve": 33.4,
+     "median_nerve~musculocutaneous_nerve": 30.7,
+     "ulnar_nerve~radial_nerve": 22.8,
+     "ulnar_nerve~musculocutaneous_nerve": 36.2,
+     "radial_nerve~musculocutaneous_nerve": 28.1
+    },
+    "min_pair_mm": 18.1,
+    "pos_lat_ant_mm": {
+     "median_nerve": [
+      -23.6,
+      13.0
+     ],
+     "ulnar_nerve": [
+      -24.4,
+      -5.1
+     ],
+     "radial_nerve": [
+      -3.2,
+      -13.5
+     ],
+     "musculocutaneous_nerve": [
+      7.1,
+      12.6
+     ]
+    }
+   },
+   "아래팔 중간": {
+    "present": [
+     "median_nerve",
+     "ulnar_nerve",
+     "superficial_branch_radial_nerve",
+     "deep_branch_radial_nerve",
+     "lateral_antebrachial_cutaneous_nerve",
+     "anterior_interosseous_nerve"
+    ],
+    "pair_mm": {
+     "median_nerve~ulnar_nerve": 9.0,
+     "median_nerve~superficial_branch_radial_nerve": 40.1,
+     "median_nerve~deep_branch_radial_nerve": 21.8,
+     "median_nerve~lateral_antebrachial_cutaneous_nerve": 43.3,
+     "median_nerve~anterior_interosseous_nerve": 12.2,
+     "ulnar_nerve~superficial_branch_radial_nerve": 47.5,
+     "ulnar_nerve~deep_branch_radial_nerve": 24.4,
+     "ulnar_nerve~lateral_antebrachial_cutaneous_nerve": 52.2,
+     "ulnar_nerve~anterior_interosseous_nerve": 18.5,
+     "superficial_branch_radial_nerve~deep_branch_radial_nerve": 29.8,
+     "superficial_branch_radial_nerve~lateral_antebrachial_cutaneous_nerve": 21.0,
+     "superficial_branch_radial_nerve~anterior_interosseous_nerve": 29.1,
+     "deep_branch_radial_nerve~lateral_antebrachial_cutaneous_nerve": 43.4,
+     "deep_branch_radial_nerve~anterior_interosseous_nerve": 12.0,
+     "lateral_antebrachial_cutaneous_nerve~anterior_interosseous_nerve": 36.7
+    },
+    "min_pair_mm": 9.0,
+    "pos_lat_ant_mm": {
+     "median_nerve": [
+      -10.6,
+      11.8
+     ],
+     "ulnar_nerve": [
+      -19.0,
+      8.7
+     ],
+     "superficial_branch_radial_nerve": [
+      27.7,
+      -0.1
+     ],
+     "deep_branch_radial_nerve": [
+      -1.1,
+      -7.9
+     ],
+     "lateral_antebrachial_cutaneous_nerve": [
+      31.8,
+      20.4
+     ],
+     "anterior_interosseous_nerve": [
+      -1.0,
+      4.1
+     ]
+    }
+   },
+   "손목": {
+    "present": [
+     "median_nerve",
+     "ulnar_nerve",
+     "superficial_branch_radial_nerve",
+     "lateral_antebrachial_cutaneous_nerve"
+    ],
+    "pair_mm": {
+     "median_nerve~ulnar_nerve": 13.7,
+     "median_nerve~superficial_branch_radial_nerve": 33.6,
+     "median_nerve~lateral_antebrachial_cutaneous_nerve": 30.2,
+     "ulnar_nerve~superficial_branch_radial_nerve": 44.7,
+     "ulnar_nerve~lateral_antebrachial_cutaneous_nerve": 43.7,
+     "superficial_branch_radial_nerve~lateral_antebrachial_cutaneous_nerve": 16.8
+    },
+    "min_pair_mm": 13.7,
+    "pos_lat_ant_mm": {
+     "median_nerve": [
+      -5.6,
+      15.7
+     ],
+     "ulnar_nerve": [
+      -19.3,
+      15.5
+     ],
+     "superficial_branch_radial_nerve": [
+      20.0,
+      -6.0
+     ],
+     "lateral_antebrachial_cutaneous_nerve": [
+      24.1,
+      10.3
+     ]
+    }
+   }
+  }
+ },
+ "quality": {
+  "before": {
+   "tubes": 72,
+   "verts": 91280,
+   "faces": 182272,
+   "verts_inside_bone": 6,
+   "verts_inside_bone_pct": 0.0066,
+   "spine_inside_bone": "0/11392",
+   "zero_radius_tubes": 0,
+   "tubes_bend_gt90": 18,
+   "plexus_start_to_other_nerve_layers_mm": {
+    "A": 12.53,
+    "B": 14.58
+   },
+   "spine_pts": 11392,
+   "out_skin_trusted": "0/5378",
+   "out_skin_trusted_pct": 0.0,
+   "out_skin_untrusted": "1277/6014",
+   "out_skin_untrusted_pct": 21.23,
+   "in_muscle_upper_pct(측정만)": 28.71
+  },
+  "after": {
+   "tubes": 122,
+   "verts": 48596,
+   "faces": 96704,
+   "verts_inside_bone": 0,
+   "verts_inside_bone_pct": 0.0,
+   "spine_inside_bone": "0/6044",
+   "zero_radius_tubes": 0,
+   "tubes_bend_gt90": 4,
+   "tubes_bend_gt90_list": [
+    "brachial_plexus/posterior_cord_B (97.1, 7, 21)",
+    "medial_pectoral_nerve/main_A (92.2, 34, 36)",
+    "posterior_cutaneous_c7_c8/main_A (102.6, 76, 160)",
+    "posterior_cutaneous_c7_c8/main_B (96.3, 73, 160)"
+   ],
+   "junctions": 112,
+   "junction_gap_max_mm": 0.0,
+   "junctions_gt_1mm": [],
+   "spine_pts": 6044,
+   "out_skin_trusted": "340/2283",
+   "out_skin_trusted_pct": 14.89,
+   "out_skin_untrusted": "1965/3761",
+   "out_skin_untrusted_pct": 52.25,
+   "in_muscle_upper_pct(측정만)": 16.46,
+   "out_skin_trusted_by_zone": {
+    "위팔": 149,
+    "아래팔": 191,
+    "손": 0,
+    "어깨·가슴": 0
+   },
+   "out_skin_trusted_top": {
+    "medial_antebrachial_cutaneous_nerve/main_B": 63,
+    "medial_antebrachial_cutaneous_nerve/main_A": 43,
+    "posterior_antebrachial_cutaneous_nerve/main_A": 32,
+    "lateral_antebrachial_cutaneous_nerve/main_B": 26,
+    "lateral_antebrachial_cutaneous_nerve/main_A": 24,
+    "superficial_branch_radial_nerve/main_A": 24,
+    "long_thoracic_nerve/main_B": 22,
+    "musculocutaneous_nerve/main_A": 21,
+    "ulnar_nerve/main_B": 18,
+    "medial_brachial_cutaneous_nerve/main_B": 15,
+    "median_nerve/main_B": 14,
+    "superficial_branch_radial_nerve/main_B": 10,
+    "inferior_lateral_brachial_cutaneous_nerve/main_A": 9,
+    "long_thoracic_nerve/main_A": 8,
+    "musculocutaneous_nerve/main_B": 8
+   }
+  }
+ },
+ "junctions": [
+  {
+   "branch": "brachial_plexus/root_C8_A",
+   "parent": "ext/nerve_trunk/post_ramus_c8",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "brachial_plexus/root_C8_B",
+   "parent": "ext/nerve_trunk/post_ramus_c8",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "brachial_plexus/root_T1_A",
+   "parent": "ext/nerve_trunk/post_ramus_t1",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "brachial_plexus/root_T1_B",
+   "parent": "ext/nerve_trunk/post_ramus_t1",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "brachial_plexus/lateral_cord_A",
+   "parent": "brachial_plexus/trunks",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "brachial_plexus/lateral_cord_B",
+   "parent": "brachial_plexus/trunks",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "brachial_plexus/medial_cord_A",
+   "parent": "brachial_plexus/trunks",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "brachial_plexus/medial_cord_B",
+   "parent": "brachial_plexus/trunks",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "brachial_plexus/posterior_cord_A",
+   "parent": "brachial_plexus/trunks",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "brachial_plexus/posterior_cord_B",
+   "parent": "brachial_plexus/trunks",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_pectoral_nerve/main_A",
+   "parent": "brachial_plexus/lateral_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_pectoral_nerve/main_B",
+   "parent": "brachial_plexus/lateral_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_pectoral_nerve/main_A",
+   "parent": "brachial_plexus/medial_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_pectoral_nerve/main_B",
+   "parent": "brachial_plexus/medial_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "long_thoracic_nerve/main_A",
+   "parent": "brachial_plexus/root_C6",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "long_thoracic_nerve/main_B",
+   "parent": "brachial_plexus/root_C6",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "subclavian_nerve/main_A",
+   "parent": "brachial_plexus/trunks",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "subclavian_nerve/main_B",
+   "parent": "brachial_plexus/trunks",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "intercostobrachial_nerve/main_A",
+   "parent": "ext/nerve_trunk/intercostal_n_2",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "intercostobrachial_nerve/main_B",
+   "parent": "ext/nerve_trunk/intercostal_n_2",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "axillary_nerve/main_A",
+   "parent": "brachial_plexus/posterior_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "axillary_nerve/main_B",
+   "parent": "brachial_plexus/posterior_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superior_lateral_brachial_cutaneous_nerve/main_A",
+   "parent": "axillary_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superior_lateral_brachial_cutaneous_nerve/main_B",
+   "parent": "axillary_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "musculocutaneous_nerve/main_A",
+   "parent": "brachial_plexus/lateral_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "musculocutaneous_nerve/main_B",
+   "parent": "brachial_plexus/lateral_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_antebrachial_cutaneous_nerve/main_A",
+   "parent": "musculocutaneous_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_antebrachial_cutaneous_nerve/main_B",
+   "parent": "musculocutaneous_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_brachial_cutaneous_nerve/main_A",
+   "parent": "brachial_plexus/medial_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_brachial_cutaneous_nerve/main_B",
+   "parent": "brachial_plexus/medial_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_antebrachial_cutaneous_nerve/main_A",
+   "parent": "brachial_plexus/medial_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_antebrachial_cutaneous_nerve/main_B",
+   "parent": "brachial_plexus/medial_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "radial_nerve/main_A",
+   "parent": "brachial_plexus/posterior_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "radial_nerve/main_B",
+   "parent": "brachial_plexus/posterior_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "posterior_brachial_cutaneous_nerve/main_A",
+   "parent": "radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "posterior_brachial_cutaneous_nerve/main_B",
+   "parent": "radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "inferior_lateral_brachial_cutaneous_nerve/main_A",
+   "parent": "radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "inferior_lateral_brachial_cutaneous_nerve/main_B",
+   "parent": "radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "posterior_antebrachial_cutaneous_nerve/main_A",
+   "parent": "radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "posterior_antebrachial_cutaneous_nerve/main_B",
+   "parent": "radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_branch_radial_nerve/main_A",
+   "parent": "radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_branch_radial_nerve/main_B",
+   "parent": "radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial/thumb_radial_A",
+   "parent": "superficial_branch_radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial/thumb_radial_B",
+   "parent": "superficial_branch_radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial/thumb_ulnar_A",
+   "parent": "superficial_branch_radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial/thumb_ulnar_B",
+   "parent": "superficial_branch_radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial/index_radial_A",
+   "parent": "superficial_branch_radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial/index_radial_B",
+   "parent": "superficial_branch_radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial/index_ulnar_A",
+   "parent": "superficial_branch_radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial/index_ulnar_B",
+   "parent": "superficial_branch_radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial/middle_radial_A",
+   "parent": "superficial_branch_radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial/middle_radial_B",
+   "parent": "superficial_branch_radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "deep_branch_radial_nerve/main_A",
+   "parent": "radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "deep_branch_radial_nerve/main_B",
+   "parent": "radial_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve/main_A",
+   "parent": "median_nerve/lateral_root@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve/main_B",
+   "parent": "median_nerve/lateral_root@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve/lateral_root_A",
+   "parent": "brachial_plexus/lateral_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve/lateral_root_B",
+   "parent": "brachial_plexus/lateral_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve/medial_root_A",
+   "parent": "brachial_plexus/medial_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve/medial_root_B",
+   "parent": "brachial_plexus/medial_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "anterior_interosseous_nerve/main_A",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "anterior_interosseous_nerve/main_B",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_cutaneous_branch_median/main_A",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_cutaneous_branch_median/main_B",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "recurrent_branch_median/main_A",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "recurrent_branch_median/main_B",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_median/interspace_1_A",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_median/interspace_1_B",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_median/interspace_2_A",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_median/interspace_2_B",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_median/interspace_3_A",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_median/interspace_3_B",
+   "parent": "median_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/thumb_radial_A",
+   "parent": "common_palmar_digital_median/interspace_1",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/thumb_radial_B",
+   "parent": "common_palmar_digital_median/interspace_1",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/thumb_ulnar_A",
+   "parent": "common_palmar_digital_median/interspace_1@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/thumb_ulnar_B",
+   "parent": "common_palmar_digital_median/interspace_1@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/index_radial_A",
+   "parent": "common_palmar_digital_median/interspace_1@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/index_radial_B",
+   "parent": "common_palmar_digital_median/interspace_1@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/index_ulnar_A",
+   "parent": "common_palmar_digital_median/interspace_2@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/index_ulnar_B",
+   "parent": "common_palmar_digital_median/interspace_2@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/middle_radial_A",
+   "parent": "common_palmar_digital_median/interspace_2@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/middle_radial_B",
+   "parent": "common_palmar_digital_median/interspace_2@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/middle_ulnar_A",
+   "parent": "common_palmar_digital_median/interspace_3@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/middle_ulnar_B",
+   "parent": "common_palmar_digital_median/interspace_3@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/ring_radial_A",
+   "parent": "common_palmar_digital_median/interspace_3@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median/ring_radial_B",
+   "parent": "common_palmar_digital_median/interspace_3@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "ulnar_nerve/main_A",
+   "parent": "brachial_plexus/medial_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "ulnar_nerve/main_B",
+   "parent": "brachial_plexus/medial_cord",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_branch_ulnar/main_A",
+   "parent": "ulnar_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_branch_ulnar/main_B",
+   "parent": "ulnar_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_ulnar/little_ulnar_A",
+   "parent": "dorsal_branch_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_ulnar/little_ulnar_B",
+   "parent": "dorsal_branch_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_ulnar/little_radial_A",
+   "parent": "dorsal_branch_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_ulnar/little_radial_B",
+   "parent": "dorsal_branch_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_ulnar/ring_ulnar_A",
+   "parent": "dorsal_branch_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_ulnar/ring_ulnar_B",
+   "parent": "dorsal_branch_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_branch_ulnar/main_A",
+   "parent": "ulnar_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_branch_ulnar/main_B",
+   "parent": "ulnar_nerve/main",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_branch_ulnar/main_A",
+   "parent": "ulnar_nerve/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_branch_ulnar/main_B",
+   "parent": "ulnar_nerve/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_ulnar/main_A",
+   "parent": "superficial_branch_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_ulnar/main_B",
+   "parent": "superficial_branch_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_ulnar/little_ulnar_A",
+   "parent": "superficial_branch_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_ulnar/little_ulnar_B",
+   "parent": "superficial_branch_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_ulnar/little_radial_A",
+   "parent": "common_palmar_digital_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_ulnar/little_radial_B",
+   "parent": "common_palmar_digital_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_ulnar/ring_ulnar_A",
+   "parent": "common_palmar_digital_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_ulnar/ring_ulnar_B",
+   "parent": "common_palmar_digital_ulnar/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "deep_branch_ulnar/main_A",
+   "parent": "ulnar_nerve/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "deep_branch_ulnar/main_B",
+   "parent": "ulnar_nerve/main@end",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve/medial_root_A(끝)",
+   "parent": "median_nerve/main@start",
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve/medial_root_B(끝)",
+   "parent": "median_nerve/main@start",
+   "gap_mm": 0.0
+  }
+ ],
+ "fma_not_found": [
+  "dorsal_digital_nerves_radial"
+ ],
+ "fma_resolved": {
+  "brachial_plexus|trunks and divisions": [
+   "FMA:5906",
+   "brachial plexus"
+  ],
+  "brachial_plexus|C5 root": [
+   "FMA:5906",
+   "brachial plexus"
+  ],
+  "brachial_plexus|C6 root": [
+   "FMA:5906",
+   "brachial plexus"
+  ],
+  "brachial_plexus|C7 root": [
+   "FMA:5906",
+   "brachial plexus"
+  ],
+  "brachial_plexus|C8 root": [
+   "FMA:5906",
+   "brachial plexus"
+  ],
+  "brachial_plexus|T1 root": [
+   "FMA:5906",
+   "brachial plexus"
+  ],
+  "brachial_plexus|lateral cord": [
+   "FMA:45235",
+   "lateral cord of brachial plexus"
+  ],
+  "brachial_plexus|medial cord": [
+   "FMA:45236",
+   "medial cord of brachial plexus"
+  ],
+  "brachial_plexus|posterior cord": [
+   "FMA:45237",
+   "posterior cord of brachial plexus"
+  ],
+  "lateral_pectoral_nerve|": [
+   "FMA:65296",
+   "lateral pectoral nerve"
+  ],
+  "medial_pectoral_nerve|": [
+   "FMA:65293",
+   "medial pectoral nerve"
+  ],
+  "long_thoracic_nerve|": [
+   "FMA:65275",
+   "long thoracic nerve"
+  ],
+  "subclavian_nerve|": [
+   "FMA:65280",
+   "subclavian nerve"
+  ],
+  "intercostal_nerves_t2_t4|": [
+   "FMA:6067",
+   "Anterior cutaneous branch of intercostal nerve"
+  ],
+  "intercostobrachial_nerve|": [
+   "FMA:11307",
+   "intercostobrachial nerve"
+  ],
+  "axillary_nerve|": [
+   "FMA:37072",
+   "axillary nerve"
+  ],
+  "superior_lateral_brachial_cutaneous_nerve|": [
+   "FMA:65303",
+   "superior lateral brachial cutaneous nerve"
+  ],
+  "musculocutaneous_nerve|": [
+   "FMA:37064",
+   "musculocutaneous nerve"
+  ],
+  "lateral_antebrachial_cutaneous_nerve|": [
+   "FMA:39080",
+   "lateral antebrachial cutaneous nerve"
+  ],
+  "medial_brachial_cutaneous_nerve|": [
+   "FMA:65246",
+   "medial brachial cutaneous nerve"
+  ],
+  "medial_antebrachial_cutaneous_nerve|": [
+   "FMA:39079",
+   "medial antebrachial cutaneous nerve"
+  ],
+  "posterior_cutaneous_c7_c8|": [
+   "FMA:65625",
+   "Medial branch of posterior ramus of eighth cervical nerve"
+  ],
+  "radial_nerve|": [
+   "FMA:37069",
+   "radial nerve"
+  ],
+  "posterior_brachial_cutaneous_nerve|": [
+   "FMA:44948",
+   "posterior brachial cutaneous nerve"
+  ],
+  "inferior_lateral_brachial_cutaneous_nerve|": [
+   "FMA:44949",
+   "inferior lateral brachial cutaneous nerve"
+  ],
+  "posterior_antebrachial_cutaneous_nerve|": [
+   "FMA:39145",
+   "posterior antebrachial cutaneous nerve"
+  ],
+  "superficial_branch_radial_nerve|": [
+   "FMA:292885",
+   "superficial branch of the radial nerve"
+  ],
+  "dorsal_digital_nerves_radial|thumb radial side": [
+   "FMA:44977",
+   "Dorsal digital branch of radial nerve to lateral side of thumb"
+  ],
+  "dorsal_digital_nerves_radial|thumb ulnar side": [
+   "FMA:44971",
+   "Dorsal digital branch of radial nerve to medial side of thumb"
+  ],
+  "dorsal_digital_nerves_radial|index radial side": [
+   "FMA:44980",
+   "Dorsal digital branch of radial nerve to index finger"
+  ],
+  "dorsal_digital_nerves_radial|index ulnar side": [
+   "FMA:44980",
+   "Dorsal digital branch of radial nerve to index finger"
+  ],
+  "dorsal_digital_nerves_radial|middle radial side": [
+   null,
+   null
+  ],
+  "deep_branch_radial_nerve|": [
+   "FMA:77559",
+   "deep branch of the radial nerve"
+  ],
+  "median_nerve|": [
+   "FMA:14385",
+   "median nerve"
+  ],
+  "median_nerve|lateral root": [
+   "FMA:14385",
+   "median nerve"
+  ],
+  "median_nerve|medial root": [
+   "FMA:14385",
+   "median nerve"
+  ],
+  "anterior_interosseous_nerve|": [
+   "FMA:44822",
+   "anterior interosseous nerve"
+  ],
+  "palmar_cutaneous_branch_median|": [
+   "FMA:44836",
+   "palmar cutaneous branch of the median nerve"
+  ],
+  "recurrent_branch_median|": [
+   "FMA:291308",
+   "Thenar muscular branch of median nerve"
+  ],
+  "common_palmar_digital_median|1 interspace": [
+   "FMA:44841",
+   "First common palmar digital branch of median nerve"
+  ],
+  "common_palmar_digital_median|2 interspace": [
+   "FMA:44842",
+   "Second common palmar digital branch of median nerve"
+  ],
+  "common_palmar_digital_median|3 interspace": [
+   "FMA:44843",
+   "Third common palmar digital branch of median nerve"
+  ],
+  "proper_palmar_digital_median|thumb radial side": [
+   "FMA:44857",
+   "Lateral proper palmar digital branch of median nerve to thumb"
+  ],
+  "proper_palmar_digital_median|thumb ulnar side": [
+   "FMA:44858",
+   "Medial proper palmar digital branch of median nerve to thumb"
+  ],
+  "proper_palmar_digital_median|index radial side": [
+   "FMA:44862",
+   "Lateral proper palmar digital branch of median nerve to index finger"
+  ],
+  "proper_palmar_digital_median|index ulnar side": [
+   "FMA:44863",
+   "Medial proper palmar digital branch of median nerve to index finger"
+  ],
+  "proper_palmar_digital_median|middle radial side": [
+   "FMA:44864",
+   "Proper palmar digital branch of median nerve to middle finger"
+  ],
+  "proper_palmar_digital_median|middle ulnar side": [
+   "FMA:44864",
+   "Proper palmar digital branch of median nerve to middle finger"
+  ],
+  "proper_palmar_digital_median|ring radial side": [
+   "FMA:44853",
+   "Proper palmar digital branch of median nerve"
+  ],
+  "ulnar_nerve|": [
+   "FMA:37319",
+   "ulnar nerve"
+  ],
+  "dorsal_branch_ulnar|": [
+   "FMA:292828",
+   "dorsal branch of the ulnar nerve"
+  ],
+  "dorsal_digital_ulnar|little ulnar side": [
+   "FMA:323340",
+   "dorsal digital branches of the ulnar nerve"
+  ],
+  "dorsal_digital_ulnar|little radial side": [
+   "FMA:323340",
+   "dorsal digital branches of the ulnar nerve"
+  ],
+  "dorsal_digital_ulnar|ring ulnar side": [
+   "FMA:323340",
+   "dorsal digital branches of the ulnar nerve"
+  ],
+  "palmar_branch_ulnar|": [
+   "FMA:44878",
+   "palmar branch of the ulnar nerve"
+  ],
+  "superficial_branch_ulnar|": [
+   "FMA:44876",
+   "superficial branch of the ulnar nerve"
+  ],
+  "common_palmar_digital_ulnar|": [
+   "FMA:323341",
+   "common palmar digital branch of the ulnar nerve"
+  ],
+  "proper_palmar_digital_ulnar|little ulnar side": [
+   "FMA:272344",
+   "proper palmar digital branches of the ulnar nerve"
+  ],
+  "proper_palmar_digital_ulnar|little radial side": [
+   "FMA:272344",
+   "proper palmar digital branches of the ulnar nerve"
+  ],
+  "proper_palmar_digital_ulnar|ring ulnar side": [
+   "FMA:272344",
+   "proper palmar digital branches of the ulnar nerve"
+  ],
+  "deep_branch_ulnar|": [
+   "FMA:44877",
+   "deep branch of the ulnar nerve"
+  ]
+ },
+ "not_rendered": {
+  "misc_nonupper_entries": "엑셀 상지 영역에 잘못 분류된 머리·발 신경(귓바퀴관자신경·광대관자신경·아래곧창자신경·발가락신경 등) 대응 기록. 해당 신경은 nerve_head_neck·nerve_trunk·nerve_lower에 이미 있으므로 튜브를 그리지 않는다(이전에는 팔신경얼기 좌표를 복제한 가짜 튜브가 그려졌음)."
+ },
+ "kept_as_is": {
+  "posterior_cutaneous_c7_c8": "팔 신경이 아님(목신경 C7~C8 뒤가지 안쪽 피부가지, 등 위쪽). 3.5절 골 이격 보정 튜브를 그대로 유지(정점 불변).",
+  "intercostal_nerves_t2_t4": "팔 신경이 아님(제2~4갈비사이신경 앞피부가지, 엑셀 대응 보존용). nerve_trunk의 intercostal_n_2~4와 같은 신경이지만 엑셀 표기 대응이 이 항목에 있어 지우지 않고 3.5절 튜브를 그대로 유지(정점 불변)."
+ },
+ "tubes": [
+  {
+   "tube": "brachial_plexus/trunks_A",
+   "spine_pts": 30,
+   "max_shift_from_route_mm": 7.5
+  },
+  {
+   "tube": "brachial_plexus/trunks_B",
+   "spine_pts": 30,
+   "max_shift_from_route_mm": 7.9
+  },
+  {
+   "tube": "brachial_plexus/root_C5_A",
+   "spine_pts": 38,
+   "max_shift_from_route_mm": 5.3
+  },
+  {
+   "tube": "brachial_plexus/root_C5_B",
+   "spine_pts": 38,
+   "max_shift_from_route_mm": 5.7
+  },
+  {
+   "tube": "brachial_plexus/root_C6_A",
+   "spine_pts": 31,
+   "max_shift_from_route_mm": 3.8
+  },
+  {
+   "tube": "brachial_plexus/root_C6_B",
+   "spine_pts": 32,
+   "max_shift_from_route_mm": 3.6
+  },
+  {
+   "tube": "brachial_plexus/root_C7_A",
+   "spine_pts": 27,
+   "max_shift_from_route_mm": 3.2
+  },
+  {
+   "tube": "brachial_plexus/root_C7_B",
+   "spine_pts": 27,
+   "max_shift_from_route_mm": 3.5
+  },
+  {
+   "tube": "brachial_plexus/root_C8_A",
+   "spine_pts": 28,
+   "max_shift_from_route_mm": 5.3
+  },
+  {
+   "tube": "brachial_plexus/root_C8_B",
+   "spine_pts": 28,
+   "max_shift_from_route_mm": 5.2
+  },
+  {
+   "tube": "brachial_plexus/root_T1_A",
+   "spine_pts": 20,
+   "max_shift_from_route_mm": 3.3
+  },
+  {
+   "tube": "brachial_plexus/root_T1_B",
+   "spine_pts": 19,
+   "max_shift_from_route_mm": 3.4
+  },
+  {
+   "tube": "brachial_plexus/lateral_cord_A",
+   "spine_pts": 24,
+   "max_shift_from_route_mm": 1.2
+  },
+  {
+   "tube": "brachial_plexus/lateral_cord_B",
+   "spine_pts": 23,
+   "max_shift_from_route_mm": 1.4
+  },
+  {
+   "tube": "brachial_plexus/medial_cord_A",
+   "spine_pts": 21,
+   "max_shift_from_route_mm": 7.1
+  },
+  {
+   "tube": "brachial_plexus/medial_cord_B",
+   "spine_pts": 20,
+   "max_shift_from_route_mm": 6.4
+  },
+  {
+   "tube": "brachial_plexus/posterior_cord_A",
+   "spine_pts": 21,
+   "max_shift_from_route_mm": 5.5
+  },
+  {
+   "tube": "brachial_plexus/posterior_cord_B",
+   "spine_pts": 21,
+   "max_shift_from_route_mm": 5.5
+  },
+  {
+   "tube": "lateral_pectoral_nerve/main_A",
+   "spine_pts": 41,
+   "max_shift_from_route_mm": 16.7
+  },
+  {
+   "tube": "lateral_pectoral_nerve/main_B",
+   "spine_pts": 42,
+   "max_shift_from_route_mm": 17.3
+  },
+  {
+   "tube": "medial_pectoral_nerve/main_A",
+   "spine_pts": 36,
+   "max_shift_from_route_mm": 6.0
+  },
+  {
+   "tube": "medial_pectoral_nerve/main_B",
+   "spine_pts": 34,
+   "max_shift_from_route_mm": 4.3
+  },
+  {
+   "tube": "long_thoracic_nerve/main_A",
+   "spine_pts": 97,
+   "max_shift_from_route_mm": 9.2
+  },
+  {
+   "tube": "long_thoracic_nerve/main_B",
+   "spine_pts": 96,
+   "max_shift_from_route_mm": 8.6
+  },
+  {
+   "tube": "subclavian_nerve/main_A",
+   "spine_pts": 17,
+   "max_shift_from_route_mm": 3.4
+  },
+  {
+   "tube": "subclavian_nerve/main_B",
+   "spine_pts": 18,
+   "max_shift_from_route_mm": 3.3
+  },
+  {
+   "tube": "intercostal_nerves_t2_t4/main_A",
+   "spine_pts": 132,
+   "max_shift_from_route_mm": 0.0
+  },
+  {
+   "tube": "intercostal_nerves_t2_t4/main_B",
+   "spine_pts": 132,
+   "max_shift_from_route_mm": 0.0
+  },
+  {
+   "tube": "intercostobrachial_nerve/main_A",
+   "spine_pts": 43,
+   "max_shift_from_route_mm": 5.2
+  },
+  {
+   "tube": "intercostobrachial_nerve/main_B",
+   "spine_pts": 42,
+   "max_shift_from_route_mm": 4.3
+  },
+  {
+   "tube": "axillary_nerve/main_A",
+   "spine_pts": 50,
+   "max_shift_from_route_mm": 3.4
+  },
+  {
+   "tube": "axillary_nerve/main_B",
+   "spine_pts": 46,
+   "max_shift_from_route_mm": 1.8
+  },
+  {
+   "tube": "superior_lateral_brachial_cutaneous_nerve/main_A",
+   "spine_pts": 39,
+   "max_shift_from_route_mm": 3.3
+  },
+  {
+   "tube": "superior_lateral_brachial_cutaneous_nerve/main_B",
+   "spine_pts": 36,
+   "max_shift_from_route_mm": 2.7
+  },
+  {
+   "tube": "musculocutaneous_nerve/main_A",
+   "spine_pts": 73,
+   "max_shift_from_route_mm": 6.1
+  },
+  {
+   "tube": "musculocutaneous_nerve/main_B",
+   "spine_pts": 72,
+   "max_shift_from_route_mm": 6.5
+  },
+  {
+   "tube": "lateral_antebrachial_cutaneous_nerve/main_A",
+   "spine_pts": 71,
+   "max_shift_from_route_mm": 1.7
+  },
+  {
+   "tube": "lateral_antebrachial_cutaneous_nerve/main_B",
+   "spine_pts": 72,
+   "max_shift_from_route_mm": 3.6
+  },
+  {
+   "tube": "medial_brachial_cutaneous_nerve/main_A",
+   "spine_pts": 58,
+   "max_shift_from_route_mm": 7.9
+  },
+  {
+   "tube": "medial_brachial_cutaneous_nerve/main_B",
+   "spine_pts": 57,
+   "max_shift_from_route_mm": 8.3
+  },
+  {
+   "tube": "medial_antebrachial_cutaneous_nerve/main_A",
+   "spine_pts": 139,
+   "max_shift_from_route_mm": 7.0
+  },
+  {
+   "tube": "medial_antebrachial_cutaneous_nerve/main_B",
+   "spine_pts": 140,
+   "max_shift_from_route_mm": 5.8
+  },
+  {
+   "tube": "posterior_cutaneous_c7_c8/main_A",
+   "spine_pts": 160,
+   "max_shift_from_route_mm": 0.0
+  },
+  {
+   "tube": "posterior_cutaneous_c7_c8/main_B",
+   "spine_pts": 160,
+   "max_shift_from_route_mm": 0.0
+  },
+  {
+   "tube": "radial_nerve/main_A",
+   "spine_pts": 94,
+   "max_shift_from_route_mm": 19.9
+  },
+  {
+   "tube": "radial_nerve/main_B",
+   "spine_pts": 94,
+   "max_shift_from_route_mm": 20.3
+  },
+  {
+   "tube": "posterior_brachial_cutaneous_nerve/main_A",
+   "spine_pts": 43,
+   "max_shift_from_route_mm": 4.7
+  },
+  {
+   "tube": "posterior_brachial_cutaneous_nerve/main_B",
+   "spine_pts": 44,
+   "max_shift_from_route_mm": 3.2
+  },
+  {
+   "tube": "inferior_lateral_brachial_cutaneous_nerve/main_A",
+   "spine_pts": 39,
+   "max_shift_from_route_mm": 7.7
+  },
+  {
+   "tube": "inferior_lateral_brachial_cutaneous_nerve/main_B",
+   "spine_pts": 37,
+   "max_shift_from_route_mm": 3.4
+  },
+  {
+   "tube": "posterior_antebrachial_cutaneous_nerve/main_A",
+   "spine_pts": 93,
+   "max_shift_from_route_mm": 4.9
+  },
+  {
+   "tube": "posterior_antebrachial_cutaneous_nerve/main_B",
+   "spine_pts": 91,
+   "max_shift_from_route_mm": 5.8
+  },
+  {
+   "tube": "superficial_branch_radial_nerve/main_A",
+   "spine_pts": 73,
+   "max_shift_from_route_mm": 5.7
+  },
+  {
+   "tube": "superficial_branch_radial_nerve/main_B",
+   "spine_pts": 73,
+   "max_shift_from_route_mm": 4.6
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial/thumb_radial_A",
+   "spine_pts": 42,
+   "max_shift_from_route_mm": 6.1
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial/thumb_radial_B",
+   "spine_pts": 43,
+   "max_shift_from_route_mm": 5.5
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial/thumb_ulnar_A",
+   "spine_pts": 41,
+   "max_shift_from_route_mm": 4.5
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial/thumb_ulnar_B",
+   "spine_pts": 42,
+   "max_shift_from_route_mm": 4.2
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial/index_radial_A",
+   "spine_pts": 44,
+   "max_shift_from_route_mm": 2.3
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial/index_radial_B",
+   "spine_pts": 43,
+   "max_shift_from_route_mm": 2.2
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial/index_ulnar_A",
+   "spine_pts": 44,
+   "max_shift_from_route_mm": 2.7
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial/index_ulnar_B",
+   "spine_pts": 44,
+   "max_shift_from_route_mm": 3.0
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial/middle_radial_A",
+   "spine_pts": 45,
+   "max_shift_from_route_mm": 1.3
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial/middle_radial_B",
+   "spine_pts": 46,
+   "max_shift_from_route_mm": 2.5
+  },
+  {
+   "tube": "deep_branch_radial_nerve/main_A",
+   "spine_pts": 69,
+   "max_shift_from_route_mm": 4.4
+  },
+  {
+   "tube": "deep_branch_radial_nerve/main_B",
+   "spine_pts": 70,
+   "max_shift_from_route_mm": 15.3
+  },
+  {
+   "tube": "median_nerve/main_A",
+   "spine_pts": 148,
+   "max_shift_from_route_mm": 14.2
+  },
+  {
+   "tube": "median_nerve/main_B",
+   "spine_pts": 149,
+   "max_shift_from_route_mm": 12.5
+  },
+  {
+   "tube": "median_nerve/lateral_root_A",
+   "spine_pts": 12,
+   "max_shift_from_route_mm": 0.0
+  },
+  {
+   "tube": "median_nerve/lateral_root_B",
+   "spine_pts": 12,
+   "max_shift_from_route_mm": 0.0
+  },
+  {
+   "tube": "median_nerve/medial_root_A",
+   "spine_pts": 12,
+   "max_shift_from_route_mm": 0.0
+  },
+  {
+   "tube": "median_nerve/medial_root_B",
+   "spine_pts": 12,
+   "max_shift_from_route_mm": 0.0
+  },
+  {
+   "tube": "anterior_interosseous_nerve/main_A",
+   "spine_pts": 59,
+   "max_shift_from_route_mm": 15.6
+  },
+  {
+   "tube": "anterior_interosseous_nerve/main_B",
+   "spine_pts": 58,
+   "max_shift_from_route_mm": 16.5
+  },
+  {
+   "tube": "palmar_cutaneous_branch_median/main_A",
+   "spine_pts": 31,
+   "max_shift_from_route_mm": 10.7
+  },
+  {
+   "tube": "palmar_cutaneous_branch_median/main_B",
+   "spine_pts": 33,
+   "max_shift_from_route_mm": 9.1
+  },
+  {
+   "tube": "recurrent_branch_median/main_A",
+   "spine_pts": 13,
+   "max_shift_from_route_mm": 0.6
+  },
+  {
+   "tube": "recurrent_branch_median/main_B",
+   "spine_pts": 12,
+   "max_shift_from_route_mm": 1.4
+  },
+  {
+   "tube": "common_palmar_digital_median/interspace_1_A",
+   "spine_pts": 22,
+   "max_shift_from_route_mm": 0.9
+  },
+  {
+   "tube": "common_palmar_digital_median/interspace_1_B",
+   "spine_pts": 21,
+   "max_shift_from_route_mm": 2.0
+  },
+  {
+   "tube": "common_palmar_digital_median/interspace_2_A",
+   "spine_pts": 25,
+   "max_shift_from_route_mm": 2.0
+  },
+  {
+   "tube": "common_palmar_digital_median/interspace_2_B",
+   "spine_pts": 24,
+   "max_shift_from_route_mm": 2.5
+  },
+  {
+   "tube": "common_palmar_digital_median/interspace_3_A",
+   "spine_pts": 25,
+   "max_shift_from_route_mm": 2.7
+  },
+  {
+   "tube": "common_palmar_digital_median/interspace_3_B",
+   "spine_pts": 24,
+   "max_shift_from_route_mm": 2.9
+  },
+  {
+   "tube": "proper_palmar_digital_median/thumb_radial_A",
+   "spine_pts": 34,
+   "max_shift_from_route_mm": 1.9
+  },
+  {
+   "tube": "proper_palmar_digital_median/thumb_radial_B",
+   "spine_pts": 34,
+   "max_shift_from_route_mm": 2.5
+  },
+  {
+   "tube": "proper_palmar_digital_median/thumb_ulnar_A",
+   "spine_pts": 32,
+   "max_shift_from_route_mm": 2.7
+  },
+  {
+   "tube": "proper_palmar_digital_median/thumb_ulnar_B",
+   "spine_pts": 30,
+   "max_shift_from_route_mm": 3.2
+  },
+  {
+   "tube": "proper_palmar_digital_median/index_radial_A",
+   "spine_pts": 52,
+   "max_shift_from_route_mm": 7.0
+  },
+  {
+   "tube": "proper_palmar_digital_median/index_radial_B",
+   "spine_pts": 54,
+   "max_shift_from_route_mm": 6.7
+  },
+  {
+   "tube": "proper_palmar_digital_median/index_ulnar_A",
+   "spine_pts": 45,
+   "max_shift_from_route_mm": 6.0
+  },
+  {
+   "tube": "proper_palmar_digital_median/index_ulnar_B",
+   "spine_pts": 44,
+   "max_shift_from_route_mm": 7.2
+  },
+  {
+   "tube": "proper_palmar_digital_median/middle_radial_A",
+   "spine_pts": 46,
+   "max_shift_from_route_mm": 4.4
+  },
+  {
+   "tube": "proper_palmar_digital_median/middle_radial_B",
+   "spine_pts": 45,
+   "max_shift_from_route_mm": 4.8
+  },
+  {
+   "tube": "proper_palmar_digital_median/middle_ulnar_A",
+   "spine_pts": 47,
+   "max_shift_from_route_mm": 5.2
+  },
+  {
+   "tube": "proper_palmar_digital_median/middle_ulnar_B",
+   "spine_pts": 47,
+   "max_shift_from_route_mm": 4.9
+  },
+  {
+   "tube": "proper_palmar_digital_median/ring_radial_A",
+   "spine_pts": 44,
+   "max_shift_from_route_mm": 7.3
+  },
+  {
+   "tube": "proper_palmar_digital_median/ring_radial_B",
+   "spine_pts": 44,
+   "max_shift_from_route_mm": 7.1
+  },
+  {
+   "tube": "ulnar_nerve/main_A",
+   "spine_pts": 156,
+   "max_shift_from_route_mm": 9.9
+  },
+  {
+   "tube": "ulnar_nerve/main_B",
+   "spine_pts": 150,
+   "max_shift_from_route_mm": 9.8
+  },
+  {
+   "tube": "dorsal_branch_ulnar/main_A",
+   "spine_pts": 38,
+   "max_shift_from_route_mm": 7.6
+  },
+  {
+   "tube": "dorsal_branch_ulnar/main_B",
+   "spine_pts": 37,
+   "max_shift_from_route_mm": 6.8
+  },
+  {
+   "tube": "dorsal_digital_ulnar/little_ulnar_A",
+   "spine_pts": 37,
+   "max_shift_from_route_mm": 1.5
+  },
+  {
+   "tube": "dorsal_digital_ulnar/little_ulnar_B",
+   "spine_pts": 36,
+   "max_shift_from_route_mm": 2.5
+  },
+  {
+   "tube": "dorsal_digital_ulnar/little_radial_A",
+   "spine_pts": 35,
+   "max_shift_from_route_mm": 2.4
+  },
+  {
+   "tube": "dorsal_digital_ulnar/little_radial_B",
+   "spine_pts": 34,
+   "max_shift_from_route_mm": 1.7
+  },
+  {
+   "tube": "dorsal_digital_ulnar/ring_ulnar_A",
+   "spine_pts": 41,
+   "max_shift_from_route_mm": 2.0
+  },
+  {
+   "tube": "dorsal_digital_ulnar/ring_ulnar_B",
+   "spine_pts": 41,
+   "max_shift_from_route_mm": 1.9
+  },
+  {
+   "tube": "palmar_branch_ulnar/main_A",
+   "spine_pts": 50,
+   "max_shift_from_route_mm": 8.3
+  },
+  {
+   "tube": "palmar_branch_ulnar/main_B",
+   "spine_pts": 49,
+   "max_shift_from_route_mm": 4.5
+  },
+  {
+   "tube": "superficial_branch_ulnar/main_A",
+   "spine_pts": 12,
+   "max_shift_from_route_mm": 0.0
+  },
+  {
+   "tube": "superficial_branch_ulnar/main_B",
+   "spine_pts": 12,
+   "max_shift_from_route_mm": 0.0
+  },
+  {
+   "tube": "common_palmar_digital_ulnar/main_A",
+   "spine_pts": 19,
+   "max_shift_from_route_mm": 2.3
+  },
+  {
+   "tube": "common_palmar_digital_ulnar/main_B",
+   "spine_pts": 20,
+   "max_shift_from_route_mm": 2.8
+  },
+  {
+   "tube": "proper_palmar_digital_ulnar/little_ulnar_A",
+   "spine_pts": 60,
+   "max_shift_from_route_mm": 10.2
+  },
+  {
+   "tube": "proper_palmar_digital_ulnar/little_ulnar_B",
+   "spine_pts": 61,
+   "max_shift_from_route_mm": 8.7
+  },
+  {
+   "tube": "proper_palmar_digital_ulnar/little_radial_A",
+   "spine_pts": 40,
+   "max_shift_from_route_mm": 4.8
+  },
+  {
+   "tube": "proper_palmar_digital_ulnar/little_radial_B",
+   "spine_pts": 41,
+   "max_shift_from_route_mm": 5.2
+  },
+  {
+   "tube": "proper_palmar_digital_ulnar/ring_ulnar_A",
+   "spine_pts": 47,
+   "max_shift_from_route_mm": 7.2
+  },
+  {
+   "tube": "proper_palmar_digital_ulnar/ring_ulnar_B",
+   "spine_pts": 47,
+   "max_shift_from_route_mm": 6.3
+  },
+  {
+   "tube": "deep_branch_ulnar/main_A",
+   "spine_pts": 28,
+   "max_shift_from_route_mm": 2.6
+  },
+  {
+   "tube": "deep_branch_ulnar/main_B",
+   "spine_pts": 28,
+   "max_shift_from_route_mm": 2.8
+  }
+ ],
+ "figures": [
+  "data/fma_3d_custom/upper_nerves_verify_1_arm.png",
+  "data/fma_3d_custom/upper_nerves_verify_2_hand.png",
+  "data/fma_3d_custom/upper_nerves_verify_3_elbow_wrist.png",
+  "data/fma_3d_custom/upper_nerves_verify_4_sections.png"
+ ],
+ "html_check": {
+  "json_parse": true,
+  "layers": 46,
+  "other_layers_unchanged": true,
+  "parts": 122,
+  "parts_cover_all_faces": true,
+  "faces": 96704,
+  "template_unchanged": true,
+  "html_mb": 41.92
+ }
+}
