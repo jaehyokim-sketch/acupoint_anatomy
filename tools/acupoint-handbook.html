@@ -827,7 +827,7 @@
         <div class="header-badges">
           <span class="page-view-counter" style="display:inline-flex;align-items:center;margin:0 4px;vertical-align:middle;" title="Views 열람 횟수"><a href="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/tools/acupoint-handbook.html/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;"><img src="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/tools/acupoint-handbook.html.svg?style=flat-square&label=%EC%A1%B0%ED%9A%8C%EC%88%98&color=2563eb&labelColor=0f172a" alt="Views" style="height:20px;vertical-align:middle;border-radius:3px;" /></a></span>
           <span class="badge gold">14경맥 361혈 + 표준 경외기혈 51혈</span>
-          <span class="badge">★ 필수 175 · ◆ 중요(우선순위) 237</span>
+          <span class="badge">★ 필수 175 · ◆ 중요 237</span>
           <span class="badge">7대 문헌군 자침깊이</span>
           <span class="badge">황룡상 침구법 &amp; KCD-8</span>
           <span class="badge rose">⚠️ 본명-이명 혼동주의 35쌍 경보</span>
@@ -853,10 +853,10 @@
         </select>
         <select class="filter-select" id="specialFilter">
           <option value="ALL">전체 혈위 (모든 항목)</option>
-          <option value="tier_any">★ 필수 · ◆ 중요(우선순위) 전체 (258혈)</option>
-          <option value="tier_both">★◆ 필수 + 중요(우선순위) 모두 해당 (154혈)</option>
+          <option value="tier_any">★ 필수 · ◆ 중요 전체 (258혈)</option>
+          <option value="tier_both">★◆ 필수 + 중요 모두 해당 (154혈)</option>
           <option value="tier_req">★ 필수 혈위 (175혈)</option>
-          <option value="tier_pri">◆ 중요(우선순위) 혈위 (237혈)</option>
+          <option value="tier_pri">◆ 중요 혈위 (237혈)</option>
           <option value="extra">✨ 표준 경외기혈만 (51혈 · 《통고》·《혈위통감》)</option>
           <option value="homonym">⚠️ 본명-이명 혼동주의 (34혈)</option>
           <option value="muscle">근육(Muscles) 포함</option>
@@ -903,7 +903,7 @@
 
   <footer>
     <p><strong>원광대학교 한의과대학 경혈학 핸드북 포털 (Wonkwang Univ. College of Korean Med. Acupoint Handbook Portal) v1.3</strong></p>
-    <p>학술 고증 및 데이터 출처: 《핸드북(한 영) 한글판》 (원광대학교 한의과대학 경혈학교실 &amp; 최수빈(KMD)) · 《침구문헌별 자침깊이 정리_AI 분석용》 (황제명당경·침구갑을경·침구경험방·동의보감·경락수혈학·침구의학·침구수혈통고) · 《김재효 수업_경혈_해부구조_데이터셋》 · 《경혈학공통교재 해부구조 데이터셋》 · 《경혈별 주치증 정리 V2》 (황룡상 교수 고증 침구법 &amp; KCD-8 질병코드 연계) · 《경혈명_비교_정리_KJH》 (표준 한자명·이명 및 본명-이명 일치 Case A 경보) · 《경혈학 경혈 및 경외기혈 표기본》 (필수·중요(우선순위) 구분) · 《침구수혈통고(下)》 및 《중국침구혈위통감(下) 제1편 표준화 경외혈》 표준 경외기혈 51혈 (명칭·이명·부위·취혈·자침법·주치증·국소해부 개조식 정본)</p>
+    <p>학술 고증 및 데이터 출처: 《핸드북(한 영) 한글판》 (원광대학교 한의과대학 경혈학교실 &amp; 최수빈(KMD)) · 《침구문헌별 자침깊이 정리_AI 분석용》 (황제명당경·침구갑을경·침구경험방·동의보감·경락수혈학·침구의학·침구수혈통고) · 《김재효 수업_경혈_해부구조_데이터셋》 · 《경혈학공통교재 해부구조 데이터셋》 · 《경혈별 주치증 정리 V2》 (황룡상 교수 고증 침구법 &amp; KCD-8 질병코드 연계) · 《경혈명_비교_정리_KJH》 (표준 한자명·이명 및 본명-이명 일치 Case A 경보) · 《경혈학 경혈 및 경외기혈 표기본》 (필수·중요 구분) · 《침구수혈통고(下)》 및 《중국침구혈위통감(下) 제1편 표준화 경외혈》 표준 경외기혈 51혈 (명칭·이명·부위·취혈·자침법·주치증·국소해부 개조식 정본)</p>
     <p style="margin-top: 0.5rem;">© 2026 Jae-Hyo Kim. All Rights Reserved. Hosted via GitHub Pages.</p>
   </footer>
 
@@ -1285,7 +1285,7 @@
         const tier = p.priority_tier || null;
         const tierBadgesHtml = tier ? (
           (tier.required ? '<span class="tier-badge tier-req" title="경혈학 표기본: 필수 혈위">★ 필수</span>' : '') +
-          (tier.priority ? '<span class="tier-badge tier-pri" title="경혈학 표기본: 중요(우선순위) 혈위">◆ 중요(우선순위)</span>' : '')
+          (tier.priority ? '<span class="tier-badge tier-pri" title="경혈학 표기본: 중요(우선순위) 혈위">◆ 중요</span>' : '')
         ) : '';
 
         card.innerHTML = `
