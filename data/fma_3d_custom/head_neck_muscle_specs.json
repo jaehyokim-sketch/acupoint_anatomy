@@ -1,0 +1,5959 @@
+{
+ "_meta": {
+  "generated": "2026-12-04",
+  "script": "scripts/fma/build_head_neck_muscles.py",
+  "excel": "data\\근육 명칭.xlsx",
+  "coords": "BP3D mm (X +왼쪽, Y +뒤, Z +위)",
+  "note": "절차 생성 근육은 기준점 근사(B1 보조)이며 실측 메쉬가 아니다. OAP 깨물근·관자근·큰광대근은 형태 불완전·약 20 mm 앞쪽 어긋남으로 미사용."
+ },
+ "excel_summary": {
+  "excel_rows": 1274,
+  "unique_pairs": 329,
+  "head_neck_pairs": 95,
+  "included_pairs": 83,
+  "excluded_pairs": 12,
+  "head_neck_rows": 364,
+  "included_rows": 240,
+  "parts_with_excel": [
+   "auricularis_anterior",
+   "auricularis_posterior",
+   "auricularis_superior",
+   "buccinator",
+   "corrugator",
+   "dao",
+   "dep_septi",
+   "dep_supercilii",
+   "digastric",
+   "dli",
+   "epicranial_aponeurosis",
+   "frontal_belly",
+   "genioglossus",
+   "geniohyoid",
+   "iliocostalis_cervicis",
+   "inferior_oblique_eye",
+   "interspinales_cervicis",
+   "lao",
+   "lat_pteryg_tendon",
+   "lateral_pterygoid",
+   "levator_scapulae",
+   "lls",
+   "llsan",
+   "masseter",
+   "medial_pterygoid",
+   "medial_rectus",
+   "mentalis",
+   "mylohyoid",
+   "nasalis",
+   "nuchal_ligament",
+   "obl_cap_inf",
+   "obl_cap_sup",
+   "occipital_belly",
+   "omohyoid",
+   "orbicularis_oculi",
+   "orbicularis_oris",
+   "pericranium",
+   "platysma",
+   "pretracheal_fascia",
+   "rcp_major",
+   "rcp_minor",
+   "risorius",
+   "scalenus_anterior",
+   "scalenus_medius",
+   "scm",
+   "semispinalis_capitis",
+   "semispinalis_cervicis",
+   "spinalis_cervicis",
+   "splenius_capitis",
+   "splenius_cervicis",
+   "sternohyoid",
+   "sternothyroid",
+   "stylohyoid_ligament",
+   "temporal_fascia",
+   "temporalis",
+   "thyrohyoid",
+   "tmj_disc",
+   "tongue",
+   "trapezius_desc",
+   "zyg_major",
+   "zyg_minor"
+  ]
+ },
+ "excel_mapping": [
+  {
+   "ko": "뭇갈래근",
+   "en": "multifidus",
+   "count": 47,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등·허리 일반 명칭(전체 근육). 목 부분(머리·목가장긴근, 목엉덩갈비근)은 BP3D 부위로 따로 표시"
+  },
+  {
+   "ko": "넓은등근",
+   "en": "latissimus dorsi",
+   "count": 31,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "배가로근",
+   "en": "transversus abdominis",
+   "count": 31,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가장긴근",
+   "en": "longissimus",
+   "count": 30,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등·허리 일반 명칭(전체 근육). 목 부분(머리·목가장긴근, 목엉덩갈비근)은 BP3D 부위로 따로 표시"
+  },
+  {
+   "ko": "등세모근",
+   "en": "trapezius",
+   "count": 28,
+   "region": "얼굴·머리·목",
+   "part": "trapezius_desc",
+   "verdict": "포함(목 부분만)",
+   "note": "목 부위 내림부(FMA:32557)만 표시. 가로·오름부는 등 부위라 이번 범위 아님"
+  },
+  {
+   "ko": "배곧은근",
+   "en": "rectus abdominis",
+   "count": 25,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "등허리근막",
+   "en": "thoracolumbar fascia",
+   "count": 23,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "큰가슴근",
+   "en": "pectoralis major",
+   "count": 22,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "배바깥빗근",
+   "en": "external oblique abdominis",
+   "count": 21,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "바깥갈비사이근",
+   "en": "external intercostalis",
+   "count": 20,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "배속빗근",
+   "en": "internal oblique abdominis",
+   "count": 19,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "엉덩갈비근",
+   "en": "iliocostalis",
+   "count": 19,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등·허리 일반 명칭(전체 근육). 목 부분(머리·목가장긴근, 목엉덩갈비근)은 BP3D 부위로 따로 표시"
+  },
+  {
+   "ko": "속갈비사이근",
+   "en": "internal intercostalis",
+   "count": 15,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "관자근",
+   "en": "temporalis",
+   "count": 14,
+   "region": "얼굴·머리·목",
+   "part": "temporalis",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "배가로근막",
+   "en": "transversalis fascia",
+   "count": 14,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "백색선",
+   "en": "linea alba",
+   "count": 14,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "배바깥빗근",
+   "en": "external abdominis oblique",
+   "count": 13,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "큰볼기근",
+   "en": "gluteus maximus",
+   "count": 13,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가시사이인대",
+   "en": "interspinous ligament",
+   "count": 12,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가시위인대",
+   "en": "supraspinous ligament",
+   "count": 12,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "배속빗근",
+   "en": "internal abdominis oblique",
+   "count": 12,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "얕은손가락굽힘근",
+   "en": "flexor digitorum superficialis",
+   "count": 12,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴발가락폄근",
+   "en": "extensor digitorum longus",
+   "count": 11,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지굽힘근",
+   "en": "flexor hallucis longus",
+   "count": 11,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "뒤통수이마근의 이마힘살",
+   "en": "frontal belly of the occipitofrontalis",
+   "count": 11,
+   "region": "얼굴·머리·목",
+   "part": "frontal_belly",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "머리덮개널힘줄",
+   "en": "epicranial aponeurosis",
+   "count": 11,
+   "region": "얼굴·머리·목",
+   "part": "epicranial_aponeurosis",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "배바깥빗근 널힘줄",
+   "en": "external abdominal oblique",
+   "count": 11,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "아래뒤톱니근",
+   "en": "serratus posterior inferior",
+   "count": 11,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가자미근",
+   "en": "soleus",
+   "count": 10,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "깊은손가락굽힘근",
+   "en": "flexor digitorum profundus",
+   "count": 10,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "목널판근",
+   "en": "splenius cervicis",
+   "count": 10,
+   "region": "얼굴·머리·목",
+   "part": "splenius_cervicis",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "큰허리근",
+   "en": "psoas major",
+   "count": 10,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "넓은목근",
+   "en": "platysma",
+   "count": 9,
+   "region": "얼굴·머리·목",
+   "part": "platysma",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "등가시근",
+   "en": "spinalis thoracis",
+   "count": 9,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "등가시사이근",
+   "en": "interspinales thoracis",
+   "count": 9,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "등세모근의 힘줄",
+   "en": "tendon of the trapezius",
+   "count": 9,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등 경혈 맥락의 등세모근 힘줄널(가시돌기 부착부). 목 범위 밖"
+  },
+  {
+   "ko": "작은가슴근",
+   "en": "pectoralis minor",
+   "count": 9,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "허리네모근",
+   "en": "quadratus lumborum",
+   "count": 9,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴발가락굽힘근",
+   "en": "flexor digitorum longus",
+   "count": 8,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "네모엎침근",
+   "en": "pronator quadratus",
+   "count": 8,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "등반가시근",
+   "en": "semispinalis thoracis",
+   "count": 8,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "머리뼈바깥막",
+   "en": "pericranium",
+   "count": 8,
+   "region": "얼굴·머리·목",
+   "part": "pericranium",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "목빗근",
+   "en": "sternocleidomastoid",
+   "count": 8,
+   "region": "얼굴·머리·목",
+   "part": "scm",
+   "verdict": "포함",
+   "note": "영문 'sternocledimastoid'(철자 오기) 포함"
+  },
+  {
+   "ko": "짧은종아리근",
+   "en": "fibularis brevis",
+   "count": 8,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지폄근",
+   "en": "extensor hallucis longus",
+   "count": 7,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "앞정강근",
+   "en": "tibialis anterior",
+   "count": 7,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "앞톱니근",
+   "en": "serratus anterior",
+   "count": 7,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔근",
+   "en": "brachialis",
+   "count": 7,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔노근",
+   "en": "brachioradialis",
+   "count": 7,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "입둘레근",
+   "en": "orbicularis oris",
+   "count": 7,
+   "region": "얼굴·머리·목",
+   "part": "orbicularis_oris",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "자쪽손목굽힘근",
+   "en": "flexor carpi ulnaris",
+   "count": 7,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "장딴지근",
+   "en": "gastrocnemius",
+   "count": 7,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가쪽넓은근",
+   "en": "vastus lateralis",
+   "count": 6,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴노쪽손목폄근",
+   "en": "extensor carpi radialis longus",
+   "count": 6,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지굽힘근",
+   "en": "flexor pollicis longus",
+   "count": 6,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴종아리근",
+   "en": "fibularis longus",
+   "count": 6,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "눈둘레근",
+   "en": "orbicularis oculi",
+   "count": 6,
+   "region": "얼굴·머리·목",
+   "part": "orbicularis_oculi",
+   "verdict": "포함",
+   "note": "눈꺼풀부·눈확부를 한 부위로"
+  },
+  {
+   "ko": "뒤정강근",
+   "en": "tibialis posterior",
+   "count": 6,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "머리널판근",
+   "en": "splenius capitis",
+   "count": 6,
+   "region": "얼굴·머리·목",
+   "part": "splenius_capitis",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "머리반가시근",
+   "en": "semispinalis capitis",
+   "count": 6,
+   "region": "얼굴·머리·목",
+   "part": "semispinalis_capitis",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "새끼폄근",
+   "en": "extensor digiti minimi",
+   "count": 6,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "어깨세모근",
+   "en": "deltoid",
+   "count": 6,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "작은마름근",
+   "en": "rhomboid minor",
+   "count": 6,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가시위근",
+   "en": "supraspinatus",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴발가락폄근의 힘줄",
+   "en": "tendon of the extensor digitorum longus",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지폄근",
+   "en": "extensor pollicis longus",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "넙다리빗근",
+   "en": "sartorius",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "노쪽손목굽힘근",
+   "en": "flexor carpi radialis",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발톱바탕질",
+   "en": "nail matrix",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "복장막",
+   "en": "sternal membrane",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "손가락폄근",
+   "en": "extensor digitorum",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위뒤톱니근",
+   "en": "serratus posterior superior ﾠ",
+   "count": 5,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등 위쪽 근육(C7~T3 가시돌기 → 2~5갈비뼈). 체간 레이어(muscle_trunk)에 그대로 둠"
+  },
+  {
+   "ko": "자쪽손목폄근",
+   "en": "extensor carpi ulnaris",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "장딴지빗근",
+   "en": "plantaris",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은새끼굽힘근",
+   "en": "flexor digiti minimi brevis",
+   "count": 5,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴모음근",
+   "en": "adductor longus",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지굽힘근의 힘줄",
+   "en": "tendon of the flexor hallucis longus",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지벌림근",
+   "en": "abductor pollicis longus",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "깨물근",
+   "en": "masseter",
+   "count": 4,
+   "region": "얼굴·머리·목",
+   "part": "masseter",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "넙다리곧은근",
+   "en": "rectus femoris",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "넙다리두갈래근의 긴갈래",
+   "en": "long head of the biceps femoris",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "뒤귓바퀴근",
+   "en": "auricularis posterior",
+   "count": 4,
+   "region": "얼굴·머리·목",
+   "part": "auricularis_posterior",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "뒤통수이마근의 뒤통수힘살",
+   "en": "occipital belly of the occipitofrontalis",
+   "count": 4,
+   "region": "얼굴·머리·목",
+   "part": "occipital_belly",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "뒤통수이마근의 뒤통수힘살",
+   "en": "occipital belly of occipitofrontalis",
+   "count": 4,
+   "region": "얼굴·머리·목",
+   "part": "occipital_belly",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "배세모근",
+   "en": "pyramidalis",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "복장목뿔근",
+   "en": "sternohyoid",
+   "count": 4,
+   "region": "얼굴·머리·목",
+   "part": "sternohyoid",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "손톱바탕질",
+   "en": "nail matrix",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "안쪽넓은근",
+   "en": "vastus medialis",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "어깨목뿔근",
+   "en": "omohyoid",
+   "count": 4,
+   "region": "얼굴·머리·목",
+   "part": "omohyoid",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "원엎침근",
+   "en": "pronator teres",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "장딴지근의 가쪽갈래",
+   "en": "lateral head of the gastrocnemius",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "집게폄근",
+   "en": "extensor indicis",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은노쪽손목폄근",
+   "en": "extensor carpi radialis brevis",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은발가락폄근의 힘줄",
+   "en": "tendon of the extensor digitorum brevis",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "큰원근",
+   "en": "teres major",
+   "count": 4,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가시아래근",
+   "en": "infraspinatus",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지굽힘근의 힘줄",
+   "en": "tendon of the flexor pollicis longus",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "깊은층에 가장긴근",
+   "en": "longissimus",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등·허리 일반 명칭(전체 근육). 목 부분(머리·목가장긴근, 목엉덩갈비근)은 BP3D 부위로 따로 표시"
+  },
+  {
+   "ko": "넷째 등쪽뼈사이근",
+   "en": "4th dorsal interosseous",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "뒤정강근의 힘줄",
+   "en": "tendon of the tibialis posterior",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "등쪽뼈사이근",
+   "en": "dorsal interosseous",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "반막근",
+   "en": "semimembranosus",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "반힘줄근",
+   "en": "semitendinosus",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발꿈치힘줄",
+   "en": "calcaneal tendon",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "복장뼈막",
+   "en": "fascia of the sternum",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "볼근",
+   "en": "buccinator",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": "buccinator",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "부리위팔근",
+   "en": "coracobrachialis",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "빗장밑근",
+   "en": "subclavius",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "새끼벌림근",
+   "en": "abductor digiti minimi",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "새끼벌림근의 힘줄",
+   "en": "tendon of the abductor digiti minimi",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "앞귓바퀴근",
+   "en": "auricularis anterior",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": "auricularis_anterior",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "어깨올림근",
+   "en": "levator scapular",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": "levator_scapulae",
+   "verdict": "포함",
+   "note": "영문 levator scapular/scapulae/scapularis 표기 차이"
+  },
+  {
+   "ko": "어깨올림근",
+   "en": "levator scapulae",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": "levator_scapulae",
+   "verdict": "포함",
+   "note": "영문 levator scapular/scapulae/scapularis 표기 차이"
+  },
+  {
+   "ko": "엄지벌림근",
+   "en": "abductor hallucis",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "엉덩갈비근",
+   "en": "iliocostal",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등·허리 일반 명칭(전체 근육). 목 부분(머리·목가장긴근, 목엉덩갈비근)은 BP3D 부위로 따로 표시"
+  },
+  {
+   "ko": "위귓바퀴근",
+   "en": "auricularis superior",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": "auricularis_superior",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "위뒤톱니근",
+   "en": "serratus posterior superior",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등 위쪽 근육(C7~T3 가시돌기 → 2~5갈비뼈). 체간 레이어(muscle_trunk)에 그대로 둠"
+  },
+  {
+   "ko": "위입술올림근",
+   "en": "levator labii superioris",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": "lls",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "위팔두갈래근",
+   "en": "biceps brachii",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔두갈래근의 긴갈래",
+   "en": "long head of the biceps brachii",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔세갈래근의 긴갈래",
+   "en": "long head of the triceps brachii",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔세갈래근의 안쪽갈래",
+   "en": "medial head of the triceps brachii",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "입꼬리올림근",
+   "en": "levator anguli oris",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": "lao",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "중간넓은근",
+   "en": "vastus intermedius",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "중간볼기근",
+   "en": "gluteus medius",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은발가락폄근",
+   "en": "extensor digitorum brevis",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은엄지굽힘근",
+   "en": "flexor hallucis brevis",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은엄지폄근",
+   "en": "extensor pollicis brevis",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "큰광대근",
+   "en": "zygomaticus major",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": "zyg_major",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "큰뒤머리곧은근",
+   "en": "rectus posterior major capitis",
+   "count": 3,
+   "region": "얼굴·머리·목",
+   "part": "rcp_major",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "큰마름근",
+   "en": "rhomboideus major",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "큰마름근",
+   "en": "rhomboid major",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "큰모음근",
+   "en": "adductor magnus",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "허리가시사이근",
+   "en": "interspinales lumborum",
+   "count": 3,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가장 긴근",
+   "en": "longissimus",
+   "count": 2,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등·허리 일반 명칭(전체 근육). 목 부분(머리·목가장긴근, 목엉덩갈비근)은 BP3D 부위로 따로 표시"
+  },
+  {
+   "ko": "궁둥구멍근",
+   "en": "piriformis",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴발가락굽힘근의 힘줄",
+   "en": "tendon of the flexor digitorum longus",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴손바닥근",
+   "en": "palmaris longus",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴종아리근의 힘줄",
+   "en": "tendon of the fibularis longus",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "넙다리근막긴장근",
+   "en": "tensor fasciae latae",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "넷째 등쪽뼈사이근",
+   "en": "4th dorsal interosseous muscle",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "두덩곧창자근",
+   "en": "puborectalis",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "두덩꼬리근",
+   "en": "pubococcygeus",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "두덩정강근",
+   "en": "gracilis",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "목가시근",
+   "en": "spinalis colli",
+   "count": 2,
+   "region": "얼굴·머리·목",
+   "part": "spinalis_cervicis",
+   "verdict": "포함",
+   "note": "BP3D 'spinalis'(FMA:77179)의 이름 없는 요소 FJ1543/FJ1543M이 C2~T1 가시돌기 옆(Z 1329~1435)에 있어 목가시근(FMA:22770)으로 판정"
+  },
+  {
+   "ko": "목덜미인대",
+   "en": "nuchal ligament",
+   "count": 2,
+   "region": "얼굴·머리·목",
+   "part": "nuchal_ligament",
+   "verdict": "포함",
+   "note": "절차 생성(정중 시상판 2 mm)"
+  },
+  {
+   "ko": "목빗근",
+   "en": "sternocledimastoid",
+   "count": 2,
+   "region": "얼굴·머리·목",
+   "part": "scm",
+   "verdict": "포함",
+   "note": "영문 'sternocledimastoid'(철자 오기) 포함"
+  },
+  {
+   "ko": "목엉덩갈비근",
+   "en": "iliocostalis cervicis",
+   "count": 2,
+   "region": "얼굴·머리·목",
+   "part": "iliocostalis_cervicis",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "바깥폐쇄근",
+   "en": "obturator externus",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "반막근",
+   "en": "semimembranous",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "반힘줄근",
+   "en": "semitendinous",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발바닥널힘줄",
+   "en": "plantar aponeurosis",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "배바깥빗근",
+   "en": "external abdominal oblique",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "복장근",
+   "en": "sternalis",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "복장뼈자루막",
+   "en": "fascia of the manubrium sterni",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "셋째종아리근",
+   "en": "fibularis tertius",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "아래머리빗근",
+   "en": "obliquus capitis inferior",
+   "count": 2,
+   "region": "얼굴·머리·목",
+   "part": "obl_cap_inf",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "안쪽갈비사이근",
+   "en": "internal intercostal",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "앞목갈비근",
+   "en": "anteiror scalene",
+   "count": 2,
+   "region": "얼굴·머리·목",
+   "part": "scalenus_anterior",
+   "verdict": "포함",
+   "note": "영문 'anteiror scalene'(철자 오기) 포함"
+  },
+  {
+   "ko": "어깨밑근",
+   "en": "subscapularis",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "엉덩근",
+   "en": "iliacus",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "엉덩꼬리근",
+   "en": "iliococcygeus",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "엉덩정강근막띠",
+   "en": "iliotibial tract",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "엉치결절인대",
+   "en": "sacrotuberous ligament",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔노근의 힘줄",
+   "en": "tendon of the brachioradialis",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔세갈래근의 힘줄",
+   "en": "tendon of the triceps brachii",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "입꼬리내림근",
+   "en": "depressor anguli oris",
+   "count": 2,
+   "region": "얼굴·머리·목",
+   "part": "dao",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "입꼬리당김근",
+   "en": "risorius",
+   "count": 2,
+   "region": "얼굴·머리·목",
+   "part": "risorius",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "작은볼기근",
+   "en": "gluteus minimus",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "작은원근",
+   "en": "teres minor",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은모음근",
+   "en": "adductor brevis",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은엄지폄근",
+   "en": "extensor hallucis brevis",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은종아리근의 힘줄",
+   "en": "tendon of the fibularis brevis",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "첫째 등쪽뼈사이근",
+   "en": "1st dorsal interosseous",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "코중격내림근",
+   "en": "depressor septi nasi",
+   "count": 2,
+   "region": "얼굴·머리·목",
+   "part": "dep_septi",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "큰마름근",
+   "en": "rhomboideus major ﾠ",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "폄근지지띠",
+   "en": "extensor retinaculum",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "항문꼬리인대",
+   "en": "anococcygeal ligament",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "항문올림근",
+   "en": "levator ani",
+   "count": 2,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가쪽 목말발꿈치힘줄",
+   "en": "lateral talocalcaneal ligament",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가쪽날개근",
+   "en": "lateral pterygoid",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "lateral_pterygoid",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "가쪽날개근의 힘줄",
+   "en": "tendon of the lateral pterygoid muscle",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "lat_pteryg_tendon",
+   "verdict": "포함",
+   "note": "가쪽날개근 관의 끝 25%"
+  },
+  {
+   "ko": "가쪽목말발꿈치인대",
+   "en": "latreral talocalcaneal ligament",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가쪽무릎지지띠",
+   "en": "lateral patellar retinaculum",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "가쪽손목곁인대",
+   "en": "radial collateral ligament",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "관자근막",
+   "en": "temporal fascia",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "temporal_fascia",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "관자근막",
+   "en": "temporalis fascia",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "temporal_fascia",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "굽힘근지지띠",
+   "en": "flexor reticulum",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "굽힘근지지띠",
+   "en": "flexor retinaculum",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "궁둥구멍근",
+   "en": "piriform",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "기관앞막",
+   "en": "pretracheal fascia",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "pretracheal_fascia",
+   "verdict": "포함",
+   "note": "절차 생성(기관·후두 연골 바깥 1.0~1.6 mm)"
+  },
+  {
+   "ko": "긴노쪽손목폄근",
+   "en": "tendon of the extensor carpi radialis longus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴발가락굽힘근 의 힘줄",
+   "en": "flexor digitorum longus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지 폄근",
+   "en": "extensor hallucis longus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지굽 힘근",
+   "en": "flexor hallucis longus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지굽힘근의 힘줄",
+   "en": "tendon of the flexor digitorum longus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "긴엄지벌림근의 힘줄",
+   "en": "tendon of the abductor pollicis longus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "깊은곳에 뼈사이근",
+   "en": "interosseous",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "깊은뒤엉치꼬리인대",
+   "en": "deep posterior sacrococcygeal ligament",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "깊은샅가로근",
+   "en": "deep transverse perineal muscle",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "깊은엄지굽힘근",
+   "en": "flexor pollicis longus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "깊은층에 가장긴 근",
+   "en": "longissimus",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등·허리 일반 명칭(전체 근육). 목 부분(머리·목가장긴근, 목엉덩갈비근)은 BP3D 부위로 따로 표시"
+  },
+  {
+   "ko": "넓은목근",
+   "en": "platysma muscle",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "platysma",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "넓은목근 뒤쪽",
+   "en": "platysma",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "platysma",
+   "verdict": "다른 근육 메쉬에 포함",
+   "note": "넓은목근 뒤쪽 부위"
+  },
+  {
+   "ko": "넙다리네모근",
+   "en": "quadratus femoris",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "넙다리두갈래근",
+   "en": "biceps femoris",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "넙다리두갈래근 의 긴갈래",
+   "en": "biceps femoris",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "넙다리빗근의 힘줄",
+   "en": "tendon of the sartorius",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "넷째 바닥쪽뼈사이근",
+   "en": "4th dorsal interosseous muscle of hand",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "노쪽손목굽힘근의 힘줄",
+   "en": "tendon of the flexor carpi radialis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "눈돌레근",
+   "en": "orbicularis oculi",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "orbicularis_oculi",
+   "verdict": "포함(오기 정정)",
+   "note": "'눈돌레근'은 '눈둘레근'의 오기"
+  },
+  {
+   "ko": "눈썹내림근",
+   "en": "depressor supercilii",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "dep_supercilii",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "눈썹주름근",
+   "en": "corrugator supercilii",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "corrugator",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "두덩근",
+   "en": "pectineus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "두덩정강근의 힘줄",
+   "en": "tendon of the gracilis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "두힘살근",
+   "en": "digastric",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "digastric",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "두힘살근의 뒤힘살",
+   "en": "posterior belly of digastric muscle",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "digastric",
+   "verdict": "다른 근육 메쉬에 포함",
+   "note": "BP3D 두힘살근 요소(앞·뒤힘살·중간힘줄)를 한 부위로 묶음"
+  },
+  {
+   "ko": "두힘살근의 뒤힘살",
+   "en": "posterior belly of the digastric muscle",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "digastric",
+   "verdict": "다른 근육 메쉬에 포함",
+   "note": "BP3D 두힘살근 요소(앞·뒤힘살·중간힘줄)를 한 부위로 묶음"
+  },
+  {
+   "ko": "둘째 벌레근",
+   "en": "2nd lumbrical muscle",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "뒤자쪽곁인대",
+   "en": "posterior ulnar collateral ligament",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "뒤정강근",
+   "en": "posterior tibialis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "뒤통수이마근 널힘줄 (aponeurosis)",
+   "en": "occipitofrontalis or epicranius",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "epicranial_aponeurosis",
+   "verdict": "다른 근육 메쉬에 포함",
+   "note": "영문은 'occipitofrontalis or epicranius'이나 한글이 '널힘줄(aponeurosis)'을 지칭 → 머리덮개널힘줄"
+  },
+  {
+   "ko": "등세모근",
+   "en": "trapezius muscle",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "trapezius_desc",
+   "verdict": "포함(목 부분만)",
+   "note": "목 부위 내림부(FMA:32557)만 표시. 가로·오름부는 등 부위라 이번 범위 아님"
+  },
+  {
+   "ko": "등쪽발꿈치입방인대",
+   "en": "dorsal calcaneocuboid ligament",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "등쪽뼈사이근",
+   "en": "interossei dorsales",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "목가시사이근",
+   "en": "interspinales colli",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "interspinales_cervicis",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "목반가시근",
+   "en": "semispinalis cervicis",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "semispinalis_cervicis",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "목빗근",
+   "en": "sternocleidomastoid muscle",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "scm",
+   "verdict": "포함",
+   "note": "영문 'sternocledimastoid'(철자 오기) 포함"
+  },
+  {
+   "ko": "목빗근 앞쪽",
+   "en": "SCM",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "scm",
+   "verdict": "다른 근육 메쉬에 포함",
+   "note": "'SCM' 약어, 앞모서리 부위 → 목빗근 메쉬"
+  },
+  {
+   "ko": "목빗근의 복장갈래",
+   "en": "sternal head of the sternocleidomastoid",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "scm",
+   "verdict": "다른 근육 메쉬에 포함",
+   "note": "BP3D 목빗근 메쉬는 복장·빗장 갈래를 구분하지 않음"
+  },
+  {
+   "ko": "목빗근의 복장뼈 갈래",
+   "en": null,
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "scm",
+   "verdict": "다른 근육 메쉬에 포함",
+   "note": "BP3D 목빗근 메쉬는 복장·빗장 갈래를 구분하지 않음(영문 비어 있음)"
+  },
+  {
+   "ko": "뭇갈 래근",
+   "en": "multifidus",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "등·허리 일반 명칭(전체 근육). 목 부분(머리·목가장긴근, 목엉덩갈비근)은 BP3D 부위로 따로 표시"
+  },
+  {
+   "ko": "바깥갈비사이근",
+   "en": "external intercostal muscle",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "바닥쪽뼈사이근",
+   "en": "palmar interosseous muscle of hand",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "반힘줄근의 힘줄",
+   "en": "tendon of the semitendinosus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발꿈치힘줄",
+   "en": null,
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발뒤꿈치힘줄",
+   "en": "calcaneal tendon",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발목관절의 삼각인대",
+   "en": "deltoid ligament of the ankle joint",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발목관절의 안쪽인대",
+   "en": "medial ligament of the ankle joint",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발목관절의 안쪽힘줄",
+   "en": null,
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발목관절의 안쪽힘줄 ligament of ankle joint)",
+   "en": "medial (deltoid",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발목내측 힘줄",
+   "en": "medial ligament",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발바닥근",
+   "en": "plantaris",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "발바닥근 의 힘줄",
+   "en": "plantaris",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "방패목뿔근",
+   "en": "thyrohyoid",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "thyrohyoid",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "배곧은근집",
+   "en": "rectus sheath",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "배바깥빗근의 널힘줄",
+   "en": "aponeurosis of the external oblique abdominis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "벌레근",
+   "en": "lumbrical muscle of hand",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "벌레근",
+   "en": "lumbrical muscles of hand",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "벌레근",
+   "en": "lumbricals pedis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "벌레근",
+   "en": "lumbricals muscle",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "복장방패근",
+   "en": "sternothyroid",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "sternothyroid",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "붓목뿔인대",
+   "en": "stylohyoid ligament",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "stylohyoid_ligament",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "샅고랑인대",
+   "en": "inguinal ligament",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "샅힘줄중심",
+   "en": "perineal body",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "새끼맞섬근",
+   "en": "opponens digiti minimi muscle of hand",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "새끼손가락벌림근",
+   "en": "abductor digiti minimi of hand",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "새끼폄근의 힘줄",
+   "en": "tendon of the extensor digiti minimi",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "속갈비사이근",
+   "en": "internal intercostal muscle",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "속폐쇄근",
+   "en": "obturator internus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "손가락폄근의 섬유띠",
+   "en": "fibrous band of the extensor digitorum",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "손가락폄근의 힘줄",
+   "en": "tendon of the extensor digitorum",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "손뒤침근",
+   "en": "supinator",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "손목굽힘근지지띠",
+   "en": "palmar carpal ligament",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "손목폄근지지띠",
+   "en": "extensor retinaculum",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "손바닥널힘줄",
+   "en": "palmar aponeurosis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "손바닥손목인대",
+   "en": "palmar carpal ligament",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "손톱바탕질",
+   "en": "namil matrix",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "아래머리빗근",
+   "en": "obliquus inferior capitis",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "obl_cap_inf",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "아래빗근",
+   "en": "inferior oblique muscle",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "inferior_oblique_eye",
+   "verdict": "포함",
+   "note": "엑셀 고유 목록에서 얼굴 근육(눈둘레근·작은광대근) 사이에 있고 영문이 'inferior oblique muscle' → 눈의 아래빗근(뒤통수밑 아래머리빗근은 별도 행)"
+  },
+  {
+   "ko": "아래쌍동이근",
+   "en": "gemellus inferior",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "아래입술내림근",
+   "en": "depressor labii inferioris",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "dli",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "아래폄근지지띠",
+   "en": "inferior extensor retinaculum",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "아랫머리빗근",
+   "en": "obliquus inferior capitis",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "obl_cap_inf",
+   "verdict": "포함",
+   "note": "'아랫'은 '아래'의 이표기"
+  },
+  {
+   "ko": "안쪽곧은근",
+   "en": "medial rectus",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "medial_rectus",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "안쪽날개근",
+   "en": "medial pterygoid",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "medial_pterygoid",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "앞귓바퀴근",
+   "en": "anterior auricular muscle",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "auricularis_anterior",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "앞목갈비근",
+   "en": "scalenus anterior",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "scalenus_anterior",
+   "verdict": "포함",
+   "note": "영문 'anteiror scalene'(철자 오기) 포함"
+  },
+  {
+   "ko": "앞정강근의 힘줄",
+   "en": "tendon of the tibialis anterior",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "얕은샅가로근",
+   "en": "superficial transverse perineal muscle",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "어깨올림근",
+   "en": "levator scapularis",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "levator_scapulae",
+   "verdict": "포함",
+   "note": "영문 levator scapular/scapulae/scapularis 표기 차이"
+  },
+  {
+   "ko": "엄지맞섬근",
+   "en": "opponens pollicis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "엄지모음근",
+   "en": "adductor pollicis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "엄지모음근의 가로갈래",
+   "en": "oblique head of the adductor pollicis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "엄지모음근의 빗갈래",
+   "en": "oblique head of the adductor hallucis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "오금근",
+   "en": "popliteus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위머리빗근",
+   "en": "obliquus superior capitis",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "obl_cap_sup",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "위쌍동이근",
+   "en": "gemuellus superior",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위종아리근지지띠",
+   "en": "superior fibular retinaculum",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔두갈래근의 긴갈래의 힘줄",
+   "en": "tendon of the long head of the biceps brachii",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔두갈래근의 짧은 갈래",
+   "en": "short head of the biceps brachii",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔두갈래근의 짧은갈래",
+   "en": "short head of the biceps brachii",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔세갈래근",
+   "en": "triceps brachii",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔세갈래근의 가쪽갈래",
+   "en": "lateral head of the triceps brachii",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "위팔세갈래근의긴갈래",
+   "en": "long head of triceps brachii",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "윗입술주름띠",
+   "en": "frenulum of the upper lip",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": null,
+   "verdict": "제외",
+   "note": "근육 아님(윗입술 점막 주름띠, FMA:59821)"
+  },
+  {
+   "ko": "이상근",
+   "en": "piriformis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "자쪽손목폄근의 힘줄",
+   "en": "tendon of the extensor carpi ulnaris",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "작은광대근",
+   "en": "zygomaticus minor",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "zyg_minor",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "작은광대근",
+   "en": "zygomaticus major",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "zyg_major",
+   "verdict": "포함(오기 정정)",
+   "note": "한글 '작은광대근'·영문 'zygomaticus major' 불일치. 작은광대근은 별도 행(zygomaticus minor)에 있으므로 감독자 지시대로 큰광대근으로 판정"
+  },
+  {
+   "ko": "작은뒤머리곧은근",
+   "en": "rectus posterior minor capitis",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "rcp_minor",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "작은원근 -> 큰원근",
+   "en": "1안",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "장딴지근의 가쪽갈래",
+   "en": "lateral head of gastrocnemius",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "장딴지근의 안쪽갈래",
+   "en": "medial head of the gastrocnemius",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "장딴지근의 안쪽갈래의 힘줄",
+   "en": "tendon of the medial head of the gastrocnemius",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "장딴지빗근의 힘줄",
+   "en": "tendon of the plantaris",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "중간목갈비근",
+   "en": "scalenus middle",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "scalenus_medius",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "짧은발가락굽힘근",
+   "en": "flexor digitorum brevis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은발가락굽힘근 의힘줄",
+   "en": "flexor digiti minimi brevis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은새끼굽힘근의 힘줄",
+   "en": "tendon of the flexor digiti minimi brevis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은손바닥근",
+   "en": "palmaris brevis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은엄지굽힘근",
+   "en": "flexor pollicis brevis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은엄지벌림근",
+   "en": "abductor pollicis brevis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은엄지폄근의 힘줄",
+   "en": "tendon of the extensor pollicis brevis",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "짧은종아리근 brevis m.)",
+   "en": "fibularis(peroneus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "첫째 등쪽뼈사이근",
+   "en": "1st dorsal interosseous muscle",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "첫째등쪽뼈사이근",
+   "en": "1st dorsal interosseous muscle of hand",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "코근",
+   "en": "nasalis",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "nasalis",
+   "verdict": "포함",
+   "note": "가로부·콧방울부를 한 부위로"
+  },
+  {
+   "ko": "코입술올림근",
+   "en": "levator nasolabialis",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "llsan",
+   "verdict": "포함(동의어)",
+   "note": "levator nasolabialis = 위입술콧방울올림근(levator labii superioris alaeque nasi)"
+  },
+  {
+   "ko": "큰뒤머리곧은근",
+   "en": "rectus capitis posterior major",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "rcp_major",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "큰모 음근",
+   "en": "adductor magnus",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "턱관절의 관절원반",
+   "en": "articular disc of the temporomandibular joint",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "tmj_disc",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "턱끝근",
+   "en": "mentalis",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "mentalis",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "턱끝목뿔근",
+   "en": "geniohyoid",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "geniohyoid",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "턱끝혀근",
+   "en": "genioglossus",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "genioglossus",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "턱목뿔근",
+   "en": "mylohyoid",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "mylohyoid",
+   "verdict": "포함",
+   "note": ""
+  },
+  {
+   "ko": "팔굽관절 섬유관절주머니",
+   "en": "fibrous joint capsule of the elbow joint",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "항문올림근의 엉덩꼬리근",
+   "en": "iliococcygeus of the levator ani",
+   "count": 1,
+   "region": "범위 외",
+   "part": null,
+   "verdict": "범위 외(체간·사지)",
+   "note": ""
+  },
+  {
+   "ko": "혀",
+   "en": "tongue",
+   "count": 1,
+   "region": "얼굴·머리·목",
+   "part": "tongue",
+   "verdict": "포함",
+   "note": ""
+  }
+ ],
+ "parts": [
+  {
+   "pid": "inferior_oblique_eye",
+   "ko": "아래빗근(눈)",
+   "en": "inferior oblique (eye)",
+   "fma": 49040,
+   "layer": "muscle_face",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1345"
+    ],
+    "L": [
+     "FJ1294"
+    ]
+   }
+  },
+  {
+   "pid": "medial_rectus",
+   "ko": "안쪽곧은근",
+   "en": "medial rectus",
+   "fma": 49037,
+   "layer": "muscle_face",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1359"
+    ],
+    "L": [
+     "FJ1308"
+    ]
+   }
+  },
+  {
+   "pid": "inferior_rectus",
+   "ko": "아래곧은근",
+   "en": "inferior rectus",
+   "fma": 49036,
+   "layer": "muscle_face",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1346"
+    ],
+    "L": [
+     "FJ1295"
+    ]
+   }
+  },
+  {
+   "pid": "lateral_rectus",
+   "ko": "가쪽곧은근",
+   "en": "lateral rectus",
+   "fma": 49038,
+   "layer": "muscle_face",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1355"
+    ],
+    "L": [
+     "FJ1304"
+    ]
+   }
+  },
+  {
+   "pid": "superior_rectus",
+   "ko": "위곧은근",
+   "en": "superior rectus",
+   "fma": 49035,
+   "layer": "muscle_face",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1374"
+    ],
+    "L": [
+     "FJ1323"
+    ]
+   }
+  },
+  {
+   "pid": "superior_oblique_eye",
+   "ko": "위빗근(눈)",
+   "en": "superior oblique (eye)",
+   "fma": 49039,
+   "layer": "muscle_face",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1373"
+    ],
+    "L": [
+     "FJ1322"
+    ]
+   }
+  },
+  {
+   "pid": "levator_palpebrae",
+   "ko": "위눈꺼풀올림근",
+   "en": "levator palpebrae superioris",
+   "fma": 49041,
+   "layer": "muscle_face",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1357"
+    ],
+    "L": [
+     "FJ1306"
+    ]
+   }
+  },
+  {
+   "pid": "levator_veli_palatini",
+   "ko": "입천장올림근",
+   "en": "levator veli palatini",
+   "fma": 46727,
+   "layer": "muscle_face",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2753"
+    ],
+    "L": [
+     "FJ2741"
+    ]
+   }
+  },
+  {
+   "pid": "tensor_veli_palatini",
+   "ko": "입천장긴장근",
+   "en": "tensor veli palatini",
+   "fma": 46730,
+   "layer": "muscle_face",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2760"
+    ],
+    "L": [
+     "FJ2748"
+    ]
+   }
+  },
+  {
+   "pid": "uvula_muscle",
+   "ko": "목젖근",
+   "en": "musculus uvulae",
+   "fma": 46733,
+   "layer": "muscle_face",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "M": [
+     "FJ2762"
+    ]
+   }
+  },
+  {
+   "pid": "scm",
+   "ko": "목빗근",
+   "en": "sternocleidomastoid",
+   "fma": 13407,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1595"
+    ],
+    "L": [
+     "FJ1573"
+    ]
+   }
+  },
+  {
+   "pid": "platysma",
+   "ko": "넓은목근",
+   "en": "platysma",
+   "fma": 45738,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1587"
+    ],
+    "L": [
+     "FJ1558"
+    ]
+   }
+  },
+  {
+   "pid": "sternohyoid",
+   "ko": "복장목뿔근",
+   "en": "sternohyoid",
+   "fma": 13341,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1596"
+    ],
+    "L": [
+     "FJ1574"
+    ]
+   }
+  },
+  {
+   "pid": "sternothyroid",
+   "ko": "복장방패근",
+   "en": "sternothyroid",
+   "fma": 13343,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1597"
+    ],
+    "L": [
+     "FJ1575"
+    ]
+   }
+  },
+  {
+   "pid": "thyrohyoid",
+   "ko": "방패목뿔근",
+   "en": "thyrohyoid",
+   "fma": 13344,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1599"
+    ],
+    "L": [
+     "FJ1577"
+    ]
+   }
+  },
+  {
+   "pid": "omohyoid",
+   "ko": "어깨목뿔근",
+   "en": "omohyoid",
+   "fma": 13342,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1586"
+    ],
+    "L": [
+     "FJ1565"
+    ]
+   }
+  },
+  {
+   "pid": "mylohyoid",
+   "ko": "턱목뿔근",
+   "en": "mylohyoid",
+   "fma": 46320,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1583"
+    ],
+    "L": [
+     "FJ1562"
+    ]
+   }
+  },
+  {
+   "pid": "geniohyoid",
+   "ko": "턱끝목뿔근",
+   "en": "geniohyoid",
+   "fma": 46325,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1580"
+    ],
+    "L": [
+     "FJ1559"
+    ]
+   }
+  },
+  {
+   "pid": "digastric",
+   "ko": "두힘살근",
+   "en": "digastric",
+   "fma": 46291,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1556",
+     "FJ1579"
+    ],
+    "L": [
+     "FJ1555",
+     "FJ1560",
+     "FJ1578"
+    ]
+   }
+  },
+  {
+   "pid": "stylohyoid",
+   "ko": "붓목뿔근",
+   "en": "stylohyoid",
+   "fma": 9625,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1598"
+    ],
+    "L": [
+     "FJ1576"
+    ]
+   }
+  },
+  {
+   "pid": "stylohyoid_ligament",
+   "ko": "붓목뿔인대",
+   "en": "stylohyoid ligament",
+   "fma": 72308,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "auto": [
+     "FJ2763",
+     "FJ2764"
+    ]
+   }
+  },
+  {
+   "pid": "genioglossus",
+   "ko": "턱끝혀근",
+   "en": "genioglossus",
+   "fma": 46690,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2750"
+    ],
+    "L": [
+     "FJ2738"
+    ]
+   }
+  },
+  {
+   "pid": "tongue",
+   "ko": "혀",
+   "en": "tongue",
+   "fma": 54640,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "M": [
+     "FJ2761"
+    ]
+   }
+  },
+  {
+   "pid": "scalenus_anterior",
+   "ko": "앞목갈비근",
+   "en": "scalenus anterior",
+   "fma": 13385,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1592"
+    ],
+    "L": [
+     "FJ1570"
+    ]
+   }
+  },
+  {
+   "pid": "scalenus_medius",
+   "ko": "중간목갈비근",
+   "en": "scalenus medius",
+   "fma": 13386,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1593"
+    ],
+    "L": [
+     "FJ1571"
+    ]
+   }
+  },
+  {
+   "pid": "scalenus_posterior",
+   "ko": "뒤목갈비근",
+   "en": "scalenus posterior",
+   "fma": 13387,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1594"
+    ],
+    "L": [
+     "FJ1572"
+    ]
+   }
+  },
+  {
+   "pid": "hyoglossus",
+   "ko": "목뿔혀근",
+   "en": "hyoglossus",
+   "fma": 46691,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2751"
+    ],
+    "L": [
+     "FJ2739"
+    ]
+   }
+  },
+  {
+   "pid": "sup_constrictor",
+   "ko": "위인두수축근",
+   "en": "superior pharyngeal constrictor",
+   "fma": 46621,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2759"
+    ],
+    "L": [
+     "FJ2747"
+    ]
+   }
+  },
+  {
+   "pid": "mid_constrictor",
+   "ko": "중간인두수축근",
+   "en": "middle pharyngeal constrictor",
+   "fma": 46622,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "auto": [
+     "FJ2742",
+     "FJ2754"
+    ]
+   }
+  },
+  {
+   "pid": "inf_constrictor",
+   "ko": "아래인두수축근",
+   "en": "inferior pharyngeal constrictor",
+   "fma": 46623,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2752"
+    ],
+    "L": [
+     "FJ2740"
+    ]
+   }
+  },
+  {
+   "pid": "stylopharyngeus",
+   "ko": "붓인두근",
+   "en": "stylopharyngeus",
+   "fma": 46664,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2758"
+    ],
+    "L": [
+     "FJ2746"
+    ]
+   }
+  },
+  {
+   "pid": "palatopharyngeus",
+   "ko": "입천장인두근",
+   "en": "palatopharyngeus",
+   "fma": 46666,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2755"
+    ],
+    "L": [
+     "FJ2743"
+    ]
+   }
+  },
+  {
+   "pid": "salpingopharyngeus",
+   "ko": "귀관인두근",
+   "en": "salpingopharyngeus",
+   "fma": 46665,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2757"
+    ],
+    "L": [
+     "FJ2745"
+    ]
+   }
+  },
+  {
+   "pid": "thyroarytenoid",
+   "ko": "방패모뿔근",
+   "en": "thyro-arytenoid",
+   "fma": 46588,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2802",
+     "FJ2803"
+    ],
+    "L": [
+     "FJ2784",
+     "FJ2785"
+    ]
+   }
+  },
+  {
+   "pid": "vocalis",
+   "ko": "성대근",
+   "en": "vocalis",
+   "fma": 46591,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2806"
+    ],
+    "L": [
+     "FJ2788"
+    ]
+   }
+  },
+  {
+   "pid": "lat_cricoarytenoid",
+   "ko": "가쪽반지모뿔근",
+   "en": "lateral crico-arytenoid",
+   "fma": 46579,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2796"
+    ],
+    "L": [
+     "FJ2778"
+    ]
+   }
+  },
+  {
+   "pid": "post_cricoarytenoid",
+   "ko": "뒤반지모뿔근",
+   "en": "posterior crico-arytenoid",
+   "fma": 46576,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ2800"
+    ],
+    "L": [
+     "FJ2782"
+    ]
+   }
+  },
+  {
+   "pid": "oblique_arytenoid",
+   "ko": "빗모뿔근",
+   "en": "oblique arytenoid",
+   "fma": 46583,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "M": [
+     "FJ2780",
+     "FJ2798"
+    ]
+   }
+  },
+  {
+   "pid": "transverse_arytenoid",
+   "ko": "가로모뿔근",
+   "en": "transverse arytenoid",
+   "fma": 46582,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "M": [
+     "FJ2809"
+    ]
+   }
+  },
+  {
+   "pid": "longus_capitis",
+   "ko": "머리긴근",
+   "en": "longus capitis",
+   "fma": 46308,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1582"
+    ],
+    "L": [
+     "FJ1561"
+    ]
+   }
+  },
+  {
+   "pid": "rectus_capitis_anterior",
+   "ko": "앞머리곧은근",
+   "en": "rectus capitis anterior",
+   "fma": 46312,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1588"
+    ],
+    "L": [
+     "FJ1566"
+    ]
+   }
+  },
+  {
+   "pid": "rectus_capitis_lateralis",
+   "ko": "가쪽머리곧은근",
+   "en": "rectus capitis lateralis",
+   "fma": 46316,
+   "layer": "muscle_neck_anterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1591"
+    ],
+    "L": [
+     "FJ1569"
+    ]
+   }
+  },
+  {
+   "pid": "trapezius_desc",
+   "ko": "등세모근 내림부",
+   "en": "descending part of trapezius",
+   "fma": 32557,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1521"
+    ],
+    "L": [
+     "FJ1521M"
+    ]
+   }
+  },
+  {
+   "pid": "splenius_capitis",
+   "ko": "머리널판근",
+   "en": "splenius capitis",
+   "fma": 22653,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1545"
+    ],
+    "L": [
+     "FJ1545M"
+    ]
+   }
+  },
+  {
+   "pid": "splenius_cervicis",
+   "ko": "목널판근",
+   "en": "splenius cervicis",
+   "fma": 22681,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1546"
+    ],
+    "L": [
+     "FJ1546M"
+    ]
+   }
+  },
+  {
+   "pid": "levator_scapulae",
+   "ko": "어깨올림근",
+   "en": "levator scapulae",
+   "fma": 32519,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1532"
+    ],
+    "L": [
+     "FJ1532M"
+    ]
+   }
+  },
+  {
+   "pid": "semispinalis_capitis",
+   "ko": "머리반가시근",
+   "en": "semispinalis capitis",
+   "fma": 22830,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1538"
+    ],
+    "L": [
+     "FJ1538M"
+    ]
+   }
+  },
+  {
+   "pid": "semispinalis_cervicis",
+   "ko": "목반가시근",
+   "en": "semispinalis cervicis",
+   "fma": 22829,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1539"
+    ],
+    "L": [
+     "FJ1539M"
+    ]
+   }
+  },
+  {
+   "pid": "spinalis_cervicis",
+   "ko": "목가시근",
+   "en": "spinalis cervicis",
+   "fma": 22770,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1543"
+    ],
+    "L": [
+     "FJ1543M"
+    ]
+   }
+  },
+  {
+   "pid": "interspinales_cervicis",
+   "ko": "목가시사이근",
+   "en": "interspinales cervicis",
+   "fma": 71309,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1552"
+    ],
+    "L": [
+     "FJ1552M"
+    ]
+   }
+  },
+  {
+   "pid": "iliocostalis_cervicis",
+   "ko": "목엉덩갈비근",
+   "en": "iliocostalis cervicis",
+   "fma": 22704,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1526"
+    ],
+    "L": [
+     "FJ1526M"
+    ]
+   }
+  },
+  {
+   "pid": "rcp_major",
+   "ko": "큰뒤머리곧은근",
+   "en": "rectus capitis posterior major",
+   "fma": 32525,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1589"
+    ],
+    "L": [
+     "FJ1567"
+    ]
+   }
+  },
+  {
+   "pid": "rcp_minor",
+   "ko": "작은뒤머리곧은근",
+   "en": "rectus capitis posterior minor",
+   "fma": 32526,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1590"
+    ],
+    "L": [
+     "FJ1568"
+    ]
+   }
+  },
+  {
+   "pid": "obl_cap_sup",
+   "ko": "위머리빗근",
+   "en": "obliquus capitis superior",
+   "fma": 32527,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1585"
+    ],
+    "L": [
+     "FJ1564"
+    ]
+   }
+  },
+  {
+   "pid": "obl_cap_inf",
+   "ko": "아래머리빗근",
+   "en": "obliquus capitis inferior",
+   "fma": 32528,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1584"
+    ],
+    "L": [
+     "FJ1563"
+    ]
+   }
+  },
+  {
+   "pid": "longissimus_capitis",
+   "ko": "머리가장긴근",
+   "en": "longissimus capitis",
+   "fma": 22714,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1533"
+    ],
+    "L": [
+     "FJ1533M"
+    ]
+   }
+  },
+  {
+   "pid": "longissimus_cervicis",
+   "ko": "목가장긴근",
+   "en": "longissimus cervicis",
+   "fma": 22711,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1534"
+    ],
+    "L": [
+     "FJ1534M"
+    ]
+   }
+  },
+  {
+   "pid": "rotatores_cervicis",
+   "ko": "목돌림근",
+   "en": "rotatores cervicis",
+   "fma": 23082,
+   "layer": "muscle_neck_posterior",
+   "src": "BodyParts3D 4.0",
+   "elements": {
+    "R": [
+     "FJ1524"
+    ],
+    "L": [
+     "FJ1524M"
+    ]
+   }
+  },
+  {
+   "pid": "orbicularis_oris",
+   "ko": "입둘레근",
+   "en": "orbicularis oris",
+   "fma": 46841,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "orbicularis_oculi",
+   "ko": "눈둘레근",
+   "en": "orbicularis oculi",
+   "fma": 46779,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "corrugator",
+   "ko": "눈썹주름근",
+   "en": "corrugator supercilii",
+   "fma": 46794,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "dep_supercilii",
+   "ko": "눈썹내림근",
+   "en": "depressor supercilii",
+   "fma": 46798,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "nasalis",
+   "ko": "코근",
+   "en": "nasalis",
+   "fma": 46770,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "dep_septi",
+   "ko": "코중격내림근",
+   "en": "depressor septi nasi",
+   "fma": 46777,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "llsan",
+   "ko": "위입술콧방울올림근",
+   "en": "levator labii superioris alaeque nasi",
+   "fma": 46802,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "lls",
+   "ko": "위입술올림근",
+   "en": "levator labii superioris",
+   "fma": 46805,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "zyg_minor",
+   "ko": "작은광대근",
+   "en": "zygomaticus minor",
+   "fma": 46811,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "zyg_major",
+   "ko": "큰광대근",
+   "en": "zygomaticus major",
+   "fma": 46810,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "lao",
+   "ko": "입꼬리올림근",
+   "en": "levator anguli oris",
+   "fma": 46822,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "risorius",
+   "ko": "입꼬리당김근",
+   "en": "risorius",
+   "fma": 46838,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "dao",
+   "ko": "입꼬리내림근",
+   "en": "depressor anguli oris",
+   "fma": 46828,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "dli",
+   "ko": "아래입술내림근",
+   "en": "depressor labii inferioris",
+   "fma": 46816,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "mentalis",
+   "ko": "턱끝근",
+   "en": "mentalis",
+   "fma": 46825,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "buccinator",
+   "ko": "볼근",
+   "en": "buccinator",
+   "fma": 46834,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: BP3D 뼈면 가쪽 투사)"
+  },
+  {
+   "pid": "masseter",
+   "ko": "깨물근",
+   "en": "masseter",
+   "fma": 48996,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: BP3D 뼈면 가쪽 투사)"
+  },
+  {
+   "pid": "temporalis",
+   "ko": "관자근",
+   "en": "temporalis",
+   "fma": 49006,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: BP3D 뼈면 가쪽 투사)"
+  },
+  {
+   "pid": "medial_pterygoid",
+   "ko": "안쪽날개근",
+   "en": "medial pterygoid",
+   "fma": 49011,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: 기시·정지 기준점 방추형 관)"
+  },
+  {
+   "pid": "lateral_pterygoid",
+   "ko": "가쪽날개근",
+   "en": "lateral pterygoid",
+   "fma": 49015,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: 기시·정지 기준점 방추형 관)"
+  },
+  {
+   "pid": "lat_pteryg_tendon",
+   "ko": "가쪽날개근의 힘줄",
+   "en": "tendon of lateral pterygoid",
+   "fma": 54053,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: 기시·정지 기준점 방추형 관)"
+  },
+  {
+   "pid": "tmj_disc",
+   "ko": "턱관절 원반",
+   "en": "articular disc of temporomandibular joint",
+   "fma": 57059,
+   "layer": "muscle_face",
+   "src": "절차 생성(기준점 근사: BP3D 뼈·연골 기준점)"
+  },
+  {
+   "pid": "frontal_belly",
+   "ko": "뒤통수이마근의 이마힘살",
+   "en": "frontal belly of occipitofrontalis",
+   "fma": 46757,
+   "layer": "muscle_scalp",
+   "src": "절차 생성(기준점 근사: 머리뼈 방사 높이장)"
+  },
+  {
+   "pid": "occipital_belly",
+   "ko": "뒤통수이마근의 뒤통수힘살",
+   "en": "occipital belly of occipitofrontalis",
+   "fma": 46758,
+   "layer": "muscle_scalp",
+   "src": "절차 생성(기준점 근사: 머리뼈 방사 높이장)"
+  },
+  {
+   "pid": "epicranial_aponeurosis",
+   "ko": "머리덮개널힘줄",
+   "en": "epicranial aponeurosis",
+   "fma": 46768,
+   "layer": "muscle_scalp",
+   "src": "절차 생성(기준점 근사: 머리뼈 방사 높이장)"
+  },
+  {
+   "pid": "pericranium",
+   "ko": "머리뼈바깥막",
+   "en": "pericranium",
+   "fma": 76623,
+   "layer": "muscle_scalp",
+   "src": "절차 생성(기준점 근사: 머리뼈 방사 높이장)"
+  },
+  {
+   "pid": "temporal_fascia",
+   "ko": "관자근막",
+   "en": "temporal fascia",
+   "fma": 76863,
+   "layer": "muscle_scalp",
+   "src": "절차 생성(기준점 근사: BP3D 뼈면 가쪽 투사)"
+  },
+  {
+   "pid": "auricularis_anterior",
+   "ko": "앞귓바퀴근",
+   "en": "auricularis anterior",
+   "fma": 46856,
+   "layer": "muscle_scalp",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "auricularis_superior",
+   "ko": "위귓바퀴근",
+   "en": "auricularis superior",
+   "fma": 46855,
+   "layer": "muscle_scalp",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "auricularis_posterior",
+   "ko": "뒤귓바퀴근",
+   "en": "auricularis posterior",
+   "fma": 46857,
+   "layer": "muscle_scalp",
+   "src": "절차 생성(기준점 근사: SMPL-X 피부·BP3D 뼈 기준점)"
+  },
+  {
+   "pid": "pretracheal_fascia",
+   "ko": "기관앞막",
+   "en": "pretracheal fascia",
+   "fma": 46559,
+   "layer": "muscle_neck_anterior",
+   "src": "절차 생성(기준점 근사: BP3D 뼈·연골 기준점)"
+  },
+  {
+   "pid": "nuchal_ligament",
+   "ko": "목덜미인대",
+   "en": "nuchal ligament",
+   "fma": 13427,
+   "layer": "muscle_neck_posterior",
+   "src": "절차 생성(기준점 근사: BP3D 뼈·연골 기준점)"
+  }
+ ],
+ "expression_ribbons": {
+  "corrugator": [
+   {
+    "ctrl": [
+     [
+      -9,
+      1533
+     ],
+     [
+      -19,
+      1539
+     ],
+     [
+      -30,
+      1544
+     ],
+     [
+      -39,
+      1546
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      8,
+      3.5,
+      2.5,
+      1
+     ],
+     [
+      0.3,
+      8,
+      3.0,
+      2.5,
+      0
+     ],
+     [
+      1,
+      6,
+      1.5,
+      2.0,
+      0
+     ]
+    ]
+   }
+  ],
+  "dep_supercilii": [
+   {
+    "ctrl": [
+     [
+      -14,
+      1525
+     ],
+     [
+      -15,
+      1531
+     ],
+     [
+      -16,
+      1537
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      6,
+      1.5,
+      1.5,
+      1
+     ],
+     [
+      0.4,
+      6,
+      1.5,
+      1.5,
+      0
+     ],
+     [
+      1,
+      5,
+      1.2,
+      1.2,
+      0
+     ]
+    ],
+    "nt": 7
+   }
+  ],
+  "nasalis": [
+   {
+    "ctrl": [
+     [
+      -17,
+      1477
+     ],
+     [
+      -14,
+      1486
+     ],
+     [
+      -9,
+      1492.5
+     ],
+     [
+      -3.5,
+      1495
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      7,
+      1.2,
+      1.2,
+      1
+     ],
+     [
+      0.25,
+      8,
+      1.2,
+      1.2,
+      0
+     ],
+     [
+      1,
+      9,
+      1.1,
+      0.8,
+      0
+     ]
+    ]
+   },
+   {
+    "ctrl": [
+     [
+      -18,
+      1471
+     ],
+     [
+      -15,
+      1476
+     ],
+     [
+      -12.5,
+      1480
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      5,
+      1.3,
+      1.2,
+      1
+     ],
+     [
+      0.4,
+      5,
+      1.3,
+      1.2,
+      0
+     ],
+     [
+      1,
+      4,
+      1.2,
+      1.0,
+      0
+     ]
+    ],
+    "nt": 7
+   }
+  ],
+  "dep_septi": [
+   {
+    "ctrl": [
+     [
+      -4,
+      1464
+     ],
+     [
+      -3,
+      1470
+     ],
+     [
+      -1.9,
+      1475
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      4,
+      2.5,
+      1.5,
+      1
+     ],
+     [
+      0.5,
+      4,
+      2.0,
+      1.5,
+      0
+     ],
+     [
+      1,
+      3.5,
+      1.5,
+      1.2,
+      0
+     ]
+    ],
+    "nt": 7
+   }
+  ],
+  "llsan": [
+   {
+    "ctrl": [
+     [
+      -14,
+      1517
+     ],
+     [
+      -16.5,
+      1503
+     ],
+     [
+      -17.5,
+      1489
+     ],
+     [
+      -16,
+      1476
+     ],
+     [
+      -13.5,
+      1468
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      5,
+      1.0,
+      1.5,
+      1
+     ],
+     [
+      0.2,
+      6,
+      1.0,
+      1.5,
+      0
+     ],
+     [
+      1,
+      9,
+      1.5,
+      1.5,
+      0
+     ]
+    ]
+   }
+  ],
+  "lls": [
+   {
+    "ctrl": [
+     [
+      -29,
+      1511
+     ],
+     [
+      -26,
+      1497
+     ],
+     [
+      -22,
+      1482
+     ],
+     [
+      -19,
+      1467
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      16,
+      2.0,
+      2.0,
+      1
+     ],
+     [
+      0.25,
+      15,
+      2.0,
+      2.0,
+      0
+     ],
+     [
+      1,
+      11,
+      1.5,
+      2.0,
+      0
+     ]
+    ]
+   }
+  ],
+  "zyg_minor": [
+   {
+    "ctrl": [
+     [
+      -40,
+      1501
+     ],
+     [
+      -33,
+      1489
+     ],
+     [
+      -27,
+      1477
+     ],
+     [
+      -22.5,
+      1467
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      7,
+      2.0,
+      1.8,
+      1
+     ],
+     [
+      0.25,
+      7,
+      2.0,
+      1.8,
+      0
+     ],
+     [
+      1,
+      7,
+      1.6,
+      1.6,
+      0
+     ]
+    ]
+   }
+  ],
+  "zyg_major": [
+   {
+    "ctrl": [
+     [
+      -53,
+      1491
+     ],
+     [
+      -46,
+      1480
+     ],
+     [
+      -38,
+      1469
+     ],
+     [
+      -30,
+      1459
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      10,
+      3.0,
+      3.0,
+      1
+     ],
+     [
+      0.25,
+      10,
+      3.0,
+      3.0,
+      0
+     ],
+     [
+      1,
+      8,
+      2.5,
+      2.5,
+      0
+     ]
+    ]
+   }
+  ],
+  "lao": [
+   {
+    "ctrl": [
+     [
+      -27,
+      1495
+     ],
+     [
+      -28,
+      1482
+     ],
+     [
+      -29.5,
+      1468
+     ],
+     [
+      -30,
+      1460
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      10,
+      4.6,
+      2.0,
+      1
+     ],
+     [
+      0.3,
+      9,
+      4.2,
+      2.0,
+      0
+     ],
+     [
+      1,
+      7,
+      3.0,
+      2.0,
+      0
+     ]
+    ]
+   }
+  ],
+  "risorius": [
+   {
+    "ctrl": [
+     [
+      -62,
+      -128,
+      1460
+     ],
+     [
+      -50,
+      1459
+     ],
+     [
+      -39,
+      1458
+     ],
+     [
+      -31,
+      1457
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      8,
+      1.2,
+      1.0,
+      0
+     ],
+     [
+      1,
+      5,
+      1.2,
+      1.0,
+      0
+     ]
+    ],
+    "nt": 7
+   }
+  ],
+  "dao": [
+   {
+    "ctrl": [
+     [
+      -26,
+      1428
+     ],
+     [
+      -27,
+      1437
+     ],
+     [
+      -28.5,
+      1447
+     ],
+     [
+      -29.5,
+      1455
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      25,
+      1.5,
+      2.0,
+      1
+     ],
+     [
+      0.25,
+      20,
+      1.5,
+      2.0,
+      0
+     ],
+     [
+      1,
+      6,
+      1.5,
+      1.8,
+      0
+     ]
+    ],
+    "nt": 11
+   }
+  ],
+  "dli": [
+   {
+    "ctrl": [
+     [
+      -14,
+      1430
+     ],
+     [
+      -12,
+      1440
+     ],
+     [
+      -9,
+      1449
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      12,
+      3.0,
+      2.0,
+      1
+     ],
+     [
+      0.3,
+      13,
+      2.6,
+      2.0,
+      0
+     ],
+     [
+      1,
+      14,
+      2.0,
+      1.8,
+      0
+     ]
+    ]
+   }
+  ],
+  "mentalis": [
+   {
+    "ctrl": [
+     [
+      -5,
+      1443
+     ],
+     [
+      -5.5,
+      1436
+     ],
+     [
+      -6.5,
+      1428
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      6,
+      1.0,
+      3.0,
+      1
+     ],
+     [
+      0.6,
+      8,
+      1.0,
+      3.0,
+      0
+     ],
+     [
+      1,
+      8,
+      1.0,
+      2.5,
+      0
+     ]
+    ],
+    "nt": 7
+   }
+  ]
+ },
+ "moved_from_22594": [
+  "FJ1524",
+  "FJ1524M",
+  "FJ1526",
+  "FJ1526M",
+  "FJ1533",
+  "FJ1533M",
+  "FJ1534",
+  "FJ1534M",
+  "FJ1538",
+  "FJ1538M",
+  "FJ1539",
+  "FJ1539M",
+  "FJ1543",
+  "FJ1543M",
+  "FJ1545",
+  "FJ1545M",
+  "FJ1546",
+  "FJ1546M",
+  "FJ1561",
+  "FJ1563",
+  "FJ1564",
+  "FJ1566",
+  "FJ1567",
+  "FJ1568",
+  "FJ1569",
+  "FJ1582",
+  "FJ1584",
+  "FJ1585",
+  "FJ1588",
+  "FJ1589",
+  "FJ1590",
+  "FJ1591"
+ ],
+ "generation": {
+  "scalp": {
+   "rays": 6526,
+   "unreliable_rays": 2965,
+   "cells": {
+    "frontal": 669,
+    "occipital": 346,
+    "aponeurosis": 3083,
+    "pericranium": 3544,
+    "temporal_excluded": 2153
+   }
+  },
+  "nuchal": {
+   "z": [
+    1368.39,
+    1544.39
+   ],
+   "y_ant": [
+    -20.3,
+    -20.5,
+    -20.6,
+    -21.4,
+    -23.5,
+    -24.5,
+    -25.4,
+    -26.2,
+    -27.1,
+    -27.9,
+    -29.4,
+    -31.0,
+    -32.7,
+    -34.3,
+    -35.5,
+    -36.4,
+    -37.2,
+    -38.0,
+    -38.8,
+    -39.6,
+    -39.3,
+    -38.9,
+    -38.5,
+    -38.1,
+    -37.7,
+    -37.3,
+    -37.0,
+    -36.9,
+    -36.7,
+    -36.5,
+    -36.3,
+    -36.2,
+    -36.0,
+    -35.8,
+    -35.7,
+    -36.0,
+    -36.2,
+    -36.5,
+    -36.7,
+    -36.9,
+    -37.2,
+    -37.4,
+    -37.7,
+    -37.9,
+    -38.2,
+    -38.4,
+    -38.7,
+    -38.9,
+    -39.2,
+    -39.4,
+    -39.2,
+    -38.0,
+    -36.7,
+    -35.4,
+    -34.2,
+    -32.9,
+    -31.7,
+    -30.4,
+    -28.0,
+    -23.5,
+    -20.9,
+    -18.6,
+    -16.2,
+    -13.4,
+    -9.8,
+    -6.3,
+    -2.4,
+    0.4,
+    2.4,
+    4.3,
+    5.9,
+    7.5,
+    9.1,
+    10.7,
+    12.0,
+    13.1,
+    13.8,
+    14.4,
+    15.0,
+    15.6,
+    15.9,
+    16.3,
+    16.6,
+    16.9,
+    17.3,
+    17.6,
+    18.0,
+    18.3,
+    18.7
+   ],
+   "y_post": [
+    -18.8,
+    -19.0,
+    -19.1,
+    -18.9,
+    -18.5,
+    -18.1,
+    -17.6,
+    -17.2,
+    -16.8,
+    -16.3,
+    -17.4,
+    -19.0,
+    -20.7,
+    -22.3,
+    -23.5,
+    -24.4,
+    -25.2,
+    -26.0,
+    -26.8,
+    -27.6,
+    -27.3,
+    -26.9,
+    -26.5,
+    -26.1,
+    -25.7,
+    -25.3,
+    -25.0,
+    -24.9,
+    -24.7,
+    -24.5,
+    -24.3,
+    -24.2,
+    -24.0,
+    -23.8,
+    -23.7,
+    -24.0,
+    -24.2,
+    -24.5,
+    -24.7,
+    -24.9,
+    -25.2,
+    -25.4,
+    -36.2,
+    -36.4,
+    -36.7,
+    -36.9,
+    -37.2,
+    -37.4,
+    -37.7,
+    -37.9,
+    -37.7,
+    -36.5,
+    -35.2,
+    -33.9,
+    -32.7,
+    -31.4,
+    -30.2,
+    -28.9,
+    -26.5,
+    -11.5,
+    -8.9,
+    -6.6,
+    -4.2,
+    -1.4,
+    2.2,
+    5.7,
+    8.7,
+    9.1,
+    9.6,
+    10.0,
+    10.5,
+    10.9,
+    11.3,
+    12.2,
+    13.5,
+    14.6,
+    15.3,
+    15.9,
+    16.5,
+    17.1,
+    17.4,
+    17.8,
+    18.1,
+    18.4,
+    18.8,
+    19.1,
+    19.5,
+    19.8,
+    20.2
+   ],
+   "zs": [
+    1368.39,
+    1370.39,
+    1372.39,
+    1374.39,
+    1376.39,
+    1378.39,
+    1380.39,
+    1382.39,
+    1384.39,
+    1386.39,
+    1388.39,
+    1390.39,
+    1392.39,
+    1394.39,
+    1396.39,
+    1398.39,
+    1400.39,
+    1402.39,
+    1404.39,
+    1406.39,
+    1408.39,
+    1410.39,
+    1412.39,
+    1414.39,
+    1416.39,
+    1418.39,
+    1420.39,
+    1422.39,
+    1424.39,
+    1426.39,
+    1428.39,
+    1430.39,
+    1432.39,
+    1434.39,
+    1436.39,
+    1438.39,
+    1440.39,
+    1442.39,
+    1444.39,
+    1446.39,
+    1448.39,
+    1450.39,
+    1452.39,
+    1454.39,
+    1456.39,
+    1458.39,
+    1460.39,
+    1462.39,
+    1464.39,
+    1466.39,
+    1468.39,
+    1470.39,
+    1472.39,
+    1474.39,
+    1476.39,
+    1478.39,
+    1480.39,
+    1482.39,
+    1484.39,
+    1486.39,
+    1488.39,
+    1490.39,
+    1492.39,
+    1494.39,
+    1496.39,
+    1498.39,
+    1500.39,
+    1502.39,
+    1504.39,
+    1506.39,
+    1508.39,
+    1510.39,
+    1512.39,
+    1514.39,
+    1516.39,
+    1518.39,
+    1520.39,
+    1522.39,
+    1524.39,
+    1526.39,
+    1528.39,
+    1530.39,
+    1532.39,
+    1534.39,
+    1536.39,
+    1538.39,
+    1540.39,
+    1542.39,
+    1544.39
+   ]
+  },
+  "pretracheal": {
+   "clamped_by_infrahyoid": 117
+  },
+  "auricle": {
+   "R": {
+    "ear_front_y": -111.84420780995687,
+    "ear_back_y": -70.83043198445638,
+    "ear_top_z": 1532.6338951171874,
+    "ear_bottom_z": 1478.7909385742187
+   },
+   "L": {
+    "ear_front_y": -114.77199209391277,
+    "ear_back_y": -77.46420324503582,
+    "ear_top_z": 1538.5364016276042,
+    "ear_bottom_z": 1468.8123415690104
+   }
+  },
+  "tmj_disc": {
+   "R": {
+    "center": [
+     -44.1223,
+     -94.554,
+     1506.505380230993
+    ],
+    "gap": 0.890760461986065,
+    "thick": 0.8
+   },
+   "L": {
+    "center": [
+     43.4441,
+     -94.5644,
+     1506.566845268011
+    ],
+    "gap": 0.9336905360221863,
+    "thick": 0.8
+   }
+  },
+  "auricular_specs": {
+   "auricularis_anterior": {
+    "ctrl": [
+     [
+      -66.0,
+      -138.7719920939128,
+      1512.6743715983073
+     ],
+     [
+      -66.0,
+      -126.77199209391277,
+      1511.6743715983073
+     ],
+     [
+      -66.0,
+      -116.27199209391277,
+      1509.6743715983073
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      12,
+      1.0,
+      0.8,
+      0
+     ],
+     [
+      1,
+      5,
+      1.0,
+      0.8,
+      0
+     ]
+    ],
+    "nt": 7
+   },
+   "auricularis_superior": {
+    "ctrl": [
+     [
+      -66.0,
+      -96.1180976694743,
+      1576.5364016276042
+     ],
+     [
+      -66.0,
+      -96.1180976694743,
+      1558.5364016276042
+     ],
+     [
+      -66.0,
+      -96.1180976694743,
+      1541.0364016276042
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      32,
+      1.0,
+      0.8,
+      0
+     ],
+     [
+      1,
+      9,
+      1.0,
+      1.0,
+      0
+     ]
+    ],
+    "nt": 11
+   },
+   "auricularis_posterior": {
+    "ctrl": [
+     [
+      -66.0,
+      -57.46420324503582,
+      1497.6743715983073
+     ],
+     [
+      -66.0,
+      -67.46420324503582,
+      1500.6743715983073
+     ],
+     [
+      -66.0,
+      -75.96420324503582,
+      1503.6743715983073
+     ]
+    ],
+    "knots": [
+     [
+      0,
+      7,
+      2.0,
+      1.5,
+      1
+     ],
+     [
+      0.5,
+      6,
+      2.0,
+      1.5,
+      0
+     ],
+     [
+      1,
+      5,
+      1.6,
+      1.3,
+      0
+     ]
+    ],
+    "nt": 7
+   }
+  },
+  "bone_landmarks": {
+   "glabella": [
+    2.92,
+    -175.23,
+    1539.62
+   ],
+   "C1_spinous": [
+    -0.25,
+    -40.6,
+    1467.81
+   ],
+   "C2_spinous": [
+    -2.72,
+    -36.67,
+    1436.05
+   ],
+   "C3_spinous": [
+    1.97,
+    -38.13,
+    1419.13
+   ],
+   "C4_spinous": [
+    1.5,
+    -40.69,
+    1406.5
+   ],
+   "C5_spinous": [
+    -4.04,
+    -36.08,
+    1395.29
+   ],
+   "C6_spinous": [
+    -3.32,
+    -29.18,
+    1386.98
+   ],
+   "C7_spinous": [
+    -3.52,
+    -21.27,
+    1368.39
+   ],
+   "condyle_R": [
+    -44.12,
+    -94.55,
+    1506.06
+   ],
+   "coronoid_R": [
+    -44.7,
+    -134.76,
+    1494.36
+   ],
+   "notch_R": [
+    -47.26,
+    -109.45,
+    1476.99
+   ],
+   "gonion_R": [
+    -40.2,
+    -102.42,
+    1450.35
+   ],
+   "ramus_post_R": [
+    [
+     1452.0,
+     -101.13
+    ],
+    [
+     1456.0,
+     -98.98
+    ],
+    [
+     1460.0,
+     -98.42
+    ],
+    [
+     1464.0,
+     -97.97
+    ],
+    [
+     1468.0,
+     -97.27
+    ],
+    [
+     1472.0,
+     -98.59
+    ],
+    [
+     1476.0,
+     -96.2
+    ],
+    [
+     1480.0,
+     -96.46
+    ],
+    [
+     1484.0,
+     -94.33
+    ],
+    [
+     1488.0,
+     -93.09
+    ],
+    [
+     1492.0,
+     -91.77
+    ],
+    [
+     1496.0,
+     -90.53
+    ]
+   ],
+   "mand_low_R": [
+    [
+     -136.0,
+     1431.47
+    ],
+    [
+     -132.0,
+     1433.79
+    ],
+    [
+     -128.0,
+     1442.52
+    ],
+    [
+     -124.0,
+     1438.85
+    ],
+    [
+     -120.0,
+     1441.02
+    ],
+    [
+     -116.0,
+     1442.49
+    ],
+    [
+     -112.0,
+     1444.26
+    ],
+    [
+     -108.0,
+     1446.26
+    ],
+    [
+     -104.0,
+     1448.29
+    ]
+   ],
+   "arch_low_R": [
+    [
+     -146.0,
+     1483.39
+    ],
+    [
+     -143.0,
+     1485.08
+    ],
+    [
+     -140.0,
+     1485.8
+    ],
+    [
+     -137.0,
+     1487.66
+    ],
+    [
+     -134.0,
+     1490.48
+    ],
+    [
+     -131.0,
+     1493.49
+    ],
+    [
+     -128.0,
+     1495.52
+    ],
+    [
+     -125.0,
+     1496.09
+    ],
+    [
+     -122.0,
+     1497.02
+    ],
+    [
+     -119.0,
+     1497.71
+    ],
+    [
+     -116.0,
+     1501.05
+    ],
+    [
+     -113.0,
+     1501.89
+    ],
+    [
+     -110.0,
+     1502.42
+    ],
+    [
+     -107.0,
+     1503.05
+    ],
+    [
+     -104.0,
+     1503.4
+    ],
+    [
+     -101.0,
+     1504.11
+    ],
+    [
+     -98.0,
+     1506.22
+    ]
+   ],
+   "arch_top_R": [
+    [
+     -131.0,
+     1507.68
+    ],
+    [
+     -128.0,
+     1507.65
+    ],
+    [
+     -125.0,
+     1507.23
+    ],
+    [
+     -122.0,
+     1506.89
+    ],
+    [
+     -119.0,
+     1501.13
+    ],
+    [
+     -116.0,
+     1506.87
+    ],
+    [
+     -113.0,
+     1507.4
+    ],
+    [
+     -110.0,
+     1507.68
+    ],
+    [
+     -107.0,
+     1508.55
+    ],
+    [
+     -104.0,
+     1509.77
+    ],
+    [
+     -101.0,
+     1512.04
+    ],
+    [
+     -98.0,
+     1515.22
+    ]
+   ],
+   "arch_lat_R": [
+    -64.94,
+    -113.24,
+    1505.59
+   ],
+   "malar_R": [
+    -39.94,
+    -159.85,
+    1493.44
+   ],
+   "condyle_L": [
+    43.44,
+    -94.56,
+    1506.1
+   ],
+   "coronoid_L": [
+    43.51,
+    -134.47,
+    1494.42
+   ],
+   "notch_L": [
+    43.23,
+    -120.04,
+    1484.88
+   ],
+   "gonion_L": [
+    38.39,
+    -101.73,
+    1451.02
+   ],
+   "ramus_post_L": [
+    [
+     1452.0,
+     -100.93
+    ],
+    [
+     1456.0,
+     -99.03
+    ],
+    [
+     1460.0,
+     -98.38
+    ],
+    [
+     1464.0,
+     -98.05
+    ],
+    [
+     1468.0,
+     -97.07
+    ],
+    [
+     1472.0,
+     -98.45
+    ],
+    [
+     1476.0,
+     -95.96
+    ],
+    [
+     1480.0,
+     -95.2
+    ],
+    [
+     1484.0,
+     -94.5
+    ],
+    [
+     1488.0,
+     -93.41
+    ],
+    [
+     1492.0,
+     -91.74
+    ],
+    [
+     1496.0,
+     -90.43
+    ]
+   ],
+   "mand_low_L": [
+    [
+     -136.0,
+     1431.33
+    ],
+    [
+     -132.0,
+     1434.5
+    ],
+    [
+     -128.0,
+     1439.8
+    ],
+    [
+     -124.0,
+     1446.1
+    ],
+    [
+     -120.0,
+     1440.47
+    ],
+    [
+     -116.0,
+     1442.55
+    ],
+    [
+     -112.0,
+     1444.23
+    ],
+    [
+     -108.0,
+     1446.13
+    ],
+    [
+     -104.0,
+     1448.15
+    ]
+   ],
+   "arch_low_L": [
+    [
+     -146.0,
+     1494.37
+    ],
+    [
+     -143.0,
+     1488.47
+    ],
+    [
+     -140.0,
+     1486.19
+    ],
+    [
+     -137.0,
+     1487.27
+    ],
+    [
+     -134.0,
+     1490.4
+    ],
+    [
+     -131.0,
+     1493.66
+    ],
+    [
+     -128.0,
+     1495.1
+    ],
+    [
+     -125.0,
+     1496.11
+    ],
+    [
+     -122.0,
+     1497.11
+    ],
+    [
+     -119.0,
+     1497.72
+    ],
+    [
+     -116.0,
+     1499.46
+    ],
+    [
+     -113.0,
+     1501.22
+    ],
+    [
+     -110.0,
+     1502.5
+    ],
+    [
+     -107.0,
+     1503.2
+    ],
+    [
+     -104.0,
+     1503.24
+    ],
+    [
+     -101.0,
+     1504.04
+    ],
+    [
+     -98.0,
+     1506.34
+    ]
+   ],
+   "arch_top_L": [
+    [
+     -131.0,
+     1507.58
+    ],
+    [
+     -128.0,
+     1507.64
+    ],
+    [
+     -125.0,
+     1507.3
+    ],
+    [
+     -122.0,
+     1506.83
+    ],
+    [
+     -119.0,
+     1506.8
+    ],
+    [
+     -116.0,
+     1506.87
+    ],
+    [
+     -113.0,
+     1507.59
+    ],
+    [
+     -110.0,
+     1507.92
+    ],
+    [
+     -107.0,
+     1509.1
+    ],
+    [
+     -104.0,
+     1510.55
+    ],
+    [
+     -101.0,
+     1512.09
+    ],
+    [
+     -98.0,
+     1507.56
+    ]
+   ],
+   "arch_lat_L": [
+    63.57,
+    -117.06,
+    1504.92
+   ],
+   "malar_L": [
+    39.48,
+    -159.22,
+    1497.3
+   ],
+   "eye_c_R": [
+    -30.56,
+    -154.2,
+    1518.05
+   ],
+   "eye_c_L": [
+    29.44,
+    -154.21,
+    1517.99
+   ],
+   "mastoid_R": [
+    -44.96,
+    -64.19,
+    1486.09
+   ],
+   "mastoid_L": [
+    43.7,
+    -63.78,
+    1486.21
+   ],
+   "meatus_R": [
+    -66.39,
+    -73.0,
+    1514.1
+   ],
+   "meatus_L": [
+    65.83,
+    -72.33,
+    1515.97
+   ],
+   "front_zygproc_R": [
+    -41.46,
+    -142.32,
+    1528.41
+   ],
+   "front_zygproc_L": [
+    40.67,
+    -142.62,
+    1528.63
+   ],
+   "pteryg_plate_R": [
+    -14.01,
+    -121.4,
+    1479.0
+   ],
+   "pteryg_plate_L": [
+    12.99,
+    -121.1,
+    1478.91
+   ],
+   "zyg_lowest_R": [
+    -47.67,
+    -146.07,
+    1480.64
+   ],
+   "zyg_lowest_L": [
+    45.99,
+    -145.54,
+    1480.62
+   ],
+   "ramus_lat_R": [
+    -42.74,
+    -113.92,
+    1447.02
+   ],
+   "ramus_lat_L": [
+    41.38,
+    -114.02,
+    1446.75
+   ],
+   "menton": [
+    1.81,
+    -165.13,
+    1421.91
+   ],
+   "pogonion": [
+    -3.2,
+    -173.83,
+    1443.25
+   ],
+   "nasion": [
+    -0.88,
+    -169.59,
+    1523.6
+   ],
+   "rhinion": [
+    -7.55,
+    -184.17,
+    1501.17
+   ],
+   "ans": [
+    2.19,
+    -179.5,
+    1468.1
+   ],
+   "prosthion": [
+    3.79,
+    -173.57,
+    1464.45
+   ],
+   "inion": [
+    3.45,
+    17.79,
+    1545.49
+   ],
+   "hyoid_body": [
+    -0.49,
+    -129.0,
+    1429.74
+   ],
+   "jugular_notch": [
+    -5.48,
+    -139.86,
+    1323.31
+   ],
+   "thyroid_prominence": [
+    -0.4,
+    -122.45,
+    1406.97
+   ],
+   "opisthion_region": [
+    -3.51,
+    -38.33,
+    1482.0
+   ]
+  },
+  "skin_projection": "피부: 뼈 28 mm 넘는 면·귓바퀴 면 제외 후 머리 수직축(0,−62) 방사 광선 투영",
+  "bp3d_decimation": "요소별 QEM: 엑셀 근육 25%(400~5000면), 엑셀 외 18%(400~3000면) + Taubin 4회, 20면 미만 떠 있는 조각 제거"
+ }
+}

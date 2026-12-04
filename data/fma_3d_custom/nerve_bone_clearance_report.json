@@ -1,0 +1,4014 @@
+{
+ "date": "2026-12-03",
+ "basis": "HTML 표시 골격(skeleton_axial·upper·hand·lower·foot·teeth) 감김수 판정",
+ "margin_mm": 1.2,
+ "posterior_rami_rebuilt": [
+  "post_ramus_c8",
+  "post_ramus_t1",
+  "post_ramus_t2",
+  "post_ramus_t3",
+  "post_ramus_t4",
+  "post_ramus_t5",
+  "post_ramus_t6",
+  "post_ramus_t7",
+  "post_ramus_t9",
+  "post_ramus_t10",
+  "post_ramus_t11",
+  "post_ramus_t12",
+  "post_ramus_l1",
+  "post_ramus_l2",
+  "post_ramus_l3",
+  "post_ramus_l4",
+  "post_ramus_s1",
+  "post_ramus_s2",
+  "post_ramus_s3",
+  "post_ramus_s4",
+  "superior_gluteal_nerve",
+  "inferior_gluteal_nerve"
+ ],
+ "regions": {
+  "head_neck": {
+   "tubes": 78,
+   "spine_inside_before": "132/6593",
+   "spine_inside_after": "0/6568",
+   "verts_before": 52900,
+   "verts_after": 52700,
+   "inside_bone_before": 1073,
+   "inside_bone_after": 0,
+   "inside_bone_pct_before": 2.03,
+   "inside_bone_pct_after": 0.0,
+   "out_skin_before": 1063,
+   "out_skin_after": 13834,
+   "out_skin_pct_before": 2.01,
+   "out_skin_pct_after": 26.25,
+   "zero_radius_tubes_before": 7,
+   "collapsed_pts_pct_before": 19.9,
+   "collapsed_pts_pct_after": 1.7,
+   "tubes_bend_gt90_before": 26,
+   "tubes_bend_gt90_after": 17
+  },
+  "trunk": {
+   "tubes": 92,
+   "spine_inside_before": "166/12009",
+   "spine_inside_after": "0/12808",
+   "verts_before": 96256,
+   "verts_after": 102648,
+   "inside_bone_before": 1342,
+   "inside_bone_after": 0,
+   "inside_bone_pct_before": 1.39,
+   "inside_bone_pct_after": 0.0,
+   "out_skin_before": 616,
+   "out_skin_after": 47796,
+   "out_skin_pct_before": 0.64,
+   "out_skin_pct_after": 46.56,
+   "zero_radius_tubes_before": 9,
+   "collapsed_pts_pct_before": 26.0,
+   "collapsed_pts_pct_after": 0.8,
+   "tubes_bend_gt90_before": 32,
+   "tubes_bend_gt90_after": 7
+  },
+  "upper": {
+   "tubes": 72,
+   "spine_inside_before": "56/11428",
+   "spine_inside_after": "8/11392",
+   "verts_before": 91568,
+   "verts_after": 91280,
+   "inside_bone_before": 496,
+   "inside_bone_after": 59,
+   "inside_bone_pct_before": 0.54,
+   "inside_bone_pct_after": 0.06,
+   "out_skin_before": 1234,
+   "out_skin_after": 10967,
+   "out_skin_pct_before": 1.35,
+   "out_skin_pct_after": 12.01,
+   "zero_radius_tubes_before": 1,
+   "collapsed_pts_pct_before": 18.6,
+   "collapsed_pts_pct_after": 0.6,
+   "tubes_bend_gt90_before": 43,
+   "tubes_bend_gt90_after": 17
+  },
+  "lower": {
+   "tubes": 70,
+   "spine_inside_before": "325/16189",
+   "spine_inside_after": "0/16136",
+   "verts_before": 129652,
+   "verts_after": 129228,
+   "inside_bone_before": 2681,
+   "inside_bone_after": 0,
+   "inside_bone_pct_before": 2.07,
+   "inside_bone_pct_after": 0.0,
+   "out_skin_before": 2389,
+   "out_skin_after": 12234,
+   "out_skin_pct_before": 1.84,
+   "out_skin_pct_after": 9.47,
+   "zero_radius_tubes_before": 2,
+   "collapsed_pts_pct_before": 12.6,
+   "collapsed_pts_pct_after": 0.5,
+   "tubes_bend_gt90_before": 31,
+   "tubes_bend_gt90_after": 17
+  }
+ },
+ "nerves": [
+  {
+   "tube": "supraclavicular_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 92,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 10.93
+  },
+  {
+   "tube": "supraclavicular_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 92,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.23
+  },
+  {
+   "tube": "medial_supraclavicular_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 88,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 11.96
+  },
+  {
+   "tube": "medial_supraclavicular_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 88,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.86
+  },
+  {
+   "tube": "lateral_supraclavicular_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 88,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 7.62
+  },
+  {
+   "tube": "lateral_supraclavicular_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 88,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 7.36
+  },
+  {
+   "tube": "transverse_cervical_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 68,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.38
+  },
+  {
+   "tube": "transverse_cervical_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 68,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.22
+  },
+  {
+   "tube": "great_auricular_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 80,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 8.52
+  },
+  {
+   "tube": "great_auricular_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 80,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.48
+  },
+  {
+   "tube": "great_auricular_nerve_posterior_branch_A",
+   "region": "head_neck",
+   "spine_pts": 56,
+   "spec_inside": 7,
+   "inside_after": 0,
+   "max_shift_mm": 9.03
+  },
+  {
+   "tube": "great_auricular_nerve_posterior_branch_B",
+   "region": "head_neck",
+   "spine_pts": 56,
+   "spec_inside": 5,
+   "inside_after": 0,
+   "max_shift_mm": 8.54
+  },
+  {
+   "tube": "lesser_occipital_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 124,
+   "spec_inside": 23,
+   "inside_after": 0,
+   "max_shift_mm": 13.96
+  },
+  {
+   "tube": "lesser_occipital_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 124,
+   "spec_inside": 23,
+   "inside_after": 0,
+   "max_shift_mm": 13.15
+  },
+  {
+   "tube": "greater_occipital_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 144,
+   "spec_inside": 20,
+   "inside_after": 0,
+   "max_shift_mm": 7.09
+  },
+  {
+   "tube": "greater_occipital_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 144,
+   "spec_inside": 22,
+   "inside_after": 0,
+   "max_shift_mm": 7.07
+  },
+  {
+   "tube": "third_occipital_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 80,
+   "spec_inside": 6,
+   "inside_after": 0,
+   "max_shift_mm": 3.72
+  },
+  {
+   "tube": "third_occipital_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 80,
+   "spec_inside": 6,
+   "inside_after": 0,
+   "max_shift_mm": 3.76
+  },
+  {
+   "tube": "c7_8_dorsal_ramus_medial_branch_B",
+   "region": "head_neck",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.82
+  },
+  {
+   "tube": "accessory_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 136,
+   "spec_inside": 5,
+   "inside_after": 0,
+   "max_shift_mm": 23.94
+  },
+  {
+   "tube": "accessory_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 136,
+   "spec_inside": 5,
+   "inside_after": 0,
+   "max_shift_mm": 27.0
+  },
+  {
+   "tube": "vagus_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 152,
+   "spec_inside": 11,
+   "inside_after": 0,
+   "max_shift_mm": 11.07
+  },
+  {
+   "tube": "vagus_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 152,
+   "spec_inside": 14,
+   "inside_after": 0,
+   "max_shift_mm": 10.47
+  },
+  {
+   "tube": "glossopharyngeal_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 64,
+   "spec_inside": 12,
+   "inside_after": 0,
+   "max_shift_mm": 5.6
+  },
+  {
+   "tube": "glossopharyngeal_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 64,
+   "spec_inside": 11,
+   "inside_after": 0,
+   "max_shift_mm": 5.58
+  },
+  {
+   "tube": "hypoglossal_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 116,
+   "spec_inside": 15,
+   "inside_after": 0,
+   "max_shift_mm": 9.0
+  },
+  {
+   "tube": "hypoglossal_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 116,
+   "spec_inside": 13,
+   "inside_after": 0,
+   "max_shift_mm": 9.07
+  },
+  {
+   "tube": "lingual_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 80,
+   "spec_inside": 47,
+   "inside_after": 0,
+   "max_shift_mm": 10.67
+  },
+  {
+   "tube": "lingual_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 80,
+   "spec_inside": 54,
+   "inside_after": 0,
+   "max_shift_mm": 11.95
+  },
+  {
+   "tube": "facial_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 60,
+   "spec_inside": 43,
+   "inside_after": 0,
+   "max_shift_mm": 12.01
+  },
+  {
+   "tube": "facial_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 60,
+   "spec_inside": 42,
+   "inside_after": 0,
+   "max_shift_mm": 10.05
+  },
+  {
+   "tube": "facial_temporal_branch_A",
+   "region": "head_neck",
+   "spine_pts": 108,
+   "spec_inside": 9,
+   "inside_after": 0,
+   "max_shift_mm": 4.01
+  },
+  {
+   "tube": "facial_temporal_branch_B",
+   "region": "head_neck",
+   "spine_pts": 108,
+   "spec_inside": 12,
+   "inside_after": 0,
+   "max_shift_mm": 4.61
+  },
+  {
+   "tube": "facial_zygomatic_branch_A",
+   "region": "head_neck",
+   "spine_pts": 88,
+   "spec_inside": 25,
+   "inside_after": 0,
+   "max_shift_mm": 23.76
+  },
+  {
+   "tube": "facial_zygomatic_branch_B",
+   "region": "head_neck",
+   "spine_pts": 88,
+   "spec_inside": 4,
+   "inside_after": 0,
+   "max_shift_mm": 24.09
+  },
+  {
+   "tube": "facial_buccal_branch_A",
+   "region": "head_neck",
+   "spine_pts": 96,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.6
+  },
+  {
+   "tube": "facial_buccal_branch_B",
+   "region": "head_neck",
+   "spine_pts": 96,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.6
+  },
+  {
+   "tube": "facial_mandibular_branch_A",
+   "region": "head_neck",
+   "spine_pts": 144,
+   "spec_inside": 3,
+   "inside_after": 0,
+   "max_shift_mm": 12.1
+  },
+  {
+   "tube": "facial_mandibular_branch_B",
+   "region": "head_neck",
+   "spine_pts": 144,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.13
+  },
+  {
+   "tube": "facial_cervical_branch_A",
+   "region": "head_neck",
+   "spine_pts": 100,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.0
+  },
+  {
+   "tube": "facial_cervical_branch_B",
+   "region": "head_neck",
+   "spine_pts": 100,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 16.53
+  },
+  {
+   "tube": "posterior_auricular_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 60,
+   "spec_inside": 52,
+   "inside_after": 0,
+   "max_shift_mm": 8.9
+  },
+  {
+   "tube": "posterior_auricular_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 60,
+   "spec_inside": 55,
+   "inside_after": 0,
+   "max_shift_mm": 9.42
+  },
+  {
+   "tube": "masseteric_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 56,
+   "spec_inside": 25,
+   "inside_after": 0,
+   "max_shift_mm": 5.65
+  },
+  {
+   "tube": "masseteric_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 56,
+   "spec_inside": 25,
+   "inside_after": 0,
+   "max_shift_mm": 5.94
+  },
+  {
+   "tube": "buccal_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 76,
+   "spec_inside": 9,
+   "inside_after": 0,
+   "max_shift_mm": 8.92
+  },
+  {
+   "tube": "buccal_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 76,
+   "spec_inside": 9,
+   "inside_after": 0,
+   "max_shift_mm": 12.83
+  },
+  {
+   "tube": "mental_nerve_mental_branch_A",
+   "region": "head_neck",
+   "spine_pts": 44,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.1
+  },
+  {
+   "tube": "mental_nerve_mental_branch_B",
+   "region": "head_neck",
+   "spine_pts": 44,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.88
+  },
+  {
+   "tube": "mental_nerve_inferior_labial_branch_A",
+   "region": "head_neck",
+   "spine_pts": 44,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.43
+  },
+  {
+   "tube": "mental_nerve_inferior_labial_branch_B",
+   "region": "head_neck",
+   "spine_pts": 44,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.7
+  },
+  {
+   "tube": "infraorbital_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 76,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 20.04
+  },
+  {
+   "tube": "infraorbital_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 76,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 18.41
+  },
+  {
+   "tube": "infraorbital_superior_labial_branch_A",
+   "region": "head_neck",
+   "spine_pts": 60,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.44
+  },
+  {
+   "tube": "infraorbital_superior_labial_branch_B",
+   "region": "head_neck",
+   "spine_pts": 60,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.53
+  },
+  {
+   "tube": "infraorbital_external_nasal_branch_A",
+   "region": "head_neck",
+   "spine_pts": 60,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.09
+  },
+  {
+   "tube": "infraorbital_external_nasal_branch_B",
+   "region": "head_neck",
+   "spine_pts": 60,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.55
+  },
+  {
+   "tube": "supraorbital_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 136,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 7.28
+  },
+  {
+   "tube": "supraorbital_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 136,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 7.33
+  },
+  {
+   "tube": "supratrochlear_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 80,
+   "spec_inside": 27,
+   "inside_after": 0,
+   "max_shift_mm": 10.71
+  },
+  {
+   "tube": "supratrochlear_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 80,
+   "spec_inside": 28,
+   "inside_after": 0,
+   "max_shift_mm": 10.75
+  },
+  {
+   "tube": "infratrochlear_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 44,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 10.13
+  },
+  {
+   "tube": "infratrochlear_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 44,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 10.56
+  },
+  {
+   "tube": "nasociliary_palpebral_branch_A",
+   "region": "head_neck",
+   "spine_pts": 44,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 7.19
+  },
+  {
+   "tube": "nasociliary_palpebral_branch_B",
+   "region": "head_neck",
+   "spine_pts": 44,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 7.08
+  },
+  {
+   "tube": "zygomaticotemporal_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 100,
+   "spec_inside": 19,
+   "inside_after": 0,
+   "max_shift_mm": 21.12
+  },
+  {
+   "tube": "zygomaticotemporal_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 100,
+   "spec_inside": 13,
+   "inside_after": 0,
+   "max_shift_mm": 21.94
+  },
+  {
+   "tube": "maxillary_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 76,
+   "spec_inside": 27,
+   "inside_after": 0,
+   "max_shift_mm": 22.7
+  },
+  {
+   "tube": "maxillary_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 76,
+   "spec_inside": 22,
+   "inside_after": 0,
+   "max_shift_mm": 23.59
+  },
+  {
+   "tube": "auriculotemporal_nerve_A",
+   "region": "head_neck",
+   "spine_pts": 128,
+   "spec_inside": 21,
+   "inside_after": 0,
+   "max_shift_mm": 13.0
+  },
+  {
+   "tube": "auriculotemporal_nerve_B",
+   "region": "head_neck",
+   "spine_pts": 128,
+   "spec_inside": 14,
+   "inside_after": 0,
+   "max_shift_mm": 10.63
+  },
+  {
+   "tube": "auriculotemporal_frontal_branch_B",
+   "region": "head_neck",
+   "spine_pts": 96,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.16
+  },
+  {
+   "tube": "intercostal_n_1_A",
+   "region": "trunk",
+   "spine_pts": 272,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 27.47
+  },
+  {
+   "tube": "intercostal_n_1_B",
+   "region": "trunk",
+   "spine_pts": 272,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.49
+  },
+  {
+   "tube": "intercostal_n_2_A",
+   "region": "trunk",
+   "spine_pts": 292,
+   "spec_inside": 10,
+   "inside_after": 0,
+   "max_shift_mm": 16.54
+  },
+  {
+   "tube": "intercostal_n_2_B",
+   "region": "trunk",
+   "spine_pts": 292,
+   "spec_inside": 10,
+   "inside_after": 0,
+   "max_shift_mm": 8.21
+  },
+  {
+   "tube": "intercostal_n_3_A",
+   "region": "trunk",
+   "spine_pts": 292,
+   "spec_inside": 5,
+   "inside_after": 0,
+   "max_shift_mm": 10.24
+  },
+  {
+   "tube": "intercostal_n_3_B",
+   "region": "trunk",
+   "spine_pts": 292,
+   "spec_inside": 6,
+   "inside_after": 0,
+   "max_shift_mm": 10.52
+  },
+  {
+   "tube": "intercostal_n_4_A",
+   "region": "trunk",
+   "spine_pts": 292,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 8.94
+  },
+  {
+   "tube": "intercostal_n_4_B",
+   "region": "trunk",
+   "spine_pts": 292,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 9.29
+  },
+  {
+   "tube": "intercostal_n_5_A",
+   "region": "trunk",
+   "spine_pts": 292,
+   "spec_inside": 7,
+   "inside_after": 0,
+   "max_shift_mm": 6.58
+  },
+  {
+   "tube": "intercostal_n_5_B",
+   "region": "trunk",
+   "spine_pts": 292,
+   "spec_inside": 3,
+   "inside_after": 0,
+   "max_shift_mm": 8.79
+  },
+  {
+   "tube": "intercostal_n_6_A",
+   "region": "trunk",
+   "spine_pts": 288,
+   "spec_inside": 40,
+   "inside_after": 0,
+   "max_shift_mm": 6.01
+  },
+  {
+   "tube": "intercostal_n_6_B",
+   "region": "trunk",
+   "spine_pts": 288,
+   "spec_inside": 56,
+   "inside_after": 0,
+   "max_shift_mm": 7.46
+  },
+  {
+   "tube": "intercostal_n_7_A",
+   "region": "trunk",
+   "spine_pts": 292,
+   "spec_inside": 1,
+   "inside_after": 0,
+   "max_shift_mm": 7.35
+  },
+  {
+   "tube": "intercostal_n_7_B",
+   "region": "trunk",
+   "spine_pts": 292,
+   "spec_inside": 1,
+   "inside_after": 0,
+   "max_shift_mm": 7.51
+  },
+  {
+   "tube": "intercostal_n_8_A",
+   "region": "trunk",
+   "spine_pts": 284,
+   "spec_inside": 14,
+   "inside_after": 0,
+   "max_shift_mm": 8.72
+  },
+  {
+   "tube": "intercostal_n_8_B",
+   "region": "trunk",
+   "spine_pts": 284,
+   "spec_inside": 22,
+   "inside_after": 0,
+   "max_shift_mm": 8.39
+  },
+  {
+   "tube": "intercostal_n_9_A",
+   "region": "trunk",
+   "spine_pts": 280,
+   "spec_inside": 38,
+   "inside_after": 0,
+   "max_shift_mm": 7.08
+  },
+  {
+   "tube": "intercostal_n_9_B",
+   "region": "trunk",
+   "spine_pts": 280,
+   "spec_inside": 18,
+   "inside_after": 0,
+   "max_shift_mm": 8.05
+  },
+  {
+   "tube": "intercostal_n_10_A",
+   "region": "trunk",
+   "spine_pts": 280,
+   "spec_inside": 4,
+   "inside_after": 0,
+   "max_shift_mm": 9.29
+  },
+  {
+   "tube": "intercostal_n_10_B",
+   "region": "trunk",
+   "spine_pts": 280,
+   "spec_inside": 3,
+   "inside_after": 0,
+   "max_shift_mm": 14.68
+  },
+  {
+   "tube": "intercostal_n_11_A",
+   "region": "trunk",
+   "spine_pts": 272,
+   "spec_inside": 39,
+   "inside_after": 0,
+   "max_shift_mm": 7.1
+  },
+  {
+   "tube": "intercostal_n_11_B",
+   "region": "trunk",
+   "spine_pts": 272,
+   "spec_inside": 24,
+   "inside_after": 0,
+   "max_shift_mm": 10.12
+  },
+  {
+   "tube": "subcostal_n_A",
+   "region": "trunk",
+   "spine_pts": 268,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.55
+  },
+  {
+   "tube": "subcostal_n_B",
+   "region": "trunk",
+   "spine_pts": 268,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.69
+  },
+  {
+   "tube": "iliohypogastric_n_A",
+   "region": "trunk",
+   "spine_pts": 276,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 8.5
+  },
+  {
+   "tube": "iliohypogastric_n_B",
+   "region": "trunk",
+   "spine_pts": 276,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 8.22
+  },
+  {
+   "tube": "ilioinguinal_n_A",
+   "region": "trunk",
+   "spine_pts": 276,
+   "spec_inside": 18,
+   "inside_after": 0,
+   "max_shift_mm": 5.02
+  },
+  {
+   "tube": "ilioinguinal_n_B",
+   "region": "trunk",
+   "spine_pts": 276,
+   "spec_inside": 16,
+   "inside_after": 0,
+   "max_shift_mm": 4.95
+  },
+  {
+   "tube": "post_ramus_c8_A",
+   "region": "trunk",
+   "spine_pts": 56,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.88
+  },
+  {
+   "tube": "post_ramus_c8_B",
+   "region": "trunk",
+   "spine_pts": 56,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 8.19
+  },
+  {
+   "tube": "post_ramus_t1_A",
+   "region": "trunk",
+   "spine_pts": 72,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.64
+  },
+  {
+   "tube": "post_ramus_t1_B",
+   "region": "trunk",
+   "spine_pts": 72,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.65
+  },
+  {
+   "tube": "post_ramus_t2_A",
+   "region": "trunk",
+   "spine_pts": 124,
+   "spec_inside": 12,
+   "inside_after": 0,
+   "max_shift_mm": 4.24
+  },
+  {
+   "tube": "post_ramus_t2_B",
+   "region": "trunk",
+   "spine_pts": 124,
+   "spec_inside": 16,
+   "inside_after": 0,
+   "max_shift_mm": 5.38
+  },
+  {
+   "tube": "post_ramus_t3_A",
+   "region": "trunk",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.95
+  },
+  {
+   "tube": "post_ramus_t3_B",
+   "region": "trunk",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 7.89
+  },
+  {
+   "tube": "post_ramus_t4_A",
+   "region": "trunk",
+   "spine_pts": 48,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.94
+  },
+  {
+   "tube": "post_ramus_t4_B",
+   "region": "trunk",
+   "spine_pts": 48,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.96
+  },
+  {
+   "tube": "post_ramus_t5_A",
+   "region": "trunk",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.18
+  },
+  {
+   "tube": "post_ramus_t5_B",
+   "region": "trunk",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.18
+  },
+  {
+   "tube": "post_ramus_t6_A",
+   "region": "trunk",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.42
+  },
+  {
+   "tube": "post_ramus_t6_B",
+   "region": "trunk",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.78
+  },
+  {
+   "tube": "post_ramus_t7_A",
+   "region": "trunk",
+   "spine_pts": 56,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.3
+  },
+  {
+   "tube": "post_ramus_t7_B",
+   "region": "trunk",
+   "spine_pts": 56,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.3
+  },
+  {
+   "tube": "post_ramus_t9_A",
+   "region": "trunk",
+   "spine_pts": 64,
+   "spec_inside": 7,
+   "inside_after": 0,
+   "max_shift_mm": 3.59
+  },
+  {
+   "tube": "post_ramus_t9_B",
+   "region": "trunk",
+   "spine_pts": 64,
+   "spec_inside": 8,
+   "inside_after": 0,
+   "max_shift_mm": 7.95
+  },
+  {
+   "tube": "post_ramus_t12_A",
+   "region": "trunk",
+   "spine_pts": 64,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.51
+  },
+  {
+   "tube": "post_ramus_t12_B",
+   "region": "trunk",
+   "spine_pts": 64,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.59
+  },
+  {
+   "tube": "post_ramus_l2_A",
+   "region": "trunk",
+   "spine_pts": 68,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.11
+  },
+  {
+   "tube": "post_ramus_l2_B",
+   "region": "trunk",
+   "spine_pts": 68,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.11
+  },
+  {
+   "tube": "post_ramus_l3_A",
+   "region": "trunk",
+   "spine_pts": 72,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.26
+  },
+  {
+   "tube": "post_ramus_l3_B",
+   "region": "trunk",
+   "spine_pts": 72,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.35
+  },
+  {
+   "tube": "post_ramus_l4_A",
+   "region": "trunk",
+   "spine_pts": 64,
+   "spec_inside": 11,
+   "inside_after": 0,
+   "max_shift_mm": 10.83
+  },
+  {
+   "tube": "post_ramus_l4_B",
+   "region": "trunk",
+   "spine_pts": 64,
+   "spec_inside": 10,
+   "inside_after": 0,
+   "max_shift_mm": 10.28
+  },
+  {
+   "tube": "post_ramus_s1_B",
+   "region": "trunk",
+   "spine_pts": 60,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.19
+  },
+  {
+   "tube": "post_ramus_s2_B",
+   "region": "trunk",
+   "spine_pts": 60,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.57
+  },
+  {
+   "tube": "sacral_n_A",
+   "region": "trunk",
+   "spine_pts": 92,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.58
+  },
+  {
+   "tube": "sacral_n_B",
+   "region": "trunk",
+   "spine_pts": 92,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.58
+  },
+  {
+   "tube": "perforating_cutaneous_n_A",
+   "region": "trunk",
+   "spine_pts": 84,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.81
+  },
+  {
+   "tube": "perforating_cutaneous_n_B",
+   "region": "trunk",
+   "spine_pts": 84,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.81
+  },
+  {
+   "tube": "anococcygeal_n_A",
+   "region": "trunk",
+   "spine_pts": 48,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.28
+  },
+  {
+   "tube": "anococcygeal_n_B",
+   "region": "trunk",
+   "spine_pts": 48,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.28
+  },
+  {
+   "tube": "thoracodorsal_n_A",
+   "region": "trunk",
+   "spine_pts": 188,
+   "spec_inside": 39,
+   "inside_after": 0,
+   "max_shift_mm": 5.02
+  },
+  {
+   "tube": "thoracodorsal_n_B",
+   "region": "trunk",
+   "spine_pts": 188,
+   "spec_inside": 22,
+   "inside_after": 0,
+   "max_shift_mm": 4.93
+  },
+  {
+   "tube": "lower_subscapular_n_A",
+   "region": "trunk",
+   "spine_pts": 92,
+   "spec_inside": 11,
+   "inside_after": 0,
+   "max_shift_mm": 6.11
+  },
+  {
+   "tube": "lower_subscapular_n_B",
+   "region": "trunk",
+   "spine_pts": 92,
+   "spec_inside": 9,
+   "inside_after": 0,
+   "max_shift_mm": 6.01
+  },
+  {
+   "tube": "suprascapular_n_A",
+   "region": "trunk",
+   "spine_pts": 76,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.51
+  },
+  {
+   "tube": "suprascapular_n_B",
+   "region": "trunk",
+   "spine_pts": 76,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.89
+  },
+  {
+   "tube": "dorsal_scapular_n_A",
+   "region": "trunk",
+   "spine_pts": 136,
+   "spec_inside": 11,
+   "inside_after": 0,
+   "max_shift_mm": 7.19
+  },
+  {
+   "tube": "dorsal_scapular_n_B",
+   "region": "trunk",
+   "spine_pts": 136,
+   "spec_inside": 11,
+   "inside_after": 0,
+   "max_shift_mm": 6.9
+  },
+  {
+   "tube": "phrenic_n_A",
+   "region": "trunk",
+   "spine_pts": 240,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.6
+  },
+  {
+   "tube": "phrenic_n_B",
+   "region": "trunk",
+   "spine_pts": 240,
+   "spec_inside": 2,
+   "inside_after": 0,
+   "max_shift_mm": 3.54
+  },
+  {
+   "tube": "oculomotor_n_A",
+   "region": "trunk",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.41
+  },
+  {
+   "tube": "oculomotor_n_B",
+   "region": "trunk",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.41
+  },
+  {
+   "tube": "masseteric_n_A",
+   "region": "trunk",
+   "spine_pts": 44,
+   "spec_inside": 13,
+   "inside_after": 0,
+   "max_shift_mm": 7.6
+  },
+  {
+   "tube": "masseteric_n_B",
+   "region": "trunk",
+   "spine_pts": 44,
+   "spec_inside": 10,
+   "inside_after": 0,
+   "max_shift_mm": 7.16
+  },
+  {
+   "tube": "brachial_plexus_A",
+   "region": "upper",
+   "spine_pts": 140,
+   "spec_inside": 16,
+   "inside_after": 0,
+   "max_shift_mm": 5.23
+  },
+  {
+   "tube": "brachial_plexus_B",
+   "region": "upper",
+   "spine_pts": 140,
+   "spec_inside": 17,
+   "inside_after": 0,
+   "max_shift_mm": 5.72
+  },
+  {
+   "tube": "lateral_pectoral_nerve_A",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.72
+  },
+  {
+   "tube": "lateral_pectoral_nerve_B",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.9
+  },
+  {
+   "tube": "medial_pectoral_nerve_B",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.34
+  },
+  {
+   "tube": "long_thoracic_nerve_B",
+   "region": "upper",
+   "spine_pts": 144,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.05
+  },
+  {
+   "tube": "subclavian_nerve_A",
+   "region": "upper",
+   "spine_pts": 56,
+   "spec_inside": 16,
+   "inside_after": 0,
+   "max_shift_mm": 23.03
+  },
+  {
+   "tube": "subclavian_nerve_B",
+   "region": "upper",
+   "spine_pts": 56,
+   "spec_inside": 16,
+   "inside_after": 0,
+   "max_shift_mm": 6.73
+  },
+  {
+   "tube": "intercostal_nerves_t2_t4_A",
+   "region": "upper",
+   "spine_pts": 132,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.18
+  },
+  {
+   "tube": "intercostal_nerves_t2_t4_B",
+   "region": "upper",
+   "spine_pts": 132,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.85
+  },
+  {
+   "tube": "intercostobrachial_nerve_B",
+   "region": "upper",
+   "spine_pts": 96,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.51
+  },
+  {
+   "tube": "axillary_nerve_A",
+   "region": "upper",
+   "spine_pts": 68,
+   "spec_inside": 35,
+   "inside_after": 0,
+   "max_shift_mm": 15.04
+  },
+  {
+   "tube": "axillary_nerve_B",
+   "region": "upper",
+   "spine_pts": 68,
+   "spec_inside": 35,
+   "inside_after": 0,
+   "max_shift_mm": 15.0
+  },
+  {
+   "tube": "superior_lateral_brachial_cutaneous_nerve_A",
+   "region": "upper",
+   "spine_pts": 72,
+   "spec_inside": 7,
+   "inside_after": 0,
+   "max_shift_mm": 4.36
+  },
+  {
+   "tube": "superior_lateral_brachial_cutaneous_nerve_B",
+   "region": "upper",
+   "spine_pts": 72,
+   "spec_inside": 7,
+   "inside_after": 0,
+   "max_shift_mm": 4.39
+  },
+  {
+   "tube": "musculocutaneous_nerve_A",
+   "region": "upper",
+   "spine_pts": 252,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.86
+  },
+  {
+   "tube": "musculocutaneous_nerve_B",
+   "region": "upper",
+   "spine_pts": 252,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.85
+  },
+  {
+   "tube": "lateral_antebrachial_cutaneous_nerve_A",
+   "region": "upper",
+   "spine_pts": 236,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.44
+  },
+  {
+   "tube": "medial_brachial_cutaneous_nerve_A",
+   "region": "upper",
+   "spine_pts": 192,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.9
+  },
+  {
+   "tube": "medial_brachial_cutaneous_nerve_B",
+   "region": "upper",
+   "spine_pts": 192,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.89
+  },
+  {
+   "tube": "medial_antebrachial_cutaneous_nerve_A",
+   "region": "upper",
+   "spine_pts": 460,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.76
+  },
+  {
+   "tube": "medial_antebrachial_cutaneous_nerve_B",
+   "region": "upper",
+   "spine_pts": 460,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.85
+  },
+  {
+   "tube": "posterior_cutaneous_c7_c8_A",
+   "region": "upper",
+   "spine_pts": 160,
+   "spec_inside": 61,
+   "inside_after": 0,
+   "max_shift_mm": 9.2
+  },
+  {
+   "tube": "posterior_cutaneous_c7_c8_B",
+   "region": "upper",
+   "spine_pts": 160,
+   "spec_inside": 61,
+   "inside_after": 0,
+   "max_shift_mm": 9.75
+  },
+  {
+   "tube": "radial_nerve_A",
+   "region": "upper",
+   "spine_pts": 268,
+   "spec_inside": 84,
+   "inside_after": 0,
+   "max_shift_mm": 18.84
+  },
+  {
+   "tube": "radial_nerve_B",
+   "region": "upper",
+   "spine_pts": 268,
+   "spec_inside": 86,
+   "inside_after": 0,
+   "max_shift_mm": 21.28
+  },
+  {
+   "tube": "posterior_brachial_cutaneous_nerve_A",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 14.5
+  },
+  {
+   "tube": "posterior_brachial_cutaneous_nerve_B",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 16.68
+  },
+  {
+   "tube": "inferior_lateral_brachial_cutaneous_nerve_A",
+   "region": "upper",
+   "spine_pts": 104,
+   "spec_inside": 52,
+   "inside_after": 0,
+   "max_shift_mm": 14.51
+  },
+  {
+   "tube": "inferior_lateral_brachial_cutaneous_nerve_B",
+   "region": "upper",
+   "spine_pts": 104,
+   "spec_inside": 55,
+   "inside_after": 0,
+   "max_shift_mm": 16.79
+  },
+  {
+   "tube": "posterior_antebrachial_cutaneous_nerve_A",
+   "region": "upper",
+   "spine_pts": 288,
+   "spec_inside": 121,
+   "inside_after": 4,
+   "max_shift_mm": 8.48
+  },
+  {
+   "tube": "posterior_antebrachial_cutaneous_nerve_B",
+   "region": "upper",
+   "spine_pts": 288,
+   "spec_inside": 92,
+   "inside_after": 4,
+   "max_shift_mm": 8.55
+  },
+  {
+   "tube": "superficial_branch_radial_nerve_A",
+   "region": "upper",
+   "spine_pts": 252,
+   "spec_inside": 35,
+   "inside_after": 0,
+   "max_shift_mm": 8.93
+  },
+  {
+   "tube": "superficial_branch_radial_nerve_B",
+   "region": "upper",
+   "spine_pts": 252,
+   "spec_inside": 35,
+   "inside_after": 0,
+   "max_shift_mm": 9.22
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial_A",
+   "region": "upper",
+   "spine_pts": 120,
+   "spec_inside": 32,
+   "inside_after": 0,
+   "max_shift_mm": 14.12
+  },
+  {
+   "tube": "dorsal_digital_nerves_radial_B",
+   "region": "upper",
+   "spine_pts": 120,
+   "spec_inside": 32,
+   "inside_after": 0,
+   "max_shift_mm": 14.0
+  },
+  {
+   "tube": "deep_branch_radial_nerve_A",
+   "region": "upper",
+   "spine_pts": 180,
+   "spec_inside": 43,
+   "inside_after": 0,
+   "max_shift_mm": 14.03
+  },
+  {
+   "tube": "deep_branch_radial_nerve_B",
+   "region": "upper",
+   "spine_pts": 180,
+   "spec_inside": 26,
+   "inside_after": 0,
+   "max_shift_mm": 14.76
+  },
+  {
+   "tube": "median_nerve_A",
+   "region": "upper",
+   "spine_pts": 476,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.76
+  },
+  {
+   "tube": "median_nerve_B",
+   "region": "upper",
+   "spine_pts": 476,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.85
+  },
+  {
+   "tube": "anterior_interosseous_nerve_A",
+   "region": "upper",
+   "spine_pts": 176,
+   "spec_inside": 35,
+   "inside_after": 0,
+   "max_shift_mm": 7.82
+  },
+  {
+   "tube": "anterior_interosseous_nerve_B",
+   "region": "upper",
+   "spine_pts": 176,
+   "spec_inside": 31,
+   "inside_after": 0,
+   "max_shift_mm": 6.56
+  },
+  {
+   "tube": "palmar_cutaneous_branch_median_A",
+   "region": "upper",
+   "spine_pts": 96,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.69
+  },
+  {
+   "tube": "palmar_cutaneous_branch_median_B",
+   "region": "upper",
+   "spine_pts": 96,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.7
+  },
+  {
+   "tube": "recurrent_branch_median_A",
+   "region": "upper",
+   "spine_pts": 72,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.11
+  },
+  {
+   "tube": "recurrent_branch_median_B",
+   "region": "upper",
+   "spine_pts": 72,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.39
+  },
+  {
+   "tube": "common_palmar_digital_median_A",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 4,
+   "inside_after": 0,
+   "max_shift_mm": 6.46
+  },
+  {
+   "tube": "common_palmar_digital_median_B",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 5,
+   "inside_after": 0,
+   "max_shift_mm": 5.16
+  },
+  {
+   "tube": "proper_palmar_digital_median_A",
+   "region": "upper",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.53
+  },
+  {
+   "tube": "proper_palmar_digital_median_B",
+   "region": "upper",
+   "spine_pts": 52,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.53
+  },
+  {
+   "tube": "ulnar_nerve_A",
+   "region": "upper",
+   "spine_pts": 468,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.79
+  },
+  {
+   "tube": "ulnar_nerve_B",
+   "region": "upper",
+   "spine_pts": 468,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.18
+  },
+  {
+   "tube": "dorsal_branch_ulnar_A",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 80,
+   "inside_after": 0,
+   "max_shift_mm": 9.75
+  },
+  {
+   "tube": "dorsal_branch_ulnar_B",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 79,
+   "inside_after": 0,
+   "max_shift_mm": 10.1
+  },
+  {
+   "tube": "dorsal_digital_ulnar_A",
+   "region": "upper",
+   "spine_pts": 92,
+   "spec_inside": 28,
+   "inside_after": 0,
+   "max_shift_mm": 6.73
+  },
+  {
+   "tube": "dorsal_digital_ulnar_B",
+   "region": "upper",
+   "spine_pts": 92,
+   "spec_inside": 28,
+   "inside_after": 0,
+   "max_shift_mm": 6.55
+  },
+  {
+   "tube": "palmar_branch_ulnar_A",
+   "region": "upper",
+   "spine_pts": 84,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.53
+  },
+  {
+   "tube": "palmar_branch_ulnar_B",
+   "region": "upper",
+   "spine_pts": 84,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.53
+  },
+  {
+   "tube": "superficial_branch_ulnar_A",
+   "region": "upper",
+   "spine_pts": 64,
+   "spec_inside": 9,
+   "inside_after": 0,
+   "max_shift_mm": 4.07
+  },
+  {
+   "tube": "superficial_branch_ulnar_B",
+   "region": "upper",
+   "spine_pts": 64,
+   "spec_inside": 9,
+   "inside_after": 0,
+   "max_shift_mm": 4.25
+  },
+  {
+   "tube": "common_palmar_digital_ulnar_A",
+   "region": "upper",
+   "spine_pts": 72,
+   "spec_inside": 5,
+   "inside_after": 0,
+   "max_shift_mm": 3.82
+  },
+  {
+   "tube": "common_palmar_digital_ulnar_B",
+   "region": "upper",
+   "spine_pts": 72,
+   "spec_inside": 5,
+   "inside_after": 0,
+   "max_shift_mm": 4.78
+  },
+  {
+   "tube": "deep_branch_ulnar_A",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.51
+  },
+  {
+   "tube": "deep_branch_ulnar_B",
+   "region": "upper",
+   "spine_pts": 112,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.26
+  },
+  {
+   "tube": "misc_nonupper_entries_A",
+   "region": "upper",
+   "spine_pts": 108,
+   "spec_inside": 8,
+   "inside_after": 0,
+   "max_shift_mm": 6.04
+  },
+  {
+   "tube": "misc_nonupper_entries_B",
+   "region": "upper",
+   "spine_pts": 108,
+   "spec_inside": 9,
+   "inside_after": 0,
+   "max_shift_mm": 8.22
+  },
+  {
+   "tube": "genitofemoral_nerve_A",
+   "region": "lower",
+   "spine_pts": 132,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.17
+  },
+  {
+   "tube": "genitofemoral_nerve_B",
+   "region": "lower",
+   "spine_pts": 132,
+   "spec_inside": 8,
+   "inside_after": 0,
+   "max_shift_mm": 2.4
+  },
+  {
+   "tube": "lateral_femoral_cutaneous_nerve_A",
+   "region": "lower",
+   "spine_pts": 356,
+   "spec_inside": 20,
+   "inside_after": 0,
+   "max_shift_mm": 6.69
+  },
+  {
+   "tube": "lateral_femoral_cutaneous_nerve_B",
+   "region": "lower",
+   "spine_pts": 356,
+   "spec_inside": 19,
+   "inside_after": 0,
+   "max_shift_mm": 9.6
+  },
+  {
+   "tube": "femoral_nerve_B",
+   "region": "lower",
+   "spine_pts": 144,
+   "spec_inside": 6,
+   "inside_after": 0,
+   "max_shift_mm": 4.38
+  },
+  {
+   "tube": "femoral_muscular_branch_A",
+   "region": "lower",
+   "spine_pts": 192,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.3
+  },
+  {
+   "tube": "femoral_muscular_branch_B",
+   "region": "lower",
+   "spine_pts": 192,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 8.37
+  },
+  {
+   "tube": "femoral_anterior_cutaneous_branch_A",
+   "region": "lower",
+   "spine_pts": 284,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.98
+  },
+  {
+   "tube": "femoral_anterior_cutaneous_branch_B",
+   "region": "lower",
+   "spine_pts": 284,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 11.72
+  },
+  {
+   "tube": "saphenous_nerve_A",
+   "region": "lower",
+   "spine_pts": 876,
+   "spec_inside": 238,
+   "inside_after": 0,
+   "max_shift_mm": 34.09
+  },
+  {
+   "tube": "saphenous_nerve_B",
+   "region": "lower",
+   "spine_pts": 876,
+   "spec_inside": 228,
+   "inside_after": 0,
+   "max_shift_mm": 35.54
+  },
+  {
+   "tube": "saphenous_infrapatellar_branch_A",
+   "region": "lower",
+   "spine_pts": 88,
+   "spec_inside": 15,
+   "inside_after": 0,
+   "max_shift_mm": 19.74
+  },
+  {
+   "tube": "saphenous_infrapatellar_branch_B",
+   "region": "lower",
+   "spine_pts": 88,
+   "spec_inside": 15,
+   "inside_after": 0,
+   "max_shift_mm": 25.83
+  },
+  {
+   "tube": "saphenous_medial_crural_cutaneous_A",
+   "region": "lower",
+   "spine_pts": 276,
+   "spec_inside": 53,
+   "inside_after": 0,
+   "max_shift_mm": 30.92
+  },
+  {
+   "tube": "saphenous_medial_crural_cutaneous_B",
+   "region": "lower",
+   "spine_pts": 276,
+   "spec_inside": 56,
+   "inside_after": 0,
+   "max_shift_mm": 31.75
+  },
+  {
+   "tube": "obturator_nerve_A",
+   "region": "lower",
+   "spine_pts": 156,
+   "spec_inside": 6,
+   "inside_after": 0,
+   "max_shift_mm": 5.59
+  },
+  {
+   "tube": "obturator_nerve_B",
+   "region": "lower",
+   "spine_pts": 156,
+   "spec_inside": 8,
+   "inside_after": 0,
+   "max_shift_mm": 9.98
+  },
+  {
+   "tube": "obturator_anterior_branch_A",
+   "region": "lower",
+   "spine_pts": 284,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.96
+  },
+  {
+   "tube": "obturator_anterior_branch_B",
+   "region": "lower",
+   "spine_pts": 284,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 9.98
+  },
+  {
+   "tube": "obturator_posterior_branch_A",
+   "region": "lower",
+   "spine_pts": 320,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.48
+  },
+  {
+   "tube": "obturator_posterior_branch_B",
+   "region": "lower",
+   "spine_pts": 320,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.98
+  },
+  {
+   "tube": "superior_gluteal_nerve_A",
+   "region": "lower",
+   "spine_pts": 152,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.53
+  },
+  {
+   "tube": "superior_gluteal_nerve_B",
+   "region": "lower",
+   "spine_pts": 152,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.54
+  },
+  {
+   "tube": "inferior_gluteal_nerve_A",
+   "region": "lower",
+   "spine_pts": 116,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.86
+  },
+  {
+   "tube": "inferior_gluteal_nerve_B",
+   "region": "lower",
+   "spine_pts": 116,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.55
+  },
+  {
+   "tube": "superior_cluneal_nerve_A",
+   "region": "lower",
+   "spine_pts": 108,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.75
+  },
+  {
+   "tube": "superior_cluneal_nerve_B",
+   "region": "lower",
+   "spine_pts": 108,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 5.46
+  },
+  {
+   "tube": "inferior_cluneal_nerve_A",
+   "region": "lower",
+   "spine_pts": 56,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.05
+  },
+  {
+   "tube": "inferior_cluneal_nerve_B",
+   "region": "lower",
+   "spine_pts": 56,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.03
+  },
+  {
+   "tube": "posterior_femoral_cutaneous_nerve_A",
+   "region": "lower",
+   "spine_pts": 424,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.01
+  },
+  {
+   "tube": "posterior_femoral_cutaneous_nerve_B",
+   "region": "lower",
+   "spine_pts": 424,
+   "spec_inside": 13,
+   "inside_after": 0,
+   "max_shift_mm": 16.02
+  },
+  {
+   "tube": "sciatic_nerve_A",
+   "region": "lower",
+   "spine_pts": 400,
+   "spec_inside": 90,
+   "inside_after": 0,
+   "max_shift_mm": 18.79
+  },
+  {
+   "tube": "sciatic_nerve_B",
+   "region": "lower",
+   "spine_pts": 400,
+   "spec_inside": 92,
+   "inside_after": 0,
+   "max_shift_mm": 26.15
+  },
+  {
+   "tube": "tibial_nerve_A",
+   "region": "lower",
+   "spine_pts": 496,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 4.58
+  },
+  {
+   "tube": "tibial_nerve_B",
+   "region": "lower",
+   "spine_pts": 496,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 6.06
+  },
+  {
+   "tube": "tibial_articular_branch_A",
+   "region": "lower",
+   "spine_pts": 44,
+   "spec_inside": 15,
+   "inside_after": 0,
+   "max_shift_mm": 11.14
+  },
+  {
+   "tube": "tibial_articular_branch_B",
+   "region": "lower",
+   "spine_pts": 44,
+   "spec_inside": 15,
+   "inside_after": 0,
+   "max_shift_mm": 11.92
+  },
+  {
+   "tube": "medial_calcaneal_branch_A",
+   "region": "lower",
+   "spine_pts": 136,
+   "spec_inside": 40,
+   "inside_after": 0,
+   "max_shift_mm": 23.43
+  },
+  {
+   "tube": "medial_calcaneal_branch_B",
+   "region": "lower",
+   "spine_pts": 136,
+   "spec_inside": 40,
+   "inside_after": 0,
+   "max_shift_mm": 60.94
+  },
+  {
+   "tube": "medial_plantar_nerve_A",
+   "region": "lower",
+   "spine_pts": 220,
+   "spec_inside": 85,
+   "inside_after": 0,
+   "max_shift_mm": 20.71
+  },
+  {
+   "tube": "medial_plantar_nerve_B",
+   "region": "lower",
+   "spine_pts": 220,
+   "spec_inside": 85,
+   "inside_after": 0,
+   "max_shift_mm": 21.53
+  },
+  {
+   "tube": "lateral_plantar_nerve_A",
+   "region": "lower",
+   "spine_pts": 224,
+   "spec_inside": 101,
+   "inside_after": 0,
+   "max_shift_mm": 23.05
+  },
+  {
+   "tube": "lateral_plantar_nerve_B",
+   "region": "lower",
+   "spine_pts": 224,
+   "spec_inside": 101,
+   "inside_after": 0,
+   "max_shift_mm": 22.61
+  },
+  {
+   "tube": "lateral_plantar_deep_branch_A",
+   "region": "lower",
+   "spine_pts": 48,
+   "spec_inside": 10,
+   "inside_after": 0,
+   "max_shift_mm": 4.27
+  },
+  {
+   "tube": "lateral_plantar_deep_branch_B",
+   "region": "lower",
+   "spine_pts": 48,
+   "spec_inside": 11,
+   "inside_after": 0,
+   "max_shift_mm": 3.45
+  },
+  {
+   "tube": "common_fibular_nerve_A",
+   "region": "lower",
+   "spine_pts": 148,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 8.39
+  },
+  {
+   "tube": "common_fibular_nerve_B",
+   "region": "lower",
+   "spine_pts": 148,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 8.38
+  },
+  {
+   "tube": "recurrent_articular_fibular_A",
+   "region": "lower",
+   "spine_pts": 48,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.22
+  },
+  {
+   "tube": "recurrent_articular_fibular_B",
+   "region": "lower",
+   "spine_pts": 48,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.31
+  },
+  {
+   "tube": "deep_fibular_nerve_A",
+   "region": "lower",
+   "spine_pts": 496,
+   "spec_inside": 43,
+   "inside_after": 0,
+   "max_shift_mm": 34.65
+  },
+  {
+   "tube": "deep_fibular_nerve_B",
+   "region": "lower",
+   "spine_pts": 496,
+   "spec_inside": 39,
+   "inside_after": 0,
+   "max_shift_mm": 14.46
+  },
+  {
+   "tube": "superficial_fibular_nerve_A",
+   "region": "lower",
+   "spine_pts": 428,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 20.63
+  },
+  {
+   "tube": "superficial_fibular_nerve_B",
+   "region": "lower",
+   "spine_pts": 428,
+   "spec_inside": 5,
+   "inside_after": 0,
+   "max_shift_mm": 21.71
+  },
+  {
+   "tube": "medial_dorsal_cutaneous_nerve_A",
+   "region": "lower",
+   "spine_pts": 168,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 24.47
+  },
+  {
+   "tube": "medial_dorsal_cutaneous_nerve_B",
+   "region": "lower",
+   "spine_pts": 168,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 15.03
+  },
+  {
+   "tube": "intermediate_dorsal_cutaneous_nerve_A",
+   "region": "lower",
+   "spine_pts": 164,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 15.52
+  },
+  {
+   "tube": "intermediate_dorsal_cutaneous_nerve_B",
+   "region": "lower",
+   "spine_pts": 164,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 17.55
+  },
+  {
+   "tube": "lateral_sural_cutaneous_nerve_A",
+   "region": "lower",
+   "spine_pts": 220,
+   "spec_inside": 17,
+   "inside_after": 0,
+   "max_shift_mm": 2.92
+  },
+  {
+   "tube": "lateral_sural_cutaneous_nerve_B",
+   "region": "lower",
+   "spine_pts": 220,
+   "spec_inside": 21,
+   "inside_after": 0,
+   "max_shift_mm": 6.22
+  },
+  {
+   "tube": "medial_sural_cutaneous_nerve_A",
+   "region": "lower",
+   "spine_pts": 228,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 3.3
+  },
+  {
+   "tube": "medial_sural_cutaneous_nerve_B",
+   "region": "lower",
+   "spine_pts": 228,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 8.58
+  },
+  {
+   "tube": "sural_nerve_A",
+   "region": "lower",
+   "spine_pts": 304,
+   "spec_inside": 18,
+   "inside_after": 0,
+   "max_shift_mm": 13.68
+  },
+  {
+   "tube": "sural_nerve_B",
+   "region": "lower",
+   "spine_pts": 304,
+   "spec_inside": 19,
+   "inside_after": 0,
+   "max_shift_mm": 15.0
+  },
+  {
+   "tube": "lateral_calcaneal_branch_A",
+   "region": "lower",
+   "spine_pts": 132,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 10.67
+  },
+  {
+   "tube": "lateral_calcaneal_branch_B",
+   "region": "lower",
+   "spine_pts": 132,
+   "spec_inside": 0,
+   "inside_after": 0,
+   "max_shift_mm": 10.9
+  },
+  {
+   "tube": "lateral_dorsal_cutaneous_nerve_A",
+   "region": "lower",
+   "spine_pts": 124,
+   "spec_inside": 39,
+   "inside_after": 0,
+   "max_shift_mm": 13.76
+  },
+  {
+   "tube": "lateral_dorsal_cutaneous_nerve_B",
+   "region": "lower",
+   "spine_pts": 124,
+   "spec_inside": 40,
+   "inside_after": 0,
+   "max_shift_mm": 13.63
+  }
+ ],
+ "junctions": [
+  {
+   "branch": "medial_supraclavicular_nerve_A",
+   "end": "start",
+   "parent": "supraclavicular_nerve_A",
+   "gap_spec_mm": 1.1,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_supraclavicular_nerve_B",
+   "end": "start",
+   "parent": "supraclavicular_nerve_B",
+   "gap_spec_mm": 1.1,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_supraclavicular_nerve_A",
+   "end": "start",
+   "parent": "supraclavicular_nerve_A",
+   "gap_spec_mm": 2.55,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_supraclavicular_nerve_B",
+   "end": "start",
+   "parent": "supraclavicular_nerve_B",
+   "gap_spec_mm": 2.55,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "great_auricular_nerve_posterior_branch_A",
+   "end": "start",
+   "parent": "great_auricular_nerve_A",
+   "gap_spec_mm": 2.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "great_auricular_nerve_posterior_branch_B",
+   "end": "start",
+   "parent": "great_auricular_nerve_B",
+   "gap_spec_mm": 2.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "vagus_nerve_A",
+   "end": "start",
+   "parent": "glossopharyngeal_nerve_A",
+   "gap_spec_mm": 1.27,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "vagus_nerve_B",
+   "end": "start",
+   "parent": "glossopharyngeal_nerve_B",
+   "gap_spec_mm": 1.27,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "glossopharyngeal_nerve_A",
+   "end": "start",
+   "parent": "vagus_nerve_A",
+   "gap_spec_mm": 3.9,
+   "gap_mm": 2.05
+  },
+  {
+   "branch": "glossopharyngeal_nerve_B",
+   "end": "start",
+   "parent": "vagus_nerve_B",
+   "gap_spec_mm": 3.9,
+   "gap_mm": 2.05
+  },
+  {
+   "branch": "facial_nerve_A",
+   "end": "end",
+   "parent": "facial_buccal_branch_A",
+   "gap_spec_mm": 1.71,
+   "gap_mm": 1.38
+  },
+  {
+   "branch": "facial_nerve_B",
+   "end": "end",
+   "parent": "facial_buccal_branch_B",
+   "gap_spec_mm": 1.71,
+   "gap_mm": 1.38
+  },
+  {
+   "branch": "facial_temporal_branch_A",
+   "end": "start",
+   "parent": "facial_buccal_branch_A",
+   "gap_spec_mm": 1.71,
+   "gap_mm": 1.38
+  },
+  {
+   "branch": "facial_temporal_branch_B",
+   "end": "start",
+   "parent": "facial_buccal_branch_B",
+   "gap_spec_mm": 1.71,
+   "gap_mm": 1.38
+  },
+  {
+   "branch": "facial_zygomatic_branch_A",
+   "end": "start",
+   "parent": "facial_buccal_branch_A",
+   "gap_spec_mm": 1.71,
+   "gap_mm": 1.38
+  },
+  {
+   "branch": "facial_zygomatic_branch_B",
+   "end": "start",
+   "parent": "facial_buccal_branch_B",
+   "gap_spec_mm": 1.71,
+   "gap_mm": 1.38
+  },
+  {
+   "branch": "facial_buccal_branch_A",
+   "end": "start",
+   "parent": "facial_temporal_branch_A",
+   "gap_spec_mm": 1.72,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "facial_buccal_branch_B",
+   "end": "start",
+   "parent": "facial_temporal_branch_B",
+   "gap_spec_mm": 1.72,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "facial_mandibular_branch_A",
+   "end": "start",
+   "parent": "facial_cervical_branch_A",
+   "gap_spec_mm": 2.24,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "facial_mandibular_branch_B",
+   "end": "start",
+   "parent": "facial_cervical_branch_B",
+   "gap_spec_mm": 2.24,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "facial_cervical_branch_A",
+   "end": "start",
+   "parent": "facial_mandibular_branch_A",
+   "gap_spec_mm": 3.21,
+   "gap_mm": 1.2
+  },
+  {
+   "branch": "facial_cervical_branch_B",
+   "end": "start",
+   "parent": "facial_mandibular_branch_B",
+   "gap_spec_mm": 3.21,
+   "gap_mm": 1.53
+  },
+  {
+   "branch": "posterior_auricular_nerve_A",
+   "end": "start",
+   "parent": "facial_nerve_A",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "posterior_auricular_nerve_B",
+   "end": "start",
+   "parent": "facial_nerve_B",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "mental_nerve_mental_branch_A",
+   "end": "start",
+   "parent": "mental_nerve_inferior_labial_branch_A",
+   "gap_spec_mm": 1.24,
+   "gap_mm": 0.89
+  },
+  {
+   "branch": "mental_nerve_mental_branch_B",
+   "end": "start",
+   "parent": "mental_nerve_inferior_labial_branch_B",
+   "gap_spec_mm": 1.24,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "mental_nerve_inferior_labial_branch_A",
+   "end": "start",
+   "parent": "mental_nerve_mental_branch_A",
+   "gap_spec_mm": 1.16,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "mental_nerve_inferior_labial_branch_B",
+   "end": "start",
+   "parent": "mental_nerve_mental_branch_B",
+   "gap_spec_mm": 1.16,
+   "gap_mm": 0.73
+  },
+  {
+   "branch": "infraorbital_nerve_A",
+   "end": "start",
+   "parent": "maxillary_nerve_A",
+   "gap_spec_mm": 1.82,
+   "gap_mm": 1.33
+  },
+  {
+   "branch": "infraorbital_nerve_A",
+   "end": "end",
+   "parent": "infraorbital_external_nasal_branch_A",
+   "gap_spec_mm": 0.56,
+   "gap_mm": 0.78
+  },
+  {
+   "branch": "infraorbital_nerve_B",
+   "end": "start",
+   "parent": "maxillary_nerve_B",
+   "gap_spec_mm": 1.82,
+   "gap_mm": 1.3
+  },
+  {
+   "branch": "infraorbital_nerve_B",
+   "end": "end",
+   "parent": "infraorbital_external_nasal_branch_B",
+   "gap_spec_mm": 0.56,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "infraorbital_superior_labial_branch_A",
+   "end": "start",
+   "parent": "infraorbital_external_nasal_branch_A",
+   "gap_spec_mm": 0.56,
+   "gap_mm": 0.78
+  },
+  {
+   "branch": "infraorbital_superior_labial_branch_B",
+   "end": "start",
+   "parent": "infraorbital_external_nasal_branch_B",
+   "gap_spec_mm": 0.56,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "infraorbital_external_nasal_branch_A",
+   "end": "start",
+   "parent": "infraorbital_superior_labial_branch_A",
+   "gap_spec_mm": 0.94,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "infraorbital_external_nasal_branch_B",
+   "end": "start",
+   "parent": "infraorbital_superior_labial_branch_B",
+   "gap_spec_mm": 0.94,
+   "gap_mm": 0.58
+  },
+  {
+   "branch": "nasociliary_palpebral_branch_A",
+   "end": "start",
+   "parent": "infratrochlear_nerve_A",
+   "gap_spec_mm": 1.98,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "nasociliary_palpebral_branch_B",
+   "end": "start",
+   "parent": "infratrochlear_nerve_B",
+   "gap_spec_mm": 1.98,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "maxillary_nerve_A",
+   "end": "end",
+   "parent": "infraorbital_nerve_A",
+   "gap_spec_mm": 0.79,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "maxillary_nerve_B",
+   "end": "end",
+   "parent": "infraorbital_nerve_B",
+   "gap_spec_mm": 0.79,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "auriculotemporal_nerve_A",
+   "end": "end",
+   "parent": "auriculotemporal_frontal_branch_A",
+   "gap_spec_mm": 1.81,
+   "gap_mm": 0.1
+  },
+  {
+   "branch": "auriculotemporal_nerve_B",
+   "end": "end",
+   "parent": "auriculotemporal_frontal_branch_B",
+   "gap_spec_mm": 1.81,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "auriculotemporal_frontal_branch_A",
+   "end": "start",
+   "parent": "auriculotemporal_nerve_A",
+   "gap_spec_mm": 2.76,
+   "gap_mm": 0.1
+  },
+  {
+   "branch": "auriculotemporal_frontal_branch_B",
+   "end": "start",
+   "parent": "auriculotemporal_nerve_B",
+   "gap_spec_mm": 2.76,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "intercostal_n_1_A",
+   "end": "start",
+   "parent": "post_ramus_t1_A",
+   "gap_spec_mm": 3.21,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "intercostal_n_1_B",
+   "end": "start",
+   "parent": "post_ramus_t1_B",
+   "gap_spec_mm": 3.21,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "intercostal_n_11_A",
+   "end": "start",
+   "parent": "post_ramus_t11_A",
+   "gap_spec_mm": 2.26,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "intercostal_n_11_B",
+   "end": "start",
+   "parent": "post_ramus_t11_B",
+   "gap_spec_mm": 2.26,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "iliohypogastric_n_A",
+   "end": "start",
+   "parent": "post_ramus_l1_A",
+   "gap_spec_mm": 3.29,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "iliohypogastric_n_B",
+   "end": "start",
+   "parent": "post_ramus_l1_B",
+   "gap_spec_mm": 3.29,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "post_ramus_t9_A",
+   "end": "end",
+   "parent": "post_ramus_t10_A",
+   "gap_spec_mm": 3.29,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "post_ramus_t9_B",
+   "end": "end",
+   "parent": "post_ramus_t10_B",
+   "gap_spec_mm": 3.29,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "sacral_n_A",
+   "end": "end",
+   "parent": "anococcygeal_n_A",
+   "gap_spec_mm": 2.83,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "sacral_n_B",
+   "end": "end",
+   "parent": "anococcygeal_n_B",
+   "gap_spec_mm": 2.83,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "perforating_cutaneous_n_A",
+   "end": "start",
+   "parent": "sacral_n_A",
+   "gap_spec_mm": 3.35,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "perforating_cutaneous_n_B",
+   "end": "start",
+   "parent": "sacral_n_B",
+   "gap_spec_mm": 3.35,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "thoracodorsal_n_A",
+   "end": "start",
+   "parent": "lower_subscapular_n_A",
+   "gap_spec_mm": 1.78,
+   "gap_mm": 1.09
+  },
+  {
+   "branch": "thoracodorsal_n_B",
+   "end": "start",
+   "parent": "lower_subscapular_n_B",
+   "gap_spec_mm": 1.78,
+   "gap_mm": 1.08
+  },
+  {
+   "branch": "lower_subscapular_n_A",
+   "end": "start",
+   "parent": "thoracodorsal_n_A",
+   "gap_spec_mm": 1.95,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lower_subscapular_n_B",
+   "end": "start",
+   "parent": "thoracodorsal_n_B",
+   "gap_spec_mm": 1.95,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "brachial_plexus_A",
+   "end": "start",
+   "parent": "misc_nonupper_entries_A",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 1.07
+  },
+  {
+   "branch": "brachial_plexus_A",
+   "end": "end",
+   "parent": "medial_brachial_cutaneous_nerve_A",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 1.07
+  },
+  {
+   "branch": "brachial_plexus_B",
+   "end": "start",
+   "parent": "misc_nonupper_entries_B",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 1.02
+  },
+  {
+   "branch": "brachial_plexus_B",
+   "end": "end",
+   "parent": "medial_brachial_cutaneous_nerve_B",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 1.07
+  },
+  {
+   "branch": "lateral_pectoral_nerve_A",
+   "end": "start",
+   "parent": "long_thoracic_nerve_A",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_pectoral_nerve_A",
+   "end": "end",
+   "parent": "intercostal_nerves_t2_t4_A",
+   "gap_spec_mm": 2.94,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_pectoral_nerve_B",
+   "end": "start",
+   "parent": "long_thoracic_nerve_B",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_pectoral_nerve_B",
+   "end": "end",
+   "parent": "intercostal_nerves_t2_t4_B",
+   "gap_spec_mm": 2.94,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "long_thoracic_nerve_A",
+   "end": "start",
+   "parent": "lateral_pectoral_nerve_A",
+   "gap_spec_mm": 1.94,
+   "gap_mm": 1.63
+  },
+  {
+   "branch": "long_thoracic_nerve_B",
+   "end": "start",
+   "parent": "lateral_pectoral_nerve_B",
+   "gap_spec_mm": 1.94,
+   "gap_mm": 1.71
+  },
+  {
+   "branch": "subclavian_nerve_A",
+   "end": "start",
+   "parent": "misc_nonupper_entries_A",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.2
+  },
+  {
+   "branch": "subclavian_nerve_A",
+   "end": "end",
+   "parent": "intercostal_n_1_A",
+   "gap_spec_mm": 0.83,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "subclavian_nerve_B",
+   "end": "start",
+   "parent": "brachial_plexus_B",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "subclavian_nerve_B",
+   "end": "end",
+   "parent": "intercostal_n_1_B",
+   "gap_spec_mm": 0.83,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "intercostal_nerves_t2_t4_A",
+   "end": "end",
+   "parent": "lateral_pectoral_nerve_A",
+   "gap_spec_mm": 2.79,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "intercostal_nerves_t2_t4_B",
+   "end": "end",
+   "parent": "lateral_pectoral_nerve_B",
+   "gap_spec_mm": 2.79,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superior_lateral_brachial_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "axillary_nerve_A",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superior_lateral_brachial_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "axillary_nerve_B",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "musculocutaneous_nerve_A",
+   "end": "start",
+   "parent": "medial_brachial_cutaneous_nerve_A",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 1.07
+  },
+  {
+   "branch": "musculocutaneous_nerve_A",
+   "end": "end",
+   "parent": "lateral_antebrachial_cutaneous_nerve_A",
+   "gap_spec_mm": 1.84,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "musculocutaneous_nerve_B",
+   "end": "start",
+   "parent": "medial_brachial_cutaneous_nerve_B",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 1.07
+  },
+  {
+   "branch": "musculocutaneous_nerve_B",
+   "end": "end",
+   "parent": "lateral_antebrachial_cutaneous_nerve_B",
+   "gap_spec_mm": 1.84,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_antebrachial_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "musculocutaneous_nerve_A",
+   "gap_spec_mm": 2.72,
+   "gap_mm": 0.77
+  },
+  {
+   "branch": "lateral_antebrachial_cutaneous_nerve_A",
+   "end": "end",
+   "parent": "palmar_branch_ulnar_A",
+   "gap_spec_mm": 0.75,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_antebrachial_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "musculocutaneous_nerve_B",
+   "gap_spec_mm": 2.72,
+   "gap_mm": 0.76
+  },
+  {
+   "branch": "lateral_antebrachial_cutaneous_nerve_B",
+   "end": "end",
+   "parent": "palmar_branch_ulnar_B",
+   "gap_spec_mm": 0.75,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_brachial_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "musculocutaneous_nerve_A",
+   "gap_spec_mm": 1.91,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_brachial_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "musculocutaneous_nerve_B",
+   "gap_spec_mm": 1.91,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_antebrachial_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "medial_brachial_cutaneous_nerve_A",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_antebrachial_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "medial_brachial_cutaneous_nerve_B",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 1.07
+  },
+  {
+   "branch": "radial_nerve_A",
+   "end": "start",
+   "parent": "medial_brachial_cutaneous_nerve_A",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "radial_nerve_A",
+   "end": "end",
+   "parent": "superficial_branch_radial_nerve_A",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 2.98
+  },
+  {
+   "branch": "radial_nerve_B",
+   "end": "start",
+   "parent": "medial_brachial_cutaneous_nerve_B",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 1.07
+  },
+  {
+   "branch": "radial_nerve_B",
+   "end": "end",
+   "parent": "superficial_branch_radial_nerve_B",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 2.93
+  },
+  {
+   "branch": "posterior_brachial_cutaneous_nerve_A",
+   "end": "end",
+   "parent": "radial_nerve_A",
+   "gap_spec_mm": 3.1,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "posterior_brachial_cutaneous_nerve_B",
+   "end": "end",
+   "parent": "radial_nerve_B",
+   "gap_spec_mm": 3.1,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "inferior_lateral_brachial_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "radial_nerve_A",
+   "gap_spec_mm": 0.66,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "inferior_lateral_brachial_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "radial_nerve_B",
+   "gap_spec_mm": 0.66,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "posterior_antebrachial_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "inferior_lateral_brachial_cutaneous_nerve_A",
+   "gap_spec_mm": 0.79,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "posterior_antebrachial_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "inferior_lateral_brachial_cutaneous_nerve_B",
+   "gap_spec_mm": 0.79,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_branch_radial_nerve_A",
+   "end": "start",
+   "parent": "deep_branch_radial_nerve_A",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 1.05
+  },
+  {
+   "branch": "superficial_branch_radial_nerve_A",
+   "end": "end",
+   "parent": "dorsal_digital_nerves_radial_A",
+   "gap_spec_mm": 1.97,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_branch_radial_nerve_B",
+   "end": "start",
+   "parent": "deep_branch_radial_nerve_B",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 1.05
+  },
+  {
+   "branch": "superficial_branch_radial_nerve_B",
+   "end": "end",
+   "parent": "dorsal_digital_nerves_radial_B",
+   "gap_spec_mm": 1.97,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial_A",
+   "end": "start",
+   "parent": "superficial_branch_radial_nerve_A",
+   "gap_spec_mm": 2.76,
+   "gap_mm": 2.56
+  },
+  {
+   "branch": "dorsal_digital_nerves_radial_B",
+   "end": "start",
+   "parent": "superficial_branch_radial_nerve_B",
+   "gap_spec_mm": 2.76,
+   "gap_mm": 2.29
+  },
+  {
+   "branch": "deep_branch_radial_nerve_A",
+   "end": "start",
+   "parent": "superficial_branch_radial_nerve_A",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "deep_branch_radial_nerve_B",
+   "end": "start",
+   "parent": "superficial_branch_radial_nerve_B",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve_A",
+   "end": "start",
+   "parent": "medial_brachial_cutaneous_nerve_A",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve_A",
+   "end": "end",
+   "parent": "palmar_cutaneous_branch_median_A",
+   "gap_spec_mm": 3.03,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "median_nerve_B",
+   "end": "start",
+   "parent": "medial_brachial_cutaneous_nerve_B",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 1.07
+  },
+  {
+   "branch": "median_nerve_B",
+   "end": "end",
+   "parent": "palmar_cutaneous_branch_median_B",
+   "gap_spec_mm": 3.03,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "anterior_interosseous_nerve_A",
+   "end": "end",
+   "parent": "dorsal_branch_ulnar_A",
+   "gap_spec_mm": 3.21,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "anterior_interosseous_nerve_B",
+   "end": "end",
+   "parent": "dorsal_branch_ulnar_B",
+   "gap_spec_mm": 3.21,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_cutaneous_branch_median_A",
+   "end": "start",
+   "parent": "median_nerve_A",
+   "gap_spec_mm": 1.27,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_cutaneous_branch_median_A",
+   "end": "end",
+   "parent": "recurrent_branch_median_A",
+   "gap_spec_mm": 2.06,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_cutaneous_branch_median_B",
+   "end": "start",
+   "parent": "median_nerve_B",
+   "gap_spec_mm": 1.27,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_cutaneous_branch_median_B",
+   "end": "end",
+   "parent": "recurrent_branch_median_B",
+   "gap_spec_mm": 2.06,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "recurrent_branch_median_A",
+   "end": "start",
+   "parent": "superficial_branch_ulnar_A",
+   "gap_spec_mm": 3.38,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "recurrent_branch_median_B",
+   "end": "start",
+   "parent": "superficial_branch_ulnar_B",
+   "gap_spec_mm": 3.38,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_median_A",
+   "end": "start",
+   "parent": "deep_branch_ulnar_A",
+   "gap_spec_mm": 1.93,
+   "gap_mm": 1.13
+  },
+  {
+   "branch": "common_palmar_digital_median_A",
+   "end": "end",
+   "parent": "proper_palmar_digital_median_A",
+   "gap_spec_mm": 1.86,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_median_B",
+   "end": "start",
+   "parent": "deep_branch_ulnar_B",
+   "gap_spec_mm": 1.93,
+   "gap_mm": 1.11
+  },
+  {
+   "branch": "common_palmar_digital_median_B",
+   "end": "end",
+   "parent": "proper_palmar_digital_median_B",
+   "gap_spec_mm": 1.86,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median_A",
+   "end": "start",
+   "parent": "common_palmar_digital_median_A",
+   "gap_spec_mm": 2.88,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median_A",
+   "end": "end",
+   "parent": "proper_palmar_digital_ulnar_A",
+   "gap_spec_mm": 1.33,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median_B",
+   "end": "start",
+   "parent": "common_palmar_digital_median_B",
+   "gap_spec_mm": 2.88,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_median_B",
+   "end": "end",
+   "parent": "proper_palmar_digital_ulnar_B",
+   "gap_spec_mm": 1.33,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "ulnar_nerve_A",
+   "end": "start",
+   "parent": "medial_brachial_cutaneous_nerve_A",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "ulnar_nerve_A",
+   "end": "end",
+   "parent": "palmar_cutaneous_branch_median_A",
+   "gap_spec_mm": 0.88,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "ulnar_nerve_B",
+   "end": "start",
+   "parent": "medial_brachial_cutaneous_nerve_B",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 1.07
+  },
+  {
+   "branch": "ulnar_nerve_B",
+   "end": "end",
+   "parent": "palmar_cutaneous_branch_median_B",
+   "gap_spec_mm": 0.88,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_branch_ulnar_A",
+   "end": "start",
+   "parent": "lateral_antebrachial_cutaneous_nerve_A",
+   "gap_spec_mm": 2.59,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_branch_ulnar_A",
+   "end": "end",
+   "parent": "dorsal_digital_ulnar_A",
+   "gap_spec_mm": 1.82,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_branch_ulnar_B",
+   "end": "start",
+   "parent": "lateral_antebrachial_cutaneous_nerve_B",
+   "gap_spec_mm": 2.59,
+   "gap_mm": 2.58
+  },
+  {
+   "branch": "dorsal_branch_ulnar_B",
+   "end": "end",
+   "parent": "dorsal_digital_ulnar_B",
+   "gap_spec_mm": 1.82,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "dorsal_digital_ulnar_A",
+   "end": "start",
+   "parent": "dorsal_branch_ulnar_A",
+   "gap_spec_mm": 2.73,
+   "gap_mm": 2.05
+  },
+  {
+   "branch": "dorsal_digital_ulnar_B",
+   "end": "start",
+   "parent": "dorsal_branch_ulnar_B",
+   "gap_spec_mm": 2.73,
+   "gap_mm": 1.83
+  },
+  {
+   "branch": "palmar_branch_ulnar_A",
+   "end": "start",
+   "parent": "ulnar_nerve_A",
+   "gap_spec_mm": 1.78,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_branch_ulnar_A",
+   "end": "end",
+   "parent": "palmar_cutaneous_branch_median_A",
+   "gap_spec_mm": 2.04,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_branch_ulnar_B",
+   "end": "start",
+   "parent": "ulnar_nerve_B",
+   "gap_spec_mm": 1.78,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "palmar_branch_ulnar_B",
+   "end": "end",
+   "parent": "palmar_cutaneous_branch_median_B",
+   "gap_spec_mm": 2.04,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_branch_ulnar_A",
+   "end": "start",
+   "parent": "palmar_cutaneous_branch_median_A",
+   "gap_spec_mm": 0.95,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_branch_ulnar_A",
+   "end": "end",
+   "parent": "common_palmar_digital_ulnar_A",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_branch_ulnar_B",
+   "end": "start",
+   "parent": "palmar_cutaneous_branch_median_B",
+   "gap_spec_mm": 0.95,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_branch_ulnar_B",
+   "end": "end",
+   "parent": "common_palmar_digital_ulnar_B",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_ulnar_A",
+   "end": "start",
+   "parent": "superficial_branch_ulnar_A",
+   "gap_spec_mm": 2.65,
+   "gap_mm": 0.91
+  },
+  {
+   "branch": "common_palmar_digital_ulnar_A",
+   "end": "end",
+   "parent": "proper_palmar_digital_ulnar_A",
+   "gap_spec_mm": 1.6,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_palmar_digital_ulnar_B",
+   "end": "start",
+   "parent": "superficial_branch_ulnar_B",
+   "gap_spec_mm": 2.65,
+   "gap_mm": 0.93
+  },
+  {
+   "branch": "common_palmar_digital_ulnar_B",
+   "end": "end",
+   "parent": "proper_palmar_digital_ulnar_B",
+   "gap_spec_mm": 1.6,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_ulnar_A",
+   "end": "start",
+   "parent": "common_palmar_digital_ulnar_A",
+   "gap_spec_mm": 2.83,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_ulnar_A",
+   "end": "end",
+   "parent": "proper_palmar_digital_median_A",
+   "gap_spec_mm": 2.18,
+   "gap_mm": 0.95
+  },
+  {
+   "branch": "proper_palmar_digital_ulnar_B",
+   "end": "start",
+   "parent": "common_palmar_digital_ulnar_B",
+   "gap_spec_mm": 2.83,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "proper_palmar_digital_ulnar_B",
+   "end": "end",
+   "parent": "proper_palmar_digital_median_B",
+   "gap_spec_mm": 2.18,
+   "gap_mm": 0.95
+  },
+  {
+   "branch": "deep_branch_ulnar_A",
+   "end": "start",
+   "parent": "common_palmar_digital_median_A",
+   "gap_spec_mm": 1.94,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "deep_branch_ulnar_B",
+   "end": "start",
+   "parent": "common_palmar_digital_median_B",
+   "gap_spec_mm": 1.94,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "misc_nonupper_entries_A",
+   "end": "start",
+   "parent": "brachial_plexus_A",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "misc_nonupper_entries_A",
+   "end": "end",
+   "parent": "brachial_plexus_A",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "misc_nonupper_entries_B",
+   "end": "start",
+   "parent": "brachial_plexus_B",
+   "gap_spec_mm": 1.9,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "misc_nonupper_entries_B",
+   "end": "end",
+   "parent": "brachial_plexus_B",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "genitofemoral_nerve_A",
+   "end": "start",
+   "parent": "femoral_nerve_A",
+   "gap_spec_mm": 3.65,
+   "gap_mm": 3.11
+  },
+  {
+   "branch": "genitofemoral_nerve_B",
+   "end": "start",
+   "parent": "femoral_nerve_B",
+   "gap_spec_mm": 3.65,
+   "gap_mm": 2.82
+  },
+  {
+   "branch": "femoral_nerve_A",
+   "end": "end",
+   "parent": "femoral_muscular_branch_A",
+   "gap_spec_mm": 2.33,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "femoral_nerve_B",
+   "end": "end",
+   "parent": "femoral_muscular_branch_B",
+   "gap_spec_mm": 2.33,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "femoral_muscular_branch_A",
+   "end": "start",
+   "parent": "femoral_nerve_A",
+   "gap_spec_mm": 3.86,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "femoral_muscular_branch_B",
+   "end": "start",
+   "parent": "femoral_nerve_B",
+   "gap_spec_mm": 3.93,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "femoral_anterior_cutaneous_branch_A",
+   "end": "start",
+   "parent": "femoral_muscular_branch_A",
+   "gap_spec_mm": 3.7,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "femoral_anterior_cutaneous_branch_B",
+   "end": "start",
+   "parent": "femoral_muscular_branch_B",
+   "gap_spec_mm": 3.63,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "saphenous_nerve_A",
+   "end": "start",
+   "parent": "femoral_muscular_branch_A",
+   "gap_spec_mm": 2.72,
+   "gap_mm": 2.72
+  },
+  {
+   "branch": "saphenous_nerve_B",
+   "end": "start",
+   "parent": "femoral_muscular_branch_B",
+   "gap_spec_mm": 2.74,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "saphenous_infrapatellar_branch_A",
+   "end": "start",
+   "parent": "saphenous_nerve_A",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "saphenous_infrapatellar_branch_B",
+   "end": "start",
+   "parent": "saphenous_nerve_B",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "saphenous_medial_crural_cutaneous_A",
+   "end": "start",
+   "parent": "saphenous_nerve_A",
+   "gap_spec_mm": 0.7,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "saphenous_medial_crural_cutaneous_B",
+   "end": "start",
+   "parent": "saphenous_nerve_B",
+   "gap_spec_mm": 0.71,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "obturator_nerve_A",
+   "end": "end",
+   "parent": "obturator_posterior_branch_A",
+   "gap_spec_mm": 2.56,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "obturator_nerve_B",
+   "end": "end",
+   "parent": "obturator_posterior_branch_B",
+   "gap_spec_mm": 2.51,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "obturator_anterior_branch_A",
+   "end": "start",
+   "parent": "obturator_nerve_A",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "obturator_anterior_branch_B",
+   "end": "start",
+   "parent": "obturator_nerve_B",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "obturator_posterior_branch_A",
+   "end": "start",
+   "parent": "obturator_anterior_branch_A",
+   "gap_spec_mm": 3.12,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "obturator_posterior_branch_B",
+   "end": "start",
+   "parent": "obturator_anterior_branch_B",
+   "gap_spec_mm": 3.14,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "inferior_gluteal_nerve_A",
+   "end": "start",
+   "parent": "superior_gluteal_nerve_A",
+   "gap_spec_mm": 3.15,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "inferior_gluteal_nerve_B",
+   "end": "start",
+   "parent": "superior_gluteal_nerve_B",
+   "gap_spec_mm": 3.15,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "sciatic_nerve_A",
+   "end": "end",
+   "parent": "common_fibular_nerve_A",
+   "gap_spec_mm": 1.98,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "sciatic_nerve_B",
+   "end": "end",
+   "parent": "common_fibular_nerve_B",
+   "gap_spec_mm": 1.98,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "tibial_nerve_A",
+   "end": "start",
+   "parent": "common_fibular_nerve_A",
+   "gap_spec_mm": 1.98,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "tibial_nerve_A",
+   "end": "end",
+   "parent": "medial_plantar_nerve_A",
+   "gap_spec_mm": 1.93,
+   "gap_mm": 3.15
+  },
+  {
+   "branch": "tibial_nerve_B",
+   "end": "start",
+   "parent": "common_fibular_nerve_B",
+   "gap_spec_mm": 1.98,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "tibial_nerve_B",
+   "end": "end",
+   "parent": "medial_plantar_nerve_B",
+   "gap_spec_mm": 1.93,
+   "gap_mm": 3.23
+  },
+  {
+   "branch": "tibial_articular_branch_A",
+   "end": "start",
+   "parent": "tibial_nerve_A",
+   "gap_spec_mm": 0.86,
+   "gap_mm": 0.85
+  },
+  {
+   "branch": "tibial_articular_branch_B",
+   "end": "start",
+   "parent": "tibial_nerve_B",
+   "gap_spec_mm": 0.86,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_calcaneal_branch_A",
+   "end": "start",
+   "parent": "tibial_nerve_A",
+   "gap_spec_mm": 3.4,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_calcaneal_branch_B",
+   "end": "start",
+   "parent": "tibial_nerve_B",
+   "gap_spec_mm": 3.4,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_plantar_nerve_A",
+   "end": "start",
+   "parent": "lateral_plantar_nerve_A",
+   "gap_spec_mm": 1.94,
+   "gap_mm": 1.09
+  },
+  {
+   "branch": "medial_plantar_nerve_B",
+   "end": "start",
+   "parent": "lateral_plantar_nerve_B",
+   "gap_spec_mm": 1.94,
+   "gap_mm": 1.12
+  },
+  {
+   "branch": "lateral_plantar_nerve_A",
+   "end": "start",
+   "parent": "medial_plantar_nerve_A",
+   "gap_spec_mm": 1.93,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_plantar_nerve_B",
+   "end": "start",
+   "parent": "medial_plantar_nerve_B",
+   "gap_spec_mm": 1.93,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_fibular_nerve_A",
+   "end": "start",
+   "parent": "tibial_nerve_A",
+   "gap_spec_mm": 2.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_fibular_nerve_A",
+   "end": "end",
+   "parent": "superficial_fibular_nerve_A",
+   "gap_spec_mm": 1.98,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_fibular_nerve_B",
+   "end": "start",
+   "parent": "tibial_nerve_B",
+   "gap_spec_mm": 2.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "common_fibular_nerve_B",
+   "end": "end",
+   "parent": "superficial_fibular_nerve_B",
+   "gap_spec_mm": 1.99,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "recurrent_articular_fibular_A",
+   "end": "start",
+   "parent": "superficial_fibular_nerve_A",
+   "gap_spec_mm": 2.48,
+   "gap_mm": 2.48
+  },
+  {
+   "branch": "recurrent_articular_fibular_B",
+   "end": "start",
+   "parent": "superficial_fibular_nerve_B",
+   "gap_spec_mm": 2.48,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "deep_fibular_nerve_A",
+   "end": "start",
+   "parent": "recurrent_articular_fibular_A",
+   "gap_spec_mm": 3.88,
+   "gap_mm": 3.87
+  },
+  {
+   "branch": "deep_fibular_nerve_B",
+   "end": "start",
+   "parent": "recurrent_articular_fibular_B",
+   "gap_spec_mm": 3.79,
+   "gap_mm": 3.12
+  },
+  {
+   "branch": "superficial_fibular_nerve_A",
+   "end": "start",
+   "parent": "common_fibular_nerve_A",
+   "gap_spec_mm": 2.71,
+   "gap_mm": 1.51
+  },
+  {
+   "branch": "superficial_fibular_nerve_A",
+   "end": "end",
+   "parent": "intermediate_dorsal_cutaneous_nerve_A",
+   "gap_spec_mm": 3.03,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "superficial_fibular_nerve_B",
+   "end": "start",
+   "parent": "common_fibular_nerve_B",
+   "gap_spec_mm": 2.72,
+   "gap_mm": 1.49
+  },
+  {
+   "branch": "superficial_fibular_nerve_B",
+   "end": "end",
+   "parent": "intermediate_dorsal_cutaneous_nerve_B",
+   "gap_spec_mm": 3.03,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_dorsal_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "superficial_fibular_nerve_A",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_dorsal_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "superficial_fibular_nerve_B",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "intermediate_dorsal_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "superficial_fibular_nerve_A",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "intermediate_dorsal_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "superficial_fibular_nerve_B",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_sural_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "common_fibular_nerve_A",
+   "gap_spec_mm": 2.67,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_sural_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "common_fibular_nerve_B",
+   "gap_spec_mm": 2.67,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_sural_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "tibial_nerve_A",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_sural_cutaneous_nerve_A",
+   "end": "end",
+   "parent": "sural_nerve_A",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_sural_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "tibial_nerve_B",
+   "gap_spec_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "medial_sural_cutaneous_nerve_B",
+   "end": "end",
+   "parent": "sural_nerve_B",
+   "gap_spec_mm": 1.92,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "sural_nerve_A",
+   "end": "start",
+   "parent": "medial_sural_cutaneous_nerve_A",
+   "gap_spec_mm": 2.67,
+   "gap_mm": 0.3
+  },
+  {
+   "branch": "sural_nerve_A",
+   "end": "end",
+   "parent": "lateral_dorsal_cutaneous_nerve_A",
+   "gap_spec_mm": 3.0,
+   "gap_mm": 0.09
+  },
+  {
+   "branch": "sural_nerve_B",
+   "end": "start",
+   "parent": "medial_sural_cutaneous_nerve_B",
+   "gap_spec_mm": 2.67,
+   "gap_mm": 0.2
+  },
+  {
+   "branch": "sural_nerve_B",
+   "end": "end",
+   "parent": "lateral_dorsal_cutaneous_nerve_B",
+   "gap_spec_mm": 3.0,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_calcaneal_branch_A",
+   "end": "start",
+   "parent": "sural_nerve_A",
+   "gap_spec_mm": 1.22,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_calcaneal_branch_B",
+   "end": "start",
+   "parent": "sural_nerve_B",
+   "gap_spec_mm": 1.22,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_dorsal_cutaneous_nerve_A",
+   "end": "start",
+   "parent": "sural_nerve_A",
+   "gap_spec_mm": 2.92,
+   "gap_mm": 0.0
+  },
+  {
+   "branch": "lateral_dorsal_cutaneous_nerve_B",
+   "end": "start",
+   "parent": "sural_nerve_B",
+   "gap_spec_mm": 2.92,
+   "gap_mm": 0.0
+  }
+ ],
+ "fixup": [
+  {
+   "tube": "posterior_antebrachial_cutaneous_nerve_A",
+   "inside_before": 3,
+   "inside_after": 0
+  },
+  {
+   "tube": "posterior_antebrachial_cutaneous_nerve_B",
+   "inside_before": 4,
+   "inside_after": 0
+  }
+ ],
+ "regen": [
+  {
+   "tube": "post_ramus_t2_A",
+   "inside_after": 0
+  },
+  {
+   "tube": "post_ramus_t2_B",
+   "inside_after": 0
+  }
+ ],
+ "final_verification": {
+  "note": "--fixup·--regen 이후 최종 HTML 전수 측정(정점 감김수, 피부는 최근접 피부 정점 법선)",
+  "head_neck": {
+   "tubes": 78,
+   "verts": 52700,
+   "faces": 105088,
+   "inside_bone": 0,
+   "out_skin": 13834,
+   "out_skin_pct": 26.25,
+   "spine_inside": 0,
+   "spine_pts": 6568,
+   "zero_radius": 0
+  },
+  "trunk": {
+   "tubes": 92,
+   "verts": 101496,
+   "faces": 202624,
+   "inside_bone": 0,
+   "out_skin": 47762,
+   "out_skin_pct": 47.06,
+   "spine_inside": 0,
+   "spine_pts": 12664,
+   "zero_radius": 0
+  },
+  "upper": {
+   "tubes": 72,
+   "verts": 91280,
+   "faces": 182272,
+   "inside_bone": 6,
+   "out_skin": 10967,
+   "out_skin_pct": 12.01,
+   "spine_inside": 0,
+   "spine_pts": 11392,
+   "zero_radius": 0
+  },
+  "lower": {
+   "tubes": 70,
+   "verts": 129228,
+   "faces": 258176,
+   "inside_bone": 0,
+   "out_skin": 12234,
+   "out_skin_pct": 9.47,
+   "spine_inside": 0,
+   "spine_pts": 16136,
+   "zero_radius": 0
+  }
+ }
+}
