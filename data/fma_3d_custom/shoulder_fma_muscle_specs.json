@@ -1,0 +1,3293 @@
+{
+ "_meta": {
+  "generated": "2026-12-04",
+  "script": "scripts/fma/build_shoulder_fma_muscles.py",
+  "excel": "data\\근육 명칭.xlsx",
+  "obj_dir": "C:\\Users\\251213\\AppData\\Local\\acupoint_fma\\bodyparts3d\\isa_BP3D_4.0_obj_99",
+  "coords": "BP3D mm (X +왼쪽, Y +뒤, Z +위); HTML pos = bp2view",
+  "decimation": "요소별 20면 미만 조각 제거 → QEM 25%(400~4500면) + Taubin 4회 (B.smooth_decimate_bone)",
+  "articulation": {
+   "pivot": "SMPL-X 어깨관절 중심(smplx_skin.bp3d_joints shoulder) = abduct_arm_vertices 회전 중심",
+   "axis": "BP3D Y(앞뒤)축, 오른쪽 +28°, 왼쪽 −28°",
+   "weight": "w0 = smoothstep((d_A − d_B)/(2·10.0) + 0.5) (d_A 축성 뼈·늑연골, d_B 원래 자세 같은 쪽 위팔뼈), 3D 가우시안 σ 5.0 mm, 기시 접촉(d_A ≤ 2.5 & d_B − d_A ≥ 6) → 0, 정지 접촉(d_B ≤ 2.5 & d_A − d_B ≥ 6) → 1",
+   "rotation": "정점별 R(w·θ) 직교 Rodrigues(B._rot_y_weighted) — 고정축 한 관절에서 이중 사원수 혼합(ScLERP)과 같음, 선형 행렬 평균 아님",
+   "post": "Taubin 4회, 회전으로 새로 표시 뼈 안에 든 정점만 최근접 뼈면 + 0.6 mm"
+  },
+  "corrections": [
+   "어깨세모근 빗장부 = FMA:34677 (요청서의 34679는 가시부)",
+   "큰가슴근 복장갈비부 = FMA:34696 (79978은 'Zone of sternocostal part of pectoralis major')",
+   "큰가슴근 배부 = FMA:34699 (45873은 'Left anterior rectus sheath')",
+   "넓은등근 FMA:13357은 BP3D 4.0 isa/partof 목록·obj 어디에도 없음 → 선형 가닥 로프트 판(절차 생성)"
+  ],
+  "in_neck_posterior": {
+   "trapezius_descending": [
+    "FJ1521",
+    "FJ1521M"
+   ],
+   "levator_scapulae": [
+    "FJ1532",
+    "FJ1532M"
+   ]
+  }
+ },
+ "moved_elements": {
+  "from_muscle_upper_9621": [
+   "FJ1456",
+   "FJ1456M",
+   "FJ1459",
+   "FJ1459M",
+   "FJ1460",
+   "FJ1460M",
+   "FJ1488",
+   "FJ1488M",
+   "FJ1500",
+   "FJ1500M",
+   "FJ1504",
+   "FJ1504M",
+   "FJ1506",
+   "FJ1506M",
+   "FJ1507",
+   "FJ1507M",
+   "FJ1508",
+   "FJ1508M",
+   "FJ1536",
+   "FJ1536M",
+   "FJ1537",
+   "FJ1537M"
+  ],
+  "from_muscle_trunk_22594": [
+   "FJ1542",
+   "FJ1542M"
+  ],
+  "not_in_existing_layers": [
+   "FJ1446",
+   "FJ1446M",
+   "FJ1447",
+   "FJ1447M",
+   "FJ1464",
+   "FJ1464M",
+   "FJ1467",
+   "FJ1467M",
+   "FJ1468",
+   "FJ1468M",
+   "FJ1513",
+   "FJ1513M",
+   "FJ1520",
+   "FJ1520M",
+   "FJ1554",
+   "FJ1554M"
+  ]
+ },
+ "pivot_verification": {
+  "R": {
+   "pivot_bp3d_mm": [
+    -162.09,
+    -75.99,
+    1315.38
+   ],
+   "rotation": "BP3D Y축 +28° (B.rot_about_y)",
+   "matrix": [
+    [
+     0.88295,
+     0.0,
+     0.46947
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -0.46947,
+     0.0,
+     0.88295
+    ]
+   ],
+   "icp_rotvec_deg": [
+    0.013,
+    28.006,
+    0.033
+   ],
+   "icp_angle_deg": 28.006,
+   "icp_axis": [
+    0.0004,
+    1.0,
+    0.0012
+   ],
+   "posed_bp3d_to_display_mm": {
+    "n": 2233,
+    "p50": 0.62,
+    "p95": 1.59,
+    "max": 6.06,
+    "mean": 0.71
+   },
+   "unposed_bp3d_to_display_mm": {
+    "n": 2233,
+    "p50": 5.35,
+    "p95": 117.73,
+    "max": 129.15,
+    "mean": 43.73
+   },
+   "humeral_head_center": [
+    -165.92,
+    -76.04,
+    1315.87
+   ],
+   "humeral_head_radius_mm": 22.31,
+   "pivot_minus_head_center_mm": [
+    3.83,
+    0.04,
+    -0.49
+   ],
+   "pivot_offset_mm": 3.86
+  },
+  "L": {
+   "pivot_bp3d_mm": [
+    162.12,
+    -75.84,
+    1315.26
+   ],
+   "rotation": "BP3D Y축 -28° (B.rot_about_y)",
+   "matrix": [
+    [
+     0.88295,
+     0.0,
+     -0.46947
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.46947,
+     0.0,
+     0.88295
+    ]
+   ],
+   "icp_rotvec_deg": [
+    0.001,
+    -28.006,
+    0.009
+   ],
+   "icp_angle_deg": 28.006,
+   "icp_axis": [
+    0.0,
+    -1.0,
+    0.0003
+   ],
+   "posed_bp3d_to_display_mm": {
+    "n": 2073,
+    "p50": 0.63,
+    "p95": 1.65,
+    "max": 5.33,
+    "mean": 0.75
+   },
+   "unposed_bp3d_to_display_mm": {
+    "n": 2073,
+    "p50": 28.75,
+    "p95": 118.35,
+    "max": 129.2,
+    "mean": 47.63
+   },
+   "humeral_head_center": [
+    165.52,
+    -76.35,
+    1315.28
+   ],
+   "humeral_head_radius_mm": 22.62,
+   "pivot_minus_head_center_mm": [
+    -3.4,
+    0.51,
+    -0.03
+   ],
+   "pivot_offset_mm": 3.44
+  }
+ },
+ "layers": {
+  "muscle_shoulder_anterior": {
+   "label": "어깨·앞가슴 근육 (어깨세모근·가슴근·어깨밑근·부리위팔근·앞톱니근·빗장밑근)",
+   "color": "#c94c4c",
+   "opacity": 0.65
+  },
+  "muscle_shoulder_posterior": {
+   "label": "어깨·윗등 근육 (등세모근 가로/오름부·마름근·돌림근띠·큰원근·위뒤톱니근·넓은등근)",
+   "color": "#b84440",
+   "opacity": 0.65
+  }
+ },
+ "parts": [
+  {
+   "pid": "deltoid_clavicular",
+   "ko": "어깨세모근 빗장부",
+   "en": "clavicular part of deltoid",
+   "fma": 34677,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1468"
+    ],
+    "L": [
+     "FJ1468M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1468": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA34676",
+      "zone of deltoid"
+     ],
+     [
+      "FMA34677",
+      "clavicular part of deltoid"
+     ],
+     [
+      "FMA34680",
+      "clavicular part of right deltoid"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ],
+    "FJ1468M": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA34676",
+      "zone of deltoid"
+     ],
+     [
+      "FMA34677",
+      "clavicular part of deltoid"
+     ],
+     [
+      "FMA34681",
+      "clavicular part of left deltoid"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ]
+   },
+   "excel_names": [
+    "어깨세모근"
+   ],
+   "linear_heads": [
+    [
+     "deltoid",
+     "clavicular"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "deltoid_acromial",
+   "ko": "어깨세모근 봉우리부",
+   "en": "acromial part of deltoid",
+   "fma": 34678,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1467"
+    ],
+    "L": [
+     "FJ1467M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1467": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA34676",
+      "zone of deltoid"
+     ],
+     [
+      "FMA34678",
+      "acromial part of deltoid"
+     ],
+     [
+      "FMA34682",
+      "acromial part of right deltoid"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ],
+    "FJ1467M": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA34676",
+      "zone of deltoid"
+     ],
+     [
+      "FMA34678",
+      "acromial part of deltoid"
+     ],
+     [
+      "FMA34683",
+      "acromial part of left deltoid"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ]
+   },
+   "excel_names": [
+    "어깨세모근"
+   ],
+   "linear_heads": [
+    [
+     "deltoid",
+     "acromial"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "deltoid_spinal",
+   "ko": "어깨세모근 가시부",
+   "en": "spinal part of deltoid",
+   "fma": 34679,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1513"
+    ],
+    "L": [
+     "FJ1513M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1513": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA34676",
+      "zone of deltoid"
+     ],
+     [
+      "FMA34679",
+      "spinal part of deltoid"
+     ],
+     [
+      "FMA34684",
+      "spinal part of right deltoid"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ],
+    "FJ1513M": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA34676",
+      "zone of deltoid"
+     ],
+     [
+      "FMA34679",
+      "spinal part of deltoid"
+     ],
+     [
+      "FMA34685",
+      "spinal part of left deltoid"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ]
+   },
+   "excel_names": [
+    "어깨세모근"
+   ],
+   "linear_heads": [
+    [
+     "deltoid",
+     "spinal"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "subscapularis",
+   "ko": "어깨밑근",
+   "en": "subscapularis",
+   "fma": 13413,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1504"
+    ],
+    "L": [
+     "FJ1504M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1504": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13413",
+      "subscapularis"
+     ],
+     [
+      "FMA13414",
+      "right subscapularis"
+     ],
+     [
+      "FMA32520",
+      "intrinsic muscle of shoulder"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1504M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13413",
+      "subscapularis"
+     ],
+     [
+      "FMA13415",
+      "left subscapularis"
+     ],
+     [
+      "FMA32520",
+      "intrinsic muscle of shoulder"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "어깨밑근"
+   ],
+   "linear_heads": [
+    [
+     "subscapularis",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "pec_major_clavicular",
+   "ko": "큰가슴근 빗장부",
+   "en": "clavicular part of pectoralis major",
+   "fma": 34687,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1447"
+    ],
+    "L": [
+     "FJ1447M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1447": [
+     [
+      "FMA34687",
+      "clavicular part of pectoralis major"
+     ],
+     [
+      "FMA34690",
+      "clavicular part of right pectoralis major"
+     ],
+     [
+      "FMA45729",
+      "head of organ"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ],
+     [
+      "FMA85453",
+      "head of muscle organ"
+     ]
+    ],
+    "FJ1447M": [
+     [
+      "FMA34687",
+      "clavicular part of pectoralis major"
+     ],
+     [
+      "FMA34691",
+      "clavicular part of left pectoralis major"
+     ],
+     [
+      "FMA45729",
+      "head of organ"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ],
+     [
+      "FMA85453",
+      "head of muscle organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "큰가슴근"
+   ],
+   "linear_heads": [
+    [
+     "pectoralis_major",
+     "clavicular"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "pec_major_sternocostal",
+   "ko": "큰가슴근 복장갈비부",
+   "en": "sternocostal part of pectoralis major",
+   "fma": 34696,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1464"
+    ],
+    "L": [
+     "FJ1464M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1464": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA34686",
+      "zone of pectoralis major"
+     ],
+     [
+      "FMA34696",
+      "sternocostal part of pectoralis major"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA79979",
+      "sternocostal part of right pectoralis major"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ],
+    "FJ1464M": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA34686",
+      "zone of pectoralis major"
+     ],
+     [
+      "FMA34696",
+      "sternocostal part of pectoralis major"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA79980",
+      "sternocostal part of left pectoralis major"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ]
+   },
+   "excel_names": [
+    "큰가슴근"
+   ],
+   "linear_heads": [
+    [
+     "pectoralis_major",
+     "sternocostal"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "pec_major_abdominal",
+   "ko": "큰가슴근 배부",
+   "en": "abdominal part of pectoralis major",
+   "fma": 34699,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1446"
+    ],
+    "L": [
+     "FJ1446M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1446": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA34686",
+      "zone of pectoralis major"
+     ],
+     [
+      "FMA34699",
+      "abdominal part of pectoralis major"
+     ],
+     [
+      "FMA45874",
+      "abdominal part of right pectoralis major"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ],
+    "FJ1446M": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA34686",
+      "zone of pectoralis major"
+     ],
+     [
+      "FMA34699",
+      "abdominal part of pectoralis major"
+     ],
+     [
+      "FMA45875",
+      "abdominal part of left pectoralis major"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ]
+   },
+   "excel_names": [
+    "큰가슴근"
+   ],
+   "linear_heads": [],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "pec_minor",
+   "ko": "작은가슴근",
+   "en": "pectoralis minor",
+   "fma": 13109,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "axial",
+   "elements": {
+    "R": [
+     "FJ1456"
+    ],
+    "L": [
+     "FJ1456M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1456": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13109",
+      "pectoralis minor"
+     ],
+     [
+      "FMA13375",
+      "right pectoralis minor"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA37349",
+      "pectoral muscle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1456M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13109",
+      "pectoralis minor"
+     ],
+     [
+      "FMA13376",
+      "left pectoralis minor"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA37349",
+      "pectoral muscle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "작은가슴근"
+   ],
+   "linear_heads": [
+    [
+     "pectoralis_minor",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "원위치(이동·회전 없음, 축성·어깨뼈 근육)"
+  },
+  {
+   "pid": "subclavius",
+   "ko": "빗장밑근",
+   "en": "subclavius",
+   "fma": 13410,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "axial",
+   "elements": {
+    "R": [
+     "FJ1460"
+    ],
+    "L": [
+     "FJ1460M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1460": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13410",
+      "subclavius"
+     ],
+     [
+      "FMA13412",
+      "right subclavius"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA37349",
+      "pectoral muscle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1460M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13410",
+      "subclavius"
+     ],
+     [
+      "FMA13411",
+      "left subclavius"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA37349",
+      "pectoral muscle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "빗장밑근"
+   ],
+   "linear_heads": [
+    [
+     "subclavius",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "원위치(이동·회전 없음, 축성·어깨뼈 근육)"
+  },
+  {
+   "pid": "serratus_anterior",
+   "ko": "앞톱니근",
+   "en": "serratus anterior",
+   "fma": 13397,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "axial",
+   "elements": {
+    "R": [
+     "FJ1459"
+    ],
+    "L": [
+     "FJ1459M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1459": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13397",
+      "serratus anterior"
+     ],
+     [
+      "FMA13398",
+      "right serratus anterior"
+     ],
+     [
+      "FMA32516",
+      "extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32518",
+      "deep extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1459M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13397",
+      "serratus anterior"
+     ],
+     [
+      "FMA13399",
+      "left serratus anterior"
+     ],
+     [
+      "FMA32516",
+      "extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32518",
+      "deep extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "앞톱니근"
+   ],
+   "linear_heads": [
+    [
+     "serratus_anterior",
+     "superior"
+    ],
+    [
+     "serratus_anterior",
+     "intermediate"
+    ],
+    [
+     "serratus_anterior",
+     "inferior"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "원위치(이동·회전 없음, 축성·어깨뼈 근육)"
+  },
+  {
+   "pid": "coracobrachialis",
+   "ko": "부리위팔근",
+   "en": "coracobrachialis",
+   "fma": 37664,
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1488"
+    ],
+    "L": [
+     "FJ1488M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1488": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA37348",
+      "muscle of free upper limb"
+     ],
+     [
+      "FMA37370",
+      "muscle of arm"
+     ],
+     [
+      "FMA37664",
+      "coracobrachialis"
+     ],
+     [
+      "FMA37665",
+      "right coracobrachialis"
+     ],
+     [
+      "FMA37711",
+      "muscle of anterior compartment of arm"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1488M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA37348",
+      "muscle of free upper limb"
+     ],
+     [
+      "FMA37370",
+      "muscle of arm"
+     ],
+     [
+      "FMA37664",
+      "coracobrachialis"
+     ],
+     [
+      "FMA37666",
+      "left coracobrachialis"
+     ],
+     [
+      "FMA37711",
+      "muscle of anterior compartment of arm"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "부리위팔근"
+   ],
+   "linear_heads": [
+    [
+     "coracobrachialis",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "trapezius_transverse",
+   "ko": "등세모근 가로부",
+   "en": "transverse part of trapezius",
+   "fma": 32556,
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "elements": {
+    "R": [
+     "FJ1554"
+    ],
+    "L": [
+     "FJ1554M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1554": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA32529",
+      "zone of trapezius"
+     ],
+     [
+      "FMA32556",
+      "transverse part of trapezius"
+     ],
+     [
+      "FMA33584",
+      "transverse part of right trapezius"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ],
+    "FJ1554M": [
+     [
+      "FMA10474",
+      "zone of muscle organ"
+     ],
+     [
+      "FMA32529",
+      "zone of trapezius"
+     ],
+     [
+      "FMA32556",
+      "transverse part of trapezius"
+     ],
+     [
+      "FMA33585",
+      "transverse part of left trapezius"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ]
+   },
+   "excel_names": [
+    "등세모근",
+    "등세모근의힘줄"
+   ],
+   "linear_heads": [
+    [
+     "trapezius",
+     "transverse"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "원위치(이동·회전 없음, 축성·어깨뼈 근육)"
+  },
+  {
+   "pid": "trapezius_ascending",
+   "ko": "등세모근 오름부",
+   "en": "ascending part of trapezius",
+   "fma": 32555,
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "elements": {
+    "R": [
+     "FJ1520"
+    ],
+    "L": [
+     "FJ1520M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1520": [
+     [
+      "FMA32555",
+      "ascending part of trapezius"
+     ],
+     [
+      "FMA33581",
+      "ascending part of right trapezius"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ],
+    "FJ1520M": [
+     [
+      "FMA32555",
+      "ascending part of trapezius"
+     ],
+     [
+      "FMA33583",
+      "ascending part of left trapezius"
+     ],
+     [
+      "FMA55268",
+      "organ zone"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67619",
+      "organ region"
+     ],
+     [
+      "FMA82472",
+      "cardinal organ part"
+     ]
+    ]
+   },
+   "excel_names": [
+    "등세모근",
+    "등세모근의힘줄"
+   ],
+   "linear_heads": [
+    [
+     "trapezius",
+     "ascending"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "원위치(이동·회전 없음, 축성·어깨뼈 근육)"
+  },
+  {
+   "pid": "rhomboid_minor",
+   "ko": "작은마름근",
+   "en": "rhomboid minor",
+   "fma": 13380,
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "elements": {
+    "R": [
+     "FJ1537"
+    ],
+    "L": [
+     "FJ1537M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1537": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13380",
+      "rhomboid minor"
+     ],
+     [
+      "FMA13383",
+      "right rhomboid minor"
+     ],
+     [
+      "FMA32516",
+      "extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32518",
+      "deep extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1537M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13380",
+      "rhomboid minor"
+     ],
+     [
+      "FMA13384",
+      "left rhomboid minor"
+     ],
+     [
+      "FMA32516",
+      "extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32518",
+      "deep extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "작은마름근"
+   ],
+   "linear_heads": [
+    [
+     "rhomboid_minor",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "원위치(이동·회전 없음, 축성·어깨뼈 근육)"
+  },
+  {
+   "pid": "rhomboid_major",
+   "ko": "큰마름근",
+   "en": "rhomboid major",
+   "fma": 13379,
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "elements": {
+    "R": [
+     "FJ1536"
+    ],
+    "L": [
+     "FJ1536M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1536": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13379",
+      "rhomboid major"
+     ],
+     [
+      "FMA13381",
+      "right rhomboid major"
+     ],
+     [
+      "FMA32516",
+      "extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32518",
+      "deep extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1536M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA13379",
+      "rhomboid major"
+     ],
+     [
+      "FMA13382",
+      "left rhomboid major"
+     ],
+     [
+      "FMA32516",
+      "extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32518",
+      "deep extrinsic muscle of shoulder"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "큰마름근"
+   ],
+   "linear_heads": [
+    [
+     "rhomboid_major",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "원위치(이동·회전 없음, 축성·어깨뼈 근육)"
+  },
+  {
+   "pid": "supraspinatus",
+   "ko": "가시위근",
+   "en": "supraspinatus",
+   "fma": 9629,
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1506"
+    ],
+    "L": [
+     "FJ1506M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1506": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA9629",
+      "supraspinatus"
+     ],
+     [
+      "FMA32520",
+      "intrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32544",
+      "right supraspinatus"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1506M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA9629",
+      "supraspinatus"
+     ],
+     [
+      "FMA32520",
+      "intrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32545",
+      "left supraspinatus"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "가시위근"
+   ],
+   "linear_heads": [
+    [
+     "supraspinatus",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "infraspinatus",
+   "ko": "가시아래근",
+   "en": "infraspinatus",
+   "fma": 32546,
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1500"
+    ],
+    "L": [
+     "FJ1500M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1500": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA32520",
+      "intrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32546",
+      "infraspinatus"
+     ],
+     [
+      "FMA32547",
+      "right infraspinatus muscle"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1500M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA32520",
+      "intrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32546",
+      "infraspinatus"
+     ],
+     [
+      "FMA32548",
+      "left infraspinatus muscle"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "가시아래근"
+   ],
+   "linear_heads": [
+    [
+     "infraspinatus",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "teres_minor",
+   "ko": "작은원근",
+   "en": "teres minor",
+   "fma": 32550,
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1508"
+    ],
+    "L": [
+     "FJ1508M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1508": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA32520",
+      "intrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32550",
+      "teres minor"
+     ],
+     [
+      "FMA32553",
+      "right teres minor"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1508M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA32520",
+      "intrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32550",
+      "teres minor"
+     ],
+     [
+      "FMA32554",
+      "left teres minor"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "작은원근"
+   ],
+   "linear_heads": [
+    [
+     "teres_minor",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "teres_major",
+   "ko": "큰원근",
+   "en": "teres major",
+   "fma": 32549,
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "elements": {
+    "R": [
+     "FJ1507"
+    ],
+    "L": [
+     "FJ1507M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1507": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA32520",
+      "intrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32549",
+      "teres major"
+     ],
+     [
+      "FMA32551",
+      "right teres major"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1507M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA9621",
+      "muscle of upper limb"
+     ],
+     [
+      "FMA32520",
+      "intrinsic muscle of shoulder"
+     ],
+     [
+      "FMA32549",
+      "teres major"
+     ],
+     [
+      "FMA32552",
+      "left teres major"
+     ],
+     [
+      "FMA33531",
+      "muscle of shoulder"
+     ],
+     [
+      "FMA37347",
+      "muscle of pectoral girdle"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "큰원근",
+    "작은원근->큰원근"
+   ],
+   "linear_heads": [
+    [
+     "teres_major",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "어깨벌림 28°: 기시(w=0)→정지(w=1) 가중 Rodrigues 회전 R(w·28°), 어깨관절 중심·Y축 (회전각 장 Taubin 4회)"
+  },
+  {
+   "pid": "serratus_posterior_superior",
+   "ko": "위뒤톱니근",
+   "en": "serratus posterior superior",
+   "fma": 13401,
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "elements": {
+    "R": [
+     "FJ1542"
+    ],
+    "L": [
+     "FJ1542M"
+    ]
+   },
+   "bp3d_concepts": {
+    "FJ1542": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA13400",
+      "serratus posterior"
+     ],
+     [
+      "FMA13401",
+      "serratus posterior superior"
+     ],
+     [
+      "FMA13403",
+      "right serratus posterior superior"
+     ],
+     [
+      "FMA22594",
+      "muscle of vertebral column"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ],
+    "FJ1542M": [
+     [
+      "FMA5022",
+      "muscle organ"
+     ],
+     [
+      "FMA13400",
+      "serratus posterior"
+     ],
+     [
+      "FMA13401",
+      "serratus posterior superior"
+     ],
+     [
+      "FMA13404",
+      "left serratus posterior superior"
+     ],
+     [
+      "FMA22594",
+      "muscle of vertebral column"
+     ],
+     [
+      "FMA55665",
+      "nonparenchymatous organ"
+     ],
+     [
+      "FMA55670",
+      "solid organ"
+     ],
+     [
+      "FMA61775",
+      "physical anatomical entity"
+     ],
+     [
+      "FMA62955",
+      "anatomical entity"
+     ],
+     [
+      "FMA67135",
+      "anatomical structure"
+     ],
+     [
+      "FMA67165",
+      "material anatomical entity"
+     ],
+     [
+      "FMA67498",
+      "organ"
+     ]
+    ]
+   },
+   "excel_names": [
+    "위뒤톱니근"
+   ],
+   "linear_heads": [
+    [
+     "serratus_posterior_superior",
+     "main"
+    ]
+   ],
+   "src": "BodyParts3D 4.0",
+   "articulation": "원위치(이동·회전 없음, 축성·어깨뼈 근육)"
+  },
+  {
+   "pid": "latissimus_dorsi",
+   "ko": "넓은등근",
+   "en": "latissimus dorsi",
+   "fma": 13357,
+   "layer": "muscle_shoulder_posterior",
+   "mode": "proxy",
+   "elements": {},
+   "bp3d_concepts": {},
+   "excel_names": [
+    "넓은등근"
+   ],
+   "linear_heads": [
+    [
+     "latissimus_dorsi",
+     "upper"
+    ]
+   ],
+   "src": "절차 생성(기준점 근사: muscle_shoulder_linear 넓은등근 위섬유 가닥 로프트 판, 두께 1.6~5 mm) — BodyParts3D 4.0에 넓은등근(FMA:13357) 요소 없음",
+   "articulation": "표시 자세(벌림 28° 위팔뼈에 정지하는 선형 가닥에서 생성)"
+  }
+ ],
+ "excel_mapping": [
+  {
+   "pid": "deltoid_clavicular",
+   "ko": "어깨세모근 빗장부",
+   "excel": true,
+   "rows": 6,
+   "pairs": [
+    {
+     "ko": "어깨세모근",
+     "en": "deltoid",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "pid": "deltoid_acromial",
+   "ko": "어깨세모근 봉우리부",
+   "excel": true,
+   "rows": 6,
+   "pairs": [
+    {
+     "ko": "어깨세모근",
+     "en": "deltoid",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "pid": "deltoid_spinal",
+   "ko": "어깨세모근 가시부",
+   "excel": true,
+   "rows": 6,
+   "pairs": [
+    {
+     "ko": "어깨세모근",
+     "en": "deltoid",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "pid": "subscapularis",
+   "ko": "어깨밑근",
+   "excel": true,
+   "rows": 2,
+   "pairs": [
+    {
+     "ko": "어깨밑근",
+     "en": "subscapularis",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "pid": "pec_major_clavicular",
+   "ko": "큰가슴근 빗장부",
+   "excel": true,
+   "rows": 22,
+   "pairs": [
+    {
+     "ko": "큰가슴근",
+     "en": "pectoralis major",
+     "count": 22
+    }
+   ]
+  },
+  {
+   "pid": "pec_major_sternocostal",
+   "ko": "큰가슴근 복장갈비부",
+   "excel": true,
+   "rows": 22,
+   "pairs": [
+    {
+     "ko": "큰가슴근",
+     "en": "pectoralis major",
+     "count": 22
+    }
+   ]
+  },
+  {
+   "pid": "pec_major_abdominal",
+   "ko": "큰가슴근 배부",
+   "excel": true,
+   "rows": 22,
+   "pairs": [
+    {
+     "ko": "큰가슴근",
+     "en": "pectoralis major",
+     "count": 22
+    }
+   ]
+  },
+  {
+   "pid": "pec_minor",
+   "ko": "작은가슴근",
+   "excel": true,
+   "rows": 9,
+   "pairs": [
+    {
+     "ko": "작은가슴근",
+     "en": "pectoralis minor",
+     "count": 9
+    }
+   ]
+  },
+  {
+   "pid": "subclavius",
+   "ko": "빗장밑근",
+   "excel": true,
+   "rows": 3,
+   "pairs": [
+    {
+     "ko": "빗장밑근",
+     "en": "subclavius",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "pid": "serratus_anterior",
+   "ko": "앞톱니근",
+   "excel": true,
+   "rows": 7,
+   "pairs": [
+    {
+     "ko": "앞톱니근",
+     "en": "serratus anterior",
+     "count": 7
+    }
+   ]
+  },
+  {
+   "pid": "coracobrachialis",
+   "ko": "부리위팔근",
+   "excel": true,
+   "rows": 3,
+   "pairs": [
+    {
+     "ko": "부리위팔근",
+     "en": "coracobrachialis",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "pid": "trapezius_transverse",
+   "ko": "등세모근 가로부",
+   "excel": true,
+   "rows": 38,
+   "pairs": [
+    {
+     "ko": "등세모근의 힘줄",
+     "en": "tendon of the trapezius",
+     "count": 9
+    },
+    {
+     "ko": "등세모근",
+     "en": "trapezius",
+     "count": 28
+    },
+    {
+     "ko": "등세모근",
+     "en": "trapezius muscle",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "pid": "trapezius_ascending",
+   "ko": "등세모근 오름부",
+   "excel": true,
+   "rows": 38,
+   "pairs": [
+    {
+     "ko": "등세모근의 힘줄",
+     "en": "tendon of the trapezius",
+     "count": 9
+    },
+    {
+     "ko": "등세모근",
+     "en": "trapezius",
+     "count": 28
+    },
+    {
+     "ko": "등세모근",
+     "en": "trapezius muscle",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "pid": "rhomboid_minor",
+   "ko": "작은마름근",
+   "excel": true,
+   "rows": 6,
+   "pairs": [
+    {
+     "ko": "작은마름근",
+     "en": "rhomboid minor",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "pid": "rhomboid_major",
+   "ko": "큰마름근",
+   "excel": true,
+   "rows": 8,
+   "pairs": [
+    {
+     "ko": "큰마름근",
+     "en": "rhomboideus major",
+     "count": 3
+    },
+    {
+     "ko": "큰마름근",
+     "en": "rhomboid major",
+     "count": 3
+    },
+    {
+     "ko": "큰마름근",
+     "en": "rhomboideus major ﾠ",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "pid": "supraspinatus",
+   "ko": "가시위근",
+   "excel": true,
+   "rows": 5,
+   "pairs": [
+    {
+     "ko": "가시위근",
+     "en": "supraspinatus",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "pid": "infraspinatus",
+   "ko": "가시아래근",
+   "excel": true,
+   "rows": 3,
+   "pairs": [
+    {
+     "ko": "가시아래근",
+     "en": "infraspinatus",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "pid": "teres_minor",
+   "ko": "작은원근",
+   "excel": true,
+   "rows": 2,
+   "pairs": [
+    {
+     "ko": "작은원근",
+     "en": "teres minor",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "pid": "teres_major",
+   "ko": "큰원근",
+   "excel": true,
+   "rows": 5,
+   "pairs": [
+    {
+     "ko": "큰원근",
+     "en": "teres major",
+     "count": 4
+    },
+    {
+     "ko": "작은원근 -> 큰원근",
+     "en": "1안",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "pid": "serratus_posterior_superior",
+   "ko": "위뒤톱니근",
+   "excel": true,
+   "rows": 8,
+   "pairs": [
+    {
+     "ko": "위뒤톱니근",
+     "en": "serratus posterior superior",
+     "count": 3
+    },
+    {
+     "ko": "위뒤톱니근",
+     "en": "serratus posterior superior ﾠ",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "pid": "latissimus_dorsi",
+   "ko": "넓은등근",
+   "excel": true,
+   "rows": 31,
+   "pairs": [
+    {
+     "ko": "넓은등근",
+     "en": "latissimus dorsi",
+     "count": 31
+    }
+   ]
+  }
+ ],
+ "latissimus_proxy": [
+  {
+   "side": "R",
+   "strands_used": 4,
+   "strands_skipped_inferior_angle": 1,
+   "loft_grid": [
+    49,
+    121
+   ],
+   "samples": 1350625,
+   "grid_clearance_moves": 1791,
+   "sdf_voxel_mm": 0.6,
+   "marching_cubes_faces": 262454,
+   "components": 3,
+   "thickness_mm": [
+    1.6,
+    5.0
+   ],
+   "in_bone_verts": 39,
+   "verts": 1180,
+   "faces": 2400,
+   "watertight": true
+  },
+  {
+   "side": "L",
+   "strands_used": 4,
+   "strands_skipped_inferior_angle": 1,
+   "loft_grid": [
+    49,
+    121
+   ],
+   "samples": 185473,
+   "grid_clearance_moves": 1126,
+   "sdf_voxel_mm": 0.6,
+   "marching_cubes_faces": 179568,
+   "components": 1,
+   "thickness_mm": [
+    1.6,
+    5.0
+   ],
+   "in_bone_verts": 55,
+   "verts": 1202,
+   "faces": 2400,
+   "watertight": true
+  }
+ ]
+}

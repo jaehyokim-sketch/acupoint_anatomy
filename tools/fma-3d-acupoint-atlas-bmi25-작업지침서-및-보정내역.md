@@ -1,6 +1,6 @@
 # FMA 3D 해부 아틀라스 (`fma-3d-acupoint-atlas-bmi25.html`) 작업지침서 및 Refine 보정 내역서
 
-- **대상 파일**: `C:\workspace\acupoint_anatomy\tools\fma-3d-acupoint-atlas-bmi25.html` (`43.79 MB`, 총 `48`개 해부 레이어, 순수 해부 아틀라스 `acupoint refs=False`)
+- **대상 파일**: `C:\workspace\acupoint_anatomy\tools\fma-3d-acupoint-atlas-bmi25.html` (`44.52 MB`, 총 `50`개 해부 레이어, 순수 해부 아틀라스 `acupoint refs=False`)
 - **핵심 빌더**: `C:\workspace\acupoint_anatomy\scripts\fma\build_fma_3d_atlas.py`
 - **패치 파이프라인**: `patch_scalp_fma_layers.py` (스크래치) + `C:\workspace\acupoint_anatomy\data\fma_3d_custom\`
 - **신경 명세 데이터**: `C:\workspace\acupoint_anatomy\data\fma_3d_custom\excel_nerve_specs.json` (원본: `C:\workspace\acupoint_anatomy\data\신경 명칭.xlsx`)
@@ -9,9 +9,7 @@
 - **머리·목 피부 재정합**: `C:\workspace\acupoint_anatomy\scripts\fma\refine_atlas_head_skin.py` (보고서: `data\fma_3d_custom\head_skin_refit_report.json`, 검증 그림: `data\fma_3d_custom\head_skin_refit_verify_1_sections/2_displacement/3_nose_ear.png`, 3.7절)
 - **팔 신경 골격 기준점 재구성**: `C:\workspace\acupoint_anatomy\scripts\fma\refine_atlas_upper_nerves.py` (보고서: `data\fma_3d_custom\upper_nerve_refit_report.json`, 검증 그림: `data\fma_3d_custom\upper_nerves_verify_1_arm/2_hand/3_elbow_wrist/4_sections.png`, 3.8절)
 - **목·어깨 근육 선형 근섬유 레이어**: `C:\workspace\acupoint_anatomy\scripts\fma\build_neck_shoulder_linear_muscles.py` (원본: `data\근육 명칭.xlsx`, 명세: `data\fma_3d_custom\neck_shoulder_linear_muscle_specs.json`, 보고서: `data\fma_3d_custom\neck_shoulder_linear_muscle_report.json`, 검증 그림: `data\fma_3d_custom\neck_shoulder_linear_verify_anterior_posterior.png`·`neck_shoulder_linear_verify_lateral.png`, 3.9절)
-eck_shoulder_linear_muscle_specs.json`, 보고서: `datama_3d_custom
-eck_shoulder_linear_muscle_report.json`, 검증 그림: `datama_3d_custom
-eck_shoulder_linear_verify_anterior_posterior.png`·`neck_shoulder_linear_verify_lateral.png`, 3.9절)
+- **어깨·가슴·윗등 BP3D 부피 근육 레이어**: `C:\workspace\acupoint_anatomy\scripts\fma\build_shoulder_fma_muscles.py` (원본: BP3D 4.0 `isa_BP3D_4.0_obj_99`·`data\근육 명칭.xlsx`, 명세: `data\fma_3d_custom\shoulder_fma_muscle_specs.json`, 보고서: `data\fma_3d_custom\shoulder_fma_muscle_report.json`, 검증 그림: `data\fma_3d_custom\shoulder_fma_verify_anterior_posterior.png`·`shoulder_fma_verify_overlay_linear.png`, 3.10절)
 - **최종 갱신일**: 2026-12-04
 
 ---
@@ -63,7 +61,7 @@ eck_shoulder_linear_verify_anterior_posterior.png`·`neck_shoulder_linear_verify
 
 ---
 
-## Part 2. 현재 레이어 구성 (`layers=48`)
+## Part 2. 현재 레이어 구성 (`layers=50`)
 
 | # | Layer ID | Group | FMA / 출처 | Vertices | Faces | 설명 |
 |---:|---|---|---|---:|---:|---|
@@ -75,25 +73,27 @@ eck_shoulder_linear_verify_anterior_posterior.png`·`neck_shoulder_linear_verify
 | 6 | `skeleton_hand` | `skeleton` | `FMA:23889, 9612, 23914` | 8,108 | 16,000 | 손 골격 |
 | 7 | `skeleton_lower` | `skeleton` | `FMA:9611, 24476, 24479, 24485` | 5,016 | 10,000 | 하지 긴뼈 (넙다리·정강·종아리·무릎뼈) |
 | 8 | `skeleton_foot` | `skeleton` | `FMA:24491, 24492, 24493` | 10,104 | 20,000 | 발 골격 |
-| 9 | `muscle_trunk` | `muscle` | `FMA:9619, 9620, 19086, 22594 (목 부분 제외)` | 17,094 | 68,934 | 체간 근육 (흉부·복부·척주·골반). 2026-12-04 다시 만듦: 두경부 요소(9616·9617 전체, 22594 목 요소 32개)는 새 레이어 4종으로 이동(3.6절) |
-| 10 | `muscle_upper` | `muscle` | `FMA:9621 (어깨올림근 제외)` | 12,104 | 41,506 | 상지 근육 (어깨올림근 면 1,162개 제거 → `muscle_neck_posterior`) |
+| 9 | `muscle_trunk` | `muscle` | `FMA:9619, 9620, 19086, 22594 (목 부분·위뒤톱니근 제외)` | 16,849 | 67,322 | 체간 근육 (흉부·복부·척주·골반). 2026-12-04 다시 만듦: 두경부 요소(9616·9617 전체, 22594 목 요소 32개)는 새 레이어 4종으로 이동(3.6절), 위뒤톱니근(FJ1542/M)은 `muscle_shoulder_posterior`로 이동(3.10절, 요소 40 → 38) |
+| 10 | `muscle_upper` | `muscle` | `FMA:9621 (어깨올림근 → muscle_neck_posterior, 어깨·가슴 근육 11종 → muscle_shoulder_anterior/posterior)` | 6,318 | 23,994 | 상지 근육 (위팔·아래팔·손). 어깨올림근 면 1,162개 제거(3.6절), 어깨·가슴 요소 22개(작은가슴근·앞톱니근·빗장밑근·어깨밑근·부리위팔근·가시위·아래근·작은·큰원근·마름근 2종) 면 17,512개 제거(3.10절) |
 | 11 | `muscle_lower` | `muscle` | `FMA:9622` | 15,484 | 44,336 | 하지 근육 |
 | 12 | `muscle_face` | `muscle` | `FMA:46841, 46779, 48996, 49006 외` (부위 62) | 39,821 | 79,253 | 얼굴 근육: 표정근 15종·씹기근 4종(+가쪽날개근 힘줄)·턱관절 원반(절차 생성), 외안근 7종·입천장근 2종·목젖근(BP3D) |
 | 13 | `muscle_scalp` | `muscle` | `FMA:46757, 46758, 46768, 76623, 76863 외` (부위 14) | 22,912 | 45,716 | 머리덮개·귓바퀴: 이마힘살·뒤통수힘살·머리덮개널힘줄·머리뼈바깥막·관자근막·귓바퀴근 3종(모두 절차 생성) |
 | 14 | `muscle_neck_anterior` | `muscle` | `FMA:13407, 45738, 13341 외` (부위 62) | 40,700 | 79,746 | 앞·옆목: 목빗근·넓은목근·목뿔위·아래근·혀·목갈비근·인두·후두근·머리긴근 등(BP3D) + 기관앞막(절차 생성) |
 | 15 | `muscle_neck_posterior` | `muscle` | `FMA:32557, 22653, 32519 외` (부위 33) | 13,851 | 26,063 | 뒤목: 등세모근 내림부·널판근·어깨올림근·반가시근·목가시근·뒤통수밑근·가장긴근(머리·목)·목돌림근(BP3D) + 목덜미인대(절차 생성) |
-| 16 | `muscle_neck_linear` | `muscle` | `FMA:13407, 45738, 13385 외` (근육 24, 부위 53) | 20,140 | 39,520 | 목 근육 선형 근섬유(기시→정지, 절차 생성): 목빗근 2갈래·넓은목근·목갈비근 3종·목뿔아래근 4종(어깨목뿔근 2힘살)·목뿔위근 3종(두힘살근 2힘살)·널판근·반가시근·목가시근·목가시사이근·목엉덩갈비근·뒤통수밑근 4종·목덜미인대. 가닥 190개(3~7가닥/갈래), 8각 튜브 r 1.0~1.8 mm (3.9절) |
-| 17 | `muscle_shoulder_linear` | `muscle` | `FMA:9626, 32519, 13380 외` (근육 17, 부위 48) | 20,564 | 40,352 | 어깨 근육 선형 근섬유(기시→정지, 절차 생성): 등세모근 3부·어깨올림근·마름근 2종·어깨세모근 3부(벌림 28° 위팔뼈머리 감쌈)·돌림근띠 4종+큰원근·큰가슴근 2부·작은가슴근·빗장밑근·앞톱니근 3부·부리위팔근·위뒤톱니근·넓은등근 위섬유. 가닥 194개 (3.9절) |
-| 18 | `artery` | `vessel` | `FMA:50720, 45623, 3734` | 71,143 | 144,718 | 동맥계 (전신 기반 + 두경부·체간 보정) |
-| 19 | `vein` | `vessel` | `FMA:50723, 45626, 4720, 10951` | 73,242 | 149,910 | 정맥계 (전신 기반 + 두경부·체간 보정) |
-| 20~25 | 두피 혈관 6종 | `vessel` | `FMA:49586/50802/49650/50932/49624/50851` | 22,268 | 44,384 | 후두·천측두·뒤귓바퀴 동·정맥 |
-| 26~33 | 국소 추가 혈관 8종 | `vessel` | `FMA:10663/14319/66320/71213/71216/18868/18908/84256` | 18,328 | 36,456 | 견갑상·흉배·후상완회선V·상둔·하행슬V |
-| 34 | `nerve` | `nerve` | `FMA:7157` | 9,267 | 33,747 | 신경계 (기존 FMA 기반) |
-| 35 | `nerve_head_neck` | `nerve` | `FMA:7157 (Claude API Refined, 골격 정합 재생성)` | 52,700 | 105,088 | 두경부 신경 (39종) |
-| 36 | `nerve_trunk` | `nerve` | `FMA:7157 (Claude API Refined, 골격 정합 재생성)` | 101,496 | 202,624 | 체간·척추·회음 신경 (46종) |
-| 37 | `nerve_upper` | `nerve` | `FMA:7157 (절차 생성: 표시 골격 기준점 경로, 2026-12-04)` | 48,596 | 96,704 | 상지 신경 35종(명세 36종 중 `misc_nonupper_entries`는 그리지 않음), 튜브 122개(분지 61 × 양측). 2026-12-04 표시 골격 기준점(노신경고랑·자신경고랑·외과목·노뼈목·손목굴·Guyon관·손가락뼈) 경유로 다시 만듦, 손가락마다 고유바닥쪽손가락신경 2개. `parts` 122개(신경·분지·좌우별 클릭 표시) (3.8절) |
-| 38 | `nerve_lower` | `nerve` | `FMA:7157 (Claude API Refined, 골격 정합 재생성)` | 129,228 | 258,176 | 하지 신경 (35종) |
-| 39~48 | 장기 10종 | `organ` | `FMA:50801, 7088, 7309/7310, 7197, 7148, 7196, 7203, 7200/7201, 13295, 7394` | 37,499 | 109,954 | 뇌·심장·폐·간·위·비장·신장·장·횡격막·기관 |
+| 16 | `muscle_shoulder_anterior` | `muscle` | `FMA:34677, 34678, 34679, 13413, 34687, 34696, 34699, 13109, 13410, 13397, 37664` (근육 11, 부위 22) | 11,967 | 23,106 | 어깨·앞가슴 근육(BP3D 4.0 부피 메쉬): 어깨세모근 3부·큰가슴근 3부·어깨밑근·부리위팔근(위팔 정지 → 기시→정지 가중 R(w·28°))·작은가슴근·빗장밑근·앞톱니근(축성, 원위치). `#c94c4c`, 불투명도 0.65 (3.10절) |
+| 17 | `muscle_shoulder_posterior` | `muscle` | `FMA:32556, 32555, 13380, 13379, 9629, 32546, 32550, 32549, 13401, 13357` (근육 10, 부위 20) | 12,409 | 24,008 | 어깨·윗등 근육: 등세모근 가로·오름부·마름근 2종·위뒤톱니근(축성), 가시위·아래근·작은·큰원근(위팔 정지, 가중 회전)(BP3D 4.0) + 넓은등근(BP3D 4.0에 없음 → `muscle_shoulder_linear` 가닥 로프트 판, 절차 생성). `#b84440`, 불투명도 0.65 (3.10절) |
+| 18 | `muscle_neck_linear` | `muscle` | `FMA:13407, 45738, 13385 외` (근육 24, 부위 53) | 20,140 | 39,520 | 목 근육 선형 근섬유(기시→정지, 절차 생성): 목빗근 2갈래·넓은목근·목갈비근 3종·목뿔아래근 4종(어깨목뿔근 2힘살)·목뿔위근 3종(두힘살근 2힘살)·널판근·반가시근·목가시근·목가시사이근·목엉덩갈비근·뒤통수밑근 4종·목덜미인대. 가닥 190개(3~7가닥/갈래), 8각 튜브 r 1.0~1.8 mm (3.9절) |
+| 19 | `muscle_shoulder_linear` | `muscle` | `FMA:9626, 32519, 13380 외` (근육 17, 부위 48) | 20,564 | 40,352 | 어깨 근육 선형 근섬유(기시→정지, 절차 생성): 등세모근 3부·어깨올림근·마름근 2종·어깨세모근 3부(벌림 28° 위팔뼈머리 감쌈)·돌림근띠 4종+큰원근·큰가슴근 2부·작은가슴근·빗장밑근·앞톱니근 3부·부리위팔근·위뒤톱니근·넓은등근 위섬유. 가닥 194개 (3.9절) |
+| 20 | `artery` | `vessel` | `FMA:50720, 45623, 3734` | 71,143 | 144,718 | 동맥계 (전신 기반 + 두경부·체간 보정) |
+| 21 | `vein` | `vessel` | `FMA:50723, 45626, 4720, 10951` | 73,242 | 149,910 | 정맥계 (전신 기반 + 두경부·체간 보정) |
+| 22~27 | 두피 혈관 6종 | `vessel` | `FMA:49586/50802/49650/50932/49624/50851` | 22,268 | 44,384 | 후두·천측두·뒤귓바퀴 동·정맥 |
+| 28~35 | 국소 추가 혈관 8종 | `vessel` | `FMA:10663/14319/66320/71213/71216/18868/18908/84256` | 18,328 | 36,456 | 견갑상·흉배·후상완회선V·상둔·하행슬V |
+| 36 | `nerve` | `nerve` | `FMA:7157` | 9,267 | 33,747 | 신경계 (기존 FMA 기반) |
+| 37 | `nerve_head_neck` | `nerve` | `FMA:7157 (Claude API Refined, 골격 정합 재생성)` | 52,700 | 105,088 | 두경부 신경 (39종) |
+| 38 | `nerve_trunk` | `nerve` | `FMA:7157 (Claude API Refined, 골격 정합 재생성)` | 101,496 | 202,624 | 체간·척추·회음 신경 (46종) |
+| 39 | `nerve_upper` | `nerve` | `FMA:7157 (절차 생성: 표시 골격 기준점 경로, 2026-12-04)` | 48,596 | 96,704 | 상지 신경 35종(명세 36종 중 `misc_nonupper_entries`는 그리지 않음), 튜브 122개(분지 61 × 양측). 2026-12-04 표시 골격 기준점(노신경고랑·자신경고랑·외과목·노뼈목·손목굴·Guyon관·손가락뼈) 경유로 다시 만듦, 손가락마다 고유바닥쪽손가락신경 2개. `parts` 122개(신경·분지·좌우별 클릭 표시) (3.8절) |
+| 40 | `nerve_lower` | `nerve` | `FMA:7157 (Claude API Refined, 골격 정합 재생성)` | 129,228 | 258,176 | 하지 신경 (35종) |
+| 41~50 | 장기 10종 | `organ` | `FMA:50801, 7088, 7309/7310, 7197, 7148, 7196, 7203, 7200/7201, 13295, 7394` | 37,499 | 109,954 | 뇌·심장·폐·간·위·비장·신장·장·횡격막·기관 |
 
 ---
 
@@ -383,9 +383,87 @@ eck_shoulder_linear_verify_anterior_posterior.png`·`neck_shoulder_linear_verify
    - 기존 BP3D 근육 레이어(`muscle_neck_*`, `muscle_upper`, `muscle_trunk`)와 겹쳐 보인다. 비교용으로 함께 켜거나 따로 켠다.
    - 실행: `python -X utf8 -W ignore scripts/fma/build_neck_shoulder_linear_muscles.py`(약 8분, open3d·openpyxl 필요). `--dry-run`(명세·보고서·그림만, HTML 미변경), `--no-figs`, `--only id1,id2`(일부 근육만, 자동 dry-run).
 
+### 3.10 어깨·가슴·윗등 BP3D 부피 근육 레이어 (2026-12-04, `build_shoulder_fma_muscles.py`)
+1. **목적·결과**: BP3D 4.0(`%LOCALAPPDATA%\acupoint_fma\bodyparts3d\isa_BP3D_4.0_obj_99`) 부피 메쉬로 어깨·앞가슴·윗등 근육 레이어 2종을 `muscle_neck_posterior` 바로 뒤(`muscle_neck_linear` 앞)에 넣었다(레이어 48 → 50).
+   - `muscle_shoulder_anterior`: "어깨·앞가슴 근육 (어깨세모근·가슴근·어깨밑근·부리위팔근·앞톱니근·빗장밑근)", `#c94c4c`, 불투명도 0.65. 근육 11, 부위 22, 정점 11,967, 면 23,106.
+   - `muscle_shoulder_posterior`: "어깨·윗등 근육 (등세모근 가로/오름부·마름근·돌림근띠·큰원근·위뒤톱니근·넓은등근)", `#b84440`, 불투명도 0.65. 근육 10, 부위 20, 정점 12,409, 면 24,008.
+   - 합계 근육 21, 부위 42(근육·갈래·좌우별 클릭 표시), 면 47,114, NaN 0. 42부위 모두 엑셀(`근육 명칭.xlsx`) 이름에 대응한다(명세 `excel_mapping`).
+   - 등세모근 내림부(FJ1521/M)·어깨올림근(FJ1532/M)은 이미 `muscle_neck_posterior`에 있으므로 다시 넣지 않았다.
+   - HTML `45,921,290 → 46,677,536` 바이트(+756,246 B, +0.72 MB, 43.79 → 44.52 MB).
+   - 불변 레이어 46개(`muscle_face`·`muscle_scalp`·`muscle_neck_*`·`muscle_lower`·**`muscle_neck_linear`·`muscle_shoulder_linear`**·뼈·혈관·신경·장기·피부)의 직렬화 문자열, HTML 템플릿 앞·뒤 텍스트, `meta`는 바이트 단위로 그대로다. 스크립트 안에서 확인했고, 실행 전 백업과도 따로 비교했다.
+   - 다시 실행하면 같은 자리에서 교체한다(`replaced_in_place`). 세 번 실행한 HTML SHA-256이 같았다(결정적·멱등).
+   - 정리 기준은 처음 실행 때 만든 백업 `%TEMP%\acupoint_shoulder_fma_cache\layers_before_shoulder_fma.json`이다(환경변수 `SHF_CACHE`로 바꿀 수 있음). 그래서 다시 실행해도 `muscle_trunk`·`muscle_upper`를 두 번 깎지 않는다.
+2. **근육·FMA·BP3D 요소** (오른쪽 요소 / 왼쪽 = 같은 이름 + `M`):
+   - 앞: 어깨세모근 빗장부 34677(FJ1468)·봉우리부 34678(FJ1467)·가시부 34679(FJ1513), 어깨밑근 13413(FJ1504), 큰가슴근 빗장부 34687(FJ1447)·복장갈비부 34696(FJ1464)·배부 34699(FJ1446), 작은가슴근 13109(FJ1456), 빗장밑근 13410(FJ1460), 앞톱니근 13397(FJ1459), 부리위팔근 37664(FJ1488).
+   - 뒤: 등세모근 가로부 32556(FJ1554)·오름부 32555(FJ1520), 작은마름근 13380(FJ1537), 큰마름근 13379(FJ1536), 가시위근 9629(FJ1506), 가시아래근 32546(FJ1500), 작은원근 32550(FJ1508), 큰원근 32549(FJ1507), 위뒤톱니근 13401(FJ1542), 넓은등근 13357(절차 생성).
+   - **FMA 정정**:
+     - 어깨세모근 빗장부는 34677이다. 요청서의 34679는 가시부이다.
+     - 큰가슴근 복장갈비부는 34696이다. 79978은 'Zone of sternocostal part of pectoralis major'이다.
+     - 큰가슴근 배부는 34699이다. 45873은 'Left anterior rectus sheath'이다.
+     - 넓은등근 13357은 BP3D 4.0의 isa/partof 목록과 obj 어디에도 없다.
+   - 어깨세모근 3부·큰가슴근 3부·등세모근 가로·오름부(16요소)는 기존 레이어에 없던 요소이다. 그래서 3.8절 한계("BP3D `muscle_upper`에 어깨세모근 없음")의 어깨세모근 부분은 이 레이어로 보완된다.
+3. **메쉬 처리**: 요소별로 20면 미만 조각을 지운다. 그다음 QEM 25%(400~4,500면) + Taubin 4회(`B.smooth_decimate_bone`)를 적용하고, 결과는 캐시(npz)에 둔다.
+   - **축성 근육**(작은가슴근·빗장밑근·앞톱니근·등세모근 2부·마름근 2종·위뒤톱니근, 16부위)은 원래 위치 그대로 둔다. 표시 어깨뼈·빗장뼈·흉곽은 자세 미적용이기 때문이다.
+4. **위팔 정지 근육 관절 정렬**(어깨세모근 3부·큰가슴근 3부·어깨밑근·부리위팔근·가시위·아래근·작은·큰원근, 24부위):
+   - **회전 중심 검증**: 회전 중심은 SMPL-X 어깨관절 중심(`smplx_skin.bp3d_joints`)이고, 축은 BP3D Y(앞뒤), 오른쪽 +28°·왼쪽 −28°이다(`abduct_arm_vertices`와 같음).
+     - 원본 위팔뼈 → 표시 `skeleton_upper` ICP: 28.006°, 축 [0.0004, 1.0, 0.0012]·[0.0, −1.0, 0.0003].
+     - 회전 후 표시 메쉬 일치 p50 0.62/0.63 mm(R/L).
+     - 위팔뼈머리 구 중심과의 차이는 3.86/3.44 mm이다.
+   - **가중치 w (기시 0 → 정지 1)**:
+     - "bone"(어깨밑근·부리위팔근·가시위·아래근·작은원근): `smoothstep((d_A − d_B)/20 + 0.5)`. d_A = 축성 뼈·늑연골까지 거리, d_B = 원래 자세 같은 쪽 위팔뼈까지 거리.
+     - "fiber"(어깨세모근 3부·큰가슴근 3부·큰원근): 넓게 걸친 근육이라 섬유 좌표 `t = d_O/(d_O + d_I)`를 쓴다. 기시 접촉 O는 d_A ≤ 2.5, 정지 접촉 I는 d_B ≤ 3이면서 기시에서 먼 쪽이다. 여기에 smoothstep을 준다.
+     - 이어서 3D 가우시안(σ 5 mm), w 장에 Taubin 4회를 적용한다. 그다음 기시 접촉(d_A ≤ 2.5 & d_B − d_A ≥ 6)은 0, 정지 접촉(d_B ≤ 2.5 & d_A − d_B ≥ 6)은 1로 부드럽게 고정한다.
+   - **회전**: 정점마다 Rodrigues R(w·±28°)(`B._rot_y_weighted`)를 적용한다. 고정축 단일 관절이라 이중 사원수 혼합(ScLERP/DQB)과 같고, 선형 행렬 평균에서 생기는 부피 손실이 없다.
+   - Taubin은 위치나 변위가 아니라 w 장에 준다. 불규칙 메쉬에서는 균일 라플라시안이 회전 변위장에서 0이 아니어서, 위치를 Taubin하면 접힘(자기교차 11~14쌍)이 생겼기 때문이다.
+   - 회전 뒤 표시 뼈 안에 **새로** 든 정점만 최근접 뼈 표면 + 0.6 mm로 민다(15정점). 원래 BP3D에서 뼈와 겹치던 부착부는 그대로 둔다.
+5. **넓은등근 (절차 생성 판)**: BP3D 4.0에 요소가 없어 `muscle_shoulder_linear`의 넓은등근 가닥(T7~T10 가시돌기 → 결절사이고랑 바닥 4가닥, 어깨뼈 아래각 가닥 1개는 제외)을 로프트했다.
+   - 49×121 격자를 만들고 흉곽 축(x = 0, y = −100) 기준 방사 법선을 쓴다. 두께는 1.6~5 mm이다.
+   - 격자 단계에서 축성 뼈에 두께 인지 광선 이격을 준다. 얇은 판(15 mm 미만)은 건너뛰고, 밀어내기장은 `maximum_filter(5)` + `gaussian_filter(1.5)`로 다듬는다. 24회 반복하며 끝(t < 0.05, t > 0.92)은 고정한다.
+   - 조밀 표본(≤ 0.5 mm) → 구 합집합 좁은 띠 SDF(0.6 mm 복셀) → marching cubes → 가장 큰 성분 → `smooth_decimate_bone` 2,400면을 거친다. 결과는 닫힌 메쉬이다.
+   - 클릭 표시 `src`에 "절차 생성 — BodyParts3D 4.0에 넓은등근(FMA:13357) 요소 없음"을 적었다.
+6. **기존 레이어 중복 제거** (0 중복):
+   - `muscle_trunk`: 3.6절과 같은 방식(9619·9620·19086 + 22594 − 목 요소 32개, `B.decimate_trimesh` 7.5 mm)으로 위뒤톱니근(FJ1542/M)만 빼고 다시 만들었다.
+     - 같은 방식으로 현재 레이어를 재현했을 때 일치를 확인했다(True).
+     - 요소 40 → 38, 면 `68,934 → 67,322`(Δ −1,612), 정점 `17,094 → 16,849`. 정점의 98.28%는 좌표가 불변이다.
+     - 남은 정점 중 옮긴 요소에서 온 정점은 0이다.
+   - `muscle_upper`: 표시 정점에 9621 요소 최근접 라벨을 붙였다(요소 정점에 같은 벌림 자세 적용, ≤ 6 mm, p50 0.72 mm). 옮긴 22요소 꼭짓점이 2개 이상인 면을 지웠다.
+     - 면 `41,506 → 23,994`(−17,512, 고아 조각 0), 정점 `12,104 → 6,318`. 나머지 정점 좌표는 불변이다.
+     - 남은 면 중 옮긴 라벨 2개 이상은 0이다(경계 면 21개는 옮긴 라벨 1개).
+     - 라벨 `상지 근육 (위팔·아래팔·손)`, FMA 문자열을 갱신했다.
+   - 새 근육 정점 2 mm 이내 옛 면: `muscle_trunk 2,214 → 1,247`, `muscle_upper 7,009 → 0`. 남은 것은 맞닿은 이웃 근육(척주세움근·갈비사이근 등)이다.
+7. **검증** (`shoulder_fma_muscle_report.json`):
+
+| 지표 | 위팔 정지 24부위 | 축성 16부위 | 넓은등근 2부위 | 합계 42 |
+|---|---:|---:|---:|---:|
+| 정지부(w ≥ 0.98, d_B ≤ 3) → 표시 위팔뼈 p50 / 최대 | **0.84 / 2.99 mm** (회전 전 18.69 / 70.06, 원본 BP3D 0.84 / 2.99) | – | – | |
+| 기시부 이동 최대 | 0.69 mm | 0 | – | |
+| 뼈 내부 정점 % (최종 / BP3D 원본 기준) | 17.18 / 17.20 | 7.77 / 7.77 | 3.95 / – | 9.87 / 9.87 |
+| 자기교차 쌍 (처리 전 → 후) | 37 → 33 | 36 → 36 | 10 (R) + 0 (L) | 83 → 79 |
+| 뒤집힌 면 (회전 법선 대비) | 2 (부리위팔근 1+1) | – | – | |
+| 모서리 변형률 p99 최대 / 최대 | 1.43 / 1.75 | – | – | |
+| 부피비 (회전 후 / 전) | 0.84~1.20 | – (이동 없음) | – | |
+| 선형 가닥 내부점이 메쉬 안 또는 3 mm 이내 (회전 전 → 후) | 71.35 → **88.04%** | 81.93% | 79.1% | 76.24 → **84.97%** |
+| 메쉬 안만 | 56.0 → 64.8% | 45.0% | 52.7% | 51.2 → 55.8% |
+
+   - 뼈 내부 %는 BP3D 원본(같은 표시 뼈 기준)과 같은 수준이다. 가시아래근·작은원근·빗장밑근 33~35%는 BP3D 원본 부착부 겹침이 그대로 남은 것이다(새로 생긴 관통은 밀어냄).
+   - 목 근육 점검: `muscle_neck_linear` 24개 근육 모두 부피 메쉬가 있다(목덜미인대만 절차 생성 부피, `muscle_neck_posterior`). 어깨 선형 갈래 24개도 모두 부피 메쉬가 있다(등세모근 내림부·어깨올림근 = `muscle_neck_posterior`).
+   - HTML 검증: 레이어 50, idx 범위·NaN·parts f0..f1 연속성 문제 없음. `node --check` 통과, importmap JSON 파싱 통과.
+   - 그림 2장(`shoulder_fma_verify_anterior_posterior.png`: 앞·뒤·좌우 어깨 앞·뒤 확대 / `shoulder_fma_verify_overlay_linear.png`: 반투명 부피 근육 + 선형 가닥 중심선, 앞=앞 레이어, 뒤=뒤 레이어, 옆=측별)을 직접 보고 고쳤다. 주요 수정:
+     - 좁은 혼합대에서 큰가슴근 접힘 → fiber 가중치
+     - 위치 Taubin 접힘 → w 장 Taubin
+     - 넓은등근 꼬인 판 자기교차 약 380 → SDF 재구성
+     - 겹침 그림 앞면이 뒷면처럼 보이던 것 → 패널별 레이어 필터
+8. **한계**:
+   - 어깨뼈·빗장뼈·흉곽은 자세 미적용(0°)이다. 그래서 축성 근육과 위팔 근육 기시부는 해부 자세이고, 어깨뼈 위쪽 돌림(어깨위팔 리듬)은 반영하지 않았다.
+   - 가중 회전은 연부 조직 역학이 아니라 기하 근사이다. 겨드랑 주름 쪽(큰가슴근·큰원근)은 실제보다 단순하게 늘어난다.
+   - 넓은등근은 위섬유 판(T7~T10 → 위팔)만 있다. 허리·엉덩뼈 부분과 등허리근막은 범위 밖이다. 오른쪽 판에 자기교차 10쌍이 남아 있다.
+   - `muscle_upper`에는 위팔세갈래근 등 이웃 근육 경계 면이 남는다(경계 면 21개).
+   - 실행: `python -X utf8 -W ignore scripts/fma/build_shoulder_fma_muscles.py`(약 2분, open3d·trimesh·scikit-image·openpyxl 필요). `--dry-run`(명세·보고서·그림만, HTML 미변경), `--no-figs`, `--no-latissimus-proxy`.
+
 ---
 
 ## 변경 이력
+- 2026-12-04: 어깨·가슴·윗등 BP3D 4.0 부피 근육 레이어 2종 추가(3.10절, `muscle_shoulder_anterior`·`muscle_shoulder_posterior`, `muscle_neck_posterior` 뒤, 레이어 48 → 50). `muscle_trunk`(위뒤톱니근 제외)·`muscle_upper`(어깨·가슴 근육 11종 제외) 중복 제거. Part 2 표(16·17행 추가, 이후 번호 +2, 9·10행 갱신), 머리말 HTML 크기(44.52 MB)·레이어 수·스크립트 항목 갱신. 머리말의 깨진 중복 줄 3개(`eck_shoulder…`, 역슬래시 이스케이프 손상) 삭제.
 - 2026-12-04: 목·어깨 근육 선형 근섬유 레이어 2종 추가(3.9절, `muscle_neck_linear`·`muscle_shoulder_linear`, `muscle_neck_posterior` 뒤, 레이어 46 → 48). Part 2 표(16·17행 추가, 이후 번호 +2), 머리말 HTML 크기(43.79 MB)·레이어 수 갱신.
 - 2026-12-04: 팔 신경 골격 기준점 재구성(3.8절, `nerve_upper` 레이어만 변경, `excel_nerve_specs.json`의 `upper` 항목에 `route_basis`·`branches` 추가). Part 2 `nerve_upper` 행, 머리말 HTML 크기(41.92 MB) 갱신.
 - 2026-12-04: 머리·목 피부 재정합(3.7절, `skin_bmi20`의 `pos`·`label`, `meta.basis`만 변경). Part 2 피부 설명, 3.6절 한계(피부 불신뢰 구역 해소) 갱신. `head_neck_muscle_report.json`에 `after_skin_refit` 키 추가.

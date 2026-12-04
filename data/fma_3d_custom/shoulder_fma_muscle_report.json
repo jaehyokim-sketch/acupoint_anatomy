@@ -1,0 +1,4562 @@
+{
+ "generated": "2026-12-04",
+ "script": "scripts/fma/build_shoulder_fma_muscles.py",
+ "dry_run": false,
+ "cleanup_base": "백업 C:\\Users\\251213\\AppData\\Local\\Temp\\acupoint_shoulder_fma_cache\\layers_before_shoulder_fma.json",
+ "layers": {
+  "muscle_shoulder_anterior": {
+   "label": "어깨·앞가슴 근육 (어깨세모근·가슴근·어깨밑근·부리위팔근·앞톱니근·빗장밑근)",
+   "color": "#c94c4c",
+   "opacity": 0.65,
+   "parts": 22,
+   "muscles": 11,
+   "bp3d_parts": 22,
+   "proxy_parts": 0,
+   "humeral_articulated_parts": 16,
+   "verts": 11967,
+   "faces": 23106,
+   "nan": 0,
+   "excel_parts": 22
+  },
+  "muscle_shoulder_posterior": {
+   "label": "어깨·윗등 근육 (등세모근 가로/오름부·마름근·돌림근띠·큰원근·위뒤톱니근·넓은등근)",
+   "color": "#b84440",
+   "opacity": 0.65,
+   "parts": 20,
+   "muscles": 10,
+   "bp3d_parts": 18,
+   "proxy_parts": 2,
+   "humeral_articulated_parts": 8,
+   "verts": 12409,
+   "faces": 24008,
+   "nan": 0,
+   "excel_parts": 20
+  }
+ },
+ "summary": {
+  "all": {
+   "parts": 42,
+   "verts": 24376,
+   "faces": 47114,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 9.874,
+    "naive_unarticulated_vs_display": 9.694,
+    "final_vs_display": 9.87
+   },
+   "self_intersect_pairs_before": 83,
+   "self_intersect_pairs_after": 79,
+   "degenerate_faces": 0,
+   "linear_strands": 176,
+   "linear_enveloped_3mm_pct_naive_unarticulated": 76.24,
+   "linear_inside_pct_naive_unarticulated": 51.19,
+   "linear_enveloped_3mm_pct_final": 84.97,
+   "linear_inside_pct_final": 55.78,
+   "inverted_faces": 2,
+   "pushed_new_bone_penetration": 15,
+   "insertion_parts": 24,
+   "insertion_to_display_humerus_p50_mm": {
+    "articulated": 0.84,
+    "naive_unarticulated": 18.69,
+    "bp3d_raw_to_raw_humerus": 0.84
+   },
+   "insertion_to_display_humerus_max_mm": {
+    "articulated": 2.99,
+    "naive_unarticulated": 70.06,
+    "bp3d_raw_to_raw_humerus": 2.99
+   },
+   "origin_displacement_max_mm": 0.69,
+   "volume_ratio_min_max": [
+    0.8389,
+    1.1964
+   ],
+   "edge_strain_p99_max": 1.431,
+   "edge_strain_max": 1.745
+  },
+  "humeral": {
+   "parts": 24,
+   "verts": 6415,
+   "faces": 12006,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 17.195,
+    "naive_unarticulated_vs_display": 16.508,
+    "final_vs_display": 17.18
+   },
+   "self_intersect_pairs_before": 37,
+   "self_intersect_pairs_after": 33,
+   "degenerate_faces": 0,
+   "linear_strands": 92,
+   "linear_enveloped_3mm_pct_naive_unarticulated": 71.35,
+   "linear_inside_pct_naive_unarticulated": 56.03,
+   "linear_enveloped_3mm_pct_final": 88.04,
+   "linear_inside_pct_final": 64.82,
+   "inverted_faces": 2,
+   "pushed_new_bone_penetration": 15,
+   "insertion_parts": 24,
+   "insertion_to_display_humerus_p50_mm": {
+    "articulated": 0.84,
+    "naive_unarticulated": 18.69,
+    "bp3d_raw_to_raw_humerus": 0.84
+   },
+   "insertion_to_display_humerus_max_mm": {
+    "articulated": 2.99,
+    "naive_unarticulated": 70.06,
+    "bp3d_raw_to_raw_humerus": 2.99
+   },
+   "origin_displacement_max_mm": 0.69,
+   "volume_ratio_min_max": [
+    0.8389,
+    1.1964
+   ],
+   "edge_strain_p99_max": 1.431,
+   "edge_strain_max": 1.745
+  },
+  "axial": {
+   "parts": 16,
+   "verts": 15579,
+   "faces": 30308,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 7.766,
+    "naive_unarticulated_vs_display": 7.766,
+    "final_vs_display": 7.766
+   },
+   "self_intersect_pairs_before": 36,
+   "self_intersect_pairs_after": 36,
+   "degenerate_faces": 0,
+   "linear_strands": 74,
+   "linear_enveloped_3mm_pct_naive_unarticulated": 81.93,
+   "linear_inside_pct_naive_unarticulated": 44.96,
+   "linear_enveloped_3mm_pct_final": 81.93,
+   "linear_inside_pct_final": 44.96
+  },
+  "proxy": {
+   "parts": 2,
+   "verts": 2382,
+   "faces": 4800,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 3.951,
+    "naive_unarticulated_vs_display": 3.951,
+    "final_vs_display": 3.951
+   },
+   "self_intersect_pairs_before": 10,
+   "self_intersect_pairs_after": 10,
+   "degenerate_faces": 0,
+   "linear_strands": 10,
+   "linear_enveloped_3mm_pct_naive_unarticulated": 79.1,
+   "linear_inside_pct_naive_unarticulated": 52.7,
+   "linear_enveloped_3mm_pct_final": 79.1,
+   "linear_inside_pct_final": 52.7
+  },
+  "muscle_shoulder_anterior": {
+   "parts": 22,
+   "verts": 11967,
+   "faces": 23106,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 11.648,
+    "naive_unarticulated_vs_display": 10.804,
+    "final_vs_display": 11.648
+   },
+   "self_intersect_pairs_before": 35,
+   "self_intersect_pairs_after": 31,
+   "degenerate_faces": 0,
+   "linear_strands": 94,
+   "linear_enveloped_3mm_pct_naive_unarticulated": 72.25,
+   "linear_inside_pct_naive_unarticulated": 48.36,
+   "linear_enveloped_3mm_pct_final": 85.96,
+   "linear_inside_pct_final": 55.03,
+   "inverted_faces": 2,
+   "pushed_new_bone_penetration": 15,
+   "insertion_parts": 16,
+   "insertion_to_display_humerus_p50_mm": {
+    "articulated": 0.89,
+    "naive_unarticulated": 25.1,
+    "bp3d_raw_to_raw_humerus": 0.89
+   },
+   "insertion_to_display_humerus_max_mm": {
+    "articulated": 2.99,
+    "naive_unarticulated": 70.06,
+    "bp3d_raw_to_raw_humerus": 2.96
+   },
+   "origin_displacement_max_mm": 0.64,
+   "volume_ratio_min_max": [
+    0.8389,
+    1.1964
+   ],
+   "edge_strain_p99_max": 1.369,
+   "edge_strain_max": 1.6
+  },
+  "muscle_shoulder_posterior": {
+   "parts": 20,
+   "verts": 12409,
+   "faces": 24008,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 8.164,
+    "naive_unarticulated_vs_display": 8.623,
+    "final_vs_display": 8.156
+   },
+   "self_intersect_pairs_before": 48,
+   "self_intersect_pairs_after": 48,
+   "degenerate_faces": 0,
+   "linear_strands": 82,
+   "linear_enveloped_3mm_pct_naive_unarticulated": 80.82,
+   "linear_inside_pct_naive_unarticulated": 54.43,
+   "linear_enveloped_3mm_pct_final": 83.82,
+   "linear_inside_pct_final": 56.64,
+   "inverted_faces": 0,
+   "pushed_new_bone_penetration": 0,
+   "insertion_parts": 8,
+   "insertion_to_display_humerus_p50_mm": {
+    "articulated": 0.73,
+    "naive_unarticulated": 2.11,
+    "bp3d_raw_to_raw_humerus": 0.73
+   },
+   "insertion_to_display_humerus_max_mm": {
+    "articulated": 2.99,
+    "naive_unarticulated": 27.57,
+    "bp3d_raw_to_raw_humerus": 2.99
+   },
+   "origin_displacement_max_mm": 0.69,
+   "volume_ratio_min_max": [
+    0.9344,
+    1.1485
+   ],
+   "edge_strain_p99_max": 1.431,
+   "edge_strain_max": 1.745
+  }
+ },
+ "pivot_verification": {
+  "R": {
+   "pivot_bp3d_mm": [
+    -162.09,
+    -75.99,
+    1315.38
+   ],
+   "rotation": "BP3D Y축 +28° (B.rot_about_y)",
+   "matrix": [
+    [
+     0.88295,
+     0.0,
+     0.46947
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -0.46947,
+     0.0,
+     0.88295
+    ]
+   ],
+   "icp_rotvec_deg": [
+    0.013,
+    28.006,
+    0.033
+   ],
+   "icp_angle_deg": 28.006,
+   "icp_axis": [
+    0.0004,
+    1.0,
+    0.0012
+   ],
+   "posed_bp3d_to_display_mm": {
+    "n": 2233,
+    "p50": 0.62,
+    "p95": 1.59,
+    "max": 6.06,
+    "mean": 0.71
+   },
+   "unposed_bp3d_to_display_mm": {
+    "n": 2233,
+    "p50": 5.35,
+    "p95": 117.73,
+    "max": 129.15,
+    "mean": 43.73
+   },
+   "humeral_head_center": [
+    -165.92,
+    -76.04,
+    1315.87
+   ],
+   "humeral_head_radius_mm": 22.31,
+   "pivot_minus_head_center_mm": [
+    3.83,
+    0.04,
+    -0.49
+   ],
+   "pivot_offset_mm": 3.86
+  },
+  "L": {
+   "pivot_bp3d_mm": [
+    162.12,
+    -75.84,
+    1315.26
+   ],
+   "rotation": "BP3D Y축 -28° (B.rot_about_y)",
+   "matrix": [
+    [
+     0.88295,
+     0.0,
+     -0.46947
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.46947,
+     0.0,
+     0.88295
+    ]
+   ],
+   "icp_rotvec_deg": [
+    0.001,
+    -28.006,
+    0.009
+   ],
+   "icp_angle_deg": 28.006,
+   "icp_axis": [
+    0.0,
+    -1.0,
+    0.0003
+   ],
+   "posed_bp3d_to_display_mm": {
+    "n": 2073,
+    "p50": 0.63,
+    "p95": 1.65,
+    "max": 5.33,
+    "mean": 0.75
+   },
+   "unposed_bp3d_to_display_mm": {
+    "n": 2073,
+    "p50": 28.75,
+    "p95": 118.35,
+    "max": 129.2,
+    "mean": 47.63
+   },
+   "humeral_head_center": [
+    165.52,
+    -76.35,
+    1315.28
+   ],
+   "humeral_head_radius_mm": 22.62,
+   "pivot_minus_head_center_mm": [
+    -3.4,
+    0.51,
+    -0.03
+   ],
+   "pivot_offset_mm": 3.44
+  }
+ },
+ "neck_check": {
+  "neck_linear_muscles": 24,
+  "neck_missing_volumetric": [],
+  "neck_procedural_volumetric": [
+   "목덜미인대"
+  ],
+  "neck": [
+   {
+    "id": "scm",
+    "ko": "목빗근",
+    "en": "sternocleidomastoid",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "platysma",
+    "ko": "넓은목근",
+    "en": "platysma",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "scalenus_anterior",
+    "ko": "앞목갈비근",
+    "en": "scalenus anterior",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "scalenus_medius",
+    "ko": "중간목갈비근",
+    "en": "scalenus medius",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "scalenus_posterior",
+    "ko": "뒤목갈비근",
+    "en": "scalenus posterior",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "sternohyoid",
+    "ko": "복장목뿔근",
+    "en": "sternohyoid",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "sternothyroid",
+    "ko": "복장방패근",
+    "en": "sternothyroid",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "thyrohyoid",
+    "ko": "방패목뿔근",
+    "en": "thyrohyoid",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "omohyoid",
+    "ko": "어깨목뿔근",
+    "en": "omohyoid",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "mylohyoid",
+    "ko": "턱목뿔근",
+    "en": "mylohyoid",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "geniohyoid",
+    "ko": "턱끝목뿔근",
+    "en": "geniohyoid",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "digastric",
+    "ko": "두힘살근",
+    "en": "digastric",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_anterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "splenius_capitis",
+    "ko": "머리널판근",
+    "en": "splenius capitis",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "splenius_cervicis",
+    "ko": "목널판근",
+    "en": "splenius cervicis",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "semispinalis_capitis",
+    "ko": "머리반가시근",
+    "en": "semispinalis capitis",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "semispinalis_cervicis",
+    "ko": "목반가시근",
+    "en": "semispinalis cervicis",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "spinalis_cervicis",
+    "ko": "목가시근",
+    "en": "spinalis cervicis",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "interspinales_cervicis",
+    "ko": "목가시사이근",
+    "en": "interspinales cervicis",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "iliocostalis_cervicis",
+    "ko": "목엉덩갈비근",
+    "en": "iliocostalis cervicis",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "rcp_major",
+    "ko": "큰뒤머리곧은근",
+    "en": "rectus capitis posterior major",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "rcp_minor",
+    "ko": "작은뒤머리곧은근",
+    "en": "rectus capitis posterior minor",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "obl_cap_sup",
+    "ko": "위머리빗근",
+    "en": "obliquus capitis superior",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "obl_cap_inf",
+    "ko": "아래머리빗근",
+    "en": "obliquus capitis inferior",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "L",
+     "R"
+    ],
+    "src": [
+     "BP3D"
+    ]
+   },
+   {
+    "id": "nuchal_ligament",
+    "ko": "목덜미인대",
+    "en": "nuchal ligament",
+    "volumetric": true,
+    "layers": [
+     "muscle_neck_posterior"
+    ],
+    "sides": [
+     "M"
+    ],
+    "src": [
+     "절차 생성"
+    ]
+   }
+  ],
+  "shoulder_linear_heads": 24,
+  "shoulder_missing_volumetric": [],
+  "shoulder": [
+   {
+    "linear": [
+     "coracobrachialis",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 부리위팔근"
+    ]
+   },
+   {
+    "linear": [
+     "deltoid",
+     "acromial"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 어깨세모근 봉우리부"
+    ]
+   },
+   {
+    "linear": [
+     "deltoid",
+     "clavicular"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 어깨세모근 빗장부"
+    ]
+   },
+   {
+    "linear": [
+     "deltoid",
+     "spinal"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 어깨세모근 가시부"
+    ]
+   },
+   {
+    "linear": [
+     "infraspinatus",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_posterior: 가시아래근"
+    ]
+   },
+   {
+    "linear": [
+     "latissimus_dorsi",
+     "upper"
+    ],
+    "volumetric": [
+     "muscle_shoulder_posterior: 넓은등근"
+    ]
+   },
+   {
+    "linear": [
+     "levator_scapulae",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_neck_posterior: 어깨올림근 (FJ1532/M)"
+    ]
+   },
+   {
+    "linear": [
+     "pectoralis_major",
+     "clavicular"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 큰가슴근 빗장부"
+    ]
+   },
+   {
+    "linear": [
+     "pectoralis_major",
+     "sternocostal"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 큰가슴근 복장갈비부"
+    ]
+   },
+   {
+    "linear": [
+     "pectoralis_minor",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 작은가슴근"
+    ]
+   },
+   {
+    "linear": [
+     "rhomboid_major",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_posterior: 큰마름근"
+    ]
+   },
+   {
+    "linear": [
+     "rhomboid_minor",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_posterior: 작은마름근"
+    ]
+   },
+   {
+    "linear": [
+     "serratus_anterior",
+     "inferior"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 앞톱니근"
+    ]
+   },
+   {
+    "linear": [
+     "serratus_anterior",
+     "intermediate"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 앞톱니근"
+    ]
+   },
+   {
+    "linear": [
+     "serratus_anterior",
+     "superior"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 앞톱니근"
+    ]
+   },
+   {
+    "linear": [
+     "serratus_posterior_superior",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_posterior: 위뒤톱니근"
+    ]
+   },
+   {
+    "linear": [
+     "subclavius",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 빗장밑근"
+    ]
+   },
+   {
+    "linear": [
+     "subscapularis",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_anterior: 어깨밑근"
+    ]
+   },
+   {
+    "linear": [
+     "supraspinatus",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_posterior: 가시위근"
+    ]
+   },
+   {
+    "linear": [
+     "teres_major",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_posterior: 큰원근"
+    ]
+   },
+   {
+    "linear": [
+     "teres_minor",
+     "main"
+    ],
+    "volumetric": [
+     "muscle_shoulder_posterior: 작은원근"
+    ]
+   },
+   {
+    "linear": [
+     "trapezius",
+     "ascending"
+    ],
+    "volumetric": [
+     "muscle_shoulder_posterior: 등세모근 오름부"
+    ]
+   },
+   {
+    "linear": [
+     "trapezius",
+     "descending"
+    ],
+    "volumetric": [
+     "muscle_neck_posterior: 등세모근 내림부 (FJ1521/M)"
+    ]
+   },
+   {
+    "linear": [
+     "trapezius",
+     "transverse"
+    ],
+    "volumetric": [
+     "muscle_shoulder_posterior: 등세모근 가로부"
+    ]
+   }
+  ]
+ },
+ "muscle_trunk": {
+  "method": "HN.rebuild_trunk 방식(9619·9620·19086 + 22594 − 목 요소 32개 − 옮긴 요소, B.decimate_trimesh 7.5 mm)",
+  "current_layer_reproduced_by_same_method": true,
+  "elements_before": 40,
+  "elements_after": 38,
+  "removed_elements": [
+   "FJ1542",
+   "FJ1542M"
+  ],
+  "faces_before": 68934,
+  "faces_after": 67322,
+  "verts_before": 17094,
+  "verts_after": 16849,
+  "verts_unchanged_pct": 98.28,
+  "verts_from_moved_elements": 0,
+  "faces_with_2plus_moved_verts": 0,
+  "nearest_remaining_raw_vertex_mm": {
+   "n": 16849,
+   "p50": 0.8,
+   "p95": 2.22,
+   "max": 4.66,
+   "mean": 0.92
+  }
+ },
+ "muscle_upper": {
+  "method": "표시 정점 ← 9621 요소 최근접 라벨(요소 정점에 abduct_arm_vertices(smooth_trunk=True) 자세, ≤ 6 mm), 옮긴 요소 꼭짓점 ≥ 2인 면 제거 + 20면 미만 고아 조각 제거, 나머지 정점 좌표 불변",
+  "label_match_mm": {
+   "n": 12104,
+   "p50": 0.72,
+   "p95": 2.1,
+   "max": 4.39,
+   "mean": 0.83
+  },
+  "removed_elements": [
+   "FJ1456",
+   "FJ1456M",
+   "FJ1459",
+   "FJ1459M",
+   "FJ1460",
+   "FJ1460M",
+   "FJ1488",
+   "FJ1488M",
+   "FJ1500",
+   "FJ1500M",
+   "FJ1504",
+   "FJ1504M",
+   "FJ1506",
+   "FJ1506M",
+   "FJ1507",
+   "FJ1507M",
+   "FJ1508",
+   "FJ1508M",
+   "FJ1536",
+   "FJ1536M",
+   "FJ1537",
+   "FJ1537M"
+  ],
+  "moved_label_verts_by_element": {
+   "FJ1456": 321,
+   "FJ1456M": 321,
+   "FJ1459": 1554,
+   "FJ1459M": 1514,
+   "FJ1460": 57,
+   "FJ1460M": 58,
+   "FJ1488": 72,
+   "FJ1488M": 76,
+   "FJ1500": 128,
+   "FJ1500M": 129,
+   "FJ1504": 105,
+   "FJ1504M": 116,
+   "FJ1506": 110,
+   "FJ1506M": 116,
+   "FJ1507": 122,
+   "FJ1507M": 128,
+   "FJ1508": 108,
+   "FJ1508M": 101,
+   "FJ1536": 246,
+   "FJ1536M": 229,
+   "FJ1537": 83,
+   "FJ1537M": 78
+  },
+  "faces_before": 41506,
+  "faces_after": 23994,
+  "removed_faces": 17512,
+  "removed_by_label": 17512,
+  "removed_orphan_fragments": 0,
+  "verts_before": 12104,
+  "verts_after": 6318,
+  "remaining_faces_with_2plus_moved_label": 0,
+  "remaining_boundary_faces_with_1_moved_label": 21,
+  "remaining_small_fragments_with_moved_label": 0,
+  "small_fragments_lt20_before": 1,
+  "small_fragments_lt20_after": 1
+ },
+ "overlap_old_faces_within_2mm_of_new": {
+  "before": {
+   "muscle_trunk": 2214,
+   "muscle_upper": 7009
+  },
+  "after": {
+   "muscle_trunk": 1247,
+   "muscle_upper": 0
+  },
+  "note": "새 BP3D 근육 정점 2 mm 이내 옛 면 수. 남은 것은 맞닿은 이웃 근육(위팔세갈래근·척주세움근·갈비사이근 등)"
+ },
+ "parts": [
+  {
+   "pid": "deltoid_clavicular",
+   "ko": "어깨세모근 빗장부",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1468"
+   ],
+   "verts": 213,
+   "faces": 399,
+   "raw_faces": 2206,
+   "dropped_noise_faces": 667,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 6.1,
+    "naive_unarticulated_vs_display": 5.63,
+    "final_vs_display": 6.1
+   },
+   "self_intersect_pairs": {
+    "before": 5,
+    "after": 5
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 35,
+    "insertion_contact_verts": 9,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.352,
+     "blend": 0.521,
+     "insertion_w_gt_0_95": 0.127
+    },
+    "insertion_verts": 9,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 9,
+      "p50": 0.88,
+      "p95": 2.41,
+      "max": 2.86,
+      "mean": 1.07
+     },
+     "naive_unarticulated": {
+      "n": 9,
+      "p50": 29.48,
+      "p95": 35.63,
+      "max": 35.63,
+      "mean": 30.63
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 9,
+      "p50": 0.88,
+      "p95": 2.45,
+      "max": 2.89,
+      "mean": 1.08
+     }
+    },
+    "origin_verts": 40,
+    "origin_displacement_mm": {
+     "n": 40,
+     "p50": 0.01,
+     "p95": 0.15,
+     "max": 0.18,
+     "mean": 0.03
+    },
+    "max_displacement_mm": 54.29,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 6.1,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.881,
+     "p50": 1.0,
+     "p99": 1.124,
+     "max": 1.14
+    },
+    "volume_ratio": 0.9649
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 50.0,
+     "inside_pct": 34.1,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 2.99,
+      "p95": 29.37,
+      "max": 37.39,
+      "mean": 7.83
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 88.6,
+     "inside_pct": 29.5,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.67,
+      "p95": 3.51,
+      "max": 3.89,
+      "mean": 1.08
+     }
+    }
+   }
+  },
+  {
+   "pid": "deltoid_clavicular",
+   "ko": "어깨세모근 빗장부",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1468M"
+   ],
+   "verts": 214,
+   "faces": 400,
+   "raw_faces": 2206,
+   "dropped_noise_faces": 681,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 4.67,
+    "naive_unarticulated_vs_display": 4.67,
+    "final_vs_display": 4.67
+   },
+   "self_intersect_pairs": {
+    "before": 5,
+    "after": 5
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 35,
+    "insertion_contact_verts": 8,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.35,
+     "blend": 0.537,
+     "insertion_w_gt_0_95": 0.112
+    },
+    "insertion_verts": 8,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 8,
+      "p50": 0.82,
+      "p95": 1.8,
+      "max": 1.84,
+      "mean": 0.97
+     },
+     "naive_unarticulated": {
+      "n": 8,
+      "p50": 30.87,
+      "p95": 35.34,
+      "max": 35.35,
+      "mean": 31.17
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 8,
+      "p50": 0.83,
+      "p95": 1.86,
+      "max": 1.9,
+      "mean": 0.99
+     }
+    },
+    "origin_verts": 37,
+    "origin_displacement_mm": {
+     "n": 37,
+     "p50": 0.01,
+     "p95": 0.05,
+     "max": 0.07,
+     "mean": 0.02
+    },
+    "max_displacement_mm": 54.22,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 4.67,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.875,
+     "p50": 1.0,
+     "p99": 1.126,
+     "max": 1.137
+    },
+    "volume_ratio": 0.9671
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 45.5,
+     "inside_pct": 25.0,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 3.52,
+      "p95": 29.34,
+      "max": 37.9,
+      "mean": 8.13
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 36.4,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.46,
+      "p95": 3.79,
+      "max": 4.24,
+      "mean": 1.18
+     }
+    }
+   }
+  },
+  {
+   "pid": "deltoid_acromial",
+   "ko": "어깨세모근 봉우리부",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1467"
+   ],
+   "verts": 207,
+   "faces": 400,
+   "raw_faces": 1300,
+   "dropped_noise_faces": 44,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 10.14,
+    "naive_unarticulated_vs_display": 14.49,
+    "final_vs_display": 10.14
+   },
+   "self_intersect_pairs": {
+    "before": 7,
+    "after": 7
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 20,
+    "insertion_contact_verts": 14,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.179,
+     "blend": 0.662,
+     "insertion_w_gt_0_95": 0.159
+    },
+    "insertion_verts": 16,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 16,
+      "p50": 1.24,
+      "p95": 2.97,
+      "max": 2.99,
+      "mean": 1.42
+     },
+     "naive_unarticulated": {
+      "n": 16,
+      "p50": 34.39,
+      "p95": 37.66,
+      "max": 37.69,
+      "mean": 28.83
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 16,
+      "p50": 1.3,
+      "p95": 2.91,
+      "max": 2.93,
+      "mean": 1.43
+     }
+    },
+    "origin_verts": 24,
+    "origin_displacement_mm": {
+     "n": 24,
+     "p50": 0.01,
+     "p95": 0.03,
+     "max": 0.07,
+     "mean": 0.01
+    },
+    "max_displacement_mm": 56.63,
+    "pushed_new_bone_penetration": 4,
+    "bone_interior_after_rotation_before_push_pct": 12.08,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.776,
+     "p50": 0.944,
+     "p99": 1.009,
+     "max": 1.051
+    },
+    "volume_ratio": 0.8389
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 77.3,
+     "inside_pct": 47.7,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.45,
+      "p95": 12.57,
+      "max": 21.54,
+      "mean": 2.53
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 79.5,
+     "inside_pct": 20.5,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 1.93,
+      "p95": 4.82,
+      "max": 5.39,
+      "mean": 1.88
+     }
+    }
+   }
+  },
+  {
+   "pid": "deltoid_acromial",
+   "ko": "어깨세모근 봉우리부",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1467M"
+   ],
+   "verts": 208,
+   "faces": 400,
+   "raw_faces": 1300,
+   "dropped_noise_faces": 47,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 11.54,
+    "naive_unarticulated_vs_display": 14.9,
+    "final_vs_display": 11.54
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 20,
+    "insertion_contact_verts": 15,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.178,
+     "blend": 0.663,
+     "insertion_w_gt_0_95": 0.159
+    },
+    "insertion_verts": 18,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 18,
+      "p50": 0.94,
+      "p95": 2.42,
+      "max": 2.74,
+      "mean": 1.1
+     },
+     "naive_unarticulated": {
+      "n": 18,
+      "p50": 34.19,
+      "p95": 36.66,
+      "max": 36.81,
+      "mean": 27.66
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 18,
+      "p50": 0.97,
+      "p95": 2.42,
+      "max": 2.76,
+      "mean": 1.1
+     }
+    },
+    "origin_verts": 23,
+    "origin_displacement_mm": {
+     "n": 23,
+     "p50": 0.01,
+     "p95": 0.03,
+     "max": 0.07,
+     "mean": 0.01
+    },
+    "max_displacement_mm": 56.51,
+    "pushed_new_bone_penetration": 4,
+    "bone_interior_after_rotation_before_push_pct": 13.46,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.773,
+     "p50": 0.945,
+     "p99": 1.007,
+     "max": 1.104
+    },
+    "volume_ratio": 0.8431
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 50.0,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.2,
+      "p95": 12.9,
+      "max": 22.26,
+      "mean": 2.31
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 84.1,
+     "inside_pct": 27.3,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 1.65,
+      "p95": 4.31,
+      "max": 4.88,
+      "mean": 1.64
+     }
+    }
+   }
+  },
+  {
+   "pid": "deltoid_spinal",
+   "ko": "어깨세모근 가시부",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1513"
+   ],
+   "verts": 218,
+   "faces": 411,
+   "raw_faces": 1900,
+   "dropped_noise_faces": 252,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 10.09,
+    "naive_unarticulated_vs_display": 9.63,
+    "final_vs_display": 10.09
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 32,
+    "insertion_contact_verts": 11,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.257,
+     "blend": 0.61,
+     "insertion_w_gt_0_95": 0.133
+    },
+    "insertion_verts": 14,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 14,
+      "p50": 0.54,
+      "p95": 1.8,
+      "max": 1.82,
+      "mean": 0.75
+     },
+     "naive_unarticulated": {
+      "n": 14,
+      "p50": 33.28,
+      "p95": 44.87,
+      "max": 45.09,
+      "mean": 31.52
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 14,
+      "p50": 0.54,
+      "p95": 1.85,
+      "max": 1.9,
+      "mean": 0.78
+     }
+    },
+    "origin_verts": 34,
+    "origin_displacement_mm": {
+     "n": 34,
+     "p50": 0.01,
+     "p95": 0.03,
+     "max": 0.05,
+     "mean": 0.01
+    },
+    "max_displacement_mm": 64.75,
+    "pushed_new_bone_penetration": 4,
+    "bone_interior_after_rotation_before_push_pct": 11.93,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.771,
+     "p50": 0.999,
+     "p99": 1.178,
+     "max": 1.293
+    },
+    "volume_ratio": 0.9195
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 77.3,
+     "inside_pct": 61.4,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 19.54,
+      "max": 22.19,
+      "mean": 3.12
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 93.2,
+     "inside_pct": 61.4,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 3.16,
+      "max": 6.9,
+      "mean": 0.61
+     }
+    }
+   }
+  },
+  {
+   "pid": "deltoid_spinal",
+   "ko": "어깨세모근 가시부",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1513M"
+   ],
+   "verts": 217,
+   "faces": 408,
+   "raw_faces": 1900,
+   "dropped_noise_faces": 262,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 10.6,
+    "naive_unarticulated_vs_display": 9.22,
+    "final_vs_display": 10.6
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 32,
+    "insertion_contact_verts": 11,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.258,
+     "blend": 0.599,
+     "insertion_w_gt_0_95": 0.143
+    },
+    "insertion_verts": 15,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 15,
+      "p50": 0.53,
+      "p95": 1.64,
+      "max": 1.74,
+      "mean": 0.65
+     },
+     "naive_unarticulated": {
+      "n": 15,
+      "p50": 32.35,
+      "p95": 44.89,
+      "max": 45.11,
+      "mean": 30.01
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 15,
+      "p50": 0.54,
+      "p95": 1.66,
+      "max": 1.79,
+      "mean": 0.66
+     }
+    },
+    "origin_verts": 34,
+    "origin_displacement_mm": {
+     "n": 34,
+     "p50": 0.01,
+     "p95": 0.03,
+     "max": 0.05,
+     "mean": 0.01
+    },
+    "max_displacement_mm": 64.68,
+    "pushed_new_bone_penetration": 3,
+    "bone_interior_after_rotation_before_push_pct": 11.98,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.769,
+     "p50": 0.999,
+     "p99": 1.18,
+     "max": 1.292
+    },
+    "volume_ratio": 0.8953
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 63.6,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 16.16,
+      "max": 22.37,
+      "mean": 2.59
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 95.5,
+     "inside_pct": 61.4,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 2.71,
+      "max": 6.47,
+      "mean": 0.5
+     }
+    }
+   }
+  },
+  {
+   "pid": "subscapularis",
+   "ko": "어깨밑근",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1504"
+   ],
+   "verts": 223,
+   "faces": 400,
+   "raw_faces": 2092,
+   "dropped_noise_faces": 740,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 14.35,
+    "naive_unarticulated_vs_display": 15.25,
+    "final_vs_display": 14.35
+   },
+   "self_intersect_pairs": {
+    "before": 1,
+    "after": 1
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "bone",
+    "origin_contact_verts": 90,
+    "insertion_contact_verts": 36,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.749,
+     "blend": 0.099,
+     "insertion_w_gt_0_95": 0.152
+    },
+    "insertion_verts": 34,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 34,
+      "p50": 0.8,
+      "p95": 1.64,
+      "max": 2.41,
+      "mean": 0.75
+     },
+     "naive_unarticulated": {
+      "n": 34,
+      "p50": 0.97,
+      "p95": 2.34,
+      "max": 2.6,
+      "mean": 1.02
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 34,
+      "p50": 0.8,
+      "p95": 1.64,
+      "max": 2.41,
+      "mean": 0.75
+     }
+    },
+    "origin_verts": 101,
+    "origin_displacement_mm": {
+     "n": 101,
+     "p50": 0.0,
+     "p95": 0.0,
+     "max": 0.32,
+     "mean": 0.01
+    },
+    "max_displacement_mm": 9.3,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 14.35,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.876,
+     "p50": 1.0,
+     "p99": 1.206,
+     "max": 1.275
+    },
+    "volume_ratio": 1.02
+   },
+   "linear_correspondence": {
+    "strands": 5,
+    "points": 55,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 74.5,
+     "inside_pct": 45.5,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.5,
+      "p95": 9.25,
+      "max": 11.41,
+      "mean": 2.07
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 56.4,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 8.92,
+      "max": 11.41,
+      "mean": 1.58
+     }
+    }
+   }
+  },
+  {
+   "pid": "subscapularis",
+   "ko": "어깨밑근",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1504M"
+   ],
+   "verts": 226,
+   "faces": 399,
+   "raw_faces": 2092,
+   "dropped_noise_faces": 742,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 12.39,
+    "naive_unarticulated_vs_display": 13.72,
+    "final_vs_display": 12.39
+   },
+   "self_intersect_pairs": {
+    "before": 1,
+    "after": 1
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "bone",
+    "origin_contact_verts": 88,
+    "insertion_contact_verts": 36,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.748,
+     "blend": 0.102,
+     "insertion_w_gt_0_95": 0.15
+    },
+    "insertion_verts": 33,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 33,
+      "p50": 0.86,
+      "p95": 1.81,
+      "max": 2.3,
+      "mean": 0.81
+     },
+     "naive_unarticulated": {
+      "n": 33,
+      "p50": 0.96,
+      "p95": 2.26,
+      "max": 2.55,
+      "mean": 0.99
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 33,
+      "p50": 0.86,
+      "p95": 1.81,
+      "max": 2.3,
+      "mean": 0.81
+     }
+    },
+    "origin_verts": 98,
+    "origin_displacement_mm": {
+     "n": 98,
+     "p50": 0.0,
+     "p95": 0.0,
+     "max": 0.14,
+     "mean": 0.0
+    },
+    "max_displacement_mm": 9.16,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 12.39,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.886,
+     "p50": 1.0,
+     "p99": 1.209,
+     "max": 1.275
+    },
+    "volume_ratio": 1.0302
+   },
+   "linear_correspondence": {
+    "strands": 5,
+    "points": 55,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 76.4,
+     "inside_pct": 52.7,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 9.52,
+      "max": 11.43,
+      "mean": 1.83
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 61.8,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 8.94,
+      "max": 11.43,
+      "mean": 1.38
+     }
+    }
+   }
+  },
+  {
+   "pid": "pec_major_clavicular",
+   "ko": "큰가슴근 빗장부",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1447"
+   ],
+   "verts": 225,
+   "faces": 429,
+   "raw_faces": 1846,
+   "dropped_noise_faces": 124,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 18.67,
+    "naive_unarticulated_vs_display": 11.56,
+    "final_vs_display": 18.67
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 34,
+    "insertion_contact_verts": 12,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.324,
+     "blend": 0.502,
+     "insertion_w_gt_0_95": 0.173
+    },
+    "insertion_verts": 12,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 12,
+      "p50": 1.64,
+      "p95": 2.77,
+      "max": 2.8,
+      "mean": 1.63
+     },
+     "naive_unarticulated": {
+      "n": 12,
+      "p50": 20.72,
+      "p95": 28.89,
+      "max": 29.03,
+      "mean": 20.59
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 12,
+      "p50": 1.64,
+      "p95": 2.77,
+      "max": 2.81,
+      "mean": 1.62
+     }
+    },
+    "origin_verts": 35,
+    "origin_displacement_mm": {
+     "n": 35,
+     "p50": 0.01,
+     "p95": 0.07,
+     "max": 0.08,
+     "mean": 0.02
+    },
+    "max_displacement_mm": 41.32,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 18.67,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.993,
+     "p50": 1.039,
+     "p99": 1.195,
+     "max": 1.212
+    },
+    "volume_ratio": 1.1962
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 70.5,
+     "inside_pct": 61.4,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 21.41,
+      "max": 25.98,
+      "mean": 4.49
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 100.0,
+     "inside_pct": 68.2,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 1.71,
+      "max": 1.93,
+      "mean": 0.33
+     }
+    }
+   }
+  },
+  {
+   "pid": "pec_major_clavicular",
+   "ko": "큰가슴근 빗장부",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1447M"
+   ],
+   "verts": 225,
+   "faces": 430,
+   "raw_faces": 1846,
+   "dropped_noise_faces": 122,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 16.89,
+    "naive_unarticulated_vs_display": 9.78,
+    "final_vs_display": 16.89
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 32,
+    "insertion_contact_verts": 15,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.32,
+     "blend": 0.507,
+     "insertion_w_gt_0_95": 0.173
+    },
+    "insertion_verts": 15,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 15,
+      "p50": 2.34,
+      "p95": 2.86,
+      "max": 2.92,
+      "mean": 1.79
+     },
+     "naive_unarticulated": {
+      "n": 15,
+      "p50": 18.0,
+      "p95": 28.64,
+      "max": 28.81,
+      "mean": 20.43
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 15,
+      "p50": 2.34,
+      "p95": 2.85,
+      "max": 2.91,
+      "mean": 1.78
+     }
+    },
+    "origin_verts": 34,
+    "origin_displacement_mm": {
+     "n": 34,
+     "p50": 0.01,
+     "p95": 0.1,
+     "max": 0.12,
+     "mean": 0.03
+    },
+    "max_displacement_mm": 41.29,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 16.89,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.991,
+     "p50": 1.039,
+     "p99": 1.193,
+     "max": 1.212
+    },
+    "volume_ratio": 1.1964
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 68.2,
+     "inside_pct": 61.4,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 18.99,
+      "max": 24.47,
+      "mean": 4.13
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 100.0,
+     "inside_pct": 79.5,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 0.95,
+      "max": 1.48,
+      "mean": 0.12
+     }
+    }
+   }
+  },
+  {
+   "pid": "pec_major_sternocostal",
+   "ko": "큰가슴근 복장갈비부",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1464"
+   ],
+   "verts": 862,
+   "faces": 1635,
+   "raw_faces": 7114,
+   "dropped_noise_faces": 574,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 19.26,
+    "naive_unarticulated_vs_display": 17.98,
+    "final_vs_display": 19.26
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 186,
+    "insertion_contact_verts": 14,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.52,
+     "blend": 0.444,
+     "insertion_w_gt_0_95": 0.036
+    },
+    "insertion_verts": 14,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 14,
+      "p50": 0.9,
+      "p95": 2.8,
+      "max": 2.83,
+      "mean": 1.31
+     },
+     "naive_unarticulated": {
+      "n": 14,
+      "p50": 17.2,
+      "p95": 25.01,
+      "max": 25.84,
+      "mean": 18.42
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 14,
+      "p50": 0.9,
+      "p95": 2.78,
+      "max": 2.8,
+      "mean": 1.31
+     }
+    },
+    "origin_verts": 210,
+    "origin_displacement_mm": {
+     "n": 210,
+     "p50": 0.02,
+     "p95": 0.17,
+     "max": 0.64,
+     "mean": 0.04
+    },
+    "max_displacement_mm": 35.92,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 19.26,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.96,
+     "p50": 1.013,
+     "p99": 1.243,
+     "max": 1.337
+    },
+    "volume_ratio": 1.0517
+   },
+   "linear_correspondence": {
+    "strands": 6,
+    "points": 66,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 75.8,
+     "inside_pct": 69.7,
+     "dist_outside_mm": {
+      "n": 66,
+      "p50": 0.0,
+      "p95": 24.23,
+      "max": 29.65,
+      "mean": 3.87
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 74.2,
+     "dist_outside_mm": {
+      "n": 66,
+      "p50": 0.0,
+      "p95": 12.1,
+      "max": 20.68,
+      "mean": 2.04
+     }
+    }
+   }
+  },
+  {
+   "pid": "pec_major_sternocostal",
+   "ko": "큰가슴근 복장갈비부",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1464M"
+   ],
+   "verts": 862,
+   "faces": 1634,
+   "raw_faces": 7114,
+   "dropped_noise_faces": 573,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 19.03,
+    "naive_unarticulated_vs_display": 17.75,
+    "final_vs_display": 19.03
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 182,
+    "insertion_contact_verts": 14,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.506,
+     "blend": 0.454,
+     "insertion_w_gt_0_95": 0.041
+    },
+    "insertion_verts": 14,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 14,
+      "p50": 1.03,
+      "p95": 2.75,
+      "max": 2.77,
+      "mean": 1.29
+     },
+     "naive_unarticulated": {
+      "n": 14,
+      "p50": 17.26,
+      "p95": 25.06,
+      "max": 25.66,
+      "mean": 18.34
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 14,
+      "p50": 1.03,
+      "p95": 2.75,
+      "max": 2.79,
+      "mean": 1.29
+     }
+    },
+    "origin_verts": 203,
+    "origin_displacement_mm": {
+     "n": 203,
+     "p50": 0.02,
+     "p95": 0.17,
+     "max": 0.64,
+     "mean": 0.04
+    },
+    "max_displacement_mm": 35.86,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 19.03,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.955,
+     "p50": 1.014,
+     "p99": 1.24,
+     "max": 1.343
+    },
+    "volume_ratio": 1.062
+   },
+   "linear_correspondence": {
+    "strands": 6,
+    "points": 66,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 77.3,
+     "inside_pct": 69.7,
+     "dist_outside_mm": {
+      "n": 66,
+      "p50": 0.0,
+      "p95": 22.03,
+      "max": 26.26,
+      "mean": 3.16
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 78.8,
+     "dist_outside_mm": {
+      "n": 66,
+      "p50": 0.0,
+      "p95": 10.97,
+      "max": 17.2,
+      "mean": 1.47
+     }
+    }
+   }
+  },
+  {
+   "pid": "pec_major_abdominal",
+   "ko": "큰가슴근 배부",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1446"
+   ],
+   "verts": 208,
+   "faces": 400,
+   "raw_faces": 1536,
+   "dropped_noise_faces": 42,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 10.58,
+    "naive_unarticulated_vs_display": 6.25,
+    "final_vs_display": 10.58
+   },
+   "self_intersect_pairs": {
+    "before": 2,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 23,
+    "insertion_contact_verts": 8,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.375,
+     "blend": 0.481,
+     "insertion_w_gt_0_95": 0.144
+    },
+    "insertion_verts": 8,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 8,
+      "p50": 2.35,
+      "p95": 2.95,
+      "max": 2.96,
+      "mean": 2.17
+     },
+     "naive_unarticulated": {
+      "n": 8,
+      "p50": 19.57,
+      "p95": 24.21,
+      "max": 25.08,
+      "mean": 18.64
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 8,
+      "p50": 2.35,
+      "p95": 2.95,
+      "max": 2.96,
+      "mean": 2.17
+     }
+    },
+    "origin_verts": 28,
+    "origin_displacement_mm": {
+     "n": 28,
+     "p50": 0.02,
+     "p95": 0.23,
+     "max": 0.27,
+     "mean": 0.06
+    },
+    "max_displacement_mm": 34.39,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 10.58,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.954,
+     "p50": 1.026,
+     "p99": 1.22,
+     "max": 1.31
+    },
+    "volume_ratio": 0.895
+   },
+   "linear_correspondence": null
+  },
+  {
+   "pid": "pec_major_abdominal",
+   "ko": "큰가슴근 배부",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1446M"
+   ],
+   "verts": 208,
+   "faces": 400,
+   "raw_faces": 1536,
+   "dropped_noise_faces": 42,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 10.58,
+    "naive_unarticulated_vs_display": 6.25,
+    "final_vs_display": 10.58
+   },
+   "self_intersect_pairs": {
+    "before": 2,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 22,
+    "insertion_contact_verts": 9,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.37,
+     "blend": 0.486,
+     "insertion_w_gt_0_95": 0.144
+    },
+    "insertion_verts": 9,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 9,
+      "p50": 2.56,
+      "p95": 2.93,
+      "max": 2.94,
+      "mean": 2.25
+     },
+     "naive_unarticulated": {
+      "n": 9,
+      "p50": 17.8,
+      "p95": 24.25,
+      "max": 25.27,
+      "mean": 18.08
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 9,
+      "p50": 2.55,
+      "p95": 2.94,
+      "max": 2.94,
+      "mean": 2.25
+     }
+    },
+    "origin_verts": 26,
+    "origin_displacement_mm": {
+     "n": 26,
+     "p50": 0.01,
+     "p95": 0.27,
+     "max": 0.35,
+     "mean": 0.06
+    },
+    "max_displacement_mm": 34.35,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 10.58,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.952,
+     "p50": 1.027,
+     "p99": 1.221,
+     "max": 1.31
+    },
+    "volume_ratio": 0.9079
+   },
+   "linear_correspondence": null
+  },
+  {
+   "pid": "pec_minor",
+   "ko": "작은가슴근",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1456"
+   ],
+   "verts": 1159,
+   "faces": 2247,
+   "raw_faces": 9468,
+   "dropped_noise_faces": 478,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 17.69,
+    "naive_unarticulated_vs_display": 17.69,
+    "final_vs_display": 17.69
+   },
+   "self_intersect_pairs": {
+    "before": 5,
+    "after": 5
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 3,
+    "points": 33,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 93.9,
+     "inside_pct": 66.7,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 2.72,
+      "max": 4.08,
+      "mean": 0.52
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 93.9,
+     "inside_pct": 66.7,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 2.72,
+      "max": 4.08,
+      "mean": 0.52
+     }
+    }
+   }
+  },
+  {
+   "pid": "pec_minor",
+   "ko": "작은가슴근",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1456M"
+   ],
+   "verts": 1161,
+   "faces": 2251,
+   "raw_faces": 9468,
+   "dropped_noise_faces": 463,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 14.21,
+    "naive_unarticulated_vs_display": 14.21,
+    "final_vs_display": 14.21
+   },
+   "self_intersect_pairs": {
+    "before": 5,
+    "after": 5
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 3,
+    "points": 33,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 93.9,
+     "inside_pct": 72.7,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 2.95,
+      "max": 4.1,
+      "mean": 0.51
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 93.9,
+     "inside_pct": 72.7,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 2.95,
+      "max": 4.1,
+      "mean": 0.51
+     }
+    }
+   }
+  },
+  {
+   "pid": "subclavius",
+   "ko": "빗장밑근",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1460"
+   ],
+   "verts": 209,
+   "faces": 400,
+   "raw_faces": 1640,
+   "dropped_noise_faces": 65,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 34.93,
+    "naive_unarticulated_vs_display": 34.93,
+    "final_vs_display": 34.93
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 3,
+    "points": 33,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 100.0,
+     "inside_pct": 72.7,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 1.33,
+      "max": 2.42,
+      "mean": 0.27
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 100.0,
+     "inside_pct": 72.7,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 1.33,
+      "max": 2.42,
+      "mean": 0.27
+     }
+    }
+   }
+  },
+  {
+   "pid": "subclavius",
+   "ko": "빗장밑근",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1460M"
+   ],
+   "verts": 209,
+   "faces": 399,
+   "raw_faces": 1640,
+   "dropped_noise_faces": 69,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 33.01,
+    "naive_unarticulated_vs_display": 33.01,
+    "final_vs_display": 33.01
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 3,
+    "points": 33,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 100.0,
+     "inside_pct": 63.6,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 1.8,
+      "max": 2.3,
+      "mean": 0.37
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 100.0,
+     "inside_pct": 63.6,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 1.8,
+      "max": 2.3,
+      "mean": 0.37
+     }
+    }
+   }
+  },
+  {
+   "pid": "serratus_anterior",
+   "ko": "앞톱니근",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1459"
+   ],
+   "verts": 2264,
+   "faces": 4499,
+   "raw_faces": 49212,
+   "dropped_noise_faces": 384,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 5.43,
+    "naive_unarticulated_vs_display": 5.43,
+    "final_vs_display": 5.43
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 11,
+    "points": 121,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 77.7,
+     "inside_pct": 38.0,
+     "dist_outside_mm": {
+      "n": 121,
+      "p50": 0.61,
+      "p95": 14.65,
+      "max": 33.16,
+      "mean": 2.75
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 77.7,
+     "inside_pct": 38.0,
+     "dist_outside_mm": {
+      "n": 121,
+      "p50": 0.61,
+      "p95": 14.65,
+      "max": 33.16,
+      "mean": 2.75
+     }
+    }
+   }
+  },
+  {
+   "pid": "serratus_anterior",
+   "ko": "앞톱니근",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1459M"
+   ],
+   "verts": 2265,
+   "faces": 4499,
+   "raw_faces": 49212,
+   "dropped_noise_faces": 389,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 3.75,
+    "naive_unarticulated_vs_display": 3.75,
+    "final_vs_display": 3.75
+   },
+   "self_intersect_pairs": {
+    "before": 2,
+    "after": 2
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 11,
+    "points": 121,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 70.2,
+     "inside_pct": 27.3,
+     "dist_outside_mm": {
+      "n": 121,
+      "p50": 1.42,
+      "p95": 16.43,
+      "max": 31.92,
+      "mean": 3.48
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 70.2,
+     "inside_pct": 27.3,
+     "dist_outside_mm": {
+      "n": 121,
+      "p50": 1.42,
+      "p95": 16.43,
+      "max": 31.92,
+      "mean": 3.48
+     }
+    }
+   }
+  },
+  {
+   "pid": "coracobrachialis",
+   "ko": "부리위팔근",
+   "side": "R",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1488"
+   ],
+   "verts": 192,
+   "faces": 333,
+   "raw_faces": 444,
+   "dropped_noise_faces": 103,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 12.5,
+    "naive_unarticulated_vs_display": 0.52,
+    "final_vs_display": 12.5
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "bone",
+    "origin_contact_verts": 12,
+    "insertion_contact_verts": 62,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.146,
+     "blend": 0.13,
+     "insertion_w_gt_0_95": 0.724
+    },
+    "insertion_verts": 62,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 62,
+      "p50": 0.59,
+      "p95": 2.02,
+      "max": 2.85,
+      "mean": 0.8
+     },
+     "naive_unarticulated": {
+      "n": 62,
+      "p50": 63.28,
+      "p95": 69.96,
+      "max": 70.06,
+      "mean": 62.27
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 62,
+      "p50": 0.59,
+      "p95": 2.02,
+      "max": 2.85,
+      "mean": 0.8
+     }
+    },
+    "origin_verts": 17,
+    "origin_displacement_mm": {
+     "n": 17,
+     "p50": 0.0,
+     "p95": 0.01,
+     "max": 0.01,
+     "mean": 0.0
+    },
+    "max_displacement_mm": 71.29,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 12.5,
+    "inverted_faces": 1,
+    "edge_strain": {
+     "p01": 0.986,
+     "p50": 1.0,
+     "p99": 1.36,
+     "max": 1.563
+    },
+    "volume_ratio": 1.0064
+   },
+   "linear_correspondence": {
+    "strands": 3,
+    "points": 33,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 18.2,
+     "inside_pct": 9.1,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 15.02,
+      "p95": 45.43,
+      "max": 51.01,
+      "mean": 18.49
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 100.0,
+     "inside_pct": 93.9,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 0.04,
+      "max": 1.78,
+      "mean": 0.06
+     }
+    }
+   }
+  },
+  {
+   "pid": "coracobrachialis",
+   "ko": "부리위팔근",
+   "side": "L",
+   "layer": "muscle_shoulder_anterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1488M"
+   ],
+   "verts": 192,
+   "faces": 333,
+   "raw_faces": 444,
+   "dropped_noise_faces": 103,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 11.98,
+    "naive_unarticulated_vs_display": 0.52,
+    "final_vs_display": 11.98
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "bone",
+    "origin_contact_verts": 10,
+    "insertion_contact_verts": 65,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.146,
+     "blend": 0.13,
+     "insertion_w_gt_0_95": 0.724
+    },
+    "insertion_verts": 65,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 65,
+      "p50": 0.55,
+      "p95": 2.56,
+      "max": 2.95,
+      "mean": 0.88
+     },
+     "naive_unarticulated": {
+      "n": 65,
+      "p50": 62.68,
+      "p95": 69.67,
+      "max": 69.73,
+      "mean": 61.73
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 65,
+      "p50": 0.55,
+      "p95": 2.56,
+      "max": 2.95,
+      "mean": 0.88
+     }
+    },
+    "origin_verts": 14,
+    "origin_displacement_mm": {
+     "n": 14,
+     "p50": 0.0,
+     "p95": 0.01,
+     "max": 0.01,
+     "mean": 0.0
+    },
+    "max_displacement_mm": 71.23,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 11.98,
+    "inverted_faces": 1,
+    "edge_strain": {
+     "p01": 0.993,
+     "p50": 1.0,
+     "p99": 1.369,
+     "max": 1.6
+    },
+    "volume_ratio": 0.9971
+   },
+   "linear_correspondence": {
+    "strands": 3,
+    "points": 33,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 21.2,
+     "inside_pct": 9.1,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 14.85,
+      "p95": 45.71,
+      "max": 50.69,
+      "mean": 18.55
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 100.0,
+     "inside_pct": 100.0,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0,
+      "mean": 0.0
+     }
+    }
+   }
+  },
+  {
+   "pid": "trapezius_transverse",
+   "ko": "등세모근 가로부",
+   "side": "R",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1554"
+   ],
+   "verts": 534,
+   "faces": 1009,
+   "raw_faces": 4460,
+   "dropped_noise_faces": 418,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 6.37,
+    "naive_unarticulated_vs_display": 6.37,
+    "final_vs_display": 6.37
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 75.0,
+     "inside_pct": 36.4,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.64,
+      "p95": 7.74,
+      "max": 10.19,
+      "mean": 2.04
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 75.0,
+     "inside_pct": 36.4,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.64,
+      "p95": 7.74,
+      "max": 10.19,
+      "mean": 2.04
+     }
+    }
+   }
+  },
+  {
+   "pid": "trapezius_transverse",
+   "ko": "등세모근 가로부",
+   "side": "L",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1554M"
+   ],
+   "verts": 535,
+   "faces": 1011,
+   "raw_faces": 4460,
+   "dropped_noise_faces": 413,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 6.36,
+    "naive_unarticulated_vs_display": 6.36,
+    "final_vs_display": 6.36
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 70.5,
+     "inside_pct": 31.8,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.7,
+      "p95": 7.67,
+      "max": 9.55,
+      "mean": 2.09
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 70.5,
+     "inside_pct": 31.8,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.7,
+      "p95": 7.67,
+      "max": 9.55,
+      "mean": 2.09
+     }
+    }
+   }
+  },
+  {
+   "pid": "trapezius_ascending",
+   "ko": "등세모근 오름부",
+   "side": "R",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1520"
+   ],
+   "verts": 1309,
+   "faces": 2525,
+   "raw_faces": 10530,
+   "dropped_noise_faces": 430,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 2.67,
+    "naive_unarticulated_vs_display": 2.67,
+    "final_vs_display": 2.67
+   },
+   "self_intersect_pairs": {
+    "before": 9,
+    "after": 9
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 93.2,
+     "inside_pct": 38.6,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.33,
+      "p95": 3.41,
+      "max": 5.27,
+      "mean": 0.92
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 93.2,
+     "inside_pct": 38.6,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.33,
+      "p95": 3.41,
+      "max": 5.27,
+      "mean": 0.92
+     }
+    }
+   }
+  },
+  {
+   "pid": "trapezius_ascending",
+   "ko": "등세모근 오름부",
+   "side": "L",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1520M"
+   ],
+   "verts": 1305,
+   "faces": 2524,
+   "raw_faces": 10530,
+   "dropped_noise_faces": 430,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 2.45,
+    "naive_unarticulated_vs_display": 2.45,
+    "final_vs_display": 2.45
+   },
+   "self_intersect_pairs": {
+    "before": 3,
+    "after": 3
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 84.1,
+     "inside_pct": 31.8,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.6,
+      "p95": 4.91,
+      "max": 6.05,
+      "mean": 1.31
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 84.1,
+     "inside_pct": 31.8,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.6,
+      "p95": 4.91,
+      "max": 6.05,
+      "mean": 1.31
+     }
+    }
+   }
+  },
+  {
+   "pid": "rhomboid_minor",
+   "ko": "작은마름근",
+   "side": "R",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1537"
+   ],
+   "verts": 275,
+   "faces": 537,
+   "raw_faces": 2206,
+   "dropped_noise_faces": 58,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 10.91,
+    "naive_unarticulated_vs_display": 10.91,
+    "final_vs_display": 10.91
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 3,
+    "points": 33,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 84.8,
+     "inside_pct": 51.5,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 5.69,
+      "max": 11.89,
+      "mean": 1.63
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 84.8,
+     "inside_pct": 51.5,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 5.69,
+      "max": 11.89,
+      "mean": 1.63
+     }
+    }
+   }
+  },
+  {
+   "pid": "rhomboid_minor",
+   "ko": "작은마름근",
+   "side": "L",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1537M"
+   ],
+   "verts": 275,
+   "faces": 536,
+   "raw_faces": 2206,
+   "dropped_noise_faces": 60,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 10.91,
+    "naive_unarticulated_vs_display": 10.91,
+    "final_vs_display": 10.91
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 3,
+    "points": 33,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 87.9,
+     "inside_pct": 48.5,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.04,
+      "p95": 4.35,
+      "max": 6.33,
+      "mean": 1.01
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 87.9,
+     "inside_pct": 48.5,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.04,
+      "p95": 4.35,
+      "max": 6.33,
+      "mean": 1.01
+     }
+    }
+   }
+  },
+  {
+   "pid": "rhomboid_major",
+   "ko": "큰마름근",
+   "side": "R",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1536"
+   ],
+   "verts": 898,
+   "faces": 1738,
+   "raw_faces": 7202,
+   "dropped_noise_faces": 245,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 3.45,
+    "naive_unarticulated_vs_display": 3.45,
+    "final_vs_display": 3.45
+   },
+   "self_intersect_pairs": {
+    "before": 5,
+    "after": 5
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 5,
+    "points": 55,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 90.9,
+     "inside_pct": 69.1,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 5.5,
+      "max": 12.62,
+      "mean": 0.92
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 90.9,
+     "inside_pct": 69.1,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 5.5,
+      "max": 12.62,
+      "mean": 0.92
+     }
+    }
+   }
+  },
+  {
+   "pid": "rhomboid_major",
+   "ko": "큰마름근",
+   "side": "L",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1536M"
+   ],
+   "verts": 901,
+   "faces": 1737,
+   "raw_faces": 7202,
+   "dropped_noise_faces": 250,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 3.66,
+    "naive_unarticulated_vs_display": 3.66,
+    "final_vs_display": 3.66
+   },
+   "self_intersect_pairs": {
+    "before": 5,
+    "after": 5
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 5,
+    "points": 55,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 50.9,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 9.79,
+      "max": 12.95,
+      "mean": 1.65
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 50.9,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 9.79,
+      "max": 12.95,
+      "mean": 1.65
+     }
+    }
+   }
+  },
+  {
+   "pid": "supraspinatus",
+   "ko": "가시위근",
+   "side": "R",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1506"
+   ],
+   "verts": 212,
+   "faces": 399,
+   "raw_faces": 878,
+   "dropped_noise_faces": 146,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 16.98,
+    "naive_unarticulated_vs_display": 22.17,
+    "final_vs_display": 16.98
+   },
+   "self_intersect_pairs": {
+    "before": 1,
+    "after": 1
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "bone",
+    "origin_contact_verts": 82,
+    "insertion_contact_verts": 65,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.519,
+     "blend": 0.17,
+     "insertion_w_gt_0_95": 0.311
+    },
+    "insertion_verts": 55,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 55,
+      "p50": 1.0,
+      "p95": 2.85,
+      "max": 2.97,
+      "mean": 1.23
+     },
+     "naive_unarticulated": {
+      "n": 55,
+      "p50": 1.99,
+      "p95": 3.71,
+      "max": 4.29,
+      "mean": 1.94
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 55,
+      "p50": 1.0,
+      "p95": 2.85,
+      "max": 2.97,
+      "mean": 1.23
+     }
+    },
+    "origin_verts": 77,
+    "origin_displacement_mm": {
+     "n": 77,
+     "p50": 0.0,
+     "p95": 0.11,
+     "max": 0.26,
+     "mean": 0.02
+    },
+    "max_displacement_mm": 14.52,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 16.98,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.708,
+     "p50": 1.0,
+     "p99": 1.014,
+     "max": 1.191
+    },
+    "volume_ratio": 0.9352
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 95.5,
+     "inside_pct": 77.3,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 2.88,
+      "max": 3.39,
+      "mean": 0.39
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 95.5,
+     "inside_pct": 86.4,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 2.77,
+      "max": 3.39,
+      "mean": 0.28
+     }
+    }
+   }
+  },
+  {
+   "pid": "supraspinatus",
+   "ko": "가시위근",
+   "side": "L",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1506M"
+   ],
+   "verts": 212,
+   "faces": 399,
+   "raw_faces": 878,
+   "dropped_noise_faces": 143,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 16.98,
+    "naive_unarticulated_vs_display": 23.58,
+    "final_vs_display": 16.98
+   },
+   "self_intersect_pairs": {
+    "before": 1,
+    "after": 1
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "bone",
+    "origin_contact_verts": 80,
+    "insertion_contact_verts": 63,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.519,
+     "blend": 0.17,
+     "insertion_w_gt_0_95": 0.311
+    },
+    "insertion_verts": 54,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 54,
+      "p50": 0.97,
+      "p95": 2.79,
+      "max": 2.99,
+      "mean": 1.19
+     },
+     "naive_unarticulated": {
+      "n": 54,
+      "p50": 1.87,
+      "p95": 3.59,
+      "max": 4.1,
+      "mean": 1.91
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 54,
+      "p50": 0.97,
+      "p95": 2.79,
+      "max": 2.99,
+      "mean": 1.19
+     }
+    },
+    "origin_verts": 78,
+    "origin_displacement_mm": {
+     "n": 78,
+     "p50": 0.0,
+     "p95": 0.08,
+     "max": 0.23,
+     "mean": 0.01
+    },
+    "max_displacement_mm": 14.55,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 16.98,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.705,
+     "p50": 1.0,
+     "p99": 1.013,
+     "max": 1.212
+    },
+    "volume_ratio": 0.9344
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 97.7,
+     "inside_pct": 77.3,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 1.41,
+      "max": 3.87,
+      "mean": 0.28
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 95.5,
+     "inside_pct": 81.8,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 1.95,
+      "max": 3.87,
+      "mean": 0.29
+     }
+    }
+   }
+  },
+  {
+   "pid": "infraspinatus",
+   "ko": "가시아래근",
+   "side": "R",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1500"
+   ],
+   "verts": 211,
+   "faces": 400,
+   "raw_faces": 866,
+   "dropped_noise_faces": 88,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 33.18,
+    "naive_unarticulated_vs_display": 35.55,
+    "final_vs_display": 33.18
+   },
+   "self_intersect_pairs": {
+    "before": 1,
+    "after": 1
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "bone",
+    "origin_contact_verts": 96,
+    "insertion_contact_verts": 37,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.706,
+     "blend": 0.104,
+     "insertion_w_gt_0_95": 0.19
+    },
+    "insertion_verts": 34,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 34,
+      "p50": 0.7,
+      "p95": 2.56,
+      "max": 2.86,
+      "mean": 0.96
+     },
+     "naive_unarticulated": {
+      "n": 34,
+      "p50": 1.18,
+      "p95": 3.26,
+      "max": 3.99,
+      "mean": 1.48
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 34,
+      "p50": 0.7,
+      "p95": 2.56,
+      "max": 2.86,
+      "mean": 0.96
+     }
+    },
+    "origin_verts": 103,
+    "origin_displacement_mm": {
+     "n": 103,
+     "p50": 0.0,
+     "p95": 0.0,
+     "max": 0.06,
+     "mean": 0.0
+    },
+    "max_displacement_mm": 13.66,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 33.18,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.809,
+     "p50": 1.0,
+     "p99": 1.101,
+     "max": 1.258
+    },
+    "volume_ratio": 0.9891
+   },
+   "linear_correspondence": {
+    "strands": 5,
+    "points": 55,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 78.2,
+     "inside_pct": 67.3,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 5.54,
+      "max": 6.74,
+      "mean": 1.25
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 78.2,
+     "inside_pct": 67.3,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 5.44,
+      "max": 6.74,
+      "mean": 1.24
+     }
+    }
+   }
+  },
+  {
+   "pid": "infraspinatus",
+   "ko": "가시아래근",
+   "side": "L",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1500M"
+   ],
+   "verts": 210,
+   "faces": 399,
+   "raw_faces": 866,
+   "dropped_noise_faces": 89,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 33.81,
+    "naive_unarticulated_vs_display": 35.71,
+    "final_vs_display": 33.81
+   },
+   "self_intersect_pairs": {
+    "before": 11,
+    "after": 11
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "bone",
+    "origin_contact_verts": 100,
+    "insertion_contact_verts": 35,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.705,
+     "blend": 0.105,
+     "insertion_w_gt_0_95": 0.19
+    },
+    "insertion_verts": 33,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 33,
+      "p50": 0.65,
+      "p95": 2.47,
+      "max": 2.71,
+      "mean": 0.94
+     },
+     "naive_unarticulated": {
+      "n": 33,
+      "p50": 1.3,
+      "p95": 3.01,
+      "max": 4.02,
+      "mean": 1.51
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 33,
+      "p50": 0.65,
+      "p95": 2.47,
+      "max": 2.71,
+      "mean": 0.94
+     }
+    },
+    "origin_verts": 103,
+    "origin_displacement_mm": {
+     "n": 103,
+     "p50": 0.0,
+     "p95": 0.0,
+     "max": 0.07,
+     "mean": 0.0
+    },
+    "max_displacement_mm": 13.68,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 33.81,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.81,
+     "p50": 1.0,
+     "p99": 1.101,
+     "max": 1.261
+    },
+    "volume_ratio": 0.99
+   },
+   "linear_correspondence": {
+    "strands": 5,
+    "points": 55,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 80.0,
+     "inside_pct": 72.7,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 4.86,
+      "max": 5.63,
+      "mean": 0.99
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 80.0,
+     "inside_pct": 72.7,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 4.79,
+      "max": 5.54,
+      "mean": 0.98
+     }
+    }
+   }
+  },
+  {
+   "pid": "teres_minor",
+   "ko": "작은원근",
+   "side": "R",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1508"
+   ],
+   "verts": 217,
+   "faces": 400,
+   "raw_faces": 506,
+   "dropped_noise_faces": 48,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 35.02,
+    "naive_unarticulated_vs_display": 43.78,
+    "final_vs_display": 35.02
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "bone",
+    "origin_contact_verts": 78,
+    "insertion_contact_verts": 44,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.613,
+     "blend": 0.12,
+     "insertion_w_gt_0_95": 0.267
+    },
+    "insertion_verts": 44,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 44,
+      "p50": 0.82,
+      "p95": 2.42,
+      "max": 2.85,
+      "mean": 1.0
+     },
+     "naive_unarticulated": {
+      "n": 44,
+      "p50": 2.32,
+      "p95": 6.28,
+      "max": 7.42,
+      "mean": 2.62
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 44,
+      "p50": 0.82,
+      "p95": 2.41,
+      "max": 2.85,
+      "mean": 1.0
+     }
+    },
+    "origin_verts": 91,
+    "origin_displacement_mm": {
+     "n": 91,
+     "p50": 0.0,
+     "p95": 0.01,
+     "max": 0.13,
+     "mean": 0.0
+    },
+    "max_displacement_mm": 14.08,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 35.02,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.999,
+     "p50": 1.0,
+     "p99": 1.43,
+     "max": 1.741
+    },
+    "volume_ratio": 1.006
+   },
+   "linear_correspondence": {
+    "strands": 3,
+    "points": 33,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 93.9,
+     "inside_pct": 78.8,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 2.54,
+      "max": 5.08,
+      "mean": 0.36
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 100.0,
+     "inside_pct": 93.9,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 0.16,
+      "max": 0.39,
+      "mean": 0.02
+     }
+    }
+   }
+  },
+  {
+   "pid": "teres_minor",
+   "ko": "작은원근",
+   "side": "L",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1508M"
+   ],
+   "verts": 217,
+   "faces": 399,
+   "raw_faces": 506,
+   "dropped_noise_faces": 48,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 34.1,
+    "naive_unarticulated_vs_display": 43.32,
+    "final_vs_display": 33.64
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "bone",
+    "origin_contact_verts": 75,
+    "insertion_contact_verts": 44,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.613,
+     "blend": 0.12,
+     "insertion_w_gt_0_95": 0.267
+    },
+    "insertion_verts": 44,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 44,
+      "p50": 0.76,
+      "p95": 2.26,
+      "max": 2.82,
+      "mean": 0.98
+     },
+     "naive_unarticulated": {
+      "n": 44,
+      "p50": 2.23,
+      "p95": 6.25,
+      "max": 6.96,
+      "mean": 2.54
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 44,
+      "p50": 0.76,
+      "p95": 2.26,
+      "max": 2.82,
+      "mean": 0.98
+     }
+    },
+    "origin_verts": 91,
+    "origin_displacement_mm": {
+     "n": 91,
+     "p50": 0.0,
+     "p95": 0.02,
+     "max": 0.14,
+     "mean": 0.01
+    },
+    "max_displacement_mm": 14.04,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 33.64,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.999,
+     "p50": 1.0,
+     "p99": 1.431,
+     "max": 1.745
+    },
+    "volume_ratio": 1.005
+   },
+   "linear_correspondence": {
+    "strands": 3,
+    "points": 33,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 93.9,
+     "inside_pct": 72.7,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 2.75,
+      "max": 5.32,
+      "mean": 0.48
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 100.0,
+     "inside_pct": 87.9,
+     "dist_outside_mm": {
+      "n": 33,
+      "p50": 0.0,
+      "p95": 0.54,
+      "max": 0.92,
+      "mean": 0.07
+     }
+    }
+   }
+  },
+  {
+   "pid": "teres_major",
+   "ko": "큰원근",
+   "side": "R",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1507"
+   ],
+   "verts": 218,
+   "faces": 400,
+   "raw_faces": 1042,
+   "dropped_noise_faces": 185,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 16.06,
+    "naive_unarticulated_vs_display": 11.47,
+    "final_vs_display": 16.06
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 23,
+    "insertion_contact_verts": 36,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.28,
+     "blend": 0.459,
+     "insertion_w_gt_0_95": 0.261
+    },
+    "insertion_verts": 36,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 36,
+      "p50": 0.33,
+      "p95": 2.25,
+      "max": 2.97,
+      "mean": 0.63
+     },
+     "naive_unarticulated": {
+      "n": 36,
+      "p50": 19.38,
+      "p95": 27.09,
+      "max": 27.57,
+      "mean": 18.46
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 36,
+      "p50": 0.33,
+      "p95": 2.18,
+      "max": 2.9,
+      "mean": 0.62
+     }
+    },
+    "origin_verts": 29,
+    "origin_displacement_mm": {
+     "n": 29,
+     "p50": 0.07,
+     "p95": 0.4,
+     "max": 0.69,
+     "mean": 0.11
+    },
+    "max_displacement_mm": 29.78,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 16.06,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.953,
+     "p50": 1.048,
+     "p99": 1.424,
+     "max": 1.526
+    },
+    "volume_ratio": 1.1441
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 54.5,
+     "inside_pct": 47.7,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 1.67,
+      "p95": 15.03,
+      "max": 18.86,
+      "mean": 3.99
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 54.5,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.0,
+      "p95": 8.24,
+      "max": 16.28,
+      "mean": 1.49
+     }
+    }
+   }
+  },
+  {
+   "pid": "teres_major",
+   "ko": "큰원근",
+   "side": "L",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "humeral",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1507M"
+   ],
+   "verts": 218,
+   "faces": 399,
+   "raw_faces": 1042,
+   "dropped_noise_faces": 199,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 14.22,
+    "naive_unarticulated_vs_display": 11.47,
+    "final_vs_display": 14.22
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": {
+    "weight": "fiber",
+    "origin_contact_verts": 21,
+    "insertion_contact_verts": 35,
+    "w_frac": {
+     "origin_w_lt_0_05": 0.28,
+     "blend": 0.468,
+     "insertion_w_gt_0_95": 0.252
+    },
+    "insertion_verts": 35,
+    "insertion_to_display_humerus_mm": {
+     "articulated": {
+      "n": 35,
+      "p50": 0.39,
+      "p95": 2.24,
+      "max": 2.8,
+      "mean": 0.67
+     },
+     "naive_unarticulated": {
+      "n": 35,
+      "p50": 19.41,
+      "p95": 26.9,
+      "max": 27.32,
+      "mean": 18.33
+     },
+     "bp3d_raw_to_raw_humerus": {
+      "n": 35,
+      "p50": 0.39,
+      "p95": 2.17,
+      "max": 2.68,
+      "mean": 0.66
+     }
+    },
+    "origin_verts": 30,
+    "origin_displacement_mm": {
+     "n": 30,
+     "p50": 0.1,
+     "p95": 0.4,
+     "max": 0.68,
+     "mean": 0.13
+    },
+    "max_displacement_mm": 29.68,
+    "pushed_new_bone_penetration": 0,
+    "bone_interior_after_rotation_before_push_pct": 14.22,
+    "inverted_faces": 0,
+    "edge_strain": {
+     "p01": 0.951,
+     "p50": 1.047,
+     "p99": 1.413,
+     "max": 1.52
+    },
+    "volume_ratio": 1.1485
+   },
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 54.5,
+     "inside_pct": 47.7,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 1.75,
+      "p95": 14.8,
+      "max": 19.88,
+      "mean": 4.05
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 50.0,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.11,
+      "p95": 8.62,
+      "max": 17.0,
+      "mean": 1.78
+     }
+    }
+   }
+  },
+  {
+   "pid": "serratus_posterior_superior",
+   "ko": "위뒤톱니근",
+   "side": "R",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1542"
+   ],
+   "verts": 1141,
+   "faces": 2199,
+   "raw_faces": 9066,
+   "dropped_noise_faces": 270,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 11.92,
+    "naive_unarticulated_vs_display": 11.92,
+    "final_vs_display": 11.92
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 77.3,
+     "inside_pct": 38.6,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.34,
+      "p95": 7.59,
+      "max": 18.53,
+      "mean": 2.1
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 77.3,
+     "inside_pct": 38.6,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.34,
+      "p95": 7.59,
+      "max": 18.53,
+      "mean": 2.1
+     }
+    }
+   }
+  },
+  {
+   "pid": "serratus_posterior_superior",
+   "ko": "위뒤톱니근",
+   "side": "L",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "axial",
+   "src": "BodyParts3D 4.0",
+   "elements": [
+    "FJ1542M"
+   ],
+   "verts": 1139,
+   "faces": 2197,
+   "raw_faces": 9066,
+   "dropped_noise_faces": 275,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 8.34,
+    "naive_unarticulated_vs_display": 8.34,
+    "final_vs_display": 8.34
+   },
+   "self_intersect_pairs": {
+    "before": 2,
+    "after": 2
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 4,
+    "points": 44,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 72.7,
+     "inside_pct": 43.2,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.62,
+      "p95": 8.12,
+      "max": 18.07,
+      "mean": 2.24
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 72.7,
+     "inside_pct": 43.2,
+     "dist_outside_mm": {
+      "n": 44,
+      "p50": 0.62,
+      "p95": 8.12,
+      "max": 18.07,
+      "mean": 2.24
+     }
+    }
+   }
+  },
+  {
+   "pid": "latissimus_dorsi",
+   "ko": "넓은등근",
+   "side": "R",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "proxy",
+   "src": "절차 생성(기준점 근사: muscle_shoulder_linear 넓은등근 위섬유 가닥 로프트 판, 두께 1.6~5 mm) — BodyParts3D 4.0에 넓은등근(FMA:13357) 요소 없음",
+   "elements": [],
+   "verts": 1180,
+   "faces": 2400,
+   "raw_faces": 0,
+   "dropped_noise_faces": 0,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 3.31,
+    "naive_unarticulated_vs_display": 3.31,
+    "final_vs_display": 3.31
+   },
+   "self_intersect_pairs": {
+    "before": 10,
+    "after": 10
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 5,
+    "points": 55,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 76.4,
+     "inside_pct": 54.5,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 15.5,
+      "max": 27.21,
+      "mean": 2.81
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 76.4,
+     "inside_pct": 54.5,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 15.5,
+      "max": 27.21,
+      "mean": 2.81
+     }
+    }
+   }
+  },
+  {
+   "pid": "latissimus_dorsi",
+   "ko": "넓은등근",
+   "side": "L",
+   "layer": "muscle_shoulder_posterior",
+   "mode": "proxy",
+   "src": "절차 생성(기준점 근사: muscle_shoulder_linear 넓은등근 위섬유 가닥 로프트 판, 두께 1.6~5 mm) — BodyParts3D 4.0에 넓은등근(FMA:13357) 요소 없음",
+   "elements": [],
+   "verts": 1202,
+   "faces": 2400,
+   "raw_faces": 0,
+   "dropped_noise_faces": 0,
+   "bone_interior_pct": {
+    "baseline_bp3d_raw_pose": 4.58,
+    "naive_unarticulated_vs_display": 4.58,
+    "final_vs_display": 4.58
+   },
+   "self_intersect_pairs": {
+    "before": 0,
+    "after": 0
+   },
+   "degenerate_faces": 0,
+   "articulation": null,
+   "linear_correspondence": {
+    "strands": 5,
+    "points": 55,
+    "naive_unarticulated": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 50.9,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 7.34,
+      "max": 10.45,
+      "mean": 1.44
+     }
+    },
+    "final": {
+     "enveloped_3mm_pct": 81.8,
+     "inside_pct": 50.9,
+     "dist_outside_mm": {
+      "n": 55,
+      "p50": 0.0,
+      "p95": 7.34,
+      "max": 10.45,
+      "mean": 1.44
+     }
+    }
+   }
+  }
+ ],
+ "figures": [
+  "data\\fma_3d_custom\\shoulder_fma_verify_anterior_posterior.png",
+  "data\\fma_3d_custom\\shoulder_fma_verify_overlay_linear.png"
+ ],
+ "html": {
+  "inject": {
+   "mode": "replaced_in_place",
+   "position": 15,
+   "layers_before": 50,
+   "layers_after": 50,
+   "json_roundtrip_identical": true,
+   "untouched_layers_byte_identical": 46,
+   "ids": [
+    "skin_bmi20",
+    "skeleton_axial",
+    "teeth",
+    "cartilage",
+    "skeleton_upper",
+    "skeleton_hand",
+    "skeleton_lower",
+    "skeleton_foot",
+    "muscle_trunk",
+    "muscle_upper",
+    "muscle_lower",
+    "muscle_face",
+    "muscle_scalp",
+    "muscle_neck_anterior",
+    "muscle_neck_posterior",
+    "muscle_shoulder_anterior",
+    "muscle_shoulder_posterior",
+    "muscle_neck_linear",
+    "muscle_shoulder_linear",
+    "artery",
+    "vein",
+    "occipital_artery",
+    "occipital_vein",
+    "superficial_temporal_artery",
+    "superficial_temporal_vein",
+    "posterior_auricular_artery",
+    "posterior_auricular_vein",
+    "suprascapular_artery",
+    "suprascapular_vein",
+    "thoracodorsal_artery",
+    "thoracodorsal_vein",
+    "posterior_circumflex_humeral_vein",
+    "superior_gluteal_artery",
+    "superior_gluteal_vein",
+    "descending_genicular_vein",
+    "nerve",
+    "nerve_head_neck",
+    "nerve_trunk",
+    "nerve_upper",
+    "nerve_lower",
+    "brain",
+    "heart",
+    "lungs",
+    "liver",
+    "stomach",
+    "spleen",
+    "kidneys",
+    "intestines",
+    "diaphragm",
+    "trachea"
+   ]
+  },
+  "validate": {
+   "layers": 50,
+   "problems": [],
+   "layer_stats": {
+    "muscle_trunk": {
+     "verts": 16849,
+     "faces": 67322,
+     "parts": 0,
+     "json_bytes": 1346971
+    },
+    "muscle_upper": {
+     "verts": 6318,
+     "faces": 23994,
+     "parts": 0,
+     "json_bytes": 485274
+    },
+    "muscle_shoulder_anterior": {
+     "verts": 11967,
+     "faces": 23106,
+     "parts": 22,
+     "json_bytes": 569159
+    },
+    "muscle_shoulder_posterior": {
+     "verts": 12409,
+     "faces": 24008,
+     "parts": 20,
+     "json_bytes": 589495
+    }
+   },
+   "js_syntax": {
+    "node": "ok",
+    "importmap_json": "ok"
+   },
+   "size_bytes": 46677536,
+   "vs_backup": {
+    "backup": "C:\\Users\\251213\\AppData\\Local\\Temp\\acupoint_shoulder_fma_cache\\atlas_backup_before_shoulder_fma.html",
+    "untouched_layers_identical": 46,
+    "changed": [],
+    "template_head_identical": true,
+    "template_tail_identical": true,
+    "meta_size_identical": true
+   },
+   "size_before_this_run": 46677536,
+   "size_delta_this_run_bytes": 0,
+   "size_original": 45921290,
+   "size_delta_vs_original_bytes": 756246
+  }
+ }
+}
