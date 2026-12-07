@@ -78,6 +78,8 @@ FIG_OV = OUT_DIR / "shoulder_fma_verify_overlay_linear.png"
 CACHE = Path(os.environ.get("SHF_CACHE", str(Path(tempfile.gettempdir()) / "acupoint_shoulder_fma_cache")))
 BACKUP_HTML = CACHE / "atlas_backup_before_shoulder_fma.html"
 BACKUP_LAYERS = CACHE / "layers_before_shoulder_fma.json"
+# 정리 전 기준(48레이어, 3.10절 전) 커밋 — 백업 캐시가 없는 PC(편집 PC 등)는 여기서 되살린다(2026-12-07)
+BASELINE_COMMIT = os.environ.get("SHF_BASELINE_COMMIT", "4cd242d")
 TODAY = "2026-12-04"
 OBJ_DIR = M.BP3D_DIR / "isa_BP3D_4.0_obj_99"
 
@@ -1052,6 +1054,25 @@ def make_figures(C, parts, strands, summ):
 
 
 # ───────────────────────── 9. 주 흐름 ─────────────────────────
+def restore_baseline():
+    """백업 캐시가 없을 때 BASELINE_COMMIT의 HTML에서 정리 전 muscle_trunk·muscle_upper를 되살려 캐시에 쓴다.
+    캐시는 처음 실행한 PC의 %TEMP%에만 생기므로, 다른 PC에서 다시 돌려도 같은 정리 기준·'정리 전' 겹침 값을 쓰게 한다."""
+    rel = HTML.relative_to(REPO).as_posix()
+    r = subprocess.run(["git", "-C", str(REPO), "show", f"{BASELINE_COMMIT}:{rel}"], capture_output=True)
+    if r.returncode != 0:
+        log(f"[기준] git show {BASELINE_COMMIT}:{rel} 실패 — {r.stderr.decode('utf-8', 'replace').strip()[:200]}")
+        return False
+    m = re.search(r'<script id="atlas-data" type="application/json">(.*?)</script>', r.stdout.decode("utf-8"), re.S)
+    L = {x["id"]: x for x in json.loads(m.group(1))["layers"]} if m else {}
+    if any(i in L for i in NEW_IDS) or not all(k in L for k in EDITED_IDS):
+        log(f"[기준] {BASELINE_COMMIT}는 정리 전 판이 아님(새 레이어 있음 또는 {EDITED_IDS} 없음) — 되살리지 않음")
+        return False
+    BACKUP_HTML.write_bytes(r.stdout)
+    BACKUP_LAYERS.write_text(json.dumps({k: L[k] for k in EDITED_IDS}, ensure_ascii=False), encoding="utf-8")
+    log(f"[기준] 백업 캐시가 없어 커밋 {BASELINE_COMMIT}의 {EDITED_IDS}로 되살림 → {BACKUP_LAYERS}")
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="HTML 미변경(명세·보고서·그림만)")
@@ -1069,7 +1090,7 @@ def main():
             BACKUP_LAYERS.write_text(json.dumps({k: C.L[k] for k in EDITED_IDS}, ensure_ascii=False), encoding="utf-8")
             log(f"[백업] {BACKUP_HTML}, {BACKUP_LAYERS}")
         C.trunk_base, C.upper_base, base_src = C.L["muscle_trunk"], C.L["muscle_upper"], "현재 레이어(처음 실행)"
-    elif BACKUP_LAYERS.exists():
+    elif BACKUP_LAYERS.exists() or restore_baseline():
         bk = json.loads(BACKUP_LAYERS.read_text(encoding="utf-8"))
         C.trunk_base, C.upper_base, base_src = bk["muscle_trunk"], bk["muscle_upper"], f"백업 {BACKUP_LAYERS}"
     else:

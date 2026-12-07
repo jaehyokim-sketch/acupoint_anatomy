@@ -30,6 +30,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import pickle
 import shutil
 import sys
@@ -51,7 +52,8 @@ HTML = R.HTML
 SPECS = R.SPECS
 OUT_DIR = REPO / "data" / "fma_3d_custom"
 REPORT = OUT_DIR / "upper_nerve_refit_report.json"
-SCRATCH = Path(r"C:\Users\meddo\AppData\Local\Temp\claude\s\399959002003\scratchpad\arm")
+# 작업 폴더: %LOCALAPPDATA%\acupoint_fma\work\arm (세션 임시 폴더에서 옮김, 2026-12-07)
+SCRATCH = Path(os.environ.get("UPPER_NERVE_SCRATCH", str(Path(os.environ.get("LOCALAPPDATA", str(Path.home()))) / "acupoint_fma" / "work" / "arm")))
 BACKUP = SCRATCH / "atlas_backup_before_upper_nerves.html"
 CACHE = SCRATCH / "upper_nerves_cache.pkl"
 TODAY = "2026-12-04"

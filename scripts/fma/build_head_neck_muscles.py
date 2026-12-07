@@ -56,7 +56,8 @@ XLSX = REPO / "data" / "근육 명칭.xlsx"
 OUT_DIR = REPO / "data" / "fma_3d_custom"
 SPECS = OUT_DIR / "head_neck_muscle_specs.json"
 REPORT = OUT_DIR / "head_neck_muscle_report.json"
-SCRATCH = Path(os.environ.get("HN_SCRATCH", r"C:\Users\meddo\AppData\Local\Temp\claude\s\399959002003\scratchpad\hn"))
+# 작업 폴더(백업 HTML·캐시): 세션 임시 폴더는 지워질 수 있어 %LOCALAPPDATA%\acupoint_fma\work 로 옮김(2026-12-07)
+SCRATCH = Path(os.environ.get("HN_SCRATCH", str(Path(os.environ.get("LOCALAPPDATA", str(Path.home()))) / "acupoint_fma" / "work" / "hn")))
 CACHE = SCRATCH / "cache"
 BACKUP = SCRATCH / "atlas_backup_before_muscles.html"
 SMPLX_NPZ = Path(os.environ.get("LOCALAPPDATA", "")) / "acupoint_smplx" / "models" / "SMPLX_MALE.npz"
@@ -504,7 +505,9 @@ def bone_landmarks(C, log):
         BL[f"arch_lat_{k}"] = arch[np.argmax(sg * arch[:, 0])]
         zb_ = zyg[(zyg[:, 2] > 1486) & (zyg[:, 2] < 1512)]
         BL[f"malar_{k}"] = zb_[np.argmax(-zb_[:, 1] + 0.6 * sg * zb_[:, 0])]
-    old = json.loads((SCRATCH / "bone_landmarks.json").read_text(encoding="utf-8"))
+    # 감독자 확인값은 저장소에 보존(data/fma_3d_custom/head_neck_bone_landmarks_confirmed.json = 원래 작업 폴더의 bone_landmarks.json)
+    lm = OUT_DIR / "head_neck_bone_landmarks_confirmed.json"
+    old = json.loads((lm if lm.exists() else SCRATCH / "bone_landmarks.json").read_text(encoding="utf-8"))
     for key in ("eye_c", "mastoid", "meatus", "front_zygproc", "pteryg_plate", "zyg_lowest", "ramus_lat"):
         for k in "RL":
             BL[f"{key}_{k}"] = np.array(old[f"{key}_{k}"])

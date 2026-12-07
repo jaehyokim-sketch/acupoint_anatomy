@@ -51,8 +51,8 @@ OUT_DIR = REPO / "data" / "fma_3d_custom"
 REPORT = OUT_DIR / "head_skin_refit_report.json"
 MUSCLE_REPORT = OUT_DIR / "head_neck_muscle_report.json"
 SMPLX_NPZ = Path(os.path.expandvars(r"%LOCALAPPDATA%\acupoint_smplx\models\SMPLX_MALE.npz"))
-SCRATCH = Path(os.environ.get("HEAD_SKIN_SCRATCH",
-                              r"C:\Users\meddo\AppData\Local\Temp\claude\s\399959002003\scratchpad\skin"))
+# 작업 폴더: %LOCALAPPDATA%\acupoint_fma\work\skin (세션 임시 폴더에서 옮김, 2026-12-07)
+SCRATCH = Path(os.environ.get("HEAD_SKIN_SCRATCH", str(Path(os.environ.get("LOCALAPPDATA", str(Path.home()))) / "acupoint_fma" / "work" / "skin")))
 BACKUP = SCRATCH / "atlas_backup_before_skin_refit.html"
 
 Z_DRIVE = 1365.0      # 이 높이 위 구조 정점만 덮개 구동점(측정은 Z > 1380)

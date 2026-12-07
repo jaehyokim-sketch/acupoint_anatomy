@@ -10,7 +10,8 @@
 - **팔 신경 골격 기준점 재구성**: `C:\workspace\acupoint_anatomy\scripts\fma\refine_atlas_upper_nerves.py` (보고서: `data\fma_3d_custom\upper_nerve_refit_report.json`, 검증 그림: `data\fma_3d_custom\upper_nerves_verify_1_arm/2_hand/3_elbow_wrist/4_sections.png`, 3.8절)
 - **목·어깨 근육 선형 근섬유 레이어**: `C:\workspace\acupoint_anatomy\scripts\fma\build_neck_shoulder_linear_muscles.py` (원본: `data\근육 명칭.xlsx`, 명세: `data\fma_3d_custom\neck_shoulder_linear_muscle_specs.json`, 보고서: `data\fma_3d_custom\neck_shoulder_linear_muscle_report.json`, 검증 그림: `data\fma_3d_custom\neck_shoulder_linear_verify_anterior_posterior.png`·`neck_shoulder_linear_verify_lateral.png`, 3.9절)
 - **어깨·가슴·윗등 BP3D 부피 근육 레이어**: `C:\workspace\acupoint_anatomy\scripts\fma\build_shoulder_fma_muscles.py` (원본: BP3D 4.0 `isa_BP3D_4.0_obj_99`·`data\근육 명칭.xlsx`, 명세: `data\fma_3d_custom\shoulder_fma_muscle_specs.json`, 보고서: `data\fma_3d_custom\shoulder_fma_muscle_report.json`, 검증 그림: `data\fma_3d_custom\shoulder_fma_verify_anterior_posterior.png`·`shoulder_fma_verify_overlay_linear.png`, 3.10절)
-- **최종 갱신일**: 2026-12-04
+- **작업 폴더(백업 HTML·캐시, PC별 로컬)**: `%LOCALAPPDATA%\acupoint_fma\work\{hn,skin,arm}` (3.6·3.7·3.8절, 환경변수 `HN_SCRATCH`·`HEAD_SKIN_SCRATCH`·`UPPER_NERVE_SCRATCH`), `%TEMP%\acupoint_shoulder_fma_cache`·`acupoint_nsl_cache` (3.10·3.9절, `SHF_CACHE`·`NSL_CACHE`) — 4.4절
+- **최종 갱신일**: 2026-12-07 (편집 PC 인계 반영)
 
 ---
 
@@ -475,15 +476,30 @@
   git -C acupoint_anatomy pull --ff-only
   python acupoint_anatomy\scripts\workspace_sync.py status
   ```
-  - Google Drive(`G:\내 드라이브\도서 번역\acupoint_anatomy\`)에도 `tools/fma-3d-acupoint-atlas-bmi25.html`, 이 지침서, `scripts/fma/build_neck_shoulder_linear_muscles.py`·`build_shoulder_fma_muscles.py`, `data/fma_3d_custom/neck_shoulder_linear_*`·`shoulder_fma_*` 전체를 배포해 두었다.
+  - Google Drive(`<Drive>\acupoint_anatomy\` — 편집 PC `D:\도서 번역\acupoint_anatomy\`, 미러 PC `G:\내 드라이브\도서 번역\acupoint_anatomy\`)에도 `tools/fma-3d-acupoint-atlas-bmi25.html`, 이 지침서, `scripts/fma/build_neck_shoulder_linear_muscles.py`·`build_shoulder_fma_muscles.py`, `data/fma_3d_custom/neck_shoulder_linear_*`·`shoulder_fma_*` 전체를 배포해 두었다.
+- **편집 PC 수신 확인 (2026-12-07, `김재효연구실`)**:
+  - 커밋 `4cd242d`·`aa63da9`·`c12cf86`이 로컬 `main`에 있고 `origin/main`과 같다.
+  - `tools/fma-3d-acupoint-atlas-bmi25.html` `46,677,536` 바이트(`44.52 MB`, 50레이어)가 Drive `D:\도서 번역\acupoint_anatomy\tools\`와 바이트 단위로 같다.
+  - 실행 환경(4.4절): BP3D 4.0 `isa_BP3D_4.0_obj_99` 2,234개, SMPL-X 모델(`%LOCALAPPDATA%\acupoint_smplx\models`), numpy·scipy·open3d·trimesh·scikit-image·openpyxl·matplotlib·rtree 모두 있음.
+  - **3.10절 재현 시험**: 편집 PC에서 `build_shoulder_fma_muscles.py --dry-run --no-figs`(약 3분)를 돌렸다. 백업 캐시가 없어 커밋 `4cd242d`에서 정리 전 기준을 자동으로 되살렸고(4.2절), `shoulder_fma_muscle_report.json`·`shoulder_fma_muscle_specs.json`의 측정값이 미러 PC 커밋본과 모두 같았다(다른 것은 경로의 사용자명·`dry_run` 표시뿐). 시험 산출물은 커밋본으로 되돌렸다.
 
 ### 4.2 편집 PC 재실행 시 주의사항
 1. **멱등 스크립트 (3.9·3.10절)**:
    - `scripts/fma/build_neck_shoulder_linear_muscles.py`는 50레이어 HTML에서 그대로 재실행해도 `muscle_neck_linear`·`muscle_shoulder_linear` 2개 레이어만 제자리 교체한다.
-   - `scripts/fma/build_shoulder_fma_muscles.py`는 최초 실행 시 `%TEMP%\acupoint_shoulder_fma_cache\layers_before_shoulder_fma.json`에 정리 전 `muscle_trunk`·`muscle_upper`를 저장한다. 편집 PC에는 이 로컬 캐시가 없으므로, **편집 PC에서 3.10절 스크립트를 처음 재실행할 때는** 아래처럼 48레이어 커밋(`4cd242d`)의 `muscle_trunk`·`muscle_upper` 원본을 기준으로 두거나 `--dry-run`으로 먼저 확인한 뒤 본 실행한다:
-     - `git -C C:\workspace\acupoint_anatomy show 4cd242d:tools/fma-3d-acupoint-atlas-bmi25.html`로 정리 전 기준본 확보 가능.
+   - `scripts/fma/build_shoulder_fma_muscles.py`는 최초 실행 시 `%TEMP%\acupoint_shoulder_fma_cache\layers_before_shoulder_fma.json`에 정리 전 `muscle_trunk`·`muscle_upper`를 저장한다. 이 캐시는 처음 실행한 PC에만 있다.
+     - **2026-12-07부터 자동 복원**: 캐시가 없으면 스크립트가 48레이어 커밋 `4cd242d`(환경변수 `SHF_BASELINE_COMMIT`로 바꿀 수 있음)의 HTML을 `git show`로 읽어 정리 전 `muscle_trunk`·`muscle_upper`와 백업 HTML을 캐시에 되살린다(`restore_baseline()`, 로그 `[기준]`). 그 커밋에 새 레이어가 이미 있거나 두 레이어가 없으면 되살리지 않고 현재 레이어를 기준으로 쓴다.
+     - 그래서 어느 PC에서든 `--dry-run`으로 먼저 확인한 뒤 본 실행하면 미러 PC와 같은 정리 기준·'정리 전' 겹침 값(`muscle_trunk 2,214`·`muscle_upper 7,009`)이 나온다.
 2. **중복 실행 금지 스크립트 (3.5~3.8절)**:
    - `build_head_neck_muscles.py`, `refine_atlas_head_skin.py`, `refine_atlas_upper_nerves.py`, `refine_atlas_nerve_bone_clearance.py`는 이미 반영된 50레이어 HTML에 그대로 다시 돌리지 않는다(각 절의 한계·재실행 조건 참조).
+   - 다시 돌려야 하면 각 스크립트가 처음 실행 때 만든 **적용 전 백업 HTML**에서 복원한 뒤 돌리고, 그 뒤 단계(3.7 → 3.8 → 3.9 → 3.10)를 차례로 다시 적용한다. 3.6~3.8절 백업은 편집 PC의 `%LOCALAPPDATA%\acupoint_fma\work\{hn,skin,arm}\atlas_backup_before_*.html`에 있다(4.4절). 백업이 없는 PC는 해당 절 적용 전 커밋에서 얻는다(`git show <커밋>:tools/fma-3d-acupoint-atlas-bmi25.html`).
+
+     | 단계 | 적용 커밋 | 적용 전 판(복원 기준) |
+     |---|---|---|
+     | 3.5 신경 골격 정합 · 3.6 얼굴·머리·목 근육 | `c32281a` | `76dfbac` (42레이어) |
+     | 3.7 머리·목 피부 재정합 | `f06a61c` | `c32281a` |
+     | 3.8 팔 신경 재구성 | `4aa6dfe` | `f06a61c` |
+     | 3.9 목·어깨 선형 근섬유 | `4cd242d` | `4aa6dfe` |
+     | 3.10 어깨·가슴·윗등 부피 근육 | `aa63da9` | `4cd242d` (48레이어, 스크립트가 자동 복원) |
 
 ### 4.3 편집 PC에서 이어갈 후속 작업 후보 (우선순위순)
 1. **상지(팔)·체간·하지 근육 개별 클릭 부위(`parts`) 분리 및 BP3D 누락 근육 보강**:
@@ -497,9 +513,19 @@
    - `muscle_neck_linear`·`muscle_shoulder_linear`의 부착점 인접 급꺾임 18가닥(45° 초과) 완화.
    - 필요 시 상지·체간·하지 근육의 선형 근섬유 레이어 확장.
 
+### 4.4 PC별 실행 환경과 작업 폴더 (2026-12-07 편집 PC 반영)
+1. **원본 자료(PC마다 로컬, 저장소 밖)**:
+   - BodyParts3D 4.0: `%LOCALAPPDATA%\acupoint_fma\bodyparts3d\isa_BP3D_4.0_obj_99\`(`mesh3d.BP3D_DIR`)
+   - SMPL-X 모델: `%LOCALAPPDATA%\acupoint_smplx\models\SMPLX_{MALE,FEMALE,NEUTRAL}.npz`(`smplx_skin.MODEL_DIR`, 환경변수 `SMPLX_MODEL_DIR`). `smplx`·`torch` 패키지는 이 아틀라스 스크립트에 필요 없다.
+   - 파이썬 패키지: numpy·scipy·open3d·trimesh·scikit-image·openpyxl·matplotlib·rtree(pandas는 PC 정책상 쓰지 않음). 새 PC 준비는 `C:\workspace\FMA_3D_해부_통합설정_가이드.md`.
+2. **작업 폴더(백업 HTML·중간 캐시)**: 예전에는 3.6~3.8절 스크립트가 Claude Code 세션 임시 폴더(`…\Temp\claude\s\399959002003\scratchpad\{hn,skin,arm}`)를 기본값으로 썼다. 이 폴더는 재부팅·정리 때 지워질 수 있어, 2026-12-07 편집 PC에서 내용(약 283 MB)을 `%LOCALAPPDATA%\acupoint_fma\work\{hn,skin,arm}`으로 복사하고 세 스크립트의 기본값을 그곳으로 바꿨다(환경변수 `HN_SCRATCH`·`HEAD_SKIN_SCRATCH`·`UPPER_NERVE_SCRATCH`로 바꿀 수 있음). 다른 PC에는 이 폴더가 없으므로 4.2절 표의 커밋에서 백업을 얻는다.
+3. **다시 계산할 수 없는 입력은 저장소에 둔다**: 3.6절의 뼈 기준점 **감독자 확인값**(좌우 7종 — 눈 중심·꼭지돌기·바깥귀길·이마뼈 광대돌기·날개판·광대 최저점·턱가지 바깥; 정중 11종 — 턱끝점·턱끝융기·코뿌리점·코등점·앞코가시·위잇몸점·바깥뒤통수뼈융기·목뿔뼈 몸통·목아래패임·방패연골 융기·뒤통수구멍 뒤 부위; 원래 작업 폴더 `hn\bone_landmarks.json`)을 `data\fma_3d_custom\head_neck_bone_landmarks_confirmed.json`으로 저장소에 넣었다. `build_head_neck_muscles.py`는 이 파일을 먼저 읽고, 없을 때만 작업 폴더의 옛 파일을 읽는다.
+4. **캐시(다시 만들 수 있음)**: 3.9절 `%TEMP%\acupoint_nsl_cache`(라벨 캐시, 입력 해시 이름), 3.10절 `%TEMP%\acupoint_shoulder_fma_cache`(요소 경량화 캐시 + 정리 전 기준 — 없으면 4.2절처럼 자동 복원). 지워져도 다음 실행 때 다시 만든다.
+
 ---
 
 ## 변경 이력
+- 2026-12-07: 편집 PC(`김재효연구실`) 인계 반영 — 커밋·HTML(Drive와 바이트 일치)·실행 환경 확인, 3.10절 스크립트 재현 시험(측정값 미러 PC와 동일). `build_shoulder_fma_muscles.py`에 정리 전 기준 자동 복원(`restore_baseline()`, `SHF_BASELINE_COMMIT`=`4cd242d`) 추가. 3.6~3.8절 스크립트 작업 폴더 기본값을 세션 임시 폴더에서 `%LOCALAPPDATA%\acupoint_fma\work\`로 옮김(`refine_atlas_upper_nerves.py`에 `UPPER_NERVE_SCRATCH` 환경변수 추가). 3.6절 뼈 기준점 감독자 확인값을 `data\fma_3d_custom\head_neck_bone_landmarks_confirmed.json`으로 저장소에 보존. 4.1(편집 PC 수신 확인)·4.2(자동 복원·단계별 복원 커밋 표)·4.4절(PC별 실행 환경과 작업 폴더) 추가, Drive 경로를 PC별로 표기.
 - 2026-12-04: Part 4 편집 PC 인계 및 후속 작업 안내 추가(커밋 `4cd242d`·`aa63da9` 기준 수신 방법, `SHF_CACHE` 재실행 주의사항, 상지·체간·하지 근육 분리 및 피부 재정합 후속 과제 정리) 및 Google Drive 배포.
 - 2026-12-04: 어깨·가슴·윗등 BP3D 4.0 부피 근육 레이어 2종 추가(3.10절, `muscle_shoulder_anterior`·`muscle_shoulder_posterior`, `muscle_neck_posterior` 뒤, 레이어 48 → 50). `muscle_trunk`(위뒤톱니근 제외)·`muscle_upper`(어깨·가슴 근육 11종 제외) 중복 제거. Part 2 표(16·17행 추가, 이후 번호 +2, 9·10행 갱신), 머리말 HTML 크기(44.52 MB)·레이어 수·스크립트 항목 갱신. 머리말의 깨진 중복 줄 3개(`eck_shoulder…`, 역슬래시 이스케이프 손상) 삭제.
 - 2026-12-04: 목·어깨 근육 선형 근섬유 레이어 2종 추가(3.9절, `muscle_neck_linear`·`muscle_shoulder_linear`, `muscle_neck_posterior` 뒤, 레이어 46 → 48). Part 2 표(16·17행 추가, 이후 번호 +2), 머리말 HTML 크기(43.79 MB)·레이어 수 갱신.
