@@ -1,6 +1,6 @@
 {
   "_설명": "C:\\workspace 로컬 Git 저장소 등록부. Git 저장소(.git)는 이 표의 로컬 폴더에만 두고, Google Drive 폴더에는 두지 않는다. drive는 '내 드라이브' 기준 상대경로(편집 PC D:\\, 미러 PC G:\\내 드라이브\\). remote가 null이면 GitHub 원격이 없는 로컬 전용 저장소다. workspace_sync.py가 읽는다.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "repos": [
     {
       "name": "acupoint_anatomy",
@@ -76,7 +76,8 @@
       "user": [
         "jaehyokim",
         "jaehyo.kim@gmail.com"
-      ]
+      ],
+      "_note": "로컬 전용. deploy_to_gdrive.py가 루트(위임장 시스템)는 행정\\위임장_작성_시스템, 교육실/ 하위(경혈학 교육과정 소개 HTML·수업계획서)는 행정\\교육실로 분리 배포."
     },
     {
       "name": "anatomy-act-reform-2026",
@@ -142,6 +143,16 @@
         "239284588+jaehyokim-sketch@users.noreply.github.com"
       ],
       "_note": "GitHub Actions Agent SDK 연동(SETUP-OTHER-PC.md). Drive 배포 없음, Drive 자료 반입 금지."
+    },
+    {
+      "name": "kmed-journal",
+      "remote": "https://jaehyokim-sketch@github.com/jaehyokim-sketch/kmed-journal.git",
+      "drive": null,
+      "user": [
+        "jaehyokim",
+        "jaehyo.kim@gmail.com"
+      ],
+      "_note": "경혈학-침구의학 연계 실습 포털(checklist·group-journal·vitalsign_CNT·study-log·curriculum). 교육과정 소개 원본은 학사행정/교육실 및 Drive 행정\\교육실."
     }
   ]
 }
