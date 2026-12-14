@@ -153,6 +153,16 @@
         "jaehyo.kim@gmail.com"
       ],
       "_note": "경혈학-침구의학 연계 실습 포털(checklist·group-journal·vitalsign_CNT·study-log·curriculum). 교육과정 소개 원본은 학사행정/교육실 및 Drive 행정\\교육실."
+    },
+    {
+      "name": "평가체계/문제은행 관리",
+      "remote": null,
+      "drive": "Apps Script\\문제은행 관리",
+      "user": [
+        "jaehyokim",
+        "jaehyo.kim@gmail.com"
+      ],
+      "_note": "경혈학교실 문제은행 관리 시스템(admin_app/public_app). 비공개 문항 포함으로 로컬 전용 Git + D:\\Apps Script\\문제은행 관리 배포."
     }
   ]
 }
