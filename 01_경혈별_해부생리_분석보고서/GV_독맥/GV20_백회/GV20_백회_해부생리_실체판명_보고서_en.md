@@ -1,6 +1,6 @@
 # [Acupoint Anatomical & Physiological Substrate Monograph] Baihui (百會, GV20)
 
-> **Framework**: v2.7 (revised 2026-10-04; 2.7.7 applied) · **Tri-Target**: Target 1≡3 scored as a single Target; Target 2 (palpated depression '旋毛中，陷可容指') cannot be set — anatomical space and Δ not specifiable (Section 7) · **ARI**: ARI v3.0 | ARI-Core 71.2 ± 2.5 (B) | SI 75 | provisional weights 0.40/0.35/0.25 | sensitivity (equal weights): 68.8 (C, grade changes → weight-sensitive) · **Dual scoring**: completed by two independent raters
+> **Framework**: v2.7 (revised 2026-10-04; 2.7.7 applied) · **Tri-Target**: **Target 1≡3 and Target 2 (palpated depression '旋毛中，陷可容指') branch independently and are reported side by side** — Δ ≈ 27 mm, ΔARI-Core = 0, so neither can be declared superior (Sections 7.1.1 and 10.5; settled 2026-12-15) · **ARI**: ARI v3.0 | ARI-Core 71.2 ± 2.5 (B) | SI 75 | provisional weights 0.40/0.35/0.25 | sensitivity (equal weights): 68.8 (C, grade changes → weight-sensitive) · **Dual scoring**: completed by two independent raters
 
 > **Source materials**: four primary classics (refined editions: *Zhongguo Zhenjiu Xuewei Tongjian* (《中國針灸穴位通鑑》), *Zhongguo Zhenjiu Zhengzhi Tongjian* (《中國針灸證治通鑑》), *Zhenjiu Shuxue Tongkao* (《針灸腧穴通考》), *Zhongguo Zhenjiu Jingluo Tongjian* (《中國針灸經絡通鑑》)) · alias DB Acupoint Nomenclature & Alias Comparative Database · needling-depth DB Classical Needling Depth Database · textbook datasets Common Textbook Anatomical Structure Dataset, Kim Jaehyo Anatomical Structure Dataset · Layer A Integrated Biomedical Master DB v3.0 · Layer B Layer B Reference Registry
 > **First written**: 2026-07-31 (v2.6) · **Revised**: 2026-10-04 (v2.7; the earlier edition is kept in the internal archive) · **FMA supplement**: 2026-10-23 (the pre-supplement edition is kept in the internal archive) · **Measured check of head-posture localization principles**: 2026-10-29 (apex under lateral-canal-horizontal flexion and the earlobe–apex line, tested on the midsagittal section of the BodyParts3D reference model; Section 7.2)
@@ -14,7 +14,7 @@
 
 - **Verdict: probable (grade B); the substrate is not established.** ARI-Core is 71.2 ± 2.5, and the interval (68.8–73.8) straddles the B/C boundary (70). Recomputed with equal weights it is 68.8 (C), so the report carries a **weight-sensitive** flag.
 - **Anatomical substrate (probable)**: the scalp over the sagittal suture on the parietal midline. Skin and dense subcutaneous connective tissue (terminals of the greater occipital nerve and of the trigeminal nerve V1; anastomosis of the occipital artery with the parietal branch of the superficial temporal artery) → epicranial aponeurosis (galea) → subaponeurotic loose connective tissue (traversed by the parietal emissary vein) → pericranium. The two textbooks agree on the core structures, but there is no Layer A paper with direct cadaveric or imaging measurement at the GV20 site.
-- **Location (Tri-Target)**: the classical text position (Target 1, *Huangdi Mingtang Jing* (《黃帝明堂經》) '前頂後一寸五分' = 5 cun above the anterior hairline) and the WHO standard location (Target 3, 5 cun) share the same bone-proportional definition and merge (Target 1≡3). The depression at the vertex indicated by the palpation phrase '旋毛中，陷可容指' (Target 2) cannot be set, because neither its anatomical space nor its coordinates can be specified (papers.id 1961 reports that the whorl and the vertex depression differ from the bone-proportional position, but the abstract gives no figures).
+- **Location (Tri-Target) — revised 2026-12-15, two Targets reported side by side**: the classical text position (Target 1, *Huangdi Mingtang Jing* (《黃帝明堂經》) '前頂後一寸五分' = 5 cun above the anterior hairline) and the WHO standard location (Target 3, 5 cun) share the same bone-proportional definition and merge (Target 1≡3). The depression at the vertex indicated by the palpation phrase in the same passage, '旋毛中，陷可容指' (Target 2), could formerly not be set; **the full text of papers.id 1961 has now been obtained, showing that the hair whorl (旋毛) lies about 27 mm posterior to the 5-cun bone-proportional point** (measured 6.03 ± 0.57 cun vs. theoretical 5 cun, P < 0.01; 150 children aged 7–12), so Target 2 is **split off as an independent Target** (Section 7.1.1). '旋毛中' and '陷可容指' lie a mean 8.3 mm apart and therefore stay merged within Target 2. Both Targets score ARI-Core 71.2 ± 2.5 (B), so **ΔARI-Core = 0 and neither can be ranked above the other; both are reported** (Section 10.5). In other words, **the two locations the classical text recorded in a single sentence are in fact about 27 mm apart, and the appraisal cannot prefer either.** The bony structure forming the depression is still unspecified, so no insertion reference point is marked.
 - **Head-posture localization principles (apex when the lateral semicircular canal is horizontal; the earlobe–apex line) — right in direction, different in numbers (Section 7.2; measured on one reference model).** ① GV20 is not the highest point (Vertex) of the head in the Frankfurt horizontal. The Vertex lies at about 36% of the Nasion–Inion (N-I) arc, and the 5-cun GV20 (about 60%) is about 9 cm further back along the arc. The Vertex is also not the N-I 50% point (Cz); it lies about 5 cm in front of it. ② Flexing the head until the lateral canal is horizontal moves the apex backwards. With the CT-measured tilt (about 20–23°) the apex falls at N-I 52–55%, and with the clinical convention of 30° at about 58%. These are 21–29 mm and about 10 mm in front of the 5-cun GV20, respectively. Making the 5-cun GV20 itself the apex needs about 37–39° of flexion (assumption range 28–47°). ③ The line from each earlobe through the ear apex (a 4-point plane) removes the fore–aft rotational ambiguity of the 2-point ear-apex line. Its midline intersection, however, falls at about N-I 55% (assumption range 49–60%), about 2 cm in front of the 5-cun point, and moves by about ±1 cm with individual ear inclination (±4.8°) and ear-apex position. ④ No classical text locates GV20 with the earlobe. The only ear-based classical phrase is '直兩耳尖' (directly above both ear apices), which first appears in the Yuan-dynasty *Shisi Jing Fahui* (《十四經發揮》). *Zhenjiu Juying* (《針灸聚英》) and *Xunjing Kaoxue Bian* (《循經考穴編》) correct it with '略退些子' (move back a little). Under the canonical Target-exclusion rule (individual proposal / later variant) these principles are recorded as reference variants and do not branch as Targets; the ARI does not change.
 - **Reflex mechanism: hypothesis.** B-Check 6/12, i.e. **not concordant**. Layer A consists mainly of animal electroacupuncture studies (mostly combined with other points); human studies are non-RCT and small.
 - **Safety (SI 75)**: the needling-depth DB has no 'Contraindicated for needling (禁鍼)' ('0') record. The classical depth of 2–3 fen (分) (4.6–6.9 mm) is about the full thickness of the scalp (about 5–7 mm), so perpendicular insertion may touch the pericranium (periosteum). The skull, however, shields the superior sagittal sinus and the brain. The classics also allow perpendicular insertion, '刺入三分' (*Huangdi Mingtang Jing* (《黃帝明堂經》)), so "perpendicular insertion absolutely forbidden" is inconsistent with the classics. Caution is nonetheless required when an infant's fontanelle (囟門) has not closed and in hydrocephalus (Shanghai 《針灸學》, as cited in the *Tongkao* (《通考》)).
@@ -267,21 +267,46 @@ Raw values from the needling-depth DB (Classical Needling Depth Database, sheet 
 | Target | Location | X | Y | Basis |
 |:---|:---|:---:|:---|:---|
 | **Target 1** Classical text position | *Huangdi Mingtang Jing* (《黃帝明堂經》) "在前頂後一寸五分" (bone-proportional component) — Qianding (前頂, 3.5 cun above the anterior hairline) + 1.5 cun | 0 | 5 cun directly above the midpoint of the anterior hairline | Tongkao L2433; [Jingluo Tongjian 11] L878 |
-| **Target 2** Palpation-based anatomical locus | "頂中央旋毛中，陷可容指" (《明堂》), "可容豆" (《銅人》 commentary, 《針經摘英集》), "在頭中心陷者" (《聖惠》) — the depression at the vertex palpated under the hair whorl. The *Tongkao* gives surface landmarks precedence (L2462) | 0 | **Not specifiable** — palpated individually; no figure for its distance from the 5-cun bone-proportional point | Tongkao L2462; [Jingluo Tongjian 24] L122; [Zhengzhi Tongjian 21, Korean] L1320·1348; papers.id 1961 |
+| **Target 2** Palpation-based anatomical locus | "頂中央旋毛中，陷可容指" (《明堂》), "可容豆" (《銅人》 commentary, 《針經摘英集》), "在頭中心陷者" (《聖惠》) — the depression at the vertex palpated under the hair whorl. The *Tongkao* gives surface landmarks precedence (L2462) | 0 | **6.03 ± 0.57 cun** directly above the midpoint of the anterior hairline (measured proportional distance of the whorl projected onto the anterior–posterior hairline line) → about **27 mm posterior** to Target 1≡3 | Tongkao L2462; [Jingluo Tongjian 24] L122; [Zhengzhi Tongjian 21, Korean] L1320·1348; **papers.id 1961 full text (= local copy 2859)** |
 | **Target 3** WHO standard location | 5 cun directly above the midpoint of the anterior hairline / midpoint of the line joining the auricular apices | 0 | 5 cun directly above the midpoint of the anterior hairline | B1-05 |
 
 **Pairwise displacement table**
 
 | Pair | Δ | Basis | Verdict (threshold Δ > 10 mm) |
 |:---|:---:|:---|:---|
-| Target 1 – Target 3 | **0 mm (identical by definition)** | Both specify 5 cun above the anterior hairline (same bone-proportional definition; not an estimate). However, 1961 reports that the WHO alternative landmark, the midpoint of the auricular-apex line, does not coincide with the 5-cun point (figures not published) | ≤ 10 mm → **merged (Target 1≡3)** |
-| Target 1 – Target 2 | **Not estimated** | papers.id 1961 (abstract): the projected distance of the hair whorl on the anterior–posterior hairline line is larger than the theoretical bone-proportional distance → whorl ≠ 5-cun point. No distance figure in the abstract | Cannot be decided |
-| Target 2 – Target 3 | **Not estimated** | 1961 (abstract): the parietal fossa–whorl distance and the auricular-apex-midpoint–whorl distance are not zero, the former being smaller. No figures | Cannot be decided |
+| Target 1 – Target 3 | **0 mm (identical by definition)** | Both specify 5 cun above the anterior hairline (same bone-proportional definition; not an estimate). The WHO alternative landmark, the midpoint of the auricular-apex line, nevertheless lies distinctly anterior to the 5-cun point (Section 7.1.1) | ≤ 10 mm → **merged (Target 1≡3)** |
+| Target 1 – Target 2 | **≈ 27 mm (whorl posterior)** | Measured proportional distance of the whorl 6.03 ± 0.57 cun − theoretical 5 cun = **1.03 cun**. The measured anterior-to-posterior hairline arc was 31.67 cm = 12 cun, so 1 cun ≈ 2.64 cm → 1.03 cun ≈ **2.7 cm**. Allowing ±1 SD, 12–42 mm | **> 10 mm → independent branch** |
+| Target 2 – Target 3 | **≈ 27 mm (same)** | Target 1≡3, hence identical to the row above | **> 10 mm → independent branch** |
+| (within Target 2) 旋毛 – 陷可容指 | **8.3 mm** (mean; 95% CI 6.4–11.0; median 5.0 mm) | Parietal fossa-to-whorl distance. The authors likewise conclude that these two points are the closest pair and may be used to cross-check each other | ≤ 10 mm → **kept merged inside Target 2** |
 
-- **Target 2 cannot be set (reason)**: a palpation phrase exists, but (1) the anatomical substrate of the depression (its bony structure) is not specified in the four classics, the textbooks or Layer A, and (2) there is no figure on which to estimate its distance from the bone-proportional position (only the abstract of 1961 was checked). Following canonical Rank 5, **Target 1 is compared with Target 3**; the two merge with Δ 0 and do not branch.
-- Verdict: scored as a **single Target (Target 1≡3)**. The whorl/depression and the bone-proportional position lie in the same scalp layers on the parietal midline, so the layer composition does not change. However, if the full text of 1961 shows that Δ to Target 2 exceeds 10 mm, Target 2 must be split off and scored separately (unresolved issue; lowering the split threshold from 15 mm to 10 mm makes a split more likely).
+#### 7.1.1 Evidence for setting Target 2 — human measurement (added 2026-12-15)
 
-> **Mapping from the earlier labels**: former single Target (T1, 'classical location ≈ WHO 5 cun') → **Target 1≡3** (position unchanged → earlier dual scores carried over). The 'Target 2 (WHO bone-proportional position)' named as a separate scoring candidate in the earlier Section 10.5 is Target 3 in the new scheme and merges with Target 1. The remaining branching candidate is the new Target 2 (palpated depression at '旋毛中，陷可容指').
+The earlier version left Target 2 as 'cannot be set' because no figure existed for its distance from the bone-proportional point, and recorded as an unresolved issue that "if the full text of 1961 confirms Δ > 10 mm, Target 2 must be split off." **The printed full text has now been obtained**, so the issue is settled.
+
+**Source**: SHEN Yi (沈怡), ZHOU Yifang (周一舫), SUN Kexing (孙克兴), "Identification and investigation of acupoint localization based on the surface morphological characteristics of governor vessel (督脈) on the head: taking Baihui (百會, GV20) as an example", *Zhongguo Zhen Jiu* (《中國針灸》) 2026;46(6):924–928 (papers.id 1961 = local full-text copy 2859; PMID 42343518; DOI 10.13703/j.0255-2930.20250402-k0003). **Subjects**: 150 children aged 7–12 (99 boys, 51 girls), outpatient clinic in Shanghai, Aug 2023 – Apr 2024. **Method**: per *Anthropometric method for acupoint location* (GB/T 23237-2009); seated, head fixed on the eye–ear plane; **soft tape arc lengths** (not straight-line distances). The anterior-to-posterior hairline distance was set to **12 cun** following the *Lingshu·Gudu* (《靈樞·骨度》) "髮所覆者，顱至項尺二寸", and the remaining distances converted to proportional cun.
+
+**Table 7-1. Measured morphological landmarks for Baihui (百會, GV20) (n = 150)**
+
+| Item | Arc length / gap (cm) | Measured cun | Theoretical cun | Test |
+|:---|:---:|:---:|:---:|:---|
+| Head circumference | 51.84 ± 2.36 | — | — | — |
+| Anterior hairline midpoint → posterior hairline midpoint | 31.67 ± 1.93 | 12 | 12 | (conversion basis) |
+| Yintang (印堂) → anterior hairline midpoint | 6.56 ± 0.89 | 2.48 ± 0.39 | 3 | measured < theoretical (t = −11.973, P < 0.01) |
+| **Hair whorl projected onto the anterior–posterior hairline line** | **15.92 ± 1.70** | **6.03 ± 0.57** | **5** | **measured > theoretical (t = 17.087, P < 0.01)** |
+| Midpoint of the auricular-apex (folded) line → anterior hairline midpoint | 8.19 ± 2.08 | 3.10 ± 0.74 | 5 | measured < theoretical (t = −30.709, P < 0.01) |
+| Midpoint of the auricular-apex line → hair whorl | 8.16 ± 2.62 | — | — | not zero (95% CI 7.69–8.54) |
+| Parietal fossa → hair whorl | median 0.50 (0.00, 1.00) / mean 0.83 | — | — | not zero (95% CI 0.64–1.10) |
+
+**Interpretation.**
+
+1. **The whorl lies posterior to the 5-cun point.** The measured projection of 6.03 cun significantly exceeds the theoretical 5 cun (P < 0.01). The difference of 1.03 cun ≈ **27 mm** far exceeds the 10 mm branching threshold, and even the ±1 SD range (12–42 mm) stays above it, so **the independent branching of Target 2 holds despite individual variation**. The direction is consistent with Section 7.2: the 5-cun Baihui (百會) was the most posterior of the candidate points there (N–I ≈ 60%), and the whorl lies **further back still**.
+2. **'旋毛中' and '陷可容指' are one Target.** The two points lie a mean 8.3 mm (median 5.0 mm) apart, within 10 mm. The two palpation landmarks the *Huangdi Mingtang Jing* (《黃帝明堂經》) placed in one sentence do point to the same site, and the "individually palpated" objection narrows because **each landmark verifies the other**. The authors also advise shifting slightly forward or backward to find the depression when the whorl is off the midline or when there is more than one.
+3. **The bony structure of the depression remains unspecified.** The paper explains '骨間陷者中' only as a soft-tissue hollow between adjacent cranial bones, without naming a suture or bone. The **second** reason the earlier version gave for 'cannot be set' is therefore **not resolved**, which is why Section 4.1 still marks no insertion reference point.
+4. **Scope limit — these are paediatric data.** The subjects were children aged 7–12, chosen for a flat cranial growth index; no adult measurement is given. Because cun are proportional, the 1.03-cun **ratio** may hold in adults, but this paper does not establish it. The values are **curved-surface arc lengths**, comparable with the arc distances of Section 7.2 but not with straight-line distances. Single-centre, cross-sectional design.
+
+**Verdict**: **Target 1≡3 and Target 2 branch independently** (Δ ≈ 27 mm). Both lie in the parietal midline scalp, so the Layer 1–5 composition and needling depth are unchanged (Sections 4.2 and 5): this is a **positional branch, not an anatomical-layer branch**. The ARI consequences are treated in Section 10.5.
+
+> **Mapping from the earlier labels**: former single Target (T1, 'classical location ≈ WHO 5 cun') → **Target 1≡3** (position unchanged → earlier dual scores carried over). The 'Target 2 (WHO bone-proportional position)' named as a separate scoring candidate in the earlier Section 10.5 is Target 3 in the new scheme and merges with Target 1. As of 2026-12-15 the new Target 2 (palpated depression at '旋毛中，陷可容指') has moved from **cannot be set → independent branch**.
 
 ### 7.2 Check of the Head-Posture Localization Principles — Apex with the Lateral Semicircular Canal Horizontal, and the Earlobe–Apex Line (Reference Variants)
 
@@ -331,6 +356,28 @@ This section tests the three claims numerically on a 3D reference model. The dra
 
 **Limitations.** This is one reference model (individual, age, sex and head-shape variation not reflected). The auricle, hairlines and inion were entered as assumption ranges. The 5-cun position is a proportional conversion, not a measured point location. The lateral canal tilt is a literature value and was not measured in the same model. Confirmation requires a study that measures the canal plane, ear landmarks and the bone-proportionally located GV20 in the same subjects' head CT or MRI (no Layer A study yet).
 
+#### 7.2.1 The anterior bias of '直兩耳尖' — comparison with human measurements (added 2026-12-15)
+
+The Section 7.2 estimate for '直兩耳尖' (**−56 mm [−75, −36]** relative to the 5-cun point) came from one reference model with assumed auricular landmarks. Two reports that actually measured this quantity have now been obtained.
+
+| Source | Subjects | Method | Distance by which the auricular-apex midpoint lies anterior to the 5-cun point |
+|:---|:---|:---|:---:|
+| **Reference-model estimate (Section 7.2)** | BodyParts3D, 1 model | 3D arc distance, assumed ear landmarks (162 combinations) | **56 mm** [36–75] |
+| SHEN Yi (沈怡) et al. 2026 (`papers.id 1961`) | **150 children** (7–12 y) | soft tape arc, GB/T 23237-2009 | **≈ 50 mm** (1.90 cun: 5 − 3.10 cun) |
+| WANG Xin (王欣) et al. 2014 (`papers.id 2869`) | **adults** — 10 teachers | soft tape; simplified method 11.4 cm vs. bone-proportional 14.4 cm | **≈ 30 mm** |
+| WANG Xin (王欣) et al. 2014 (`papers.id 2869`) | **31 adult men** (mean 173 cm, 64 kg), single measurer | as above | **≈ 25 mm** |
+| SHANG Jingshun (尚景舜) & LI Yadong (李亚东) 1986 (**secondary citation** via DING Tingting (丁婷婷) et al. 2019, `papers.id 2857`) | adults/young adults; children/adolescents | — | Baihui (百會) lies **1.2 cun** posterior in adults, **1.5 cun** in children, relative to the auricular-apex midpoint |
+
+**Three findings.**
+
+1. **All four sources agree on direction.** The auricular-apex midpoint lies **anterior** to the bone-proportional Baihui (百會, GV20), close to Qianding (前頂, GV21). SHEN Yi (沈怡) et al. 2026 ("几乎或已经达到前顶穴的位置") and WANG Xin (王欣) et al. 2014 ("应在近'前顶'穴处") reached this conclusion independently. This matches verdicts 3 and 4 of Section 7.2 and the '略退些子' correction in the *Zhenjiu Juying* (《針灸聚英》) and *Xunjing Kaoxue Bian* (《循經考穴編》).
+2. **The magnitude was overestimated for adults.** The adult measurements of 25–30 mm fall **below** the model range (36–75 mm); the paediatric 50 mm falls inside it. The '直兩耳尖 −56 mm' entry of Section 7.2 therefore **must not be used as an adult value**. The assumed auricular-apex position and ear long-axis tilt were probably set too far forward and upward.
+3. **There is an age difference.** The discrepancy is larger in children than in adults (≈ 50 mm vs. 25–30 mm; SHANG Jingshun (尚景舜) 1986 likewise gives 1.5 cun for children vs. 1.2 cun for adults). Together with the paediatric basis of the Target 2 Δ in Section 7.1.1, this implies that **the simplified location method errs more in children**.
+
+**Nature of the sources**: WANG Xin (王欣) et al. 2014 is a one-page teaching-practice report in the "百家園" column of *Zhongguo Zhen Jiu* (《中國針灸》), without randomisation or blinding and with small samples (10 teachers, 31 male students). Because the measured quantity is simple and the repeat measurement used a single measurer, it is **accepted as evidence of direction and order of magnitude**, not as a precise estimate. The same report states that in 115 students the two methods differed by more than 1 cm in **86%** of cases, and by more than 4 cm in 18. SHANG Jingshun (尚景舜) & LI Yadong (李亚东) 1986 is a **secondary citation** (the original was not obtained) and its figures are not used as standalone evidence (see the primary/secondary rule in Section 2).
+
+> WANG Xin (王欣) et al. 2014 read HUA Shou's (滑壽) '直兩耳尖' not as a simplified location method but as indicating that, since Baihui (百會) is not on the horizontal plane of the vertex, the needle tip in perpendicular insertion points toward the two auricular apices. This is **the authors' interpretation**, not stated by the classical text, and is recorded here only as a reference opinion.
+
 ---
 
 ## 8. Biomedical Reflex Pathway Diagram & External Search Log
@@ -341,7 +388,9 @@ This section tests the three claims numerically on a 3D reference model. The dra
 
 | papers.id | Year | Journal | Title | PMID / DOI | Design |
 |:---:|:---:|:---|:---|:---|:---|
-| 1961 | 2026 | Zhongguo Zhen Jiu | Identification and investigation of acupoint localization based on the surface morphological characteristics of governor vessel on the head: taking Baihui (GV20) as an example | 42343518 / 10.13703/j.0255-2930.20250402-k0003 | Surface morphometry (location; not counted among mechanism papers) |
+| 1961 | 2026 | Zhongguo Zhen Jiu | Identification and investigation of acupoint localization based on the surface morphological characteristics of governor vessel on the head: taking Baihui (GV20) as an example (SHEN Yi (沈怡) et al., 46(6): 924–928) | 42343518 / 10.13703/j.0255-2930.20250402-k0003 | **Human surface anthropometry** — 150 children aged 7–12, per GB/T 23237-2009. **Full text obtained 2026-12-15** (local copy `2859`, flagged duplicate of 1961) → basis for the Target 2 branch in Section 7.1.1. Not counted among mechanism papers |
+| 2869 | 2014 | Zhongguo Zhen Jiu | 百會穴簡便定位法質疑 — Questioning the simplified location method for Baihui (百會, GV20) (WANG Xin (王欣) et al., 34(1): 87) | — / 10.13703/j.0255-2930.2014.01.032 | **Adult surface anthropometry** (teaching-practice report, one page, "百家園" column). 10 teachers, 31 male students, 115 students → Section 7.2.1. Non-randomised, small sample; direction only |
+| 2857 | 2019 | Zhonghua Zhongyiyao Zazhi | 發旋和百會穴關係探討 — On the relation between the hair whorl (發旋) and Baihui (百會, GV20) (DING Tingting (丁婷婷) et al., 34(3): 918–920) | — / — | Literature review (no measurement). Documents the pre-Tang 'whorl = Baihui' tradition alongside the post-Tang auricular-apex method. **Secondary-citation route** for the 1986 figures |
 
 **Human studies (including GV20)**
 
@@ -482,7 +531,8 @@ The English descriptions of *Zhengzhi Tongjian* (《證治通鑑》) entries fol
 
 ## 10. ARI v3.0 Profile Evaluation & Final Conclusion
 
-**Target 1≡3** (formerly T1): classical text position (*Huangdi Mingtang Jing* (《黃帝明堂經》) "在前頂後一寸五分") = WHO 5 cun directly above the midpoint of the anterior hairline (Δ 0, same bone-proportional definition). Single Target (no branching). Target 2 (palpated depression at '旋毛中，陷可容指') cannot be set (Section 7).
+**Target 1≡3** (formerly T1): classical text position (*Huangdi Mingtang Jing* (《黃帝明堂經》) "在前頂後一寸五分") = WHO 5 cun directly above the midpoint of the anterior hairline (Δ 0, same bone-proportional definition).
+**Target 2**: the palpation expression of the same passage (旋毛中·陷可容指). As of 2026-12-15 this moved from **cannot be set → independent branch** (about 27 mm posterior to Target 1≡3; Section 7.1.1). Both Targets are scored.
 
 ### 10.1 Sub-scores
 
@@ -525,7 +575,27 @@ The English descriptions of *Zhengzhi Tongjian* (《證治通鑑》) entries fol
 
 ### 10.5 Branch Decision
 
-There is one independent Target (Target 1≡3), so the Tri-Target ΔARI-Core decision does not apply. Target 2 (palpated depression at '旋毛中，陷可容指') cannot be set at present; if the figures in the full text of 1961 confirm Δ > 10 mm between Target 2 and Target 1≡3, Target 2 must be split off and scored with the 4.2 rubric (with a 'preliminary' flag if single-scored). No score changed in the 2026-10-25 Framework 2.7.7 re-check.
+**Added 2026-12-15 — ΔARI-Core decision after the Target 2 branch.** Section 7.1.1 established Δ ≈ 27 mm between Target 2 and Target 1≡3, so each Target was scored. Raters A and B re-checked the rubric step of all four indices per Target:
+
+| Index | Target 1≡3 | Target 2 | Does the step differ? |
+|:---|:---:|:---:|:---|
+| $S_{orig}$ | 81.25 | **81.25** | **No.** A single sentence of the *Huangdi Mingtang Jing* (《黃帝明堂經》) states **both** the bone-proportional and the palpation expression, so ① clarity of first description and ② later-text concordance rest on the same evidence. ③ synonym resolution and ④ transmission-error correction are common to both Targets |
+| $S_{clarity}$ | 75 | **75** | **No.** The two points are 27 mm apart but both lie in the parietal midline scalp with identical Layer 1–5 composition (Section 4.2). Neither has an acupoint-specific measurement, so 100 is impossible for both |
+| $S_{reflex}$ | 50 | **50** | **No.** The Layer A papers in Section 8.1 do not record the needling site at Target resolution, so a per-Target split is impossible |
+| SI ($S_{safety}$) | 75 | **75** | **No.** The skull blocks deeper structures identically |
+
+| Item | Target 1≡3 | Target 2 |
+|:---|:---:|:---:|
+| ARI-Core (mean ± half-range) | **71.2 ± 2.5 (B)** | **71.2 ± 2.5 (B)** |
+| SI | 75 | 75 |
+
+**Verdict: no single-Target superiority can be declared → both Targets are reported.** Canonical Rank 7-7 permits declaring superiority only when the top Target exceeds each other Target by **ΔARI-Core ≥ 10 with non-overlapping ± intervals**. Here **ΔARI-Core = 0** and the intervals coincide exactly, so neither can be placed below the other. **GV20 thus has two locations that branch spatially yet cannot be ranked by appraisal.**
+
+This is not an avoidable ambiguity but **a feature of the classical text itself**. The *Huangdi Mingtang Jing* (《黃帝明堂經》) set the bone-proportional and the palpation expression side by side in one sentence, and measurement puts them about 27 mm apart. The *Tongkao*'s (《通考》) instruction to give surface landmarks precedence (L2462) reads as a choice between them, but that instruction does not change any ARI rubric step. Clinically, **palpating and confirming both locations** is the text-faithful procedure, bearing in mind that the simplified method errs more in children (Section 7.2.1).
+
+> **Not single-scored**: both Targets carry over the earlier dual scoring (raters A and B), and the table above is their per-Target re-check of the rubric steps. No 'preliminary' flag is applied.
+
+No score changed in the 2026-10-25 Framework 2.7.7 re-check.
 
 Full re-check of 2026-10-29 (Rank 0: no drift; Rank 6 dry-run: 6 new candidates; Section 7.2 check of the head-posture localization principles): the 'apex with the lateral canal horizontal', the 'earlobe→apex line' and '直兩耳尖' do not branch as Targets under the Target-exclusion rule, and the evidence for each rubric step is unchanged — S_orig: '直兩耳尖' is a post-Yuan auxiliary landmark that the classics themselves correct with '略退', so it is not a new transcription error, and earlobe localization is absent from the classics; S_clarity: one reference model gives B1-supplementary geometry, not a GV20-specific measurement; S_reflex: all new candidates are animal or multi-point studies. **ARI-Core 71.2 ± 2.5 (B) and SI 75 are therefore kept** (earlier dual scoring carried over; both raters reconfirmed unchanged steps).
 
@@ -551,7 +621,7 @@ Full re-check of 2026-10-29 (Rank 0: no drift; Rank 6 dry-run: 6 new candidates;
 ### 10.7 Final Conclusion
 
 1. The anatomical substrate of GV20 is at the **probable (B)** level. In the scalp over the sagittal suture on the parietal midline, the core consists of the skin and dense subcutaneous layer (greater occipital nerve C2 + trigeminal V1/V3 terminals; anastomosis of the occipital artery with the parietal branch of the superficial temporal artery) and the epicranial aponeurosis (galea), beneath which lie the subaponeurotic loose connective tissue (parietal emissary vein) and the pericranium. There is no point-specific measurement, so it is not "established".
-2. The classical text gives both a bone-proportional expression (前頂後一寸五分 = 5 cun, Target 1) and a palpation expression (旋毛中，陷可容指, Target 2). Target 1 coincides with the WHO location (Target 3) and merges with it (Target 1≡3), and the *Tongkao* (《通考》) advises giving the surface landmark (Target 2) precedence over bone-proportional measurement. papers.id 1961 suggests a difference between the whorl/vertex depression and the 5-cun bone-proportional position, but without figures Target 2 is left as 'cannot be set'; if Δ > 10 mm is confirmed, it must be split off.
+2. The classical text gives both a bone-proportional expression (前頂後一寸五分 = 5 cun, Target 1) and a palpation expression (旋毛中，陷可容指, Target 2). Target 1 coincides with the WHO location (Target 3) and merges with it (Target 1≡3). **Revised 2026-12-15**: the full text of papers.id 1961 confirms that the whorl lies about **27 mm posterior** to the 5-cun point (1.03 cun; 150 children), so Target 2 is **split off**. Both Targets score ARI-Core **71.2 ± 2.5 (B)** with ΔARI-Core = 0, so **neither can be ranked and both are reported** (Section 10.5). '旋毛中' and '陷可容指' lie a mean 8.3 mm apart and form one Target. The *Tongkao*'s (《通考》) precedence for surface landmarks selects the palpation side, but the bony structure of the depression is still unspecified, so no insertion reference point is marked (Section 4.1).
 3. The reflex mechanism is a **hypothesis** (B-Check 6/12, not concordant). Animal electroacupuncture studies point in the same direction as the stroke, cognitive and mental-state indications, but many combine other points, and evidence of human translation is at the non-RCT level.
 4. Safety: SI 75. The classical depth (2–3 fen, 4.6–6.9 mm) permits perpendicular insertion, and the skull shields the deep structures. Transverse insertion and 沿皮刺 are options that avoid contact with the periosteum. Caution is required with an unclosed infant fontanelle and with hydrocephalus.
 5. The original classical indications are headache (頭痛) · vertex pain (頂上痛), epilepsy/madness (癲疾) · infantile convulsions (小兒驚癇), and malaria (痎瘧) · tinnitus (耳鳴) · convulsive spasm (痙); prolapse of the rectum (脫肛) also has single-point treatment records. Insomnia (不寐), uterine prolapse (陰挺) and gastroptosis (胃下垂) are indications added by modern textbooks.
@@ -709,3 +779,24 @@ A draft entered earlier the same day (header and Sections 0, 4.1, 4.3, 4.4.2 and
 | Section 5 | — | One line comparing the structures within the seven-source mean depth | Needling-depth DB, seven sources, equal-weight mean, 1 fen = 2.3 mm |
 | Section 10 | — | Table 'Effect of the 3D anatomical measurement on scoring' (steps unchanged) | Canonical Rank 7 rubric |
 | Scores | Existing ARI and SI | **No change** | Scoring-effect table in Section 10 |
+
+## Revision record, 2026-12-15 — Target 2 branch confirmed (unresolved item closed)
+
+The earlier version left as an **unresolved issue**: "if the full text of papers.id 1961 confirms Δ > 10 mm to Target 2, Target 2 must be split off and scored separately." The printed full text has been obtained and the issue is closed. The full text surfaced as a local copy (`papers.id 2859`) during the Rank 6 synchronisation merge into the integrated biomedical master DB.
+
+| Location | Earlier content | Revised content | Basis |
+| :--- | :--- | :--- | :--- |
+| Section 0 | Target 2 'cannot be set' (no figures in the 1961 abstract) | Target 2 **branches independently** (≈ 27 mm posterior to the 5-cun point); both Targets tie on ARI → **reported side by side**. Adult-measurement comparison of Section 7.2.1 summarised | Sections 7.1.1, 7.2.1, 10.5 |
+| Section 7 Tri-Target table | Target 2 Y 'not specifiable' | Y = **6.03 ± 0.57 cun** above the anterior hairline midpoint (measured proportional distance) | papers.id 1961, Table 2 |
+| Section 7 pairwise table | T1–T2, T2–T3 'not estimated' → cannot be decided | **≈ 27 mm → independent branch**. New row: 旋毛–陷可容指 8.3 mm → kept merged inside Target 2 | ibid. |
+| **Section 7.1.1 (new)** | — | Measurement table (n = 150, 7 items), four interpretation points, verdict. Of the two reasons for 'cannot be set', the **unknown distance is resolved**, the **unspecified bony structure is not** | SHEN Yi (沈怡) et al. 2026 |
+| **Section 7.2.1 (new)** | — | Human-measurement comparison for the anterior bias of '直兩耳尖' (model 56 mm / children 50 mm / adults 25–30 mm). States that the **reference-model estimate was too large for adults**. Age difference and its paediatric implication | papers.id 2869; 2857 (secondary-citation route) |
+| Section 0 head-posture summary | Reference-model estimate only | Item ⑤ added with the adult/paediatric measurements | Section 7.2.1 |
+| Section 8.1 Layer A | One row for 1961 ('surface morphometry') | 1961 row expanded with sample, method and full-text acquisition; **rows for 2869 and 2857 added** | merged DB records |
+| Section 10 header, 10.5 | Single Target; ΔARI decision 'does not apply' | **Two per-Target scoring tables + ΔARI-Core = 0 → no superiority, both reported** | canonical Rank 7-7 |
+| Section 10.6 | Adjudication note | Noted that rater B's conflict record is now confirmed numerically while the rubric steps are unchanged | Section 10.5 |
+| Section 10.7 conclusion 2 | "no figures, cannot be set; split if Δ > 10 mm" | Replaced with the confirmed branch, the side-by-side verdict and the unresolved item | Sections 7.1.1, 10.5 |
+| ARI | ARI-Core 71.2 ± 2.5 (B), SI 75 | **Scores unchanged** (identical for Target 1≡3 and Target 2) | rubric steps unchanged per Target |
+| Unverifiable (updated) | Figures in the full text of 1961 for the whorl-to-bone-proportional distance | **Closed.** Still missing: ① an **adult** measurement of the whorl-to-5-cun distance; ② **imaging identification of the bony structure** forming the vertex depression; ③ a study measuring the lateral semicircular canal plane, ear landmarks and the bone-proportional GV20 in the same subjects | — |
+
+**DB notes**: ① The full-text copy `2859` shares its DOI with the external metadata record `1961` and was flagged `duplicate_of: 1961`; citations use `1961`. ② Several Chinese localisation papers in the Baihui (百會) folder are **not linked to GV20 in the inverted index** even though '百會' appears in their text (e.g. `2855`, `2861`, `2862`, `2863`, `2869`). The manual link for `2869`, cited here, could not be applied from the mirror PC, so **checking the detection rule and repairing the index remain tasks for the editing PC**.
