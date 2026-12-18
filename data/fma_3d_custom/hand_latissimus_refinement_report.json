@@ -1,0 +1,96 @@
+{
+  "baseline": "32d3ffe",
+  "hand_skin": {
+    "vertices_before": {
+      "checked": 8108,
+      "outside": 862,
+      "max_mm": 16.866
+    },
+    "vertices_after": {
+      "checked": 8108,
+      "outside": 0,
+      "max_mm": 0.0
+    },
+    "samples_before": {
+      "checked": 72108,
+      "outside": 7681,
+      "max_mm": 16.866
+    },
+    "samples_after": {
+      "checked": 72108,
+      "outside": 0,
+      "max_mm": 0.0
+    },
+    "bone_faces_crossing_skin_before": 665,
+    "bone_faces_crossing_skin_after": 0,
+    "skin_component_euler": [
+      5,
+      5
+    ],
+    "sides": [
+      {
+        "side": "R",
+        "self_pairs_before": 0,
+        "self_pairs_after": 0
+      },
+      {
+        "side": "L",
+        "self_pairs_before": 0,
+        "self_pairs_after": 0
+      }
+    ]
+  },
+  "latissimus": [
+    {
+      "side": "R",
+      "moved": 4835,
+      "max_mm": 43.585,
+      "measured_vertices": 565,
+      "direct_rib_gap_p05_p50_p95": {
+        "before_mm": [
+          17.642,
+          31.214,
+          52.023
+        ],
+        "after_mm": [
+          2.196,
+          5.706,
+          13.927
+        ]
+      },
+      "rib_vertices_inside_before": 2,
+      "rib_vertices_inside_after": 2,
+      "rib_faces_crossing_before": 0,
+      "rib_faces_crossing_after": 0,
+      "insertion_max_shift_mm": 0.0
+    },
+    {
+      "side": "L",
+      "moved": 3342,
+      "max_mm": 45.009,
+      "measured_vertices": 611,
+      "direct_rib_gap_p05_p50_p95": {
+        "before_mm": [
+          18.374,
+          32.339,
+          55.281
+        ],
+        "after_mm": [
+          2.481,
+          6.233,
+          16.447
+        ]
+      },
+      "rib_vertices_inside_before": 1,
+      "rib_vertices_inside_after": 1,
+      "rib_faces_crossing_before": 0,
+      "rib_faces_crossing_after": 0,
+      "insertion_max_shift_mm": 0.0
+    }
+  ],
+  "shoulder_posterior_skin": {
+    "checked": 28822,
+    "outside": 0,
+    "max_mm": 0.0
+  }
+}
