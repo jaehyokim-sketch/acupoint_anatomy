@@ -719,7 +719,8 @@ def trim_upper(C, moved_upper):
                 small_fragments_lt20_after=int(np.sum((size2 > 0) & (size2 < 20))))
     log(f"[upper] 면 {len(f):,} → {len(f2):,} (라벨 {drop.sum():,} + 고아 {orphan.sum()}), 정점 {len(v):,} → {len(v2):,}, "
         f"라벨 일치 p50 {info['label_match_mm']['p50']} mm")
-    return v2, f2, info
+    # edited_layer and overlap_old both take BP3D coordinates.
+    return vb[u], f2, info
 
 
 def overlap_old(layers, new_V):
