@@ -1,0 +1,416 @@
+{
+  "baseline": "fe9a1a6",
+  "finger_skin": {
+    "skin_area_over_14mm_from_bone_mm2": [
+      25562.17,
+      4423.42
+    ],
+    "bone_samples_after": {
+      "checked": 72108,
+      "outside": 0,
+      "max_mm": 0.0
+    },
+    "bone_faces_crossing_after": 0,
+    "self_pairs_after": 0,
+    "skin_euler_before_after": [
+      5,
+      5
+    ]
+  },
+  "thoracic_wall": {
+    "skin": {
+      "samples": 4810,
+      "p50_mm": [
+        64.484,
+        36.515
+      ],
+      "p95_mm": [
+        86.547,
+        77.006
+      ]
+    },
+    "surfaces": [
+      {
+        "layer": "muscle_trunk",
+        "moved": 10727,
+        "max_move_mm": 23.544,
+        "samples": 2576,
+        "p50_mm": [
+          11.449,
+          8.114
+        ],
+        "p95_mm": [
+          42.067,
+          32.312
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "muscle_arm_heads",
+        "moved": 673,
+        "max_move_mm": 28.811,
+        "samples": 306,
+        "p50_mm": [
+          57.451,
+          53.655
+        ],
+        "p95_mm": [
+          72.344,
+          70.743
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "muscle_neck_posterior",
+        "moved": 394,
+        "max_move_mm": 4.394,
+        "samples": 21,
+        "p50_mm": [
+          32.694,
+          31.751
+        ],
+        "p95_mm": [
+          35.588,
+          34.578
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "muscle_shoulder_anterior",
+        "moved": 4887,
+        "max_move_mm": 32.229,
+        "samples": 1443,
+        "p50_mm": [
+          10.466,
+          5.811
+        ],
+        "p95_mm": [
+          74.075,
+          71.673
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "muscle_shoulder_posterior",
+        "moved": 13816,
+        "max_move_mm": 39.856,
+        "samples": 6302,
+        "p50_mm": [
+          37.052,
+          20.417
+        ],
+        "p95_mm": [
+          67.17,
+          61.935
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "muscle_neck_linear",
+        "moved": 38,
+        "max_move_mm": 0.435,
+        "samples": 0,
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "muscle_shoulder_linear",
+        "moved": 5346,
+        "max_move_mm": 24.418,
+        "samples": 1997,
+        "p50_mm": [
+          40.751,
+          34.684
+        ],
+        "p95_mm": [
+          74.97,
+          74.451
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "artery",
+        "moved": 1283,
+        "max_move_mm": 18.176,
+        "samples": 502,
+        "p50_mm": [
+          51.463,
+          40.604
+        ],
+        "p95_mm": [
+          74.175,
+          73.838
+        ],
+        "skin_crossings_before_after": [
+          88,
+          51
+        ]
+      },
+      {
+        "layer": "vein",
+        "moved": 1312,
+        "max_move_mm": 17.783,
+        "samples": 571,
+        "p50_mm": [
+          44.711,
+          40.647
+        ],
+        "p95_mm": [
+          75.855,
+          73.873
+        ],
+        "skin_crossings_before_after": [
+          95,
+          95
+        ]
+      },
+      {
+        "layer": "suprascapular_artery",
+        "moved": 922,
+        "max_move_mm": 4.398,
+        "samples": 416,
+        "p50_mm": [
+          32.2,
+          32.069
+        ],
+        "p95_mm": [
+          41.038,
+          40.291
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "suprascapular_vein",
+        "moved": 655,
+        "max_move_mm": 6.438,
+        "samples": 378,
+        "p50_mm": [
+          37.508,
+          35.96
+        ],
+        "p95_mm": [
+          42.184,
+          40.592
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "thoracodorsal_artery",
+        "moved": 1767,
+        "max_move_mm": 16.947,
+        "samples": 793,
+        "p50_mm": [
+          22.508,
+          10.371
+        ],
+        "p95_mm": [
+          28.732,
+          18.891
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "thoracodorsal_vein",
+        "moved": 2033,
+        "max_move_mm": 18.035,
+        "samples": 1010,
+        "p50_mm": [
+          24.37,
+          10.058
+        ],
+        "p95_mm": [
+          31.817,
+          28.768
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "posterior_circumflex_humeral_vein",
+        "moved": 530,
+        "max_move_mm": 10.557,
+        "samples": 13,
+        "p50_mm": [
+          50.417,
+          43.624
+        ],
+        "p95_mm": [
+          51.774,
+          44.497
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "nerve_trunk",
+        "moved": 11633,
+        "max_move_mm": 17.852,
+        "samples": 3221,
+        "p50_mm": [
+          17.061,
+          12.311
+        ],
+        "p95_mm": [
+          31.696,
+          27.081
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "nerve_upper",
+        "moved": 7144,
+        "max_move_mm": 24.849,
+        "samples": 3146,
+        "p50_mm": [
+          38.115,
+          30.378
+        ],
+        "p95_mm": [
+          69.23,
+          67.011
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      },
+      {
+        "layer": "muscle_trunk_deep",
+        "moved": 1531,
+        "max_move_mm": 3.183,
+        "samples": 107,
+        "p50_mm": [
+          21.847,
+          20.347
+        ],
+        "p95_mm": [
+          28.221,
+          28.071
+        ],
+        "skin_crossings_before_after": [
+          0,
+          0
+        ]
+      }
+    ],
+    "protected_bone_crossings": {
+      "before": 125,
+      "after": 125
+    },
+    "skin_self_pairs_before_after": [
+      136,
+      129
+    ],
+    "added_skin_self_pairs": 0,
+    "skin_repairs": [
+      {
+        "layer": "muscle_trunk",
+        "added": 26,
+        "removed": 0
+      },
+      {
+        "layer": "muscle_shoulder_anterior",
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "layer": "muscle_shoulder_posterior",
+        "added": 317,
+        "removed": 53
+      },
+      {
+        "layer": "nerve_upper",
+        "added": 56,
+        "removed": 15
+      }
+    ],
+    "latissimus_final_rib_clearance": [
+      {
+        "side": "R",
+        "faces_before_after": [
+          2,
+          0
+        ]
+      },
+      {
+        "side": "L",
+        "faces_before_after": [
+          22,
+          0
+        ]
+      }
+    ]
+  },
+  "latissimus_origin": [
+    {
+      "side": "R",
+      "inferior_y_mm": [
+        66.015,
+        158.395
+      ],
+      "points_below_posterior_crest_before_after": [
+        781,
+        0
+      ],
+      "lumbar_pelvic_faces_crossing_before_after": [
+        79,
+        0
+      ],
+      "moved": 1545,
+      "insertion_max_shift_mm": 0.0
+    },
+    {
+      "side": "L",
+      "inferior_y_mm": [
+        66.011,
+        163.27
+      ],
+      "points_below_posterior_crest_before_after": [
+        793,
+        0
+      ],
+      "lumbar_pelvic_faces_crossing_before_after": [
+        77,
+        0
+      ],
+      "moved": 1540,
+      "insertion_max_shift_mm": 0.0
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "added": [
+    {
+      "name": "posterior cervical intertransversarii",
+      "side": "R",
+      "fma": "FMA:71443",
+      "faces": 842
+    },
+    {
+      "name": "posterior cervical intertransversarii",
+      "side": "L",
+      "fma": "FMA:71443",
+      "faces": 848
+    },
+    {
+      "name": "levatores costarum breves",
+      "side": "R",
+      "fma": "FMA:74077",
+      "faces": 2744
+    },
+    {
+      "name": "levatores costarum breves",
+      "side": "L",
+      "fma": "FMA:74078",
+      "faces": 2720
+    },
+    {
+      "name": "levatores costarum longi",
+      "side": "R",
+      "fma": "FMA:74075",
+      "faces": 5970
+    },
+    {
+      "name": "levatores costarum longi",
+      "side": "L",
+      "fma": "FMA:74076",
+      "faces": 5980
+    },
+    {
+      "name": "interspinales lumborum",
+      "side": "R",
+      "fma": "FMA:71307",
+      "faces": 602
+    },
+    {
+      "name": "interspinales lumborum",
+      "side": "L",
+      "fma": "FMA:71307",
+      "faces": 602
+    },
+    {
+      "name": "long head of biceps femoris",
+      "side": "R",
+      "fma": "FMA:45888",
+      "faces": 4509
+    },
+    {
+      "name": "long head of biceps femoris",
+      "side": "L",
+      "fma": "FMA:45889",
+      "faces": 4493
+    },
+    {
+      "name": "short head of biceps femoris",
+      "side": "R",
+      "fma": "FMA:45891",
+      "faces": 1361
+    },
+    {
+      "name": "short head of biceps femoris",
+      "side": "L",
+      "fma": "FMA:45892",
+      "faces": 1363
+    }
+  ],
+  "gluteal_sections": [
+    {
+      "name": "gluteus medius, anterior fiber region",
+      "side": "R",
+      "fma": "FMA:22330",
+      "faces": 1009
+    },
+    {
+      "name": "gluteus medius, posterior fiber region",
+      "side": "R",
+      "fma": "FMA:22330",
+      "faces": 1202
+    },
+    {
+      "name": "gluteus medius, anterior fiber region",
+      "side": "L",
+      "fma": "FMA:22331",
+      "faces": 978
+    },
+    {
+      "name": "gluteus medius, posterior fiber region",
+      "side": "L",
+      "fma": "FMA:22331",
+      "faces": 1222
+    }
+  ],
+  "supplemental_vertices_inside_skin": {
+    "checked": 15773,
+    "outside": 0,
+    "max_mm": 0.0
+  },
+  "skin_crossing_faces": 0,
+  "fitting": {
+    "layer": "muscle_posterior_supplement",
+    "added": 0,
+    "removed": 0
+  }
+}
