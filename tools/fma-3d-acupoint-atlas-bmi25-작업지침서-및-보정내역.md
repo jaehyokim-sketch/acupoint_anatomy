@@ -1,6 +1,6 @@
 # FMA 3D 해부 아틀라스 (`fma-3d-acupoint-atlas-bmi25.html`) 작업지침서 및 Refine 보정 내역서
 
-- **대상 파일**: `C:\workspace\acupoint_anatomy\tools\fma-3d-acupoint-atlas-bmi25.html` (`44.52 MB`, 총 `50`개 해부 레이어, 순수 해부 아틀라스 `acupoint refs=False`)
+- **대상 파일**: `C:\workspace\acupoint_anatomy\tools\fma-3d-acupoint-atlas-bmi25.html` (총 `51`개 해부 레이어, 순수 해부 아틀라스 `acupoint refs=False`)
 - **핵심 빌더**: `C:\workspace\acupoint_anatomy\scripts\fma\build_fma_3d_atlas.py`
 - **패치 파이프라인**: `patch_scalp_fma_layers.py` (스크래치) + `C:\workspace\acupoint_anatomy\data\fma_3d_custom\`
 - **신경 명세 데이터**: `C:\workspace\acupoint_anatomy\data\fma_3d_custom\excel_nerve_specs.json` (원본: `C:\workspace\acupoint_anatomy\data\신경 명칭.xlsx`)
@@ -11,7 +11,8 @@
 - **목·어깨 근육 선형 근섬유 레이어**: `C:\workspace\acupoint_anatomy\scripts\fma\build_neck_shoulder_linear_muscles.py` (원본: `data\근육 명칭.xlsx`, 명세: `data\fma_3d_custom\neck_shoulder_linear_muscle_specs.json`, 보고서: `data\fma_3d_custom\neck_shoulder_linear_muscle_report.json`, 검증 그림: `data\fma_3d_custom\neck_shoulder_linear_verify_anterior_posterior.png`·`neck_shoulder_linear_verify_lateral.png`, 3.9절)
 - **어깨·가슴·윗등 BP3D 부피 근육 레이어**: `C:\workspace\acupoint_anatomy\scripts\fma\build_shoulder_fma_muscles.py` (원본: BP3D 4.0 `isa_BP3D_4.0_obj_99`·`data\근육 명칭.xlsx`, 명세: `data\fma_3d_custom\shoulder_fma_muscle_specs.json`, 보고서: `data\fma_3d_custom\shoulder_fma_muscle_report.json`, 검증 그림: `data\fma_3d_custom\shoulder_fma_verify_anterior_posterior.png`·`shoulder_fma_verify_overlay_linear.png`, 3.10절)
 - **작업 폴더(백업 HTML·캐시, PC별 로컬)**: `%LOCALAPPDATA%\acupoint_fma\work\{hn,skin,arm}` (3.6·3.7·3.8절, 환경변수 `HN_SCRATCH`·`HEAD_SKIN_SCRATCH`·`UPPER_NERVE_SCRATCH`), `%TEMP%\acupoint_shoulder_fma_cache`·`acupoint_nsl_cache` (3.10·3.9절, `SHF_CACHE`·`NSL_CACHE`) — 4.4절
-- **최종 갱신일**: 2026-12-07 (편집 PC 인계 반영)
+- **업그레이드 스크립트**: `scripts/fma/upgrade_anatomy_atlas.mjs` (상지 근육 18부위 추가, 중복·퇴화 면 정리, 3.11절)
+- **최종 갱신일**: 2026-12-18
 
 ---
 
@@ -62,7 +63,9 @@
 
 ---
 
-## Part 2. 현재 레이어 구성 (`layers=50`)
+## Part 2. 레이어 구성 (`layers=51`)
+
+아래 표의 기존 50개 레이어 면 수는 3.10절 보정 직후 기준이다. 3.11절에서 `muscle_upper` 뒤에 `muscle_arm_heads`(정점 24,351개, 면 30,776개, 선택 가능한 부위 18개)를 넣고 기존 21개 레이어의 면을 정리했다.
 
 | # | Layer ID | Group | FMA / 출처 | Vertices | Faces | 설명 |
 |---:|---|---|---|---:|---:|---|
@@ -463,7 +466,22 @@
 
 ---
 
-## Part 4. 편집 PC 인계 및 후속 작업 안내 (2026-12-04 기준)
+### 3.11 상지 근육 보강·중복 면 정리·부위 선택 (2026-12-18)
+
+1. **중복·퇴화 면 정리**. 기존 21개 레이어에서 같은 정점 3개를 쓰는 중복 면 31,870개와 면적이 0인 치아 삼각형 2개를 제거했다. 부위가 정의된 레이어는 같은 부위 안에서만 중복을 제거하고, 첫 면의 정점 순서와 기존 부위 순서를 유지하면서 `f0..f1`을 다시 계산했다. 기존 50개 레이어의 정점 좌표를 전수 비교했다. 체간 근육은 67,322 → 55,435면, 상지 근육은 23,994 → 20,675면, 하지 근육은 44,336 → 40,445면이다.
+2. **상지 근육 보강**. BP3D 4.0의 `FMA:9621` 통합 목록에는 빠져 있지만 개별 OBJ로 제공되는 위팔두갈래근·위팔세갈래근·원엎침근·자쪽손목굽힘근의 좌우 18개 갈래를 `muscle_arm_heads`에 넣었다. 3.10절 보고서의 측별 어깨 회전 중심과 ±28° 자세를 사용했다. 어깨뼈에서 시작하는 세 갈래는 각 OBJ 최상단 12 mm를 고정하고 아래 70 mm에서 회전량을 점진적으로 늘렸다. 나머지 갈래는 상지 골격과 같은 강체 회전을 적용했다. 이 보정은 표시 자세를 맞추는 기하 근사다.
+3. **부위 선택**. 부위 정보가 있는 레이어는 3D 클릭이나 목록의 부위 선택으로 해당 면만 강조한다. 체표가 반투명이면 내부 구조를 우선 선택하고, 체표 불투명도가 100%이면 사선상 가장 가까운 표면을 선택한다. 혈관과 피부는 불투명도 설정을 같은 방식으로 적용한다.
+4. **재현 및 검증**. 저장소 루트에서 다음 명령으로 변경 내역을 먼저 확인하고, HTML에 반영할 때만 마지막에 `--write`를 붙인다. 원본 OBJ 경로 없이 실행하면 현재 내장 메쉬의 인덱스·면·부위 범위만 확인하고 정리할 면을 보고한다.
+
+   ```powershell
+   node scripts/fma/upgrade_anatomy_atlas.mjs "$env:LOCALAPPDATA/acupoint_fma/bodyparts3d/isa_BP3D_4.0_obj_99"
+   ```
+
+   기존 50개 레이어의 정점 좌표와 부위 명세, 51개 레이어의 면 인덱스·부위 범위, 새 근육의 좌우·FMA ID와 JavaScript 구문을 검사했다. 추가와 정리를 합치면 전체 메쉬는 1,096면 줄었다. 기존 피부 정합과 신경 주행 보정은 3.7~3.8절 판을 기준으로 한다.
+
+---
+
+## Part 4. 편집 PC 인계 및 후속 작업 안내 (4.1~4.2절은 50레이어 기준 기록)
 
 ### 4.1 현재 완료 상태 및 커밋 기준 (`GOYANGSOON` → 편집 PC `김재효연구실`)
 - **현재 정본 상태**: `tools/fma-3d-acupoint-atlas-bmi25.html` (`44.52 MB`, **50개 레이어**, `node --check` 및 3회 재실행 바이트 일치 검증 완료)
@@ -503,8 +521,8 @@
 
 ### 4.3 편집 PC에서 이어갈 후속 작업 후보 (우선순위순)
 1. **상지(팔)·체간·하지 근육 개별 클릭 부위(`parts`) 분리 및 BP3D 누락 근육 보강**:
-   - `muscle_upper` (현재 23,994면, `parts=0`): 위팔두갈래근·위팔세갈래근·원엎침근·자쪽손목굽힘근 등 BP3D 4.0 미수록 근육 절차 생성 보강 + 기존 상지 근육 개별 `parts` 부여.
-   - `muscle_trunk` (현재 67,322면, `parts=0`): 등·가슴·복부·골반 근육(`data/근육 명칭.xlsx` 기준) 개별 `parts` 부여.
+   - `muscle_upper` (20,675면, `parts=0`): 기존 상지 통합 메쉬에 개별 `parts` 부여. 위팔두갈래근·위팔세갈래근·원엎침근·자쪽손목굽힘근은 3.11절의 `muscle_arm_heads`에서 개별 선택할 수 있다.
+   - `muscle_trunk` (55,435면, `parts=0`): 등·가슴·복부·골반 근육(`data/근육 명칭.xlsx` 기준) 개별 `parts` 부여.
    - `muscle_shoulder_posterior`의 **넓은등근** 확장: 현재 상부 섬유판(T7~T10 → 위팔)만 구성되어 있으며 우측 자기교차 10쌍 잔존 → 하부(T11~L5·엉덩뼈능선·등허리근막) 확장 및 자기교차 0 해소.
    - `muscle_lower` (`parts=0`): 하지 근육 개별 `parts` 분리 및 우측 하지 자세(`pose_right_leg_soft`) 정합 유지.
 2. **체간·상지·손 SMPL-X 피부 재정합 (3.7절 후속)**:
@@ -525,6 +543,7 @@
 ---
 
 ## 변경 이력
+- 2026-12-18: 상지 근육 18부위 추가, 중복·퇴화 삼각형 31,872개 정리, 개별 부위 선택과 강조 및 투명 피부 선택 보정(3.11절).
 - 2026-12-07: 편집 PC(`김재효연구실`) 인계 반영 — 커밋·HTML(Drive와 바이트 일치)·실행 환경 확인, 3.10절 스크립트 재현 시험(측정값 미러 PC와 동일). `build_shoulder_fma_muscles.py`에 정리 전 기준 자동 복원(`restore_baseline()`, `SHF_BASELINE_COMMIT`=`4cd242d`) 추가. 3.6~3.8절 스크립트 작업 폴더 기본값을 세션 임시 폴더에서 `%LOCALAPPDATA%\acupoint_fma\work\`로 옮김(`refine_atlas_upper_nerves.py`에 `UPPER_NERVE_SCRATCH` 환경변수 추가). 3.6절 뼈 기준점 감독자 확인값을 `data\fma_3d_custom\head_neck_bone_landmarks_confirmed.json`으로 저장소에 보존. 4.1(편집 PC 수신 확인)·4.2(자동 복원·단계별 복원 커밋 표)·4.4절(PC별 실행 환경과 작업 폴더) 추가, Drive 경로를 PC별로 표기.
 - 2026-12-04: Part 4 편집 PC 인계 및 후속 작업 안내 추가(커밋 `4cd242d`·`aa63da9` 기준 수신 방법, `SHF_CACHE` 재실행 주의사항, 상지·체간·하지 근육 분리 및 피부 재정합 후속 과제 정리) 및 Google Drive 배포.
 - 2026-12-04: 어깨·가슴·윗등 BP3D 4.0 부피 근육 레이어 2종 추가(3.10절, `muscle_shoulder_anterior`·`muscle_shoulder_posterior`, `muscle_neck_posterior` 뒤, 레이어 48 → 50). `muscle_trunk`(위뒤톱니근 제외)·`muscle_upper`(어깨·가슴 근육 11종 제외) 중복 제거. Part 2 표(16·17행 추가, 이후 번호 +2, 9·10행 갱신), 머리말 HTML 크기(44.52 MB)·레이어 수·스크립트 항목 갱신. 머리말의 깨진 중복 줄 3개(`eck_shoulder…`, 역슬래시 이스케이프 손상) 삭제.
