@@ -1,0 +1,1997 @@
+{
+  "baseline": "552c707",
+  "axial_elements": [
+    {
+      "element": "FJ1282",
+      "name": "anterior chamber of left eyeball",
+      "raw_faces": 3064,
+      "faces": 1751,
+      "filled_faces": 0,
+      "old_p95_mm": 19.259,
+      "new_p95_mm": 0.274
+    },
+    {
+      "element": "FJ1285",
+      "name": "Bone element FJ1285",
+      "raw_faces": 28918,
+      "faces": 20705,
+      "filled_faces": 0,
+      "old_p95_mm": 14.52,
+      "new_p95_mm": 0.285
+    },
+    {
+      "element": "FJ1286",
+      "name": "Bone element FJ1286",
+      "raw_faces": 6704,
+      "faces": 3888,
+      "filled_faces": 0,
+      "old_p95_mm": 16.999,
+      "new_p95_mm": 0.327
+    },
+    {
+      "element": "FJ1289",
+      "name": "left cornea",
+      "raw_faces": 4602,
+      "faces": 3068,
+      "filled_faces": 0,
+      "old_p95_mm": 19.31,
+      "new_p95_mm": 0.307
+    },
+    {
+      "element": "FJ1297",
+      "name": "left iris",
+      "raw_faces": 3286,
+      "faces": 1844,
+      "filled_faces": 0,
+      "old_p95_mm": 18.974,
+      "new_p95_mm": 0.286
+    },
+    {
+      "element": "FJ1299",
+      "name": "left lacrimal gland",
+      "raw_faces": 1768,
+      "faces": 1425,
+      "filled_faces": 0,
+      "old_p95_mm": 11.511,
+      "new_p95_mm": 0.33
+    },
+    {
+      "element": "FJ1305",
+      "name": "left lens",
+      "raw_faces": 1606,
+      "faces": 1268,
+      "filled_faces": 0,
+      "old_p95_mm": 18.35,
+      "new_p95_mm": 0.267
+    },
+    {
+      "element": "FJ1317",
+      "name": "left sclera",
+      "raw_faces": 39504,
+      "faces": 28353,
+      "filled_faces": 0,
+      "old_p95_mm": 15.524,
+      "new_p95_mm": 0.282
+    },
+    {
+      "element": "FJ1320",
+      "name": "suspensory ligament of left lens",
+      "raw_faces": 7256,
+      "faces": 2442,
+      "filled_faces": 0,
+      "old_p95_mm": 18.112,
+      "new_p95_mm": 0.333
+    },
+    {
+      "element": "FJ1331",
+      "name": "left vitreous body",
+      "raw_faces": 5448,
+      "faces": 4637,
+      "filled_faces": 0,
+      "old_p95_mm": 16.943,
+      "new_p95_mm": 0.275
+    },
+    {
+      "element": "FJ1336",
+      "name": "Bone element FJ1336",
+      "raw_faces": 6714,
+      "faces": 3859,
+      "filled_faces": 0,
+      "old_p95_mm": 17.125,
+      "new_p95_mm": 0.323
+    },
+    {
+      "element": "FJ1337",
+      "name": "Bone element FJ1337",
+      "raw_faces": 28872,
+      "faces": 10144,
+      "filled_faces": 0,
+      "old_p95_mm": 14.417,
+      "new_p95_mm": 0.454
+    },
+    {
+      "element": "FJ1340",
+      "name": "right cornea",
+      "raw_faces": 4606,
+      "faces": 1980,
+      "filled_faces": 0,
+      "old_p95_mm": 19.685,
+      "new_p95_mm": 0.437
+    },
+    {
+      "element": "FJ1348",
+      "name": "right iris",
+      "raw_faces": 3248,
+      "faces": 1852,
+      "filled_faces": 0,
+      "old_p95_mm": 19.05,
+      "new_p95_mm": 0.298
+    },
+    {
+      "element": "FJ1350",
+      "name": "right lacrimal gland",
+      "raw_faces": 1812,
+      "faces": 1493,
+      "filled_faces": 0,
+      "old_p95_mm": 11.424,
+      "new_p95_mm": 0.355
+    },
+    {
+      "element": "FJ1356",
+      "name": "right lens",
+      "raw_faces": 1598,
+      "faces": 1301,
+      "filled_faces": 0,
+      "old_p95_mm": 18.682,
+      "new_p95_mm": 0.255
+    },
+    {
+      "element": "FJ1368",
+      "name": "right sclera",
+      "raw_faces": 39524,
+      "faces": 13737,
+      "filled_faces": 0,
+      "old_p95_mm": 15.575,
+      "new_p95_mm": 0.46
+    },
+    {
+      "element": "FJ1371",
+      "name": "suspensory ligament of right lens",
+      "raw_faces": 7376,
+      "faces": 1509,
+      "filled_faces": 0,
+      "old_p95_mm": 18.668,
+      "new_p95_mm": 0.439
+    },
+    {
+      "element": "FJ1382",
+      "name": "right vitreous body",
+      "raw_faces": 5436,
+      "faces": 4483,
+      "filled_faces": 0,
+      "old_p95_mm": 17.247,
+      "new_p95_mm": 0.278
+    },
+    {
+      "element": "FJ2772",
+      "name": "Bone element FJ2772",
+      "raw_faces": 1196,
+      "faces": 1109,
+      "filled_faces": 0,
+      "old_p95_mm": 2.077,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3152",
+      "name": "right hip",
+      "raw_faces": 2374,
+      "faces": 2368,
+      "filled_faces": 0,
+      "old_p95_mm": 2.473,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3153",
+      "name": "xiphoid process",
+      "raw_faces": 922,
+      "faces": 880,
+      "filled_faces": 0,
+      "old_p95_mm": 2.134,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3154",
+      "name": "tenth thoracic vertebra",
+      "raw_faces": 2790,
+      "faces": 2428,
+      "filled_faces": 0,
+      "old_p95_mm": 2.095,
+      "new_p95_mm": 0.605
+    },
+    {
+      "element": "FJ3155",
+      "name": "eleventh thoracic vertebra",
+      "raw_faces": 2674,
+      "faces": 2372,
+      "filled_faces": 0,
+      "old_p95_mm": 2.1,
+      "new_p95_mm": 0.544
+    },
+    {
+      "element": "FJ3156",
+      "name": "twelfth thoracic vertebra",
+      "raw_faces": 2772,
+      "faces": 2484,
+      "filled_faces": 0,
+      "old_p95_mm": 2.07,
+      "new_p95_mm": 0.5
+    },
+    {
+      "element": "FJ3157",
+      "name": "first lumbar vertebra",
+      "raw_faces": 2972,
+      "faces": 2746,
+      "filled_faces": 0,
+      "old_p95_mm": 2.156,
+      "new_p95_mm": 0.529
+    },
+    {
+      "element": "FJ3158",
+      "name": "first thoracic vertebra",
+      "raw_faces": 1700,
+      "faces": 1566,
+      "filled_faces": 0,
+      "old_p95_mm": 2.056,
+      "new_p95_mm": 0.489
+    },
+    {
+      "element": "FJ3159",
+      "name": "second lumbar vertebra",
+      "raw_faces": 3214,
+      "faces": 2864,
+      "filled_faces": 0,
+      "old_p95_mm": 2.091,
+      "new_p95_mm": 0.584
+    },
+    {
+      "element": "FJ3160",
+      "name": "second thoracic vertebra",
+      "raw_faces": 1938,
+      "faces": 1727,
+      "filled_faces": 0,
+      "old_p95_mm": 2.037,
+      "new_p95_mm": 0.509
+    },
+    {
+      "element": "FJ3161",
+      "name": "third cervical vertebra",
+      "raw_faces": 2030,
+      "faces": 1886,
+      "filled_faces": 0,
+      "old_p95_mm": 1.919,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3162",
+      "name": "third lumbar vertebra",
+      "raw_faces": 3272,
+      "faces": 2924,
+      "filled_faces": 0,
+      "old_p95_mm": 2.04,
+      "new_p95_mm": 0.59
+    },
+    {
+      "element": "FJ3163",
+      "name": "third thoracic vertebra",
+      "raw_faces": 2038,
+      "faces": 1881,
+      "filled_faces": 0,
+      "old_p95_mm": 2.14,
+      "new_p95_mm": 0.519
+    },
+    {
+      "element": "FJ3164",
+      "name": "fourth cervical vertebra",
+      "raw_faces": 2410,
+      "faces": 2242,
+      "filled_faces": 0,
+      "old_p95_mm": 1.95,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3165",
+      "name": "fourth lumbar vertebra",
+      "raw_faces": 3512,
+      "faces": 3108,
+      "filled_faces": 0,
+      "old_p95_mm": 2.067,
+      "new_p95_mm": 0.591
+    },
+    {
+      "element": "FJ3166",
+      "name": "fourth thoracic vertebra",
+      "raw_faces": 2066,
+      "faces": 1804,
+      "filled_faces": 0,
+      "old_p95_mm": 2.039,
+      "new_p95_mm": 0.576
+    },
+    {
+      "element": "FJ3167",
+      "name": "fifth cervical vertebra",
+      "raw_faces": 2196,
+      "faces": 2070,
+      "filled_faces": 0,
+      "old_p95_mm": 2.057,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3168",
+      "name": "fifth lumbar vertebra",
+      "raw_faces": 3892,
+      "faces": 3512,
+      "filled_faces": 0,
+      "old_p95_mm": 2.141,
+      "new_p95_mm": 0.555
+    },
+    {
+      "element": "FJ3169",
+      "name": "fifth thoracic vertebra",
+      "raw_faces": 2280,
+      "faces": 1994,
+      "filled_faces": 0,
+      "old_p95_mm": 2.101,
+      "new_p95_mm": 0.576
+    },
+    {
+      "element": "FJ3170",
+      "name": "sixth cervical vertebra",
+      "raw_faces": 2374,
+      "faces": 2148,
+      "filled_faces": 0,
+      "old_p95_mm": 1.999,
+      "new_p95_mm": 0.485
+    },
+    {
+      "element": "FJ3171",
+      "name": "sixth thoracic vertebra",
+      "raw_faces": 2248,
+      "faces": 2001,
+      "filled_faces": 0,
+      "old_p95_mm": 2.067,
+      "new_p95_mm": 0.557
+    },
+    {
+      "element": "FJ3172",
+      "name": "seventh cervical vertebra",
+      "raw_faces": 1820,
+      "faces": 1645,
+      "filled_faces": 0,
+      "old_p95_mm": 1.949,
+      "new_p95_mm": 0.52
+    },
+    {
+      "element": "FJ3173",
+      "name": "seventh thoracic vertebra",
+      "raw_faces": 2574,
+      "faces": 2312,
+      "filled_faces": 0,
+      "old_p95_mm": 2.185,
+      "new_p95_mm": 0.577
+    },
+    {
+      "element": "FJ3174",
+      "name": "eighth thoracic vertebra",
+      "raw_faces": 2424,
+      "faces": 2214,
+      "filled_faces": 0,
+      "old_p95_mm": 2.105,
+      "new_p95_mm": 0.601
+    },
+    {
+      "element": "FJ3175",
+      "name": "ninth thoracic vertebra",
+      "raw_faces": 2586,
+      "faces": 2289,
+      "filled_faces": 0,
+      "old_p95_mm": 2.116,
+      "new_p95_mm": 0.55
+    },
+    {
+      "element": "FJ3176",
+      "name": "atlas",
+      "raw_faces": 2094,
+      "faces": 1893,
+      "filled_faces": 0,
+      "old_p95_mm": 2.04,
+      "new_p95_mm": 0.474
+    },
+    {
+      "element": "FJ3177",
+      "name": "axis",
+      "raw_faces": 2288,
+      "faces": 2143,
+      "filled_faces": 0,
+      "old_p95_mm": 1.886,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3178",
+      "name": "body of organ",
+      "raw_faces": 4646,
+      "faces": 3573,
+      "filled_faces": 0,
+      "old_p95_mm": 2.101,
+      "new_p95_mm": 0.616
+    },
+    {
+      "element": "FJ3199",
+      "name": "ethmoid",
+      "raw_faces": 22276,
+      "faces": 13436,
+      "filled_faces": 8,
+      "old_p95_mm": 2.174,
+      "new_p95_mm": 0.503
+    },
+    {
+      "element": "FJ3200",
+      "name": "frontal bone",
+      "raw_faces": 14510,
+      "faces": 9843,
+      "filled_faces": 0,
+      "old_p95_mm": 2.32,
+      "new_p95_mm": 0.633
+    },
+    {
+      "element": "FJ3201",
+      "name": "Bone element FJ3201",
+      "raw_faces": 1196,
+      "faces": 1109,
+      "filled_faces": 0,
+      "old_p95_mm": 2.077,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3202",
+      "name": "intervertebral disk of axis",
+      "raw_faces": 3712,
+      "faces": 2869,
+      "filled_faces": 0,
+      "old_p95_mm": 2.013,
+      "new_p95_mm": 0.359
+    },
+    {
+      "element": "FJ3203",
+      "name": "fourth thoracic intervertebral symphysis",
+      "raw_faces": 1560,
+      "faces": 1434,
+      "filled_faces": 1,
+      "old_p95_mm": 2.218,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3204",
+      "name": "fifth thoracic intervertebral symphysis",
+      "raw_faces": 1836,
+      "faces": 1639,
+      "filled_faces": 1,
+      "old_p95_mm": 2.547,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3205",
+      "name": "sixth thoracic intervertebral symphysis",
+      "raw_faces": 2564,
+      "faces": 2281,
+      "filled_faces": 0,
+      "old_p95_mm": 2.15,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3206",
+      "name": "seventh thoracic intervertebral symphysis",
+      "raw_faces": 2630,
+      "faces": 2307,
+      "filled_faces": 0,
+      "old_p95_mm": 2.223,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3207",
+      "name": "eighth thoracic intervertebral symphysis",
+      "raw_faces": 2894,
+      "faces": 2292,
+      "filled_faces": 0,
+      "old_p95_mm": 2.059,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3208",
+      "name": "ninth thoracic intervertebral symphysis",
+      "raw_faces": 2940,
+      "faces": 2299,
+      "filled_faces": 1,
+      "old_p95_mm": 2.188,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3209",
+      "name": "tenth thoracic intervertebral symphysis",
+      "raw_faces": 3102,
+      "faces": 2494,
+      "filled_faces": 0,
+      "old_p95_mm": 2.226,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3210",
+      "name": "eleventh thoracic intervertebral symphysis",
+      "raw_faces": 3336,
+      "faces": 2509,
+      "filled_faces": 0,
+      "old_p95_mm": 2.236,
+      "new_p95_mm": 0.443
+    },
+    {
+      "element": "FJ3211",
+      "name": "intervertebral disk",
+      "raw_faces": 3476,
+      "faces": 2262,
+      "filled_faces": 0,
+      "old_p95_mm": 2.121,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3212",
+      "name": "first lumbar intervertebral symphysis",
+      "raw_faces": 3498,
+      "faces": 2450,
+      "filled_faces": 0,
+      "old_p95_mm": 2.19,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3213",
+      "name": "third cervical intervertebral symphysis",
+      "raw_faces": 770,
+      "faces": 721,
+      "filled_faces": 0,
+      "old_p95_mm": 1.988,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3214",
+      "name": "second lumbar intervertebral symphysis",
+      "raw_faces": 3406,
+      "faces": 2480,
+      "filled_faces": 1,
+      "old_p95_mm": 2.195,
+      "new_p95_mm": 0.427
+    },
+    {
+      "element": "FJ3215",
+      "name": "third lumbar intervertebral symphysis",
+      "raw_faces": 3454,
+      "faces": 2367,
+      "filled_faces": 0,
+      "old_p95_mm": 2.483,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3216",
+      "name": "fourth lumbar intervertebral symphysis",
+      "raw_faces": 3512,
+      "faces": 2547,
+      "filled_faces": 0,
+      "old_p95_mm": 2.087,
+      "new_p95_mm": 0.431
+    },
+    {
+      "element": "FJ3217",
+      "name": "fifth lumbar intervertebral symphysis",
+      "raw_faces": 3498,
+      "faces": 3020,
+      "filled_faces": 0,
+      "old_p95_mm": 2.473,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3218",
+      "name": "fourth cervical intervertebral symphysis",
+      "raw_faces": 926,
+      "faces": 879,
+      "filled_faces": 0,
+      "old_p95_mm": 1.903,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3219",
+      "name": "fifth cervical intervertebral symphysis",
+      "raw_faces": 956,
+      "faces": 896,
+      "filled_faces": 0,
+      "old_p95_mm": 1.965,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3220",
+      "name": "sixth cervical intervertebral symphysis",
+      "raw_faces": 892,
+      "faces": 789,
+      "filled_faces": 0,
+      "old_p95_mm": 1.841,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3221",
+      "name": "seventh cervical intervertebral symphysis",
+      "raw_faces": 1092,
+      "faces": 980,
+      "filled_faces": 1,
+      "old_p95_mm": 2.543,
+      "new_p95_mm": 0.429
+    },
+    {
+      "element": "FJ3222",
+      "name": "first thoracic intervertebral symphysis",
+      "raw_faces": 1232,
+      "faces": 1066,
+      "filled_faces": 0,
+      "old_p95_mm": 1.983,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3223",
+      "name": "second thoracic intervertebral symphysis",
+      "raw_faces": 1374,
+      "faces": 1229,
+      "filled_faces": 2,
+      "old_p95_mm": 1.971,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3224",
+      "name": "third thoracic intervertebral symphysis",
+      "raw_faces": 1474,
+      "faces": 1270,
+      "filled_faces": 1,
+      "old_p95_mm": 2.086,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3225",
+      "name": "left tenth rib",
+      "raw_faces": 6826,
+      "faces": 4866,
+      "filled_faces": 0,
+      "old_p95_mm": 3.671,
+      "new_p95_mm": 0.632
+    },
+    {
+      "element": "FJ3226",
+      "name": "left eleventh rib",
+      "raw_faces": 4866,
+      "faces": 3482,
+      "filled_faces": 0,
+      "old_p95_mm": 3.646,
+      "new_p95_mm": 0.639
+    },
+    {
+      "element": "FJ3227",
+      "name": "left twelfth rib",
+      "raw_faces": 2818,
+      "faces": 2091,
+      "filled_faces": 0,
+      "old_p95_mm": 3.356,
+      "new_p95_mm": 0.579
+    },
+    {
+      "element": "FJ3228",
+      "name": "left first rib",
+      "raw_faces": 3276,
+      "faces": 2297,
+      "filled_faces": 0,
+      "old_p95_mm": 3.18,
+      "new_p95_mm": 0.598
+    },
+    {
+      "element": "FJ3229",
+      "name": "left second rib",
+      "raw_faces": 5594,
+      "faces": 3882,
+      "filled_faces": 0,
+      "old_p95_mm": 3.427,
+      "new_p95_mm": 0.627
+    },
+    {
+      "element": "FJ3230",
+      "name": "left third rib",
+      "raw_faces": 7254,
+      "faces": 5031,
+      "filled_faces": 0,
+      "old_p95_mm": 3.564,
+      "new_p95_mm": 0.638
+    },
+    {
+      "element": "FJ3231",
+      "name": "left fourth rib",
+      "raw_faces": 8850,
+      "faces": 6200,
+      "filled_faces": 0,
+      "old_p95_mm": 3.715,
+      "new_p95_mm": 0.629
+    },
+    {
+      "element": "FJ3232",
+      "name": "left fifth rib",
+      "raw_faces": 9710,
+      "faces": 6874,
+      "filled_faces": 0,
+      "old_p95_mm": 4.028,
+      "new_p95_mm": 0.62
+    },
+    {
+      "element": "FJ3233",
+      "name": "left sixth rib",
+      "raw_faces": 10264,
+      "faces": 7244,
+      "filled_faces": 0,
+      "old_p95_mm": 4.154,
+      "new_p95_mm": 0.627
+    },
+    {
+      "element": "FJ3234",
+      "name": "left seventh rib",
+      "raw_faces": 10032,
+      "faces": 7103,
+      "filled_faces": 0,
+      "old_p95_mm": 3.763,
+      "new_p95_mm": 0.632
+    },
+    {
+      "element": "FJ3235",
+      "name": "left eighth rib",
+      "raw_faces": 8336,
+      "faces": 5818,
+      "filled_faces": 0,
+      "old_p95_mm": 3.736,
+      "new_p95_mm": 0.639
+    },
+    {
+      "element": "FJ3236",
+      "name": "left ninth rib",
+      "raw_faces": 7576,
+      "faces": 5455,
+      "filled_faces": 0,
+      "old_p95_mm": 3.712,
+      "new_p95_mm": 0.628
+    },
+    {
+      "element": "FJ3237",
+      "name": "left clavicle",
+      "raw_faces": 1176,
+      "faces": 1150,
+      "filled_faces": 0,
+      "old_p95_mm": 2.825,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3239",
+      "name": "left first costal cartilage",
+      "raw_faces": 642,
+      "faces": 624,
+      "filled_faces": 0,
+      "old_p95_mm": 2.654,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3242",
+      "name": "left second costal cartilage",
+      "raw_faces": 588,
+      "faces": 580,
+      "filled_faces": 0,
+      "old_p95_mm": 2.831,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3245",
+      "name": "left third costal cartilage",
+      "raw_faces": 604,
+      "faces": 602,
+      "filled_faces": 0,
+      "old_p95_mm": 3.302,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3248",
+      "name": "left fourth costal cartilage",
+      "raw_faces": 658,
+      "faces": 646,
+      "filled_faces": 0,
+      "old_p95_mm": 2.664,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3251",
+      "name": "left fifth costal cartilage",
+      "raw_faces": 1086,
+      "faces": 1005,
+      "filled_faces": 0,
+      "old_p95_mm": 3.068,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3254",
+      "name": "left sixth costal cartilage",
+      "raw_faces": 1498,
+      "faces": 1274,
+      "filled_faces": 0,
+      "old_p95_mm": 3.527,
+      "new_p95_mm": 0.582
+    },
+    {
+      "element": "FJ3255",
+      "name": "left seventh costal cartilage",
+      "raw_faces": 2314,
+      "faces": 1886,
+      "filled_faces": 0,
+      "old_p95_mm": 3.581,
+      "new_p95_mm": 0.579
+    },
+    {
+      "element": "FJ3263",
+      "name": "left inferior nasal concha",
+      "raw_faces": 738,
+      "faces": 703,
+      "filled_faces": 0,
+      "old_p95_mm": 2.037,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3265",
+      "name": "left lacrimal bone",
+      "raw_faces": 640,
+      "faces": 608,
+      "filled_faces": 0,
+      "old_p95_mm": 1.705,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3269",
+      "name": "left maxilla",
+      "raw_faces": 5198,
+      "faces": 3911,
+      "filled_faces": 0,
+      "old_p95_mm": 1.928,
+      "new_p95_mm": 0.582
+    },
+    {
+      "element": "FJ3272",
+      "name": "left nasal bone",
+      "raw_faces": 438,
+      "faces": 406,
+      "filled_faces": 0,
+      "old_p95_mm": 1.816,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3273",
+      "name": "left palatine bone",
+      "raw_faces": 1938,
+      "faces": 1754,
+      "filled_faces": 0,
+      "old_p95_mm": 1.844,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3274",
+      "name": "left parietal bone",
+      "raw_faces": 13210,
+      "faces": 7582,
+      "filled_faces": 0,
+      "old_p95_mm": 1.754,
+      "new_p95_mm": 0.661
+    },
+    {
+      "element": "FJ3279",
+      "name": "left scapula",
+      "raw_faces": 28106,
+      "faces": 17838,
+      "filled_faces": 0,
+      "old_p95_mm": 3.569,
+      "new_p95_mm": 0.633
+    },
+    {
+      "element": "FJ3281",
+      "name": "left temporal bone",
+      "raw_faces": 4936,
+      "faces": 3858,
+      "filled_faces": 0,
+      "old_p95_mm": 2.035,
+      "new_p95_mm": 0.625
+    },
+    {
+      "element": "FJ3287",
+      "name": "left cheek",
+      "raw_faces": 1434,
+      "faces": 1226,
+      "filled_faces": 0,
+      "old_p95_mm": 2.019,
+      "new_p95_mm": 0.431
+    },
+    {
+      "element": "FJ3288",
+      "name": "left hip",
+      "raw_faces": 2332,
+      "faces": 2324,
+      "filled_faces": 0,
+      "old_p95_mm": 2.683,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3289",
+      "name": "mandible",
+      "raw_faces": 5576,
+      "faces": 4764,
+      "filled_faces": 0,
+      "old_p95_mm": 2.634,
+      "new_p95_mm": 0.594
+    },
+    {
+      "element": "FJ3290",
+      "name": "manubrium",
+      "raw_faces": 2546,
+      "faces": 2253,
+      "filled_faces": 0,
+      "old_p95_mm": 2.529,
+      "new_p95_mm": 0.446
+    },
+    {
+      "element": "FJ3309",
+      "name": "occipital bone",
+      "raw_faces": 12450,
+      "faces": 8685,
+      "filled_faces": 0,
+      "old_p95_mm": 2.161,
+      "new_p95_mm": 0.636
+    },
+    {
+      "element": "FJ3330",
+      "name": "right tenth rib",
+      "raw_faces": 6820,
+      "faces": 4755,
+      "filled_faces": 0,
+      "old_p95_mm": 3.82,
+      "new_p95_mm": 0.622
+    },
+    {
+      "element": "FJ3331",
+      "name": "right eleventh rib",
+      "raw_faces": 4866,
+      "faces": 3526,
+      "filled_faces": 0,
+      "old_p95_mm": 3.674,
+      "new_p95_mm": 0.638
+    },
+    {
+      "element": "FJ3332",
+      "name": "right twelfth rib",
+      "raw_faces": 2818,
+      "faces": 2150,
+      "filled_faces": 0,
+      "old_p95_mm": 3.398,
+      "new_p95_mm": 0.572
+    },
+    {
+      "element": "FJ3333",
+      "name": "right first costal cartilage",
+      "raw_faces": 676,
+      "faces": 652,
+      "filled_faces": 0,
+      "old_p95_mm": 2.486,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3334",
+      "name": "right first rib",
+      "raw_faces": 3276,
+      "faces": 2327,
+      "filled_faces": 0,
+      "old_p95_mm": 3.001,
+      "new_p95_mm": 0.575
+    },
+    {
+      "element": "FJ3335",
+      "name": "right second costal cartilage",
+      "raw_faces": 658,
+      "faces": 650,
+      "filled_faces": 0,
+      "old_p95_mm": 3.071,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3336",
+      "name": "right second rib",
+      "raw_faces": 5594,
+      "faces": 3854,
+      "filled_faces": 0,
+      "old_p95_mm": 3.646,
+      "new_p95_mm": 0.63
+    },
+    {
+      "element": "FJ3337",
+      "name": "right third costal cartilage",
+      "raw_faces": 652,
+      "faces": 640,
+      "filled_faces": 0,
+      "old_p95_mm": 2.844,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3338",
+      "name": "right third rib",
+      "raw_faces": 7254,
+      "faces": 5037,
+      "filled_faces": 0,
+      "old_p95_mm": 3.546,
+      "new_p95_mm": 0.634
+    },
+    {
+      "element": "FJ3339",
+      "name": "right fourth costal cartilage",
+      "raw_faces": 694,
+      "faces": 684,
+      "filled_faces": 0,
+      "old_p95_mm": 3.121,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3340",
+      "name": "right fourth rib",
+      "raw_faces": 8832,
+      "faces": 6313,
+      "filled_faces": 0,
+      "old_p95_mm": 3.943,
+      "new_p95_mm": 0.621
+    },
+    {
+      "element": "FJ3341",
+      "name": "right fifth costal cartilage",
+      "raw_faces": 1168,
+      "faces": 1082,
+      "filled_faces": 0,
+      "old_p95_mm": 3.33,
+      "new_p95_mm": 0.452
+    },
+    {
+      "element": "FJ3342",
+      "name": "right fifth rib",
+      "raw_faces": 9710,
+      "faces": 6840,
+      "filled_faces": 0,
+      "old_p95_mm": 4.015,
+      "new_p95_mm": 0.64
+    },
+    {
+      "element": "FJ3343",
+      "name": "right sixth costal cartilage",
+      "raw_faces": 1546,
+      "faces": 1342,
+      "filled_faces": 0,
+      "old_p95_mm": 3.28,
+      "new_p95_mm": 0.565
+    },
+    {
+      "element": "FJ3344",
+      "name": "right sixth rib",
+      "raw_faces": 10246,
+      "faces": 7243,
+      "filled_faces": 0,
+      "old_p95_mm": 3.964,
+      "new_p95_mm": 0.632
+    },
+    {
+      "element": "FJ3345",
+      "name": "right seventh costal cartilage",
+      "raw_faces": 2450,
+      "faces": 1984,
+      "filled_faces": 0,
+      "old_p95_mm": 3.569,
+      "new_p95_mm": 0.622
+    },
+    {
+      "element": "FJ3346",
+      "name": "right seventh rib",
+      "raw_faces": 10032,
+      "faces": 7106,
+      "filled_faces": 0,
+      "old_p95_mm": 3.838,
+      "new_p95_mm": 0.638
+    },
+    {
+      "element": "FJ3347",
+      "name": "right eighth rib",
+      "raw_faces": 8336,
+      "faces": 5910,
+      "filled_faces": 0,
+      "old_p95_mm": 3.872,
+      "new_p95_mm": 0.64
+    },
+    {
+      "element": "FJ3348",
+      "name": "right ninth rib",
+      "raw_faces": 7576,
+      "faces": 5314,
+      "filled_faces": 0,
+      "old_p95_mm": 3.827,
+      "new_p95_mm": 0.632
+    },
+    {
+      "element": "FJ3362",
+      "name": "right clavicle",
+      "raw_faces": 1146,
+      "faces": 1116,
+      "filled_faces": 0,
+      "old_p95_mm": 2.829,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3369",
+      "name": "right inferior nasal concha",
+      "raw_faces": 714,
+      "faces": 658,
+      "filled_faces": 0,
+      "old_p95_mm": 1.956,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3371",
+      "name": "right lacrimal bone",
+      "raw_faces": 702,
+      "faces": 664,
+      "filled_faces": 0,
+      "old_p95_mm": 1.941,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3375",
+      "name": "right maxilla",
+      "raw_faces": 5324,
+      "faces": 4075,
+      "filled_faces": 0,
+      "old_p95_mm": 1.777,
+      "new_p95_mm": 0.578
+    },
+    {
+      "element": "FJ3378",
+      "name": "right nasal bone",
+      "raw_faces": 416,
+      "faces": 408,
+      "filled_faces": 0,
+      "old_p95_mm": 1.864,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3379",
+      "name": "right palatine bone",
+      "raw_faces": 1736,
+      "faces": 1584,
+      "filled_faces": 0,
+      "old_p95_mm": 1.886,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3380",
+      "name": "right parietal bone",
+      "raw_faces": 13002,
+      "faces": 7554,
+      "filled_faces": 0,
+      "old_p95_mm": 1.866,
+      "new_p95_mm": 0.655
+    },
+    {
+      "element": "FJ3384",
+      "name": "right scapula",
+      "raw_faces": 26172,
+      "faces": 17105,
+      "filled_faces": 0,
+      "old_p95_mm": 3.589,
+      "new_p95_mm": 0.629
+    },
+    {
+      "element": "FJ3386",
+      "name": "right temporal bone",
+      "raw_faces": 4928,
+      "faces": 3914,
+      "filled_faces": 0,
+      "old_p95_mm": 1.953,
+      "new_p95_mm": 0.599
+    },
+    {
+      "element": "FJ3392",
+      "name": "right cheek",
+      "raw_faces": 1556,
+      "faces": 1359,
+      "filled_faces": 0,
+      "old_p95_mm": 2.062,
+      "new_p95_mm": 0.42
+    },
+    {
+      "element": "FJ3393",
+      "name": "sacrum",
+      "raw_faces": 9922,
+      "faces": 9183,
+      "filled_faces": 0,
+      "old_p95_mm": 2.347,
+      "new_p95_mm": 0.516
+    },
+    {
+      "element": "FJ3394",
+      "name": "sphenoid bone",
+      "raw_faces": 8154,
+      "faces": 6264,
+      "filled_faces": 0,
+      "old_p95_mm": 1.981,
+      "new_p95_mm": 0.642
+    },
+    {
+      "element": "FJ3395",
+      "name": "vomer",
+      "raw_faces": 7218,
+      "faces": 3760,
+      "filled_faces": 0,
+      "old_p95_mm": 2.304,
+      "new_p95_mm": 0.42
+    }
+  ],
+  "latissimus": [
+    {
+      "side": "R",
+      "moved": 3677,
+      "max_mm": 12.0,
+      "rib_gap_median_before_mm": 50.677,
+      "rib_gap_median_after_mm": 40.381
+    },
+    {
+      "side": "L",
+      "moved": 3727,
+      "max_mm": 12.0,
+      "rib_gap_median_before_mm": 50.28,
+      "rib_gap_median_after_mm": 40.132
+    }
+  ],
+  "nerve_paths": [
+    {
+      "layer": "nerve",
+      "tube_count": 0,
+      "max_center_shift_mm": 0.0
+    },
+    {
+      "layer": "nerve_head_neck",
+      "tube_count": 78,
+      "max_center_shift_mm": 21.102,
+      "center_shift_p95_mm": 2.175
+    },
+    {
+      "layer": "nerve_trunk",
+      "tube_count": 92,
+      "max_center_shift_mm": 28.903,
+      "center_shift_p95_mm": 0.0
+    },
+    {
+      "layer": "nerve_upper",
+      "tube_count": 122,
+      "max_center_shift_mm": 22.112,
+      "center_shift_p95_mm": 7.17
+    },
+    {
+      "layer": "nerve_lower",
+      "tube_count": 70,
+      "max_center_shift_mm": 22.104,
+      "center_shift_p95_mm": 0.081
+    }
+  ],
+  "skin": {
+    "moved": 6996,
+    "max_mm": 78.297,
+    "self_pairs_before": 109,
+    "self_pairs_after": 108
+  },
+  "skin_regions": {
+    "hand_and_fingers": {
+      "before": {
+        "checked": 8108,
+        "outside": 3864,
+        "max_mm": 63.908
+      },
+      "after": {
+        "checked": 8108,
+        "outside": 862,
+        "max_mm": 16.866
+      }
+    },
+    "elbow": {
+      "before": {
+        "checked": 1716,
+        "outside": 321,
+        "max_mm": 17.99
+      },
+      "after": {
+        "checked": 1716,
+        "outside": 2,
+        "max_mm": 0.061
+      }
+    },
+    "knee": {
+      "before": {
+        "checked": 1638,
+        "outside": 352,
+        "max_mm": 24.4
+      },
+      "after": {
+        "checked": 1638,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    "heel": {
+      "before": {
+        "checked": 2114,
+        "outside": 426,
+        "max_mm": 34.774
+      },
+      "after": {
+        "checked": 2114,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    "pelvis": {
+      "before": {
+        "checked": 4574,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 4574,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    "ribs_chest": {
+      "before": {
+        "checked": 60192,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 60192,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    "clavicle": {
+      "before": {
+        "checked": 1137,
+        "outside": 214,
+        "max_mm": 11.645
+      },
+      "after": {
+        "checked": 1137,
+        "outside": 58,
+        "max_mm": 6.892
+      }
+    }
+  },
+  "residual_surface_repairs": [
+    {
+      "layer": "muscle_upper",
+      "added": 28,
+      "removed": 0
+    },
+    {
+      "layer": "muscle_arm_heads",
+      "added": 40,
+      "removed": 9
+    },
+    {
+      "layer": "muscle_shoulder_anterior",
+      "added": 5,
+      "removed": 0
+    },
+    {
+      "layer": "muscle_shoulder_posterior",
+      "added": 1229,
+      "removed": 317
+    },
+    {
+      "layer": "muscle_shoulder_linear",
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "layer": "nerve_head_neck",
+      "added": 206,
+      "removed": 66
+    },
+    {
+      "layer": "nerve_upper",
+      "added": 2466,
+      "removed": 841
+    }
+  ],
+  "clearance": [
+    {
+      "layer": "skeleton_axial",
+      "before": {
+        "checked": 43703,
+        "outside": 163,
+        "max_mm": 11.472
+      },
+      "after": {
+        "checked": 243639,
+        "outside": 173,
+        "max_mm": 6.892
+      }
+    },
+    {
+      "layer": "teeth",
+      "before": {
+        "checked": 20093,
+        "outside": 1533,
+        "max_mm": 3.951
+      },
+      "after": {
+        "checked": 20093,
+        "outside": 959,
+        "max_mm": 3.313
+      }
+    },
+    {
+      "layer": "cartilage",
+      "before": {
+        "checked": 29493,
+        "outside": 329,
+        "max_mm": 5.803
+      },
+      "after": {
+        "checked": 29493,
+        "outside": 32,
+        "max_mm": 2.245
+      }
+    },
+    {
+      "layer": "skeleton_upper",
+      "before": {
+        "checked": 4012,
+        "outside": 437,
+        "max_mm": 17.99
+      },
+      "after": {
+        "checked": 4012,
+        "outside": 2,
+        "max_mm": 0.061
+      }
+    },
+    {
+      "layer": "skeleton_hand",
+      "before": {
+        "checked": 8108,
+        "outside": 3864,
+        "max_mm": 63.908
+      },
+      "after": {
+        "checked": 8108,
+        "outside": 862,
+        "max_mm": 16.866
+      }
+    },
+    {
+      "layer": "skeleton_lower",
+      "before": {
+        "checked": 5016,
+        "outside": 756,
+        "max_mm": 28.636
+      },
+      "after": {
+        "checked": 5016,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "skeleton_foot",
+      "before": {
+        "checked": 10104,
+        "outside": 1207,
+        "max_mm": 36.057
+      },
+      "after": {
+        "checked": 10104,
+        "outside": 98,
+        "max_mm": 4.036
+      }
+    },
+    {
+      "layer": "muscle_trunk",
+      "before": {
+        "checked": 137082,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 137082,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_upper",
+      "before": {
+        "checked": 27076,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 27093,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_arm_heads",
+      "before": {
+        "checked": 24796,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 24819,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_lower",
+      "before": {
+        "checked": 63930,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 63930,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_face",
+      "before": {
+        "checked": 39922,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 39922,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_scalp",
+      "before": {
+        "checked": 22880,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 22880,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_neck_anterior",
+      "before": {
+        "checked": 40728,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 40728,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_neck_posterior",
+      "before": {
+        "checked": 13851,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 13851,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_shoulder_anterior",
+      "before": {
+        "checked": 12692,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 12695,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_shoulder_posterior",
+      "before": {
+        "checked": 28167,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 28822,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_neck_linear",
+      "before": {
+        "checked": 20140,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 20140,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_shoulder_linear",
+      "before": {
+        "checked": 20576,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 20576,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_trunk_deep",
+      "before": {
+        "checked": 19000,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 19000,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_pelvic_floor",
+      "before": {
+        "checked": 9225,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 9225,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "muscle_neck_deep",
+      "before": {
+        "checked": 4986,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 4986,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "artery",
+      "before": {
+        "checked": 70909,
+        "outside": 5320,
+        "max_mm": 60.751
+      },
+      "after": {
+        "checked": 70909,
+        "outside": 436,
+        "max_mm": 13.246
+      }
+    },
+    {
+      "layer": "vein",
+      "before": {
+        "checked": 73242,
+        "outside": 7253,
+        "max_mm": 59.644
+      },
+      "after": {
+        "checked": 73242,
+        "outside": 547,
+        "max_mm": 12.558
+      }
+    },
+    {
+      "layer": "occipital_artery",
+      "before": {
+        "checked": 5308,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 5308,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "occipital_vein",
+      "before": {
+        "checked": 3672,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 3672,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "superficial_temporal_artery",
+      "before": {
+        "checked": 5564,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 5564,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "superficial_temporal_vein",
+      "before": {
+        "checked": 5052,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 5052,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "posterior_auricular_artery",
+      "before": {
+        "checked": 1372,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 1372,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "posterior_auricular_vein",
+      "before": {
+        "checked": 1300,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 1300,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "suprascapular_artery",
+      "before": {
+        "checked": 2952,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 2952,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "suprascapular_vein",
+      "before": {
+        "checked": 1884,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 1884,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "thoracodorsal_artery",
+      "before": {
+        "checked": 1932,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 1932,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "thoracodorsal_vein",
+      "before": {
+        "checked": 2144,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 2144,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "posterior_circumflex_humeral_vein",
+      "before": {
+        "checked": 1400,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 1400,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "superior_gluteal_artery",
+      "before": {
+        "checked": 2584,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 2584,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "superior_gluteal_vein",
+      "before": {
+        "checked": 2560,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 2560,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "descending_genicular_vein",
+      "before": {
+        "checked": 2872,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 2872,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "nerve",
+      "before": {
+        "checked": 9267,
+        "outside": 0,
+        "max_mm": 0.0
+      },
+      "after": {
+        "checked": 9267,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "nerve_head_neck",
+      "before": {
+        "checked": 52700,
+        "outside": 3865,
+        "max_mm": 20.934
+      },
+      "after": {
+        "checked": 52803,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "nerve_trunk",
+      "before": {
+        "checked": 101496,
+        "outside": 2666,
+        "max_mm": 27.488
+      },
+      "after": {
+        "checked": 101496,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "nerve_upper",
+      "before": {
+        "checked": 48596,
+        "outside": 17413,
+        "max_mm": 64.356
+      },
+      "after": {
+        "checked": 49826,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    },
+    {
+      "layer": "nerve_lower",
+      "before": {
+        "checked": 129228,
+        "outside": 11653,
+        "max_mm": 31.544
+      },
+      "after": {
+        "checked": 129228,
+        "outside": 0,
+        "max_mm": 0.0
+      }
+    }
+  ],
+  "hand_contour_pass": {
+    "before": {
+      "checked": 8108,
+      "outside": 868,
+      "max_mm": 16.866
+    },
+    "after": {
+      "checked": 8108,
+      "outside": 862,
+      "max_mm": 16.866
+    },
+    "repairs": []
+  }
+}
