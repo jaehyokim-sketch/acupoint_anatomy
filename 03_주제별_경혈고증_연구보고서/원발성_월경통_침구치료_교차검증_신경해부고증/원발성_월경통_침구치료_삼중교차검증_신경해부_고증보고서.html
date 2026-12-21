@@ -1,0 +1,1682 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>원발성 월경통 침구치료 연구 『Beyond frequency』 삼중 교차검증 보고서 — 李世珍 침구임상변증 × 황룡상 문헌고증 × 경혈 신경해부(T10–L2/S2–S4 자궁 분절 · 천골전공 BL32 · 기충 ST30)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<style>
+:root {
+  --bg: #f7f8fa; --card: #ffffff; --text: #1d2433; --muted: #5b6577; --border: #dfe3ea;
+  --accent: #0b6e8a; --accent-soft: #e3f2f7; --warn: #a15c00; --warn-soft: #fff4e0;
+  --th: #eef2f6; --code: #f1f3f6;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12151b; --card: #1a1f27; --text: #e4e8ee; --muted: #9aa5b5; --border: #2d3440;
+    --accent: #5cc3df; --accent-soft: #15303a; --warn: #f0b45a; --warn-soft: #33270f;
+    --th: #222935; --code: #222935;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12151b; --card: #1a1f27; --text: #e4e8ee; --muted: #9aa5b5; --border: #2d3440;
+  --accent: #5cc3df; --accent-soft: #15303a; --warn: #f0b45a; --warn-soft: #33270f;
+  --th: #222935; --code: #222935;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Noto Sans KR", system-ui, sans-serif; line-height: 1.7; font-size: 16px; }
+main { max-width: 1080px; margin: 0 auto; padding: 32px 16px 80px; }
+article { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 32px clamp(16px, 4vw, 48px); }
+h1, h2, h3 { font-family: "Noto Serif KR", serif; line-height: 1.35; }
+h1 { font-size: 1.75rem; margin-top: 0; }
+h2 { font-size: 1.35rem; margin-top: 2.2em; padding-bottom: .3em; border-bottom: 2px solid var(--accent-soft); }
+h3 { font-size: 1.12rem; margin-top: 1.6em; color: var(--accent); }
+h4 { font-size: 1rem; margin-top: 1.4em; }
+a { color: var(--accent); }
+blockquote { margin: 1em 0; padding: .6em 1em; background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; color: var(--text); }
+.table-wrap { overflow-x: auto; margin: 1em 0; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+th, td { border: 1px solid var(--border); padding: 6px 10px; vertical-align: top; }
+th { background: var(--th); text-align: left; }
+code { font-family: "JetBrains Mono", monospace; background: var(--code); padding: .1em .35em; border-radius: 4px; font-size: .88em; }
+pre { background: var(--code); padding: 12px 14px; border-radius: 8px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+pre.mermaid { background: var(--card); text-align: center; }
+figure.diagram { margin: 1.5em 0; text-align: center; overflow-x: auto; }
+figure.diagram img { max-width: 100%; height: auto; background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 10px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); }
+figure.diagram-text img { image-rendering: -webkit-optimize-contrast; image-rendering: crisp-edges; }
+/* 반응형 이미지 및 뷰포트 최적화 */
+article img { max-width: 100%; height: auto; display: block; margin: 1.8em auto; border-radius: 8px; border: 1px solid var(--border); box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06); background: #ffffff; box-sizing: border-box; cursor: zoom-in; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+article img:hover { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); }
+p:has(> img) { text-align: center; margin: 1.5em 0; }
+.meta { color: var(--muted); font-size: .85rem; margin-top: 24px; }
+.katex-display { overflow-x: auto; overflow-y: hidden; }
+/* 라이트박스 확대 모달 */
+.lightbox-modal { display: none; position: fixed; z-index: 99999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.88); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); justify-content: center; align-items: center; cursor: zoom-out; padding: 24px; box-sizing: border-box; }
+.lightbox-modal.active { display: flex; }
+.lightbox-modal img { max-width: 95vw; max-height: 92vh; object-fit: contain; margin: 0; border: none; border-radius: 6px; box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6); cursor: default; }
+.lightbox-close { position: absolute; top: 18px; right: 26px; color: #ffffff; font-size: 34px; font-weight: 300; cursor: pointer; user-select: none; line-height: 1; transition: color 0.2s; }
+.lightbox-close:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1 id="beyond-frequency-t10l2s2s4-bl32-st30">원발성 월경통 침구치료 연구 『Beyond frequency』 삼중 교차검증 보고서 — 李世珍 침구임상변증 × 황룡상 문헌고증 × 경혈 신경해부(T10–L2/S2–S4 자궁 분절 · 천골전공 BL32 · 기충 ST30)</h1>
+<blockquote>
+<p><strong>프레임워크</strong>: [경혈해부] Acupoint Anatomy Framework v2.7 (Tier 3, Rank 0~7) · <strong>ARI</strong>: v3.0 (잠정 가중치 0.40/0.35/0.25, 이중 채점·등가중치 민감도)
+<strong>대상 연구</strong>: <em>Beyond frequency: Disentangling acupoint usage and analgesic efficacy in primary dysmenorrhea using network science and explainable machine learning</em>, <em>Complementary Therapies in Medicine</em>, Vol. 104, Article 103520, 2027
+<strong>대상 경혈(16혈)</strong>: 핵심 심층 축 BL32 차료(次髎) · ST30 기충(氣衝) / 분절 비교 축 BL23·BL25·BL27·BL28 · BL18·BL20 · CV4·CV3·CV6·ST29 · SP6·SP8·ST36·BL62
+<strong>해부 온톨로지</strong>: FMA(Foundational Model of Anatomy) 5.1.0 — FMA 경혈 해부 온톨로지 매핑 레지스트리 (S2 신경 뒷가지 FMA:8843, 엉치신경얼기 FMA:5909, 외장골동맥 FMA:18805, 대퇴동맥 FMA:70248, 장골서혜신경 FMA:16483, 음부대퇴신경 FMA:16484, 정강신경 FMA:19035 등)
+<strong>근거 DB</strong>: 4대 원전 정제 코퍼스(《中国针灸穴位通鉴》·《中国针灸证治通鉴》·《针灸腧穴通考》·《中国针灸经络通鉴》) · 통합 생의학 마스터 DB v3.0(Layer A) · Layer B 4계층 참조 등록부 v1.0(43건) · 문헌별 자침 깊이 DB · 경혈학 공통교재/김재효 교재 해부구조 데이터셋
+<strong>교차 영역</strong>: [침구임상변증] 李世珍 『침구임상변증론치』·『常用腧穴臨床發揮』 / [황룡상 문헌고증] 공개답변 모드 / [경혈해부] 본 보고서 신규 4절
+<strong>작성일</strong>: 2026-12-21 · <strong>작성 기관</strong>: 원광대학교 한의과대학 경혈학교실 (Wonkwang University College of Korean Medicine · Department of Meridian &amp; Acupoint)</p>
+</blockquote>
+<hr>
+<figure class="diagram diagram-mermaid"><img src="data:image/png;base64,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" alt="Mermaid 다이어그램" loading="lazy"></figure>
+<hr>
+<h2 id="0">0. 핵심 판정 요약 (삼중 교차검증 총괄)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>판정</th>
+<th>[침구임상변증]</th>
+<th>[황룡상 문헌고증]</th>
+<th>[경혈해부] (신규)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>연구 결론은 방향상 타당하다</strong> — 빈도·중심성은 효능이 아니다</td>
+<td>지지(선혈정전, 6례에 7혈만 사용)</td>
+<td>지지(체간부는 부위 의존, 통증으로 특이성을 검정하기는 부적합)</td>
+<td>지지. 중심성 상위혈 CV4·SP6의 실체 판명 신뢰도(ARI-Core)는 C~B로 평범하다. 중심성은 해부 실체의 강도와 무관하다.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>혈 단위 효과크기는 구성 타당도에 결함이 있다</strong></td>
+<td>SP6 보사 4극성</td>
+<td>"五位一体" 원칙</td>
+<td>같은 차료라도 피하 6.9mm 자침과 69.0mm 천골전공 자침은 <strong>도달 구조(Layer 1 대 Layer 5)와 분절(S2 뒷가지 대 S2 앞가지·골반내장신경)이 다른 처치</strong>다.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>요천 배수혈 &gt; 흉추 배수혈 결과는 분절로 설명되지 않는다</strong></td>
+<td>李氏 통경 처방에 BL25·BL18·BL20 없음</td>
+<td>체간부 부위 의존 원칙과 형식상 같은 방향</td>
+<td><strong>상충</strong>. 요천군에서 자궁 분절과 맞는 혈은 BL23(L1–L2)·BL28(S2) 2개뿐이다. BL25(L3–L5)·BL27(L4–S1)은 자궁 구심 분절의 공백에 있다. 흉추군의 BL20(T11)은 오히려 정합한다. B-Check 4/12, 가설(상충).</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>BL32 심자는 해부학적으로 천골신경 표적이 될 수 있다</strong></td>
+<td>李氏는 요천부로 방사하는 통경에만 조건부로 사용</td>
+<td>八髎 심자와 천골신경 자극이 비교 가능하다는 고증</td>
+<td>《黄帝明堂经》 "刺入三寸"(69.0mm)은 B1 추정으로 제2 천골전공을 넘어 골반면에 닿는 깊이다. 현대 표준 18.4~34.5mm는 S2 뒷가지 층에 머문다. B-Check 7/12(가설).</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>ST30 고효과는 임상 권고로 옮길 수 없다</strong></td>
+<td>86혈 밖이라 판정 불가</td>
+<td>맥동혈, 금자·금구 목록, 阑门과 혼동된 이력</td>
+<td>Layer A 0편(게이트 2, H). 문헌별 자침 깊이 DB에 금침 '0'이 2건 있다(SI 0 ⚠). 두 교재가 '대퇴동맥'으로 적었으나 정위 높이의 심부 동맥은 외장골동맥에서 대퇴동맥으로 넘어가는 부위다. 대퇴신경은 두 교재 모두 누락했다.</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>S1 호문쿨루스 SHAP 변수는 기전 증거가 아니다</strong></td>
+<td>—</td>
+<td>코퍼스에 없음</td>
+<td>'1/10 lateral'·'Most superior, medial'은 신체 부위 변수(Leg_hip·Back)를 피질 좌표로 다시 부호화한 것이다(공선성). 호문쿨루스는 통합 DB 0편이고 Layer B에도 등재 근거가 없다 → <strong>판정 불가(가설)</strong>.</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>원발성 월경통 병태생리(프로스타글란딘·허혈)</strong></td>
+<td>—</td>
+<td>코퍼스에 없음</td>
+<td>통합 DB에 자궁 PG 병태생리 문헌은 등재되지 않았다. 전침의 PD 동물모델 기전 3편(papers.id 2041·2321·2322)과 인체 RCT 1편(papers.id 2036)만 있다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>ARI v3.0 핵심 4혈 프로파일(4.5절)</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>경혈</th>
+<th>표준 표기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BL32 차료</td>
+<td><code>ARI v3.0 \| ARI-Core 75.0 ± 1.25 (B) \| ⚠ 안전주의 \| SI 25 \| 잠정 가중치 0.40/0.35/0.25 \| 민감도(등가중치): 71.9 (B, 등급 불변)</code></td>
+</tr>
+<tr>
+<td>ST30 기충</td>
+<td><code>ARI v3.0 \| ARI-Core 55.0 ± 1.25 (C·H) \| ⚠ 안전주의 \| SI 0 \| 잠정 가중치 0.40/0.35/0.25 \| 민감도(등가중치): 51.0 (D, 가중치 민감)</code></td>
+</tr>
+<tr>
+<td>CV4 관원</td>
+<td><code>ARI v3.0 \| ARI-Core 68.75 ± 0 (C) \| ⚠ 안전주의 \| SI 25 \| 잠정 가중치 0.40/0.35/0.25 \| 민감도(등가중치): 68.8 (C, 등급 불변)</code></td>
+</tr>
+<tr>
+<td>SP6 삼음교</td>
+<td><code>ARI v3.0 \| ARI-Core 73.75 ± 1.25 (B) \| SI 50 \| 잠정 가중치 0.40/0.35/0.25 \| 민감도(등가중치): 74.0 (B, 등급 불변)</code></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>ARI-Core는 "해부 실체 판명 신뢰도"이고 <strong>진통 효능 점수가 아니다.</strong> 연구의 효과크기와 직접 비교하지 않는다.</p>
+</blockquote>
+<hr>
+<h2 id="1">1. 검증 대상 연구 개요 및 입력 신뢰도</h2>
+<h3 id="11-notebooklm-pdf">1.1 연구 개요 (NotebookLM 추출값, 원문 PDF와 직접 대조하지 않음)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>설계</td>
+<td>121개 RCT 보고서(1987–2023)를 이차 분석했다. 원천 SR은 3편이다. Ref13(Chen 2024, <em>Front Med</em> 11:1453609)과 Ref14(Woo 2018, <em>Medicine</em> 97:e11007)는 확인했고 Ref15는 확인하지 못했다.</td>
+</tr>
+<tr>
+<td>표본</td>
+<td>전문 확보 113편 가운데 표본수를 보고한 87편, 총 8,130명</td>
+</tr>
+<tr>
+<td>네트워크</td>
+<td>처방 112개(단일혈 처방 38개는 연결선 없음), 64혈·446 edges</td>
+</tr>
+<tr>
+<td>효과크기</td>
+<td>108개 비교에서 d_ppc2를 구했다. 처방 안의 모든 혈에 같은 값을 주고 혈별로 평균했다. 저자 스스로 이 값이 혈 고유의 효과가 아니라고 밝혔다.</td>
+</tr>
+<tr>
+<td>양식</td>
+<td>침 48, 뜸 35, 전침 21, 지압 4 (Kruskal–Wallis H=6.10, p=0.107)</td>
+</tr>
+<tr>
+<td>사용 빈도</td>
+<td>SP6 51, CV4 38, BL32 20, SP8 18, ST36 17</td>
+</tr>
+<tr>
+<td>중심성</td>
+<td>Degree: CV4 0.71, CV6 0.56, SP6 0.54 / Eigenvector: SP6 0.484, CV4 0.462 / Betweenness: CV4 0.426, SP6 0.411, GV4 0.281, BL32 0.131</td>
+</tr>
+<tr>
+<td>중심성–효과</td>
+<td>63혈, Pearson r=−0.14(p=0.291), Spearman ρ=−0.22(p=0.084)</td>
+</tr>
+<tr>
+<td>배수혈</td>
+<td>BL23·BL25·BL27·BL28은 효과 중앙값 초과, BL18·BL20은 중앙값 이하</td>
+</tr>
+<tr>
+<td>ML</td>
+<td>M1 ExtraTrees F1 0.720±0.030 / M2 ExtraTrees F1 0.753±0.005</td>
+</tr>
+<tr>
+<td>SHAP (M2)</td>
+<td>양(+): GV, Leg_hip, 1/10 lateral, Back, Back_llev, Front_lowabd_med, BL / 음(−): Activate blood, Regulate qi, Back_tlev_lat, CV, Front, Warm the meridian</td>
+</tr>
+<tr>
+<td>연구 수준 CV</td>
+<td>macro-F1: 중심성 미포함 0.582±0.164, 기준선 0.356, 중심성 포함 0.524±0.111</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="12">1.2 입력 신뢰도 경고</h3>
+<ul>
+<li>위 수치는 모두 NotebookLM이 추출한 <strong>미검증 입력</strong>이다. 최종 확인은 원문 PDF로 해야 한다.</li>
+<li>SHAP 변수 '1/10 lateral'·'Most superior, medial'의 정의(체성감각피질 표상 좌표로 부호화했다는 해석)도 추출문을 근거로 한 것이며, 원 논문의 변수 정의표와 대조하지 않았다.</li>
+<li>혈 간 비독립성 때문에 혈 수준 F1 0.753은 과대평가됐을 수 있다. 연구 수준 CV에서 중심성을 넣자 성능이 떨어진 점은 결론 A와 같은 방향이다(검증자 의견).</li>
+</ul>
+<hr>
+<h2 id="2">2. [침구임상변증] 李世珍 『침구임상변증론치』·『常用腧穴臨床發揮』 교차 검증</h2>
+<blockquote>
+<p>표기 규칙: 처방은 <code>(혈, 보사/수기, 좌우)</code> 쌍으로 적는다. 원서가 좌우를 정하지 않았으면 "좌우 미지정", 임맥혈은 "정중 단혈", 아시혈은 "압통처"로 적는다. 출전은 <code>각론 L행(p.N)</code>·<code>총론 n-(m) L행(p.N)</code>·<code>상용수혈 p.N(L행)</code> 형식으로 붙인다. <code>[원문]</code>은 번역 원고의 해당 행 그대로이며, 공개본에서는 판정에 꼭 필요한 짧은 구절만 인용했다.</p>
+</blockquote>
+<h3 id="21">2.1 각론 「통경」 편의 범위와 시점 원칙</h3>
+<ul>
+<li>범위: 각론 L9590~L9841(p.418~428). 6개 증형, 병안 6례, 결어, 기타로 구성된다.</li>
+<li>변증 [원문] (각론 L9606, p.419): "월경 전·월경 중에 아픈 것은 대개 실증이고, 월경 후에 아픈 것은 허증이다."</li>
+<li>시기 [원문] (각론 L9608, p.419): "실증이면 월경 5~10일 전부터 2~3회 침 치료하는 것이 좋고, 허로 인한 통경이면 월경 후 3~5일부터 3~5회 침 치료하는 것이 좋다."</li>
+</ul>
+<h3 id="22">2.2 증형별 李氏 처방</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>증형</th>
+<th>치칙</th>
+<th>李氏 처방</th>
+<th>출전</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>기체혈어</td>
+<td>이기활혈·거어지통</td>
+<td>(귀래 ST29, 瀉, 좌우 미지정) · (아시혈, 瀉, 압통처). 기체 편중 +(기해 CV6, 瀉, 정중 단혈) 또는 (태충 LR3, 瀉, 좌우 미지정). 혈어 편중 +(삼음교 SP6, 瀉, 좌우 미지정) 또는 (혈해 SP10, 瀉, 좌우 미지정)</td>
+<td>각론 L9614·L9616(p.419)</td>
+</tr>
+<tr>
+<td>기체겸혈열</td>
+<td>행기산체·양혈거어</td>
+<td>(간사 PC5, 瀉, 좌우 미지정) · (삼음교 SP6, 瀉+투천량, 좌우 미지정) · (귀래 ST29 또는 수도 ST28 또는 아시혈, 瀉, 좌우 미지정/압통처)</td>
+<td>각론 L9618(p.419)</td>
+</tr>
+<tr>
+<td>한습응어</td>
+<td>온화한습·통경행혈</td>
+<td>(귀래 ST29 또는 수도 ST28, 瀉+灸, 좌우 미지정) · (아시혈, 瀉+灸, 압통처) · (삼음교 SP6, 瀉, 좌우 미지정). 대체: (기해 CV6, 瀉+灸, 정중 단혈) · (수도 ST28, 瀉+灸, 좌우 미지정) · (삼음교 SP6, 瀉, 좌우 미지정)</td>
+<td>각론 L9626·L9628(p.420)</td>
+</tr>
+<tr>
+<td>한습응어 중 신양허</td>
+<td>온양난궁지통</td>
+<td>(관원 CV4, 艾灸, 정중 단혈) · (귀래 ST29 또는 수도 ST28, 艾灸, 좌우 미지정) · (신수 BL23, 艾灸, 좌우 미지정)</td>
+<td>각론 L9630(p.420)</td>
+</tr>
+<tr>
+<td>기혈허약</td>
+<td>보익기혈</td>
+<td>(합곡 LI4, 補, 좌우 미지정) · (삼음교 SP6, 補, 좌우 미지정) · (귀래 ST29 또는 아시혈, 瀉). 비위허 겸 +(족삼리 ST36, 先少瀉後多補, 좌우 미지정)</td>
+<td>각론 L9636·L9638·L9642(p.420)</td>
+</tr>
+<tr>
+<td>혈허기체</td>
+<td>양혈행기</td>
+<td>(삼음교 SP6 또는 혈해 SP10, 補, 좌우 미지정) · (기해 CV6 또는 태충 LR3, 瀉)</td>
+<td>각론 L9650(p.420)·L9654(p.421)</td>
+</tr>
+<tr>
+<td>습열조체</td>
+<td>청열제습·화어지통</td>
+<td>(음릉천 SP9, 瀉+투천량, 좌우 미지정) · (삼음교 SP6, 瀉, 좌우 미지정) · (귀래 ST29 또는 아시혈, 瀉). 또는 (중극 CV3, 瀉, 정중 단혈) 배합</td>
+<td>각론 L9664·L9666(p.421)</td>
+</tr>
+<tr>
+<td>간신휴허</td>
+<td>보익간신</td>
+<td>(복류 KI7, 補, 좌우 미지정). 요천통 +(신수 BL23, 補), 아랫배 양측 통증 +(귀래 또는 태충, 瀉), 양 옆구리 통증 +(간사, 瀉), 정혈 부족 +(삼음교, 補)</td>
+<td>각론 L9674·L9676(p.421)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>환부 보법 금지 [원문] (각론 L9644, p.420): "이 증형의 통경에서는 환부 취혈에 보법을 쓰면 안 된다." 혈허기체형도 같은 취지다(각론 L9658, p.421).</li>
+</ul>
+<h3 id="23-6">2.3 병안 6례와 결어</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>병례</th>
+<th>증형</th>
+<th>처방(혈, 보사, 좌우)</th>
+<th>시점</th>
+<th>출전</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>기체혈어</td>
+<td>(간사, 瀉, 좌우 미지정) · (삼음교, 瀉, 좌우 미지정)</td>
+<td>매 월경 6일 전 2회</td>
+<td>각론 L9680(p.421)·L9692~L9696(p.422)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>기체혈어</td>
+<td>(간사, 瀉) · (삼음교, 瀉) · (귀래, 瀉) — 좌우 미지정</td>
+<td>매 월경 4일 전 2회</td>
+<td>각론 L9714(p.422)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>기혈휴허</td>
+<td>1~4진 (합곡, 補) · (삼음교, 補) → 5~7진 + (귀래, 瀉)</td>
+<td>월경 5일 뒤부터</td>
+<td>각론 L9736(p.423)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>한습응어</td>
+<td>(귀래, 瀉+침상구) · (아시혈, 瀉+침상구, 압통처) · (삼음교, 瀉)</td>
+<td>월경 전 3회씩</td>
+<td>각론 L9760(p.424)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>습열조체</td>
+<td>(음릉천, 瀉+투천량) · (태충, 瀉) · (삼음교, 瀉)</td>
+<td>월경 7일 전부터</td>
+<td>각론 L9782·L9784(p.425)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>한습응어</td>
+<td>(귀래, 瀉+침상구) · (기해, 瀉+침상구, 정중 단혈) · (삼음교, 瀉)</td>
+<td>월경 10일 전부터</td>
+<td>각론 L9804(p.426)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>결어 [원문] (각론 L9824, p.426): "삼음교·귀래·간사(間使)·합곡(合谷)·음릉천·태충·기해 등 7개 수혈만 썼으며"</li>
+<li>저본 내부 불일치: 병례 3 본문은 "5~7진"(L9736), 결어는 "3~7진"(L9818)이다. 원서 그대로 두고 보고만 한다.</li>
+<li>총론 핵심 공리: 심시도세(총론 2-(7) L326, p.27), 보사가 뒤바뀌면 병이 깊어진다(총론 2-(8) L342, p.28), 같은 수혈도 보사에 따라 상반된 두 병증을 치료한다(총론 2-(8) L344, p.28), 환부 취혈은 보사량을 적게(총론 2-(8) L350, p.28), 선혈정전(총론 2-(9) L360, p.29).</li>
+</ul>
+<h3 id="24-86">2.4 연구 주요 혈 × 『常用腧穴臨床發揮』 86혈 대조</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>혈</th>
+<th>연구 지표</th>
+<th>李氏 극성</th>
+<th>〔효능〕 요지</th>
+<th>출전</th>
+<th>관찰</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP6 삼음교</td>
+<td>빈도 51, EV 1위, 효과 중앙값 이하</td>
+<td>兩用</td>
+<td>補=건비섭혈·보혈양음 / 瀉=활혈거어·소간 / 瀉+투천량=양혈 / 先瀉後補=거어생신</td>
+<td>상용수혈 p.267(L6632~L6638)</td>
+<td>효능 방향이 네 갈래다. 혈 단위 평균은 상반 효과를 상쇄할 수 있다.</td>
+</tr>
+<tr>
+<td>SP6 적응성</td>
+<td>—</td>
+<td>—</td>
+<td>만성병에 오래 찌르면 효과가 차츰 떨어진다는 경고</td>
+<td>상용수혈(L7020)</td>
+<td>고빈도 혈의 효과 희석 가설(검증자 해석)</td>
+</tr>
+<tr>
+<td>CV4 관원</td>
+<td>빈도 38, Degree·Betweenness 1위</td>
+<td>補專</td>
+<td>補=신양 보·비양 온 / 灸=하원·포궁 온 / 국소 瀉=통경행혈</td>
+<td>상용수혈 p.780(L19900)·p.781(L19906)</td>
+<td>李氏 통경 각론에서는 신양허 灸 1회 용례뿐이다(L9630).</td>
+</tr>
+<tr>
+<td>BL32 차료</td>
+<td>빈도 20, Betweenness 0.131</td>
+<td>兩用</td>
+<td>瀉=행혈산체. 월경통이 허리·천골로 이어지는 경우에 쓴다</td>
+<td>상용수혈(L12376)·p.485(L12424)</td>
+<td>조건부 사용. 각론 통경 본문 처방에는 없다.</td>
+</tr>
+<tr>
+<td>ST36 족삼리</td>
+<td>빈도 17</td>
+<td>兩用</td>
+<td>補=건비양위·보중익기 / 瀉=화위통장</td>
+<td>상용수혈 p.180(L4402)·p.181(L4406)</td>
+<td>비위허 겸증 가감혈(L9642)</td>
+</tr>
+<tr>
+<td>CV6 기해</td>
+<td>Degree 2위</td>
+<td>兩用</td>
+<td>補=원기 배보 / 瀉=행기산체</td>
+<td>상용수혈 p.798(L20353·L20355)</td>
+<td>통경에서는 瀉·瀉+灸만 쓴다.</td>
+</tr>
+<tr>
+<td>CV3 중극</td>
+<td>EV 0.234</td>
+<td>兩用</td>
+<td>瀉=통경활혈, 灸 배합=온경산결</td>
+<td>상용수혈 p.764(L19471)</td>
+<td>습열조체 대체 처방</td>
+</tr>
+<tr>
+<td>ST29 귀래</td>
+<td>상위 지표 아님</td>
+<td>兩用</td>
+<td>瀉=활혈산체, 灸 배합=온경산한. 허증 경후 통경에는 補 금지</td>
+<td>상용수혈 p.171(L4151)·p.172(L4177)</td>
+<td><strong>李氏 핵심 환부혈</strong>이 연구 상위 지표에 없다.</td>
+</tr>
+<tr>
+<td>BL23 신수</td>
+<td>중앙값 초과</td>
+<td>補專</td>
+<td>補=보신익정 / 補+灸=신양 온보</td>
+<td>상용수혈 p.459(L11723·L11725)</td>
+<td>신양허 灸·간신휴허 補</td>
+</tr>
+<tr>
+<td>BL18 간수 / BL20 비수 / BL25 대장수</td>
+<td>중앙값 이하 / 이하 / 초과</td>
+<td>兩用 / 補專 / 兩用</td>
+<td>소간해울 / 보비익기 / 통장도체</td>
+<td>상용수혈 p.432 / p.441 / p.473</td>
+<td>세 혈 모두 李氏 통경 처방에 없다.</td>
+</tr>
+<tr>
+<td>PC5 간사</td>
+<td>연구 상위 아님</td>
+<td>瀉專</td>
+<td>이기해울</td>
+<td>상용수혈 p.573(L14586)</td>
+<td>李氏 병례 1·2의 핵심혈</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="25-86">2.5 86혈 밖의 혈 — 李氏 혈성을 지어내지 않음</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>혈</th>
+<th>연구 내 위치</th>
+<th>처리</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP8 지기</td>
+<td>빈도 4위</td>
+<td>86혈 밖. 각론 통경 처방에 없다.</td>
+</tr>
+<tr>
+<td>BL27 소장수</td>
+<td>중앙값 초과</td>
+<td>86혈 밖</td>
+</tr>
+<tr>
+<td>BL28 방광수</td>
+<td>중앙값 초과</td>
+<td>86혈 밖(각론 쓰임 補6·瀉3, 통경 편에는 없음)</td>
+</tr>
+<tr>
+<td>BL62 신맥</td>
+<td>효과 최고군</td>
+<td>86혈 밖(각론 쓰임 補1)</td>
+</tr>
+<tr>
+<td>ST30 기충</td>
+<td>효과 최고군</td>
+<td>86혈 밖</td>
+</tr>
+</tbody>
+</table></div>
+<p>→ 연구에서 효과크기가 가장 높은 BL62·ST30과 빈도 4위인 SP8은 모두 李氏 상용수혈 체계 밖에 있다. 이 혈들은 3절(문헌)과 4절(해부)로만 평가한다.</p>
+<h3 id="26-2008">2.6 『中医痛经诊疗指南』(2008)·증치통감 대조</h3>
+<ul>
+<li>李氏 변증 추론 엔진이 내놓은 지침 기본방은 간울기체 CV6·LR3·SP6, 한습응체 CV3·ST28·SP8, 간신휴손 간수·신수·관원·족삼리·조해였고, 애구는 관원·중극·기해·삼음교였다.</li>
+<li>李氏 처방과의 중첩도는 기체혈어 52%(지침·증치통감 통합 후 80%), 한습응어 75%(84%)였다.</li>
+<li>해석: SP8·CV3·CV4·ST28은 지침과 교재 층에서 비중이 크다. 따라서 RCT 처방 네트워크의 중심성은 지침·교재 관행을 반영했을 가능성이 높다. 연구 저자의 해석을 독립적으로 지지한다.</li>
+<li>엔진 한계: 병명 없이 자유서술로 넣으면 기혈허약 증례가 '현훈'으로 잘못 변병됐다(공리 A3, 먼저 변병).</li>
+</ul>
+<hr>
+<h2 id="3-8">3. [황룡상 문헌고증] 8대 핵심 경혈 문헌 층차·명실 고증 및 학술사 비평</h2>
+<blockquote>
+<p><strong>공개답변 모드 표기 규칙</strong>: <code>[고전 원문]</code>은 저작권이 소멸한 고전 원전의 문장이며, 4대 원전 정제 코퍼스에서 글자를 대조했다. 황룡상 교수의 현대 저작(2001·2011·2016·2022·2024)은 <strong>원문을 옮기지 않고 고증 결론을 독자적인 한국어 문장으로 다시 서술</strong>했다(<code>[고증 해설]</code>). 따옴표 안의 중국어는 교수의 개념어(단어·구) 수준에 한한다.</p>
+</blockquote>
+<h3 id="31">3.1 혈별 층차·명실 고증</h3>
+<h4 id="1-sp6">(1) 三阴交 SP6 — 정위와 주치가 모두 바뀐 혈</h4>
+<ul>
+<li>[고전 원문] 《黄帝明堂经》: "三阴交，在内踝上八寸胻骨下陷者中。足太阴、厥阴之会。"</li>
+<li>[고전 원문] 《千金要方》 卷四·《千金翼方》: "女人漏下赤白及血，灸足太阴五十壮，穴在内踝上三寸。"</li>
+<li>[고증 해설] 황룡상·황유민 편저 《针灸腧穴通考》(상)(2011)은 혈명은 고금이 같지만 오늘날의 삼음교는 《黄帝明堂经》의 삼음교와 위치·주치가 다른 혈이라고 판정했다. 《明堂》의 삼음교는 내과 8촌에 있고 주치는 하지 국소 병증이었다. 내과 3촌의 '足太阴' 경맥혈이 지닌 부인과 용례가 당대 이후 삼음교라는 이름 아래 합쳐졌다. 또 '三阴'을 족삼음으로 오해해 맥기 소발을 '족태음·궐음·소음의 회'로 고친 후대 개변도 지적했다. 황룡상 《中国针灸学术史大纲》(2001)은 삼음교가 임상 사용 빈도 2위의 혈이 되었지만 그 많은 주치를 엄격히 검증한 연구는 없다는 의문을 제기했다.</li>
+<li>관련 논문: 黄龙祥, 〈“足太阴”穴与三阴交〉, 《中医杂志》, 1994.</li>
+<li><strong>층차 판정</strong>: 오늘날 부인과 상용혈로서의 삼음교는 《千金》 층 이후의 산물이다. 연구가 보고한 "SP6 빈도 1위·효과 중앙값 이하"는 이 의문 제기와 같은 방향이다.</li>
+</ul>
+<h4 id="2-cv4">(2) 关元 CV4</h4>
+<ul>
+<li>[고전 원문] 《黄帝明堂经》: "关元，小肠募也，一名次门，在脐下三寸，足三阴、任脉之会。"</li>
+<li>[고전 원문] 《灵枢·寒热病》: "三结交者，阳明、太阴也，脐下三寸关元也。"</li>
+<li>[고증 해설] 岗卫娟·黄龙祥, 〈现行《玉龙歌》中关元穴之误辨析〉, 《针刺研究》, 2009(통합 DB papers.id 1555)는 현행 《玉龙歌》의 '关元'이 경외기혈 阑门을 자형이 비슷해 잘못 옮긴 것임을 밝혔다. 가부(歌賦)의 관원 조문을 근거로 쓸 때 주의해야 한다.</li>
+</ul>
+<h4 id="3-bl32">(3) 次髎 BL32 — 八髎 심자와 골공(骨空)</h4>
+<ul>
+<li>[고전 원문] 《黄帝明堂经》 정위: "在第二空夹脊陷者中。"</li>
+<li>[고전 원문] 《黄帝明堂经》 자법: "刺入三寸，留七呼，灸三壮。"</li>
+<li>[고전 원문] 《针灸甲乙经》 卷九: "腰痛怏怏不可以俯仰，腰以下至足不仁，入脊腰背寒，次窌主之。先取缺盆，后取尾骶与八窌。"</li>
+<li>[고전 원문] 《针灸甲乙经》 卷十二: "女子赤白沥，心下积胀，次窌主之。"</li>
+<li>[고증 해설] 황룡상 《经脉理论还原与重构大纲》(2016)은 고전 침구의 八髎 자법이 현대 서양의학의 천골신경 자극·천골전공 차단과 천자 경로·표적·특이 적응증·효과 판정 지표가 모두 겹치는 드문 비교 사례라고 보았다. 같은 책 각주는 《黄帝明堂经》에 실린 八髎의 자침 깊이가 모두 2촌에 이르거나 넘고, 이는 책 전체에서 가장 깊은 12혈 가운데 4혈로 천골전공에 닿는 깊이라고 정리했다. 《新古典针灸学大纲》(2022)은 고전 침구가 천골후공에서 천골전공으로 천골신경을 찌르는 방법을 일찍 알았고, 정리된 적응증도 현재의 천골신경 자극보다 넓다고 평가했다.</li>
+<li>현대 문헌 재인용: 《针灸腧穴通考》(상) 上髎 「相关穴及刺激点」은 현대 통증·신경차단 도보에서 천골전공 차단이 원발성 월경통에 효과가 있다는 임상 주장을 재인용했다. 이는 황룡상 자신의 고증이 아니라 현대 신경차단 문헌의 주장이며, 기전 해석은 4.2절([경혈해부])에서 다룬다.</li>
+<li><strong>층차 판정</strong>: 《甲乙》 층에서 차료의 주치는 요천부 냉통·하지 마비와 '女子赤白沥'(대하)이다. '痛经'은 현대 교재 층에서 추가된 적응증이다. 차료 자체의 고전 깊이는 3촌(69.0mm)으로, "八髎 2촌 이상"이라는 고증 요약보다 더 깊다(4.2절).</li>
+</ul>
+<h4 id="4-sp8">(4) 地机 SP8 — 주치 혼입 층차</h4>
+<ul>
+<li>[고전 원문] 《黄帝明堂经》: "地机，一名脾舍，足太阴郄，别走上一寸一空，在膝下五寸。"</li>
+<li>[고증 해설] 《针灸腧穴通考》(상)은 송대 王惟一의 《铜人腧穴针灸图经》이 음릉천 주치를 지기 아래에 잘못 옮겨 적었고, 송 이후 현대 교재까지 그 오류를 이어받았다고 고증했다. 관련 논문: 黄龙祥, 〈《铜人腧穴针灸图经》的错误及其对后世针灸学的影响〉, 《中医杂志》, 1987; 黄龙祥·赵京生·吴中朝, 〈2006年版国家标准《腧穴名称与定位》编制说明〉, 《中国针灸》, 2009.</li>
+<li><strong>판정</strong>: 빈도 4위인 SP8의 부인과 용도에는 송대 주치 오초 층차가 끼어 있다. 인과관계로 단정하지는 않는다.</li>
+</ul>
+<h4 id="5-bl62">(5) 申脉 BL62 — 부인과 적응증 없음</h4>
+<ul>
+<li>[고전 원문] 《黄帝明堂经》: "申脉，阳𫏋所生也，在足外踝下陷者中，容爪甲。"</li>
+<li>[고증 해설] 《针灸腧穴通考》(상)은 신맥을 양교맥이 생겨나는 혈로 보아 양교맥 귀속에 근거가 충분하다고 했으며, 적응증을 두부 병증·전간·요퇴통으로 정리했다. 《太平圣惠方》의 '阳𫏋'는 외과 앞 1촌의 다른 혈로, 주치에 부인 혈기가 있으나 신맥과는 별개라고 구분했다.</li>
+<li><strong>판정</strong>: 신맥의 고전 적응증에 월경통은 없다. 연구의 BL62 최고 효과크기는 소수 시험의 극단값이거나 함께 쓴 혈의 효과가 옮겨 붙은 것일 가능성이 높다.</li>
+</ul>
+<h4 id="6-st30">(6) 气冲 ST30 — 맥동혈, 금자·금구 혈</h4>
+<ul>
+<li>[고전 원문] 《黄帝明堂经》 정위: "气冲，在归来下，鼠鼷上一寸，动脉应手，足阳明脉气所发。"</li>
+<li>[고전 원문] 《黄帝明堂经》 자법: "刺入三分，留七呼，灸三壮，灸之不幸，使人不得息。"</li>
+<li>[고전 원문] 《针灸甲乙经》 卷十二: "妇人无子及少腹痛，刺气冲主之。"</li>
+<li>[고전 원문] 《中国针灸证治通鉴》 내과 腹痛 편 수록 조문: "灸足阳明经气冲二穴，在脐下七寸，两旁相去各二寸，鼠鼷上一寸，动脉应手宛宛中，可灸七壮，炷如大麦，禁针。"</li>
+<li>[고증 해설] 《针灸腧穴通考》(상)은 기충 자리에서는 동맥 벽을 직접 만질 수 없고, 깊이 누를 때 굵은 외장골동맥의 박동이 손에 느껴질 뿐이라고 해설했다. 박동이 뚜렷한 곳은 그 외하방의 서혜부 중점(股点)이다. 현대 자법으로는 외측 심자와 큰 폭의 제삽을 피하라고 했다. 또 명대 《针方六集》이 阑门을 曲骨 옆 2촌으로 잘못 적어 기충과 같은 자리가 된 오초 이력을 밝혔다. 黄龙祥, 〈从老官山出土金伤死候简看伤科及法医学、针灸学对人体要害部位的认识〉, 《中国针灸》, 2024는 《黄帝明堂经》의 금자·금구 혈 목록에 기충이 들어 있음을 정리했다.</li>
+<li><strong>판정</strong>: 부인과 적응증('妇人无子及少腹痛')은 《甲乙》 층에 있다. 그러나 맥동혈이고, 금자·금구 문헌이 있으며, 阑门과 섞인 이력이 있다. 연구의 ST30 고효과를 임상 권고로 옮기기 전에 원 RCT의 실제 자침 부위와 깊이를 확인해야 한다.</li>
+</ul>
+<h4 id="7-st29">(7) 归来 ST29 — 李氏 핵심 환부혈</h4>
+<ul>
+<li>[고전 원문] 《千金要方》 卷三: "妇人阴冷肿痛，灸归来三十壮，三报，挟玉泉五寸是其穴。"</li>
+<li>[고증 해설] 《针灸腧穴通考》(상)은 혈명의 유래를 '올라간 고환을 제자리로 돌려보내는' 음산(陰疝) 주치에서 찾았다. 현대 자법으로는 복막을 뚫거나 정중선 쪽으로 사자하지 말고, 임신부에게는 침과 뜸을 금하라고 했다.</li>
+<li><strong>판정</strong>: 《千金》의 부인 음랭 뜸 용례는 李氏 한습응어 瀉+灸 용법(각론 L9628)과 같은 방향이다.</li>
+</ul>
+<h4 id="8-bl23">(8) 肾俞 BL23 — 압통으로 확인하는 배수혈</h4>
+<ul>
+<li>[고전 원문] 《灵枢·背腧》: "肾腧在十四焦之间，皆夹脊相去三寸所，则欲得而验之，按其处，应在中而痛解，乃其腧也。"</li>
+<li>[고증 해설] 《针灸腧穴通考》(상)은 별명 '高盖'가 본래 督俞의 별명인데 《针灸大成》이 신수로 잘못 옮겼다고 고증했다.</li>
+<li><strong>판정</strong>: 《灵枢·背腧》의 정혈법은 압통으로 혈을 확인하는 방식이다. 고정 좌표로 혈을 특정하는 RCT 방식과 결이 다르다.</li>
+</ul>
+<h3 id="32">3.2 주제별 고증 해설</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>주제</th>
+<th>독자 해설 (황룡상 고증 결론의 한국어 재서술)</th>
+<th>서지</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>체간부 모·배수혈과 신경분절</td>
+<td>모·배수혈의 장부 치료 작용은 임상으로 확인됐고 현대의 신경분절 분포로 설명할 수 있다. 체간부 혈의 주치는 경맥 특이성보다 <strong>부위</strong>가 결정한다. 다만 코퍼스가 다루는 것은 이 일반 명제까지이며 자궁의 구체적 분절은 다루지 않는다.</td>
+<td>황룡상, 《中国针灸学术史大纲》, 화하출판사, 2001; 黄涛·黄龙祥, 〈针灸方的分类〉, 《上海针灸杂志》, 2004</td>
+</tr>
+<tr>
+<td>방약식 변증논치 비판</td>
+<td>탕약의 변증논치를 그대로 옮긴 침구 이론은 임상 실천과 따로 논다. 침구 혈에는 거풍·산한·제습·청열을 전담하는 혈이 따로 없다. 《内经》의 진료 단계에는 치료 시기 판별이 들어 있다.</td>
+<td>张树剑·黄龙祥·赵京生 等, 〈对针灸“辨证论治”的回顾与省思〉, 《中国科技史杂志》, 2016</td>
+</tr>
+<tr>
+<td>침구 진료의 기본 틀</td>
+<td>세 치료 체계의 표적을 비교하면 침구의 고유 표적은 질병명이나 증형보다 신체 부위에 있다는 것이 고증의 요지다. 호침 진료의 골격은 경·장부로 위치를 정하고 "看部取穴" 하며 증상에 따라 배혈하고 "察脉补泻" 한다(사용자 지정 술어 "凭脉补泻"에 해당하는 표현으로 코퍼스에서 확인된 어형은 "察脉补泻").</td>
+<td>황룡상·황유민 편저, 《针灸腧穴通考》(상), 인민위생출판사, 2011</td>
+</tr>
+<tr>
+<td>통증 질환과 혈위 특이성</td>
+<td>피하 얕은 자침은 고전에서 일반 통증을 다스리는 표준 자법(分刺)이므로, 통증 질환으로 혈위 특이성을 연구하는 것은 적절하지 않다. 효과 평가도 증형을 나누어야 한다("辨证论效").</td>
+<td>황룡상, 《新古典针灸学大纲》, 인민위생출판사, 2022</td>
+</tr>
+<tr>
+<td>"器病治膜"·"长针募刺法"</td>
+<td>장기와 막 사이에 낀 층이 많을수록 필요한 자극량이 크고 치료 범위는 넓어지되 표적성은 떨어진다. 장침으로 모혈을 깊이 찌르는 자법이 고전 침구를 체내로 확장했다. 《黄帝明堂经》에서 가장 깊게 찌르는 곳이 모혈과 천골부 골공혈이다. 모자법을 잘 쓰려면 풍부한 복진 경험이 필요하다.</td>
+<td>같은 책(2022)</td>
+</tr>
+<tr>
+<td>"五位一体"</td>
+<td>주치는 그 주치를 낳은 자극 방법과 분리해 기술할 수 없다. 따라서 혈위·요법·자법·침감·주치 다섯 요소를 함께 적어야 주치 기술이 검증 가능한 명제가 된다. 혈위 특이성 실험은 먼저 자법 기술이 확정돼야 한다.</td>
+<td>《针灸腧穴通考》(상) 서문(2011); 《新古典针灸学大纲》(2022)</td>
+</tr>
+<tr>
+<td>자극 강도·깊이와 혈위 효과</td>
+<td>강한 자극이 필요한 침마취와 통증 치료에서는 혈위 특이성이 뚜렷하지 않고 자극 강도·깊이의 영향이 크다. 혈의 유효성과 특이성은 다른 개념이다.</td>
+<td>黄龙祥·黄幼民, 〈针刺治痛证与穴位无关吗〉, 《中国中医药报》, 2012; 黄龙祥·黄幼民, 〈从三个著名案例看针灸临床研究的复杂性〉, 《科学通报》, 2012; 黄龙祥·黄幼民, 〈从一个针灸验方的变迁求穴位特异性研究难题之解〉, 《中国中医基础医学杂志》, 2013</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>범주 경계</strong>: 3절의 해설은 고전 문헌과 황룡상 고증의 범위 안에 있다. 자궁 분절(T10–L2/S2–S4), 천골전공의 신경 경로, 기충의 동맥 층 해부, S1 호문쿨루스, 프로스타글란딘은 <strong>황룡상 코퍼스가 다루지 않는 영역</strong>이므로 4절([경혈해부])에서만 다룬다. 고대 의가가 이러한 현대 신경 기전을 의도했다고 해석하지 않는다.</p>
+</blockquote>
+<hr>
+<h2 id="4-t10l2s2s4-bl32-st30-ari-v30">4. [경혈해부] T10–L2/S2–S4 자궁 구심 분절 · 천골전공(BL32) · 기충(ST30) 층별 해부 및 ARI v3.0 검증</h2>
+<h3 id="40-b1">4.0 기준 해부 — 자궁의 신경 분절 (B1)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>경로</th>
+<th>분절</th>
+<th>운반 정보</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>교감 경로(대동맥앞신경얼기 → 위·아래하복신경얼기)</td>
+<td>절전 T10–L2, 자궁체부 내장 구심은 주로 T10–L1 후근으로 들어감</td>
+<td>자궁체부의 통증 구심, 혈관 수축 원심</td>
+<td>B1-01, B1-03 (규범 해부서; 장·쪽 상세는 부속 분석 데이터북)</td>
+</tr>
+<tr>
+<td>골반 부교감 경로(골반내장신경 → 아래하복신경얼기)</td>
+<td>S2–S4</td>
+<td>자궁경부·질 상부의 구심, 부교감 원심</td>
+<td>B1-01, B1-03</td>
+</tr>
+<tr>
+<td>연관통 구역(Head zone)</td>
+<td>하복부(T10–L1 피절)·요천부(S2–S4 피절)</td>
+<td>내장–체성 수렴에 따른 연관통</td>
+<td>B3-01, B3-02</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>이 표는 <strong>B1 규범 해부 지식</strong>이며 통합 DB(Layer A)의 자궁 특이 실측 논문은 아니다. 원발성 월경통의 통증이 하복부와 요천부로 동시에 퍼지는 임상 양상은 두 경로와 연관통 구역에 맞는다.</p>
+</blockquote>
+<h3 id="41-16">4.1 척수 분절 정합성 매트릭스 (16혈 전수 대조)</h3>
+<p><strong>방법 주석</strong>: FMA의 <code>segmental_supply</code>와 신경 줄기 사슬을 거슬러 올라가 얻은 분절 합집합은 배수혈 6개 모두에서 <strong>C2–S5</strong>로 같게 나왔다. 교재가 깊은 층에 기재한 <strong>뭇갈래근(FMA:22827, 전 분절 분지)</strong>과 <strong>넓은등근(FMA:13357, C6–C8)</strong>이 합집합을 부풀렸기 때문이다. 이 합집합으로는 혈을 구별할 수 없다. 그래서 아래 표는 교재가 명시한 <strong>국소 지배 신경 가지의 분절(국소 분절)</strong>을 판별 변수로 쓰고, FMA 원 합집합은 별도 열에 그대로 둔다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>그룹</th>
+<th>혈</th>
+<th>연구 효과</th>
+<th>교재 국소 신경 (FMA:ID)</th>
+<th>FMA 분절 합집합(원값)</th>
+<th>국소 분절</th>
+<th>자궁 대응</th>
+<th>정합</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>요천 배수</td>
+<td>BL23 신수</td>
+<td>중앙값 초과</td>
+<td>L1·L2 뒷가지 (FMA:7053, FMA:8831)</td>
+<td>C2–S5</td>
+<td><strong>L1–L2</strong></td>
+<td>교감 T10–L2</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>요천 배수</td>
+<td>BL25 대장수</td>
+<td>중앙값 초과</td>
+<td>L3·L4·L5 뒷가지 (FMA:8834, FMA:8837, FMA:8840)</td>
+<td>C2–S5</td>
+<td><strong>L3–L5</strong></td>
+<td>없음(분절 공백)</td>
+<td>✗</td>
+</tr>
+<tr>
+<td>요천 배수</td>
+<td>BL27 소장수</td>
+<td>중앙값 초과</td>
+<td>S1 뒷가지 (FMA:7079, 공통교재) / L4–L5 뒷가지 (김재효)</td>
+<td>C2–S5</td>
+<td><strong>L4–S1</strong></td>
+<td>없음(분절 공백)</td>
+<td>✗</td>
+</tr>
+<tr>
+<td>요천 배수</td>
+<td>BL28 방광수</td>
+<td>중앙값 초과</td>
+<td>S2 뒷가지 (FMA:8843, 공통교재)</td>
+<td>C2–S5</td>
+<td><strong>S2</strong></td>
+<td>부교감 S2–S4</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>(참고) 천골공</td>
+<td>BL32 차료</td>
+<td>빈도 20</td>
+<td>S2 뒷가지 (FMA:8843, 두 교재 공통)</td>
+<td>C2–S5</td>
+<td><strong>S2</strong> (심자 시 S2 앞가지)</td>
+<td>부교감 S2–S4</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>흉추 배수</td>
+<td>BL18 간수</td>
+<td>중앙값 이하</td>
+<td>T9 뒷가지 (FMA:8819)</td>
+<td>C2–S5</td>
+<td><strong>T9</strong></td>
+<td>T10 바로 위</td>
+<td>✗</td>
+</tr>
+<tr>
+<td>흉추 배수</td>
+<td>BL20 비수</td>
+<td>중앙값 이하</td>
+<td>T11 뒷가지 (FMA:8825)</td>
+<td>C2–S5</td>
+<td><strong>T11</strong></td>
+<td>교감 T10–L1</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>하복부 정중</td>
+<td>CV4 관원</td>
+<td>중앙값 이하</td>
+<td>갈비밑신경 앞피부가지 (FMA:8914), 엉덩아랫배신경 아랫배가지 (FMA:20600)</td>
+<td>FMA 기재 없음</td>
+<td><strong>T12–L1</strong> (B1)</td>
+<td>교감 T10–L1</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>하복부 정중</td>
+<td>CV3 중극</td>
+<td>—</td>
+<td>엉덩아랫배신경 아랫배가지 (FMA:20600)</td>
+<td>FMA 기재 없음</td>
+<td><strong>L1</strong> (B1)</td>
+<td>교감</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>하복부 정중</td>
+<td>CV6 기해</td>
+<td>Degree 2위</td>
+<td>제11 갈비사이신경 앞피부가지 (FMA:7299)</td>
+<td><strong>T11</strong></td>
+<td><strong>T11</strong></td>
+<td>교감</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>하복부 외측</td>
+<td>ST29 귀래</td>
+<td>—</td>
+<td>갈비밑신경 (FMA:65567), 엉덩아랫배신경 (FMA:16482)</td>
+<td><strong>T12</strong></td>
+<td><strong>T12–L1</strong></td>
+<td>교감</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>서혜부</td>
+<td>ST30 기충</td>
+<td>효과 최고군</td>
+<td>엉덩샅굴신경 (FMA:16483), 음부대퇴신경 (FMA:16484), 엉덩아랫배신경 (FMA:16482)</td>
+<td><strong>T12</strong></td>
+<td><strong>T12–L2</strong> (L1–L2는 B1)</td>
+<td>교감</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>원위</td>
+<td>SP6 삼음교</td>
+<td>빈도 1위, 중앙값 이하</td>
+<td>정강신경 (FMA:19035), 두렁신경 안쪽종아리피부가지 (FMA:75559)</td>
+<td><strong>L5–S2</strong></td>
+<td>L4–S2</td>
+<td>S2만 겹침</td>
+<td>◐</td>
+</tr>
+<tr>
+<td>원위</td>
+<td>SP8 지기</td>
+<td>빈도 4위</td>
+<td>정강신경 (FMA:19035), 두렁신경 (FMA:45262)</td>
+<td><strong>L4–S2</strong></td>
+<td>L3–S2</td>
+<td>S2만 겹침</td>
+<td>◐</td>
+</tr>
+<tr>
+<td>원위</td>
+<td>ST36 족삼리</td>
+<td>빈도 5위</td>
+<td>깊은종아리신경 (FMA:44771)</td>
+<td><strong>L4–S1</strong></td>
+<td>L4–S1</td>
+<td>없음</td>
+<td>✗</td>
+</tr>
+<tr>
+<td>원위</td>
+<td>BL62 신맥</td>
+<td>효과 최고군</td>
+<td>장딴지신경 가쪽발꿈치가지 (FMA:44695)</td>
+<td><strong>L4–S1</strong></td>
+<td>S1(–S2, B1)</td>
+<td>경계</td>
+<td>◐</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>판정</strong>
+1. <strong>요천 배수혈 4개 가운데 자궁 분절과 맞는 혈은 BL23·BL28 2개뿐이다.</strong> BL25(L3–L5)와 BL27(L4–S1)은 교감(T10–L2)과 부교감(S2–S4) 사이의 <strong>분절 공백</strong>에 있다.
+2. <strong>흉추 배수혈 가운데 BL20(T11)은 오히려 자궁체부 구심 분절 안에 있다.</strong> 그런데도 효과는 중앙값 이하였다.
+3. 따라서 "요천 배수혈 &gt; 흉추 배수혈"이라는 연구 결과를 <strong>분절 정합으로 설명하는 가설은 반증 근거를 가진다</strong>(4.4 B-Check ② = 0). 이 결과는 요천부가 연관통 부위라는 점(국소 취혈 효과), 함께 쓰인 혈, 그리고 소수 시험에서 나온 극단값으로 설명하는 편이 낫다.
+4. 하복부 혈(CV4·CV3·CV6·ST29·ST30)은 <strong>모두 T11–L2 안에 있어</strong> 자궁체부 구심 분절과 정합한다. 그런데도 CV4는 효과가 중앙값 이하였다. 분절 정합은 효과크기를 예측하지 못한다.
+5. 원위혈 가운데 연구의 효과 최고 혈인 BL62는 FMA 기준 L4–S1로 자궁 분절과 겹치지 않는다. 장딴지신경의 S2 성분(B1)을 인정해도 경계 수준이다. 원위혈의 효과는 분절 반사보다 비분절 경로(DNIC B3-08, 내인성 아편계 B3-09~B3-11)로 설명해야 한다. 이 경로는 혈위 특이성이 낮다(B4-04, B4-05).</p>
+<h3 id="42-bl32-layer-15-123mm">4.2 천골전공(骶前孔) · BL32 차료 — Layer 1~5 층차 해부, 1푼=2.3mm 심도, 천골신경 도달 경로</h3>
+<h4 id="421-layer-15-2">4.2.1 Layer 1~5 층차표 (정위: 제2 천골후공, 위뒤엉덩뼈가시와 정중선 사이)</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>구조 (FMA:ID)</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1 피부·피하</td>
+<td>중간볼기피부신경(S1–S3 뒷가지 가쪽가지; <strong>FMA 미등재</strong>), 위볼기피부신경(FMA:75468)</td>
+<td>김재효 교재, B1-01</td>
+</tr>
+<tr>
+<td>L2 근막</td>
+<td>등허리근막 뒤층(FMA:25072), 큰볼기근 내측 기시부(FMA:22314; 아래볼기신경 FMA:16511, L5–S2)</td>
+<td>두 교재, FMA</td>
+</tr>
+<tr>
+<td>L3 근육</td>
+<td>뭇갈래근(FMA:22827), 가장긴근(FMA:77178)·엉덩갈비근(FMA:77177) 힘줄부</td>
+<td>두 교재</td>
+</tr>
+<tr>
+<td>L4 골공 입구</td>
+<td><strong>제2 천골후공</strong>: S2 뒷가지(FMA:8843, 두 교재 공통) 출구, 가쪽엉치동·정맥 뒷가지(FMA:18855, FMA:18905)</td>
+<td>두 교재, FMA</td>
+</tr>
+<tr>
+<td>L5 심부(골공 관통)</td>
+<td>천골관 외측부 → S2 척수신경 → <strong>제2 천골전공</strong> → 골반면: S2 앞가지(엉치신경얼기 FMA:5909로 합류), <strong>골반내장신경(S2–S4; FMA 매핑 레지스트리 미등재)</strong> → 아래하복신경얼기 → 자궁·경부. 전공 안쪽에 교감줄기, 앞쪽에 천골앞 정맥얼기·가쪽엉치혈관·직장간막</td>
+<td>B1-01 (Layer A 혈위 특이 실측 없음)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>두 교재가 함께 기재한 위볼기동·정맥(FMA:18868, FMA:18908)은 큰궁둥패임 쪽으로 더 바깥에 있다. 차료 정위의 직하 구조라기보다 부위 혈관으로 읽어야 한다(B1-01 추론).</li>
+<li>교재 비교(10대 요소 ⑥): FMA 공통 실체 9개, 공통교재 단독 0개, 김재효 단독 5개다. 김재효 교재가 상위 집합이며 상충은 없다. 혈관은 일치한다.</li>
+</ul>
+<h4 id="422-1-23mm">4.2.2 자침 깊이 계산표 (한대 1푼 = 2.3mm)</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>문헌·교재</th>
+<th>기재값</th>
+<th>환산</th>
+<th>도달 Layer (성인, B1 추정)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>《黄帝明堂经》(황룡상 감수 편찬)·《针灸甲乙经》</td>
+<td>3촌(30푼)</td>
+<td><strong>69.0mm</strong></td>
+<td>L5: 천골전공을 지나 골반면·천골앞 공간</td>
+</tr>
+<tr>
+<td>《東醫寶鑑》(《入門》 인용)</td>
+<td>2촌(20푼)</td>
+<td>46.0mm</td>
+<td>L4~L5: 골공 안쪽~전공 부근</td>
+</tr>
+<tr>
+<td>침구의학 공통교재</td>
+<td>10~15푼</td>
+<td>23.0~34.5mm</td>
+<td>L3~L4: 후공 입구·S2 뒷가지</td>
+</tr>
+<tr>
+<td>《针灸腧穴通考》 권장·경락수혈학 공통교재</td>
+<td>8~12푼</td>
+<td>18.4~27.6mm</td>
+<td>L3~L4</td>
+</tr>
+<tr>
+<td>《针灸腧穴通考》 재인용 현대 '천골신경 뒷가지 자극점'</td>
+<td>제2 후공 직자 2.0cm</td>
+<td>20.0mm</td>
+<td>L4(S2 뒷가지)</td>
+</tr>
+<tr>
+<td>《鍼灸經驗方》</td>
+<td>3푼</td>
+<td>6.9mm</td>
+<td>L1~L2</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>금침 '0' 기재는 없다.</li>
+<li><strong>B1 추정 깊이</strong>: 피부에서 제2 천골후공까지는 체형에 따라 대략 15~35mm다. 골공이 천골을 비스듬히 지나 전공에 이르기까지 10~20mm가 더 필요하다. 따라서 <strong>전공 도달 깊이는 대략 35~60mm</strong>, 69.0mm는 골반면을 넘는 깊이로 추정된다. 이는 혈위 특이 영상 실측(B2-10 유형)이 아니라 규범 해부 추론이다. 통합 DB의 papers.id 405(초음파 유도 골반·천추 통증 중재, DOI 10.1053/j.trap.2014.01.014)는 천골공 중재의 영상 유도 원칙을 다루지만 차료 특이 실측은 아니다.</li>
+<li><strong>해석</strong>: 황룡상이 정리한 "八髎는 2촌 이상, 천골전공 깊이"라는 고증과 해부 추정이 맞는다. 차료만 보면 고전 깊이는 3촌으로 더 깊다. 현대 표준 18.4~34.5mm는 <strong>S2 뒷가지(체성)</strong> 층에 머물고, 고전 3촌은 <strong>S2 앞가지와 골반내장신경(부교감)</strong> 층까지 간다. 같은 혈명이라도 표적 신경이 다른 두 처치다.</li>
+</ul>
+<figure class="diagram diagram-mermaid"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAogAAAJiCAIAAADL9KQJAAAQAElEQVR4nOzdC3hbZ5kv+i/33pP0FtVYraoWd9yGtjRWW7sXZZhYAmpCRCkzFaVO1RYstk/OxhOmezQGbxcfze4zmTyzczxHYtoReA8jGPaAiusCkgNE7WwbkFMuTTE14GoqYxRIb/Setsl5v7WWpHWVli+yl+T/7+kD9vLS0rrpe7/3/b6lrD158iQDAAAAa1jNAAAAwDIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQtYyWFaRz/5m03nrGECtefnFtz/2GTvuXoBFh8C8zM46Z53n7gsZQK0Z+2aeAUAVoJQNAABgIQjMAAAAFoLADAAAYCEIzAAAABaCwAwAAGAhCMwAAAAWgsAMAABgIQjMtSYT8obH5AvyCX8wMateK+xPVH7KdCzsbfHq/xfKGK8WFv+WjweVe8LYbCIof6H+Dhsemal91h4v7Z7mTXX2TXptOFPuTTNhxZEW34iWhzPMsjTHRRdC77IG43kz26GzV2lNAKgefMGINVGw2ZPWLHUPTITYImoLJQsbpPDZm+Lbd5Vdjbf4e5m9zDZTvd6Uepm7Q/aL5tDcB5KhNvVLKDZ07p9WL23qGoq3sipyhSaShUOlKBVrbGAWQid/Z1RxUjwDybBLf2V+rnw2Zkx9IZxdw30MAJYfArM1yWOhkl7eNh3d6Y2qljV1BZgpYgh09gwlu8cpzeot26DnD6VYR1+55l4TKijkj8p/Vx6a+q8FNn8k6We6u6CzTLc3cEC7Xm5yKsdmmctMuB2LRR3tyVL0crcbr8vP4ZFAsntGETiFUyH0eCjmRXzKN+XLs8pTzd8rp11TQX51aP0RNn/ihRB6Wn3SNvMJ1Tq8KzAZ0O2uAUC1IDBbF1VZZwJii8mb4HbD3Ihp233+WlbxDXjMEOLHhLhlX2TCJ1ZBp3W2yZvp/v32wES5uFw5Y1bIz2Td7W0Gf6Q9GWyMCEdNka+f9UX8Bm+t6Q3Q+jHtamOjaTadO5T3+csegrCBxCAbiNM2XUI3gkrZo4brjoV5VKYdmJ0Rqxqq6+RsYtHBjE++h7OJGJ2lJsVqmZG0s8mZMrV7JkxFO1vUvbVyGbauBl/kwCSVtV2LsksAYAoCc41wbrWzeaKSbGfUodMiu8LJZFizeoMQnrV48pTyDEfkW0nv8abltejSa3kka6+YaYlZKTPF7lhgbKBYS/nowOTO/sT2slmpcMYmu5M+RUXdKGMWNruv3IHauwP2PbFEt6v4ppnBqL2niyny3cxoyh0Ybo7tjGX8C85QjS6irqnJHDMuercFPIOLsUsAYBYCs5WVbzFLypeybb54UttI6w/iKrdQrJoKK9sHJiKq1rkUkrXDnxS2W1RDmJq0fg8bmCjb4Gdn8sxV+QxULmXzWJvqGIo02HzDVHAONxp1GqT+RzIk7Gqhom6cMc+OpxyBSNnaeC5rD3imY8VUmNLlbFdfN+uXBeZ8PJb2BEIN9pmm6OhYyNXG5ot2tTdddg35oD6NTdBVmymV99O9wlVz9hRXt7V25GJjbAG7BABzgsBcC/LZnPEf9eNuRepBXMNqeSHhLh9B55SicRQ/Ys3DEZN5WO7INHMY/M14PL6gEJXFuEi7OsyCLWGmic3SuO9EZA65eXaSbZXPR5MCG1PGP1d3VzEVpnSZdQzZ2Lh8D8dHpt3dfHdaO5zRkUyobd4Jqnz+WkWZ2IhnaJj1lyrtvBRv5wMHJTaHPZd9hbWdwQBgKSAw1zJpkLgME2OKstQ5zfNO9eSvuQR+/cnkmnnXZmY5maGXpiuJabrmEAy6Eby2L/ygLifwYXiTwc5gZnuDL+CJxuIB1/bxGJWswzameOIrFp1yDwinyLbd49yvqHvPlzp11sx+59POm/dFbA2sb2swPOYKIScGsAQEZisSktQp/pOsGtzp3U8FxiH5XGvVIHGFGVK67yROJ5Zlw3yJn2kmZstmopWhl7yq5l0XstJQ2U2VgkppBlNKHM8eai6upY6vFQa2+Z50JCuGH76HbEB1Trz+maG4bw5nVkNMmsNH0qxnSJ2pj/Bj7ZVV/g2ngKmmdHkMBr6VBXnxTcIt3rAsNmdCfBy9ULHva/YHEw48LgVgBQjMVlQuSc0s5pPMVEFlqolL1EZ3jcTMjG1TMVy9L0YZs2xWdjErLatMPZbPl148rlBcHSVH+fPcps+Jo5mN0ECDiZDd0OppikZTzq5um+YdlQPw/DTqzbcyP16QnZz2BJQ5tyt0wO2VFcnpQsi2T7dcROdxKQGNpNgdqGMDLBl881f9o/zbq/1uLIGttYNF9yq+bysf74+y5nlPAReqvknVfzVVI3W1e9K9ytNV7pxQuM2OmvtSMJuv283U8VKa9qVY2BboakqPmvq6NAOOZmcqpvw+uEx4T9rdMY+ha+q92dtR5QZYOsiY61+5/Juy3iEWVFZHB5JxveZb97lY7beR6E2QnvPjs1UjPt+lpJ4uTqnkENWuW3pLi4zOCccnLfeLT/rqZbSKxJRK/cUIRyvHhR/8EU0JYZ4T+kr4njRS7Vp+wXS/Ya2yuTzSBgCLYdXJkycZLJ9//R/Pvv/eCxnUMum55zqcPFXum7/Gvpm/adc5m85bxwBgUSFjBlioBSe4ljXnp+AAYOEwxgwAAGAhCMwAAAAWgsAMAABgIQjMAAAAFoLADAAAYCEIzAAAABaCx6WW2euvvP2Tg8cYVME775w4efLk2rVrGFTBC0ffZABQBfiCkWU286vXGVTH4ODgM8888/d///cMqsPmOGXtulUMABYVMuZl1vjuUxlUxxurfnvs1adxhgGgtmCMGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsZNXJkycZQL249dZbjx8/Lt7Vzz//PP3c2Ni4SvDGG298+9vfZgAA1raWAdSRiy66KJ1OUxguLpmZmaH/PXHixAUXXMAAACwPpWyoK3ffffc555yjXb5+/frbb7+dAQBYHgIz1JUrrrji8ssv1y4/88wz77jjDgYAYHkIzFBv7r333k2bNsmXULocCAQYAEAtQGCGekNJ87vf/W75ki1btqCODQC1AoEZ6tB/+S//pZg0n3rqqR//+McZAECNQGCGOrRVIP5M6fJHP/pRBgBQIxCYoT7RSPM555xD6fLHPvYxBgBQOxCYoT7RSHNzc/O6desQmAGgtuCbvyTfODDzxmsnZN9LAQBWRB/S2//qQgZQv/DNXxLqn/zZnfZ1GxCZASztuw8+ywDqGkrZAAAAFoLADAAAYCEIzAAAABaCwAwAAGAhCMwAAAAWgsAMAABgIQjMAAAAFoLADAAAYCH4gpHK8gl/Z3RKs7ipayjus6lWjQf7WV/EbyuzRP894sGYIxJqm9ObataR/krL+9m+iK+BrXRjYe+etHaxs2dIcUVmE8HBxkjYJV8nE/KOdiRlV8QIne1YYzzkkm9tZ3S64puaMRYOZgOVX0WHOdKeVO4/ANQsBGZTnF3DixLnjEKpls0XT/rUCzNh/wwz2jGKB3sZKLSFkhMh1TKhq6SR6vWm1MvcHbJfNOHWMNA2+CITmkvHQywzQp2AXsW7uwcmQoZhVq8bAQB1BIF5MSgb1k7vfuH/haCrXFEVbrWBtuqUuyrEdSaEHM+AOuUSQpH9QFKdxzsG9JMzWehyF1+lyFlL8YaiY+d+Yd1C10QTnKQ+R2m5YSdmMWgOn2fM8t+V4VY/us+XK5xMhkvvHG4ZZYtFWTMQOhNM6B1qY7/OxRUuk12/l6B7ueVdT9kpLV1EnfMcnOnW9nr5dlIdc68xANQDBGZTpqM7vVH1wlLTpmxYFfJs8czO5MyuKu6wfuKlKeRSzHM6U7FEt0vePmYGebNrV+zAeIrRmqOZsEu72cwh1jeRFLZLoSWYKKTyOpnlWLhzxDM0IcXjzlAjNdaKcyjUZvnLZxMzHdJyHiSENZlpmmBfPAOaRRUzZqXcEebpnkPMyGdNXzq6yp72CgeZnckzl9m3V3do6JZ0OpvSsXjAJb8uYzEeUB3yV+bHRxitOToWcmlK+vqXe2yc7UsmhetOJz8YFy596SLycCstZMVOg7OrW7PPws44GcDKhMBcmW5VWYuap14pNzHM7XRK2QE2F45Gc83xXGvvnkBPqncw4yuGvdlELNvV5YlOylbKH0qxjr7Akc5Smy7Lql3+4klytXt6R7OMdkA3IGVG0u7ukHggru4u505VpM8nBnNd+4QFDb7iUdi2e5wjcwlIBh0mnWS3lA3zbLW9TBlZxE+Op2+OQxt2h6kdp/6QvSNZZgW6CtNT9hxbUPHA092V2hPL+ItHKpzzHnf0iGwl3g/z9HVPdg4mAm3i25Wyat3Lzdp8paUd7t4Ruvo22UW0tXY4U/J3HB5ie7Wlh0x4T87tcZruywDUGQTmsoxSrhKpNEcNVi87kEwKiQXP7fzMIDZXDpnl35QndqV6oDKVb+pi8zM1ySjs7S8FSB4eupONI/LAnIntZ55hm8vh7h0cz/uFo9MdT2WZ0ZSzuZAGTe+XavuFgmd+JutsdhTWbWi0s9TMLHMVzwllS45AUnOKeEByBBa5sqk3USvdIp8vpr1e+cTelGdfRG9PZJ0zHd60ouqrZyzcywaS5WacURZr7+rJjY4xV+WJaUamJ1mrpylaSoXFc+4YlQdmugdYx5CtrdG9JzY+KwZX/akP8stdWjqSdm4NaHaeefaJZ442FeEnU/06/lHK9Qz1sf5FHCwAqCkIzGWVqVEr5SZZV6DQUNr8Aff+0fF4KioMo+oUThfnTY1SebHJM1SMlIrMvsEX8ESlVJgywpQ7QPswInvZ2Gi6yROg1rmhXdZSa0kNa0j4q80fSfqFxTwEigXP3OSUvb30Wntzk/LlxXRZjqrffLBTJ5Xl/ZispkRhMDW6gM6AGHF1OxZl8JRxsjsZ0j92V2giGWLzRaXdweaheLl0PR/vT3X0Rfy5yZZwpmJmL5qKdraInTd5J8Pm63ZHpVSYzjmvYTAmH9vm4VYo19soIY4dyvv0h3sVl1u2n0F+UcLSSwp9zcq9UjpAnpH7bfk4A1ipEJjNUWex6jks9mbWGxvzhaSMc8tW2AAAEABJREFUOcZjmD/k889/lpC5x3UMnqoq2wIaTSemqnJsJy9vMkqVeobo8DLyNxpMOzvEhJWXLhV17yIeDlOe4WRE+9ZC4BcKnhSJc7IUWRmnqXzqCKhezk8+5ZET+mGI92OYztvNIeIaPFWlzm51ZsPpMlcPV71Gt3uh2U8+Nh/nwTI0PBNsCTMz72I0sNIW6Brs5Dcti0VZ1xAd1Fjpj9I9LFwIXpRW1L0L9C+3NG8rGS+9Z6GvSX/yeo0mD4oHeCSA575gxUNgrqzQ0IRLDQ01o96QvH2hJHVgssXrFX8rN39YO4+MT9Gys/nRTZqF55jnQUyaKXHi6bJy9yleTslSbU4zBUxM+CYilarNtkbHtDQkyYS5Tk3NxcPXjLBKGWpyfmVb4RGyvopzufWeqlLNyi7MT05WIWjwAjglnclw2d2U8ulShSNyYNLrTyxgprqYNFPALA35F1DNeVqWanPqKWD6l5uOJdas2zMT33FfV2qv0UQB3vljU2mv/AGHkYceidvXM4AVBYG5Mkrp3AFliukKD7hbVJHJTBnTcB7ZYk7eXgAhN0pTPUAVfvj4rqJIwOOlclpvJryHDUyogkQ+ERpvDQsLafQ05R4IF96lMJ9IGsgsbGQ05W6XlfGFyu1QZP6DqeYYZcyyWdmlmvzi43dO5bWo99BWaclctdGoBA2KuwdU2+H9MMWUft4vKU0BYwaXm3ozfKaFT13WTuT8vuLchWnHgEFPQvHpMPnNPAD1CIG5Miq9qp8toQYo7RmY/2iiZVF5synHulVxmU/76hqWLxSTrfH8dtZfqu6me1tUj8zafB2TXtkAp7SJttDAiFfKxjx8QFF6jTJ7FinT9LLfvLEQnoEVWUF1BXqcORZQX+/CWEaRMG0iNj7byvaKs7KZ7uXmS/d4S0vF0pG/MdZCgxGCFXqeAeZk1cmTJxkw9u//c+bG2961bsMq/T9XGmM2NN+v5DSam20mMuErOQuMpoCpLp9BxmzuKmu+ktNobvY8YhK+klPHdx989uP/7UIGUL8QmCUVAjMAWAMCM9Q9/OtSAAAAFoLADAAAYCEIzAAAABaCwAwAAGAhCMwAAAAWgsAMAABgIfiCkZLJ8edXr8HjUgAAsJzwHLNk9jevv/HqCQZ15J//+Z+fffbZfvzzgfVl/amrG999KgOoX8iYJQ2X4KNeb15dNT37xyedV57OAABqB8aYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBCVp08eZIB1IuPfOQjr7766irBSy+9dPz4cZvNJv761ltvfec732EAANa2lgHUEbvd/vjjj69eXSoF5fN5+t8TJ040NDQwAADLQykb6sru3bvPP/987fINGzZ89KMfZQAAlofADHXlve9972WXXaZdfuqpp1LMZgAAlofADPXmrrvuOvvss+VL1q9f/4lPfIIBANQCBGaoN1dfffVFF10kX7J582aK1gwAoBYgMEMdCgaDmzZtEn+mdPn2229nAAA1AoEZ6tA111xTHGk+77zz7rjjDgYAUCMQmKE+3XPPPeeccw6ly7fddhsDAKgdCMxQn8Tp2Rs2bEC6DAC1Bd/8tdSe+P6L00++wgDqy6bz1++4/XwGAAuGb/5aai8de6u57exz3nUKA6gjP/jXGQYAiwGBeRmsWbd63QYMIkAdQd0NYPEgPAAAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgInmO2kkzI25vSLnYPTIRcBus4e4Yifhtj+YQ/1hgvraaVjwf7WV/Enwu3jLYbb1D3TVc4OkWjHclQW3FBmbNNf+pn+yK+BmaCtHLjoGr7jM0mgjuj07IFhQtdbh3DNbVvLN0MxdUyyruCfu1N678UNwZAtSEwW4z7gLKBFlpM+e+ucDIZln6m5jXm0G2CqcXvjE6VtkqNqZ3pk29Q9vIYg7Gwd08hPKW8wk/OrmFt0FWdbcZ2eqPST5r1aZsj7clw2dDGI+5kYCIpX4k6B8G4MuI2+CITPu0+B7NG21V1wjq9+4Vd5IFctaIrNJEMCT/RPda5f9pMsAeARYLAXMPy4yP29rjun2y+eLLQZqtD+0LJw1WhWRcikzaXEiKWY0AWh7RLZGQpoKyDIgt7HtkLS7tRet9S4GnqGor7bJq9ZeYSSklbKDkRYjoZs4rqbPeyA2VWXk56nTBRTmeZcDlYz1Bywkbh2dvC9DolALDoEJgtJr3Hqykhutv11syEOlMdQxHZS3tb0otUacxNTrHGMn8vhj1JnuKdsykdiwdc8pg3FuMB1SF74ex4itZMjWbCLu1OZg6xvomk8HoKb8GEGAbGxtm+ZFKIB6WskWLGHjYg5JQ8pfMn+P7MJmY6pMDDF4YaeRQvBFcmbXa0fc6ZX34my3LZPGuzyTJO94Demgl/b87jZnsKOz8/lAoPs2CLt1e2zGR/Ip/NVVhDUQB36sdasTdDV1m6HMzmjyT9dHRe7xRD9gxQZQjMVmKc0KjxCMEGkor2UR6S1aXsdjZHTc32Ob7C092V2hPL+GX7MJjr6nFHj5TWyR9KsY6+wJFOWQgv5dAuf7Ew62r39I5mGY8Zbb7S0g537wgFHhvLTk572sU3sm33OEeEnxp8xRgjLJzJM5f8BOXjsVxP31x7LdQBijq6ukb6E9sjPukC6ZT6FSXfMPUAqJqt00nigTNLO8Zi0iCus0v3XXXL1ObYHWWiZia8M+UZTkonigfpcKO2J6fozRTJCwMAUD0IzNYgNuvl1igmqWLG4xmoME6pSYYoGEzvF4cVpThd/k3TLVFNZlzG9CRr9TRFR8dCLrGKS+myI5B0jMoCcya2n3mGbS6Hu3dwPO8Xt6zb3GdGU87mbs3SkbRza4D/1Nbu3iOl3RTspx0B1U7qLaR3twcm5pTqCZ0GJpyEWRbc6Z3UrVGL+SVdkYniFRHGaOlKUdaruFI0+sCcLDU+GxEGcYXJX8qdNJ51JRGK/OVX40UX97zL6QZzymScqGkDVBMCszUIpULZ70ZThHijKct4ZBvwxUOsEiGfyxWHnNVvat5UtLNFnN4kb6Ntvm53dDARaKOIS+ly2t1NuyQb3h4bTTd5ArRyA4XV2Pisz6BxFwrCPUMh5V+pG9Gb7RoKi5GVIh8Li8VebR9lLNy53z4w4VK+3DBd5uWHrE4XRMiVCxvnKWwjvWNYG/D080u9rFfsrHSMegczPv1+VWnWlbjXBnO8VauZ5woNzwSVc9NcFXZbNWEbAKoNgdmaqK3XTXfERpPC9k5tvjTP0WXNkzMmGGXSbYGuwc7YmC/EYjzRpEMYK70PhWpnh5jF8kp1r25wKvQ8IopQxDNXGlBPxgvvyZNUPsYcEn9uGVXM/2Ly5FXawviIPRDXP0Y+gmBqOQ+Hwg/ybpDJHFdYk+8z7ZidzpIwWG7wAlXOWoijmsHdeYVM/SI5HZq6cyOfNJduSSuPBQCqB4HZmso/VKOTomlHPaejpcSIh9KBDlZ9YtJMw7A8XVaEwdnx1FSxli7STAGjox5sHpqIqErQ4ZZYszJUU02bIoT02rbQgMcrlNB5/J7sTur0aXiq2q4bfSvRPAolKXaDTOa4vAzApH2muD4w2ULj8QGjd9V2fYT+0+IwGMJQduz0ygB8djoDgGpDYLYiPm3KyWKJWZd+sVfzCJBAPk9YZ+A2H0+xJcBHfymDdA8ooyMf9PWon5tSzuIWE0ptPZnHM9V5sG91pkcyoTZha7OJWMrp6aYD7OfT1PXyOR7IO+ZV+tUfAp/Hc96q7YgZan6GLQ/d5Fuxhv49xtxL0b0DWOEQmK1GquVGIg3C0ylGj/xWnvy1XFyBHmeOBZQ7x6d9dQ3Ll4m59Xje3zouzcpmhSe+JMXgoXiETEwl/ZGBkNfbIq0ojnPLZreJiilgfibrbHYwmBvr3mMA9Q2B2TKkAiN/eDRSmq7MB1B7dcZ0U71eTQI87/E/ZTwTGc+81Rn/VqSDFDUjmpXVQ5iyPxVfqzuhyegRMu1y47lstHsRVltK0+tKnD3a9RRdGYmJgKp3xTXP1OndY4jWANW36uTJkwyW0A++/ocLms48z34KA6gbJ1nqS8/e/tkLGQAsGP51KQAAAAtBYAYAALAQBGYAAAALQWAGAACwEARmAAAAC0FgBgAAsBA8x7wMZn75ygv5NxlAvcBTlwCLCM8xL7V89o3njx5nUH1f/epXZ2ZmPvvZzzKovlNOX+PcejoDgAVDxrzUbI5T6D8G1ffyVyeffeHJy687iwEA1A6MMQMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWMiqkydPMoB6cffddz/xxBOrV/Mep+rebmhoGBkZYQAA1oaMGerKJz/5ybPPPnuVYLXMhg0bdu3axQAALA+BGerKdddd19TUpF1+2mmnUTLNAAAsD4EZ6s1dd921ceNG+ZL169d/7GMfoxyaAQBYHgIz1Jtrr732wgsvlC8566yzqMTNAABqAQIz1KGurq4zzzxT/JnS5T//8z9HugwAtQKBGeoQjTRfdNFF4s/nnXfe7t27GQBAjUBghvr06U9/mkaaxcnYSJcBoIYgMEN9opHmSy+99LTTTkO6DAC1pTa+YGT6568+9aM/MgCA6rvAcUpL+2YGsEzWslrwwh+On9N4auNlZzAAgGp67aW3f/OTFxjA8qmNwEw2nLbm9I01s7cAUKNOnsC3FMMywxgzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgIAjMAAICFIDADAABYCAIzAACAhdTfk8FjYe9Ie7J7JriX9cV9NjZH4svDruKCfDwYc0RCbUy+pHP/tOaVzq7hiK/B1Dbl5ry1xaB5U/Ht8gl/rDEeclV6reqEGMiE/TOBeVyCOjMWDmYDEX/xNGTCLb1pg3XdB5JGd5qzZ0jcCC3sZ32yDRY2qzzb+qupd0a9Wibk7U1pd8nUjQEAi6SmA/NsIrgzqggv1Hg52HwoNpX2pgpb8+uEFZs/kvSrllHL1a/4XR35pG1yTV1DsgbUzNaqwejoSqg/sUcRQVRhQ6TXsXAPTKy8Rkfk9dcAABAASURBVFz3btQ5w67QRDLEw/Noe+EsUTgc7dCc27Fw54hnaEK8VWj9ziCrdMkMKK9R2rtf+H/PgLaz6Aonk2HFC2MMAJZYTQfmBl9kwieFsX2F/HJMZ8VSHqAMippNVchuNZsNznTr57V64XZOW7M3Vk6X6cA7o1PCj8XjkoUH3Tg6B22h5ERIsXsOnbUKR6q8CuWpYpgQIYRrpFMn4MuzyqvGeww5o4pCKQjJr3Wpk6HtNPDTmOooxLzSvs2xaFG8hQq7EXMYBVF6x17mccfieRe96WwilnWyPcGE8u0yI7mufaHCJlyBHmfn/k4xpjp7Cispz2S6JVo8Rrvs/eZxN4pyR6aZo8I6yiRbOGlM2Ctt4Bf21q64LXn9IFe+j6jO8ku3vazro7tQUZwofBxknxq+8lcj/rMZgLWshC+5nE3MdEh5AG+1Q41l4m4+m2PZmTxz2WT5ovsAM0EnlGoKg4uYSvL2ZbI7mRTbuLFEYpZRs545xPomkoUcS93Wy00XWnlBxSCUGc16AotZWtc5Fc4mFh3M+ORXh4IWncAm5a6MpJ1NztShvE/bmsuyTDr50rWmeLCHDUwkXeIN4E8ow3yMmmlncePFE0g3wM5w4zyvV358xN4e1/sLD04pz3Ay1MD30NvChFMRcfHr5U2VDVFiyBGKzwWl3oCmlK3zvqUQTlEqkJV6MKUwX3jpHPpYsh2TvRddMqczFUt0uxRdjUG+A/IeAxsbTdOaI+N5v+6QhxRZnT2B0qIQ70Ul+dvxKkLYwcOt7kJOvyO+Iis6UEvqYfJXbnJqejLL21xvi1dVfeUafL5CD9223ePkcdfAbKJ/P7XR0f54XsgXk/TfUI+TVWbzaUbgqNmNbR0SNyL9N9wcawln5rg13nz7E5p9pqN2txczjzaf2AK6Sg2cq93DT4v+G1AKJd+xiQqtcD4ey3W0lq2i8qtAwZItgL074KbWfLa0hJpye0+X8gJkRlPuwD4P2x8rnsniKaJ+lbOwn64Ot/Tn7OS0p108n/wGUG4tvCfnli0rncC2djebLwr2jnb9pp+HUulsu8JDXU3UJRKvNS9xy8Obq8Me3Vu87pnYfubZbnwFZmdyrIx8Yu9koHS5h5oHwznhHqh0ezubHeIP6d4W3fvQiCfQw7tZsj2kwkBXl0exEvWx3N19HhaNjZVWC7Z4w8Kv/K7rGVLuYX4m6yycB7rDyyw0Oid0ozIAa6uDjJk63fS/I5lQWKjX8Vq04br5Q6lpR0C/eRNS5MJUl07vEZ0ROJ3x1JQ3Kv/VqFSuuzPmtsaH/XRebW9uSsfiAZdhgkUBzNncrfcHzQQfAUWIPt0N8f7KiKcvXnqj9B5vWpUnVUh9TMll7QHPdKyYCgtNeV8365ddUGqs055AqME+0xQdHQu5hK5J6RRt97C90j7wxHqrkGlRiN0zmgm7XOobgJeUqenvY/06Q/p0RJ72EJsHCvaUoJduHqk4wUu7TGfm107FRS8NQLSFhiiplarTFUoadFz0v7Exn8Hghc23r5kCXq/sXVqpI6ufMZe4wpHCYcwxy5yapGvh3C+ddib2sbqTjSPRyeI6vBziDoRt9qwzSp/fNmFF2YgAdR8j/IorDqS1g/VLd0jxDtddKO5GVDqBiro6dTKEizCXTyvAEqr5wJxPDFI0pQygPzHrqlB8ozrnfru8xZT/SRi2TApboIQ12UhJWEgdm+c0VkfRgkm1yiJF6zbvkT/x1b74EPPzFl9vLFkKOaEG/R2TJvioB9TzCZ3VM2Feeo3I2y/NO4qhKELH2x9vNTdBqdA4Krfm6u6K7Yxl/PwsUVPOOoZsbFz2KioRT7u7+Q63dsha8yJq1vfxlGta0W+gZJQiohCWZA10Pt4fdQwkeXFYtoViyVdvbhRXdoRbGj8+kJS/Ut6DEWZ+maV7h4jhSrVLvIAfb+T1GKPwqRwC59r4xuWFcUWPrdRdMO6xFZSGReShrsEX8ESlvqMUg6kDXXoV7yR5AnxvlSG8PDr8Pl4bm5Z3VnQXyg6Zd7WDcfEquIqXQBjscCbDVzEAa6nxwCy1rW30ebN79yZajfu/vNFhA8kJg88+L1wrFhjkqYVN6WScOimFao6rEXXqbBQS1HgHwscbHSrgy969MIoZMTtGaPxcEw9CTBgBLbf7pVAUHprxy0b4yjHIwIqt+fZxMZ1is/L9ofFg94CwcV6U3q8exeRnko8x80FiPrTh9/A4IR2F0BzTzy2j/K0pmB0J6Jxn+TTAlphOANbcKiWy8eNyNNPdRQazuBWTlZj+I1XU3eSXLzQ8E2wJzpR5bE//faUfjG9X3R5bxT0vdbMY9bF6hnhnq/RHKs5Puw+IWXKrpylatvwj2xNhpl5ywib87A3yWXtMb6F8UzZftzs6QoVtm2r3nHuP5lVLAZZfTQfmw2KiIHy2xbpfqDHZoV1POU+qDGpYTTz9rNd+8Qc9S7/oP5osI0sstD0GIaLMmC6y8fBMZcl+cYovNb6DzUMTEVOvpRjTxtvr9FSueZZGqfnYdvGPFboyhZ0Vz20hVIh5fDDhmP9D2GJrHj6SFptyOapO0/8WU22inAJG+TTr2iedN5u/r2ukf3zW1zjCRyhchUMe8HhHxwIzg2k2JXuGjXV6R5SFTXHNLDN5IIU+gYkzr5zuXny53hNyhTikmJPsDWYLgUcqAhW6ONSrGGbBnUE2HGmd7/uafk7dBLGbRe8p9rHkxBEoYUxEYmYcZHY8xbr6pLNB9fmuFI1cbGc6C/2oUUPtqunAvC2UlBUhed2P8Q+8ai3KqvnDMPNtaGizqsbMMGOW74m8AlnuESw+b6Vrn6pgThEllmPlW5ZMOMRChW3yx1q2skJJeU5NEp/91NXD5xmp6g1lagbynRWydtWSCFsIIX+Kppxd3erv0BhVPU/FU0Cp7i2+daNDNkTN02v7QAOzb3Wmi0VvXlN1eroVuy37ko1MIm4vjXDzNZlJCxuYMKCIQ9L7KAKPNn0vZPw6s7QqZczGFD22OXF1uHvpTT0D2j6WMs/mE7CNx8gLGhrtU7HxWWmqI5/m7Riw0SXWLuSXNTy+PSQspJucOmfCIYyFwywkPTe1l8ZKvor4DdazEh6XUj8atAgPSyz0EeESHkt6lc8I8fo88wwVftV5kJdzhTqo1irN5im0cTn52C2r9C0iQmbPxFDnc9DWUlX9ujHTxMJju2pPCtO+ZIvaAl1NnaNjITYinSKXUEsvXOvChfZHBkqD/eVnUblamThUWXHNJUF9FNapHLYXw8nQPMOJ2VGSxcOvUY51qx9ojqlzaOFBbeo/OWY0zzrLuXi5vjj+XTgc3YU2f/tki7SQfxCkKXWBZj70U1gTDzGDFa06efIks7zD33uBrV3r2HqmiXUX8pWcmi9vkiibM4OM2TgKVvrSkvmOMS+AmDyp30gczqw0ARhfyTknmm/B1GXwRZus4hjzHDZokDGrJicbDcQsXmfU4l554a0jjx27JXABA1gm9ReYAQDmD4EZlh3+dSkAAAALQWAGAACwEARmAAAAC0FgBgAAsBAEZgAAAAtBYAYAALCQmvmCkT88+0YtPNgFALXtjVfeYQDLqjYCs73ptNWrX2cn8YGpMf/5n//5i1/84je/+Q39vGXLlttuu43Vu8cee+znP/85/dDY2Njc3HzJJZesXbsyvl+vXpx+OnvXdWcxgOVTG18wArUlm80+8sgjjz766LFjxygs3XjjjR/60IduuOGGFRKiKDDT4Y+Ojr7yyiunnXZae3s7Hf7VV1/NAABMQGCGRUNx6Lvf/e7IyMiRI0fo16amJgpIH/zgBzdu3MhWnjfeeOPQoUMUoX/84x/Tp4wS6A6BzYZ/NgEAykFghoU6ceLEj370I4pAFIeOHz++adOmD3zgAx/+8IcvvfRSBozl83kqHtD5mZmZWbVqlcvlov7Kn/7pn55yyikMAEADgRnmj0LOww8/TCHn6NGjVKamYjWFHCpcY1RV109/+lOxxP3aa6+dccYZXq93165dNA7NAABkEJhhPr797W9TjMlkMvTzhRdeeOutt95yyy2UKzOohErcBw8epLN3+PBh+vWSSy7x+Xx09s48E/9GCwBwCMwwB7/+9a8TicR3vvOdP/7xj6eddprH46Gcb+vWrQzmjirb3/rWtyhCHzt2bP369VTcppPZ0tJC5W4GACsYAjNU9uqrr1IwpigyOTlJv1555ZUUQigqY5R04d55552xsTEaEfiP//gP+vld73rXzp07aYT+3HPPZQCwIiEwQzlPPfXUN77xjVQqRQXYzZs3U8WVQrLD4WCw2J5//nnKnqn38+yzz65evZqG6mmAoK2tDQk0wEqDwAw6KAx/97vf/fd///df/vKX9CvVVylIUK0Vs7qWwMTEBHWGfvCDH7z99tsNDQ0f+chHKIc+++yzGQCsDAjMoJDNZr/+9a9/+9vffuWVVzZu3NjR0XHbbbc1NjYyWFovvvgi1bdpRP+3v/0t9YeoV/TRj35027ZtDADqHQIzcDS6eejQoX/7t3974okn6NerrrqKEjUaRV63bh2D5UMfzx/+8IeUQD/++ON0jZxO58c+9jHqLWF0H6COITCvdC+99NI3v/lNqlofPXqUmvsPfOADt99+OwUABlZy7NgxukZ0pWgo+owzzqDiNl2mCy64gAFA3UFgXrl+/etff+UrX0mlUsePH6diNVVKd+3aRY0+A6t66623vve971Fh48knn1y1atUNN9zw53/+59dffz0miAHUEwTmFYeueDqd/td//def/OQn9GtbWxtVR6mJR+NeQ55++umvfe1ryWSSOlUOh8Pv91N9e/369QwAah8C8wryxhtvjIyMUEjO5XJiOZRCMiZ21S4ahnj44YepxP273/1u06ZNVPOgBHrz5s0MAGoZAvOK8MILL3z1q1/9xje+QU05DUxSguXz+TCBqD6cOHHi+9///r/8y7889dRT69at++AHP/iJT3wCz5oD1C4E5jqXz+djsdgjjzxCw5PNzc133HFHe3v76tWrGdQdGpv4X//rfz3++OP080033XTvvfdefvnlDABqDQJz3cpmsw899FAqlaKM6sYbb6SQ3NLSwqDe0TjF0NDQo48+Sl0xuuKBQODaa69lAFA7EJjr0C9/+UsKyYcOHaLM2OPx3HPPPShsrjTPPfccFbdp8OL111+/4oor7rrrru3btzMAqAXVDcyUq1G3ncFSmZ2dHRkZ+cUvfrFmzRrKk3bs2HHOOeew+rJhwwZWU9588022TCgqU//sscceox/e9a530fAzBWkGGtSFxXfpgHVUNzAfP378hRdeYACL5/zzz6+tJ7uOHj3KwNooKuPbyME6MAkIAADAQpYwMB9+oPthRepw9OFu1RLNK2554LCJ9Uy9+S1G+FuAIfGymbsG5dbSXIHCedfcF4rXrKirQ+dPfXdK56bMSdLZiPakzeH1C6e7BwBgWtX/FT+t5OWWAAAQAElEQVT6kAYefKbw22O3PCj8/833P3rftnIrXnxvbHAXM4Ha7s8/pv8n+Ztsu+/RR+8rvdHBHbT5LQw0iudTuAJbKqzbnds9h/MouyD0Ngf1V1LeB/yWKVxeE3tkYerjKpDfpVt2DT66S1z3y/bB++byL0mpNi+dtLKnbC6XGgCWUNUDc6GtMUPdQMyYeI0s4ppy9OEvHNxx/46DX3i41VRjpGkjSz0Bnd5F6UUmY3/ZrfE/Ms1iRVfEeB/m5fAD/A0f3Sa8i9lTNE+Pfb4Qci++d3dpcemGEWPNIh/hstH9IBj0T2aefibHjrJtW2TXWnGSSugkfYF9jq6T/LTJ7lievdJvei+VPjq8e8UMNq3blWBzD+XFvdT5W/EYS1e6/GestF/oUUCdWpp/917+Ea9GQ6tsiwwTOf55z4mf5V2NvGpoL7svhb2++X75okLk4n/tfli3YTj8ZXrZxczMfud2iP0Kna0dffhL1DjdrPOyqrVHhw/m7t0tnpBtu+/90hfGj+4q06k6mss98zR1nua5J4UbQTcwCE0zHeeju2aoBP75eonOpggX/pnHvnx4133Fbqdh9CR2e3Vik4k+dZnYXep1ibUv/b2U+p6PCjfCYap/b5N/xvif1Z+xww/wPu+jfBH9NfCAfQXdGbBiLEVgln2UpI8aZayfFz7PF9/LFkkuxzMM/hPFC51d4F3wm6WPOye0Onzc8/NGcY7CKwXuuw7KcxpKZW7eIW5iS+uOi3WrsZR15m6++WLDdlRmy67C+2q2Rpn9g/abb9Y2enqHJ6Zel92be1A4qzyMMXUeIiQtO+wPPsiX8kNuHZca1eLxqzf9zIMBPvRgkKvxkyGddkVixxZE2hS/VGKat4XHJvFCiXt6PqtrwoW//9HP5boDDxyuHHS22O2FH+WllFuKV5lVk37s1qnEl/ZSueKXeEdZWnHbNuE+HT/I7v1cYVGhe1j8eB4++NjNd923pfDXiwMHD99Hr1vo/X8bvjAerGQJJn9Rc3/zXcVPFn2Y2NOMPs+PPhq7t3JWSfXOW4z65HPAM49Hta2cuNgg+6Q/al+w4+bHDorzWqgBeUabBfDufu7ez+2+jM0Nb452tJaanwcC1Drft0N/ZR4wtfPWHjvIPveocFpzdNK+dFmM/3L/zY99qTjr55kHn97xqLDUTlsIPH2XuDp78Mv6U3V4xkpb0N8JntfdfLNdeK14HiteUX4xJUbzAgqbUp15aWld1C3LzWgTMlC68Nso5H2OX8fKk6i23Vc6V8IFo4vAuzWGF05LqHssBO83lZ9cJt/LIuGmt493l5mFSf0Oxd5RY3LxZY2yvwpdQ8Hi3/8Ay2UJMmb69NCHY/c2KWP+8oPssvupjmwuY+b93Ube1zUgq6UFpIllxV8KmWCZepvEfG2YIgQTszf9CWxCtrNry9GHdXdSfIl8wK2Q5Sj2gOfcQiJxWCclV47Bygp9hd6PmHx/TvyFehKfP1goN19crFPvoEZ7h7j3wupiuUFo52RvJfQ79Nts6Ujva7ys+wsPH91m4uQZTgbYdl8hZTJ3pb7+yXrKmWVhpnhSpZLMrsEYM5c2K/BChl24r26+38TsC7rHbmZfMriG+lMrNR8XurYxfjOyOQ+xPPPglxhFUOlTKhxr6w4WEMr4wvvzQtcOxcHZd5TeovGyUk9wQff/8+x6PMUM1rEUpext98WoLlcImxScdm1juyi4HC0TcM0Sw5Ribolmoom63sbLXjvmNzJVGBK7T/z5loPy4ExpLnXCtdulxICa28Ft4tMwUkyX9q4Qro4Wh7zpJ+rtm2ngtuy66+YHD85/kFer8TL2ealN5IX8HY/qrya1+sKwwK7Bu7TjgIYqNPSLeKVqgmrsgB8+K7ugLKGHc/ThL+cufuzzX6LcWSj4VnhG6ujDBy/bfR9VdQuhUL1Js1MraVfvf3ru8wUvvleKoMLdfItQl6Yt8UfrxD/fe3OOycrMFIlLg1aaOA1QJ5Zm8pfJqdnSmKaIWuu72CJajEaeD3DdXxim3nbf/VJLIvwqTdm5pRR3ArccFCIOHb00XGp8Gnjl8uAXeFXuyw8+84w8+6ctLtnUpy2yNrF0oCpCDVv5JBrj1VmT+6g5GM28JmX0Lp7ROpwARud7ULt0AXcqhWW2gxJM++fYF8SOXtmx08MPfIHtHqTAtutzl3V3P9y4sKEC+kAcfGCO/UTZ7EFZlbrUH6BzYd8h6xrw0vZBvZcA1JOlCcz6jY2yWdKJWocfYGUpK5+aUjZb9PnL1F9/rBiKeYC6eMfuwt8U+1/u8RAm2/+HZ3btkp4QoYBsv3+LMkfROWtHH35gvPU+qQxuslo5F5VzJJ00jl60uCFTJ3obPfdcA7QVenn/jat4n8rq/cbEONtII7fFuY0P7HhU6BUe1t0pXuAp5Kuf29G94CnONJI8l9V5FfnBwigXH+PaERPu64cfbtxVuMNpTEexR7w2rX0JQH1ZqsBcFXN5Rlpm/mFEnlGWWlPZU1hz3Zz9y2Jtm1VKCKVZQbTKrh1PF/bg4tKMVrCwed6nc1KKs6XiteGNLt2xhahc2EkaJ76lOyfcyJVH+xej0yvWv6VONB/jEseF7U8XK9mx0viUdP/zvFzzEoD6slT/iIXRF3RV+moinjA2mko/KzHYA3xHQQXiU+E0CmmqBFBhLVOTiQyuVKHnUvf/iMUC71T1w0qlB9Ck+VR631ojf3OTUxxYmV2vuU8V/hELsBT861JQY/CvS8GiQ2AGS8G/LgUAAGAh1c2YaeNvvfUWA9O+8IUvzM7OfuYzn2lqamKgZ/369aymUN2I1bgXX3zx/vvvp49zOBw+9dRTWd1ZvXr12rU1PeEG6kp170UqOdZcM7qMDh48+J3vfGfXrl1bt25lUC/q4CNAwwc7duwYGBgYGhras2cPA4Bqqm7GDOadOHGCQvKxY8dGRkYw3AVWQ/fnbbfd9rvf/e6RRx4555xzGABUDcaYrSKdTlMR+84770RUBguiYu9//a//lcry8XicAUA1ITBbBQVm+t+/+Iu/YACWdNNNN1FNW7xRAaB6EJgtgQYUHn/88T/5kz/ZtGkTA7Cqm2++OZvN4gEwgKpCYLaEp5566qWXXrrxxhsZgIXdcMMNrFDdAYAqwRMClvDLX/6S/heBGSzuuuuuW7dunXi7AkCVIDBbwrFjx+h/L7vsMgZgYevXr7/ooovE2xUAqgSB2RKopTv11FMpF2EA1rZx48Y//OEPDACqBmPMlkAtHaZ9QU2gGxUZM0BV4QtGls1NN9306quviv8eg3gVxJ9PnDhB1cKHH36YAVhDMBgcHx9fs2aNtrnYvHnz9773PQYAiwcZ87Lx+XxUu14lWC0Qfz799NPvueceBmAZPT09NputeKMW0ZIrrriCAcCiQmBeNoFA4Pzzz9cuv+CCCzo6OhiAZbz73e++5pprtMvPPffcT3ziEwwAFhUC87Khsbr29nbVv2lzyimn3HHHHQzAYu66664tW7aoFl544YUul4sBwKJCYF5Od955pypp3rhx44c//GEGYDGUNF999dXyJTS6fPfddzMAWGwIzMuJkubt27evWbNG/JXS5U9+8pMMwJJ2795NtevirxdddNH111/PAGCxITAvM8o5zjzzTPFnGl1GugyWRUnz5ZdfLv5MERqdSIAqQWBeZlS79nq9lDRTutzZ2ckALOzTn/40VbCZEKSvvfZaBgBVgMC8/O69914Kz42NjZiMDRZ36aWXbtu27fTTT7/zzjsZAFRHFb9gZPzR5/DlJVANm89f13ztWWzJHfvtm1M/eYUBMHb6WWuvunkjA6iCKn5X9tOHX77Gcz4DWFRvvfHO1OGXlyUwP/e74y8+907jZWcwWPGePHQMgRmqpIqBef2G1e9692kMYFG9/vI7M5Mvs2Wy8dz1uKuB8cDMAKoEY8wAAAAWgsAMAABgIQjMAAAAFoLADAAAYCEIzAAAABaCwAwAAGAhCMwAAAAWsmyBORNuCWeKv42Fg/E8m00E/Ym8akXxTzL5eFC1pCJ6SXhMvVlvi1f7n3q1RUZHrXzHUEbcGRNHlAlrT44enYNdfsrLrbI816Ia8gl/MDErX6K5anST6x2s4gbQriNuxNR9olHmVXTmQxlmRSbOpPxPZe4ucY2Qamu0fflL6Ffde0+7GwBLoIpfMLIMMiFvb0q5yDOQDOv9S+5toeRESLWMQlqMVZt7YCJU9p+Wp7agMzolW9DUNRT32dSrUWPUm1YucvYMRfw2ZhEUXXZGp2UL0i3F/XV2DUd8DYXflu1aLBrFjbfTG+X/Z3ChG3yRCZ9qGR1sf7l1KCbNMDPk59zozldfl7S3sOdWuH/oVHTuL+xd+TNZNDuTY7mZWeZqYPNl88WTxTNOUXzGwQCWz9IHZuqk75EaaLGldh9IhoxXz4ykp7PNeb/PJnuhs0d/ZVc4mQwzIWiNtleIfzpyR6aZo/JqsrajGGBk0dSoQTRL0UbwZnSwUa+xdIUmhPNGp2WkfWHvWJ6sB1A8tNK1UIZYOb0IVK8KNx7dBv1sn8EJUaFENhswFQh54DGBR9zJwERSvBWorxCM6wVa2XUR+hPGV3BBZJ+IYs9S1ifgn/o2nZfZ/JGkn83lTOYTe6N2jzu6N9Gq03+V1pnJTk9mmanDnE3Esp4+RkULcVedXQxgiS19YJbSI2XsNCpa8g9JV5cjGhvzhQp5lTq9WFo8Kh8JJCek1i9BRUJq+8bG2b5kUvjYGzaIknRviyzRrRTF84dS9o4IWzZ0mWLNw8mQcGj5eCLDXC5qCrPtUo7Lm9pwY5k+kKw7JTJqkVVMdpIsJjc5Nc14AFCEpYCJV9odmhtmjl2uzGDUfiBZXNsVHhj1j/Mere7awnWha5EMC1Vcx8Ci9u344U92J5PihR5LUDWYgmLmEOubSAr7Q/dVMFGuQ2DuTBaOgu6oEB8QSel3MmbHU1NseiQTaqt8jJnBlGdfxNbAhO6L0D8AWGpWLmVLGQA1+q3M7w0zUw268MKypS1NiVUh5U2LWWCWPvM57eecAoa7o9T6+fzC/7f5irmhq8PdO0IZjm57WEhzzcrE9tvbJ8qtkc/mWGo0E3ZVJWWmM9nkCRTOgE1q5W2+YrejodXTlDI81dRWDjYPTYRk54KHAXOX0tnsYLUlE+pNNzmde8KZiVCh7GGqCk1pYoW7wiFVTab3d3r3m+3cGOykUHWnHqE0fCBUaHhU6y1X/5gbCqvu9uIeFj4dLn/pU9Lu6R01TGHpJunN9XTZjc+kVLUqHYXY4xc6GVPq/q7QZRnyDHaGxyqcNzo5sa1DkQZlTYgBLLHlCsyF2Gk/JJWFnT3K3jD/YLDC2BK1HUPmYzPPMj326GDGJ/twpvdQxBVH0cyVWBvoc66z2L7VmR5MBNqMima89u7cqpcjGXUIqBEx+GeYqaFnshyITUU7W6LKIbf8+AhzNqVHx0Ku+bfUwZlu38LJNAAAEABJREFUo3J0o32qVyhXGLyY5yL2wLyb8kqdpChr/cvv/nfPuczyhMSOCTVbHuSCOhFO52DTFGVlDOIiFZ/DhTWMh4Fd3V2xnTySFUrZvbmOIe2qhaq7kt4wf3l8EoAjYnBj2Jub0rF4wGVYN8qMppzN3fp/4kMn9KHwu5hjUv9Mlire6sWKYSBxc9QRYQPJNhtrG5gsl6bz96WPW0Q8IumEIGOGZbFMgZli5zSbTh3K+8QPGB9vU67RpoqLOh85fbOJ/hFPX7y12a/oIC8kyVDshz8yxII8QOpVoam16s12DYX12qPS2J5m/GxsVLs63xRvUGSLNLPA8vH+VEdfZPt4UNYiz5UrHBhtMSpHU4o/wGeS68eMTHinonyqRheRUZSKypcpLkSdjEMLUblYDaajHqYYHGSqM2byYBXxuzQzq0wHrrT9AxTJvKX1NXFRMbVKl/5MQx02f1+zP5hw6MY5sSdtlNyLCfFQSOeF0p+kPTc6k6ZJUVn6nNLNzKiErt2acFrsAxPJ6s3UAJiLZQnMFDv3s67hgcmd/YntFT9y6lnK7mKvVgeFipRnOEIfa1+8XAfZqIUyE7/F3jptgap/svX5fqY6hpJxs/NajXOOwqbCZTc1Fu4c8QzxtxNaZH+iUpOqM5G7KN2SNsjGxPI7f9ArKm+1pZJGpbbMTCpGoWgv6zMXDyxJ02ssE4M1g+6i0o1U7rWjrDx+tgNlpk0ZJJrlaR4TkNvpjerPkxDPiVBb3iOr8fBuB31CkxH9T32ZM+kKxQvvUr7Qwkn9SF4eUCynm1nnhi2dFtXV4Td8pGZvS6hdyxCYeZrFeoZ8DTbfgVFv+alDhfqSLHHkH/VgVjeEiDOVik2SKzQ8I05NsmtW1W2hqH9dqeVTbmE7RZREnpe1pUlSEVP9emp9IvxARqbTDmFCSluo1NWo0HIViMO3xWAm5qahxrJTeIxGuM1MYuevbacROKGsrZwBp8d001lP+P3TUaljZ/bZMD6kGqhKZ8Uo0Bo9lWRUrDIzcZq/tjUe7I/neVlbmnNQMdQZ9CCL/ULt42Rlb2BhumhfxQnw/K6mnq58SgQflZgcmG8tCmC+ljww5+OxdLHI1hYa8Hj5WJTDYO2xUb6yoqWz+brdUf3ZVZrucOEDPPcvZTCUCYVZuPBBzU5Os2ZWGAyeU5ihKnTU0dWV7VVPSDFZ8KT2va3SEnMyId6b0W96ZhPhQ60hqUXLz2Slhf08Uy/bWM2x6axfsjxPZJgxs8rkHTgldQVIegJYCGbqoVzdQMsvEJsLuoEnuyMho/HaEAsV+oh8gv1WYSEvsZjpauj2IE0/zG0KnQTVO/DpGl37lLvHG6jgwp6QBpiHJQ/MPNGU/Uq1Jv7xNXpcqq3dvac3rMhC8onBtLPDzBMoCzOmPyvbFW6nom6v+EuhC58rTC5jyuUGCtNbeMvFJ5x7Rwaq+SByBa5wxPC9G3wBRhV7qcWXyq2zxWloTLEcTPIs/uUuV6Mem2RVUHYmuSvUIU7z5gpDJDnVs4LW+j4cZmvtYJ2qh6HHwr0p+0CYASwtq3/zF/Wdh4RhqtKismPMi6dNf1a2bndef6arDrGKSFXcZCHVkD2s4lnO8GxEp8WvxowtZaQXWazhNkXRP5Noivap3tKUriJtZ07vnJifnLXMdCr2c31WcDGJj5mpqDqU/FZ3KOcq0tmeqN2pD1C7Vp08eZJVR/yBZ733XMgAFtXrL79z+DtHPxxchuri0xMvHzv6zp9cv4nBivfdB5/9+H9D+wZVgX9dCgAAwEIQmAEAACwEgRkAAMBCEJgBAAAsBIEZAADAQhCYAQAALKSKzzG//dbJF/JvMoBFdfz1E2z5vP7y27irAaCqqhiYL3Ce8szPXmQAi+3CPzmNLYeN5657duq1FX5X/+53+aNHj15+efP69evZCnbJlWcwgOqo4heMAED9iUajDz300MjIiM2G78QCqAqMMQMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWMiqkydPMgAAY3ffffcTTzxBP6xatar4v8WmQ/wTACwWZMwAUMFnPvOZLVu2rFmzZrVglYB+oD9deeWVDAAWFQIzAFSwdetW3QB85plnBgIBBgCLCoEZACrr7OykpFm10OFw3HzzzQwAFhUCMwBUdsUVV7znPe+RLznrrLNo7JkBwGJDYAYAU+644w550nzBBRcgXQaoBgRmADCFRpqbmprEnzdu3BgMBhkAVAECMwCYdc8995x99tn0g9PpvPHGGxkAVAECMwCYRSPNl19++emnn37XXXcxAKgOfMEILNQT338BN9HK8Yc//P7w4Sfe//73M1gxGi4+9QLnKQyWCgIzLNSX/nv2yu3nMACoR8/n3zzjzFWtt+AzvnTWMoCF2XDqasd7zmQAUI/WnbLm1edeZ7CEMMYMAABgIQjMAAAAFoLADAAAYCEIzAAAABaCwAwAAGAhCMwAAAAWgsAMAABgIQjMsHTyCX8wMcsyIW94jM2D5oW0wXBGuUq4xevV/heSrTUW1qwgbmReW1tOtMOFXfIn8qWFYRP7Z3I1frqC8TxbTLLdbuH3Q2Fh8We5TLh0aMJ68aDO/mh2klaT3yr0q+4V1Nma7PYobkH/TbUHpnxTgPnCF4xAdVAQ7U3JF7gHJgJsXqi969w/Lf2S8qb5/zm7hiO+Bu26rtBEMqRaRk3tiOzXtlByIiTsYXCmW3cjc9na8smEOlMdQ0m/jYmnyM+G4j6bzmraCxFyqdeiuNgZnVIu8wwkw5oVF0y+2/xk7gyy4fJXYRHY/JGkv/ALRfGsXX892p/B5qGJEN+52URwpzd8IBlqU62kOVdNXbpnHmC+EJihOlzhZDIshrH2Qvuen9FZUdbMGUSCYqtKMWa0Q9tQ6qFWdbAxUi6u5Gey05NZ5muQt7PuARNbc261s0VEp2hPWnr7YhgoLTTqgmRGs119YSkc2Px9XSP947M+7ZrShSi8Kuyf0dt7my+e9DHhSPeyviqGGcVus7ZAV1NndKc3yn9xdhXX4kExWuiLsXSL8HehS6F76vPZ3PSRHB0FqyyfGMx59jHK2sWL7uyR7dxI2t0dkrbS4OvrSXXu8UqXobRa4VwVd3Uvq0jZPRKuKROOUXvPC8duV3QIqHLTm+sZivh1DlDRbS11EfhLxD13yzZVWlnWmSjtW3W6YjB3CMywvMbG2b5kUggn1EAE4/qtj4BCKctl86zNJmvmDEKpkk4oHYvxdnkwEWjzFdpZitAxtsTkKRrtQDzD2lz8h2y7mNYLzXS4USfHLSPd25LWz4zHRnMdAYvldmLPg05+f2lZgy8yIcY+3pMIyDoKegXl/PjINJsazYRdlc/SWCzV0RdpsDHholOg6i+7uhjVyq2WnWTmTqlTFVmpbt/kdKZiiW6XvDuVGeQ9EsX9OjaapjVHxvN+/Q6TW53W08nsZQeSSb6QInQwIfbtxsKdI56hCb4R+gR1hhopDNOh9bKB5AQ/c5U+gLBkMMYM1USpDMvO5KXBWk2xlLSVkjxXh1vIeww2Fe+PMifb308jkTwLnKD/hrqaWGVtIU1bkwnvyXUNJwcc0f65DqDqbG3+6Pw4O1oLm7P5/C7lDxSiWj1NuRmdwVdXu2znhZPjaZXOJIVkOjl69WpKFreX3fns5PRUanyWVY1it3n3qLTbemZncqwS2ohjYKgn11tx7F/oBvXxyyfNHijlmuLOdbjTg4Uh7dlE/357e4XyjIlTWo4n0MOig7Ldnk3Esl1dHsVKQh7f52HR2FhptWBhCDx3ZFq91dnxFOsKSHvuordIHcoXtiOFdld3lzM1muF9GtbVLd0ptJBR+Gew7JAxQxWJqQw19BFhsFaZFWlQw+Hcqj8OLaTIQgoojPxN6oz8lWp3RV7F2GoxsZAKgyGKB+GB0ZbOIBvSidxmt1ZZmcFsm8M+vSeW8RsnxNTITtkDeq91hYdm/J3e/cIvJoY5KXgLyWJxgZhYK0rl/BI0Oakd982781FpEGFOu50/xE96bMxneKp5zZ8NTLhszDVQNuHjtxClhnFxx6TZA+pUuC2UZGGvrHJePgXXnNI5mppk2z3O/aVcn9Jle3eycSQ6WVyHQnXKHQjb7FlndCQTahNWLFUUuPSechMv+D02wrs3M1lns6OwtKHRzlLqDh8tnEqbHBKAakJghurh+VDX0IHJzsGMr9LYFS+pZbuGwjptAm9S6U9CCU5okhop3dHMytGbqKUnE5IP19GrBsIt/YntqhbN7NbMcIUDoy0G5WiKBAf4NGCDEJUJC8ONBudOOdhZWqi342IZMy5/B03gGQsLoYvpnRDTaGh2azAYtxvXFYx2O8L097kx1hLO6J49KSpLf6I6CtONzYVR26SZjlRhbqBi5/wRzc4J47VHAsmw2Sg2vV+vO9LgC3iisXjARfssxWDGZLMLqWsy7QnwA1SG8KLSHAI+k064zajKwjoLvRkqDqWZp51S68kpe3vpmtqbebXJ1trBih9P+mikWXs7g2WHwAzVIpaLQ7aG1q7BzvBYmfyST7/iM3Xj+m0cb3qUCyhq6m9JOWmoSD68R1tzqbfmKncUitTZaCqW7soK6Za0U3f+jhgJ+FM6UcUKUtRJGu+c3lRqcS+Vb6RMFg3QqRNST/oxNDxjZmBbMe1IjYJQ2YxTfaXUKwsbtw8IvTG+Py3BGe2Z56dOsUBzcQXyEWvN1dTku/oXUXlKhTPvmNtUKafB7C0qIMd28qoJG4yyniHaoqy0nYntn3YfELNkGtQohHBdfCZdPyXBrgbq5QxMUq1ePMYed04Ys24WxkRc0vFKcZr6HFRp8LaIe9jlzrJFndkI84PADFUhTT8RWlKxmQgmhvv01qR2MNY8nKxYDxSqjn0VxneVJT4JfzxmXlvjwSPlGU6GGuR7q1tIFxnl2fSq0fbycY7HmHY6FWJZW8rGJsq3+0LqKS8d68yp5mGGVUwW+ZFOBop7SKdxmAX9CXvZOrPiGSSZyue2cGJLgZYPmspCL+XKPCor90d4sKpVd2tmZpKbvZo6F1FR8Z5T/m2GmDTTWwola8WfxkZ5F6EwM5wzngKmVDoK6pbZO/iPjY7pUf4YgrCUBu+bmsUYrMi5He2LVSiCBUBghqpQlSvFrDSf0KxH1bNC/J7fuyibEcOM2cwj1JqtZSepiqgucR9wB4WZ4cy0TIh6HhHdGJuPh8e3h0ptpbh0NtHPS7iL8uCKcXVBTtuhoSVxNh+080cCkbIFXj5y3NOnOLHCs+Un4xEAABAASURBVEn9xbFtTSpc3EOTU5Oo0xCq+Kb6V9MoY1bvySJydbh7ecF5QHXJ+ZC/Is/m+6Yccc+EQywkdMvECYBD4gMO8YRdjN80PEHDQG2FdxEeQ7AJg9msY0hYIZFwiBMwxRIXHpeyAgRmWG5peUKw8O9qWMRve3A0a55m4SN29gNzSypc4YhRa2fzB5jf65XK0bJy7lS0U5qCJPzB9ESz5UdxK1xhFdt2D9upHMbmU6CZZ7iKs4503tTwalae9rXIeBU6x7rVDzTH1Dm0K9Dj7BzJhBwzhWedXYGtQS8VRZi424VJ145JaQqb/OPQFhoY8Ur3lWdA+o6XtkYqekvPkVf/m17AnFUnT55kAAsQf+BZ7z0XmllTmJW9L9I4aPp7QuQvNhjRVAQtg4zZYAiz0ta4OY0xLy3DgzXzTRH8oe3GuInwwwcCAov/bGulMWYjOnVyo/OgcxLMXE2DiQKm5r0HY45IzXShzPrtr1579bnXW285h8FSQWCGhTIfmAGg5iAwLz18wQgAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMAMAAFgIvmAEFurEiZOvvvQ2A4B69Oar+HQvNQRmWKjN56//+ff/wMAc6se89tprr7zyyquvvkI/nDx5cvPmzXY7/umAannnnRNPPfUUYyfXrFl7RsGGDesZmNb03jMYLCF8wQhA1b3zzjuTk5MZwc9+9rM333yTFjocjpaWFpfLRf+7ceNGBlXzm9/8hs78xMTE4cOHX375ZVqyZcsW8eQT+pkBWAkCM0BV0CdrampKjAdPPPEEJce0sKGhQQwGFBXOPfdcBkvrxIkTTz/9tNhD+ulPf/r666/TwsbGRlcBVS8YwHJDYAZYNPRpouRMzMwoGL/00ku0kAKwGImvu+46m62K/0wDzMnbb79NJW6x50RljLfeeosWOp1OMZO+5pprUMaA5YLADLBQFIwpEovxWAzGmzZtopb92muvpVaeStYMrI0GFyg2Twh+/vOfiwsvvfRSuoJ0Heki0rA0A1gqCMwA85HP53/0ox/9+Mc/ppTr+eefpyVnnXWW2IiTSy65ZNWqVQxq0BtvvEFVbjFIT05OvvPOO3Qpm5ubxVr31VdffcoppzCAakJgBjCLsuEfCygYz8zM0BJKpN773veKwbipqQnBuM689tprP/nJT8QgTYPTNES9bt26K6+8UgzSW7duXbNmDQNYbAjMAOVQ/kQFaorEFI+npqZoCTXNV111FQ0YU9N8+eWXr16Nb+lZEV555RUKz2LPLJvN0pLTTjuNaiR0G1DFm+re6JbBYkFgBtBB6dG4gIYe3377bWpzL7vsMjEYU4q8YcMGBivYsWPHxIEM8oc/8If4N2/efP3117cKMLUbFgiBGUBClWoxGP/whz987rnnaMl5551XbG3PPPNMBqDxzDPP/FBAlRWqr9ASGtRoa2ujO4cGpNeuxZc4wZwhMMOK9s477zz55JMUjMfGxiYnJ2nJ+vXrqT4pxuNLLrmEAZjz1ltv/fSnPxWDNFVcaMmpp55KVZYbBXhsHcxDYIYV6vHHH//Wt75FBUnxWyZsNtsNN9xw0003URvKABbmxRdfpPBMHT66wajuzYQ0WozQW7duxbwEKA+BGVYQai7/4z/+4/vf/z41msePH6f28corrxSby0svvZQBVAFlz9QLpBvvqaeeovZ206ZN27dvf9/73nfttdei0A26EJih/v36179+THDkyBEm5C43CxobG8866ywGsCTEfiEFaeoXvvrqq2eccQZVaChC04A0phOCHAIz1K1f/epXo6OjqVRqZmaGUpOWlhYKxpSsnH/++QxgWVGJmwrd6XQ6l8tRVG5tbf3TP/1Tt9uNrxgDhsAM9YfC8Le//W2Kx9lsdt26dddff/2OHTuo1TvttNMYgMX89re//cEPfkC36y9+8Qv6lerb1Hek2/W8885jsFIhMEOdeO2115LJZCKRoAaO8mOKx+3t7YjHUCsodR4ZGaE+5e9+9zv6lQo8HR0d1KfEN4CuQAjMUPOefPLJb37zm5RzvPnmm1ddddWHPvQhas5QEoQa9cQTT1B4pl7m66+/TlHZ6/V+4AMfoDjNYMVAYIZaRSkytV/f+MY3aCz5Xe96FzVeH/7why+44AIGUPveeOMNKnEPDw9nMhkm/KPRu3bt2rlz59lnn82g3iEwQ+2hYbmhoaFHH32UUmQqVt96661UuGYA9Sifzz/yyCPUARWfh/6zP/uzT33qU06nk0H9QmCGWkLDb1/84hdpKG7Tpk0f+chHPvrRj2KKNawQY2Nj//t//+/HH3+cfna73Z/85Ccvu+wyBvUIgRlqw+9///t//ud//ta3vnXaaafdcccdfr8fk2JgBZqenv6nf/qngwcP0s8f/OAH9+zZgy/7rD8IzGB1dIt+7WtfGxwcXLdu3ccFmGgNK9yvf/3raDR66NCh008/nVJn+lAwqCMIzGBpNMD2N3/zNz/72c927Njx13/91xs3bmQAIMhkMvfffz+N71xxxRV/93d/h2GduoHADNZ15MiR7u7utWvXfu5zn6NBNQYAGpQ6P/TQQ9Rn/du//dtrr72WQe1DYAaL+v73vx8KhRwOxz/+4z+ec845DAAMUEnpL//yL1966SUqa99zzz2rVq1iUMvwr4+BFT3++ON/9Vd/1dLS8uUvfxlRGaC8q6666mtf+9p73vOeL37xi//wD//AoMYhYwbL+dWvfrV79+7m5mZqZdasWcMAwJw777zzF7/4xcDAwPvf/34GNQuBGazljTfe+MhHPkK1uHg8jqleAHPywgsv3H777W+//bb4PBXUKJSywVq++c1v/v73v//85z+PqAwwV5s3b/7Upz714osvfv3rX2dQs5Axg4VQT7+jo4NC8r/9278xAJi7t95660Mf+hD9MDIysnbtWgY1CJcNLGR0dPTYsWOf+cxnGADM0Xvf+97Vq1cXcy3x0SkaFTpx4oTb7caksBqCjBmW2fve976XXnpJvA+pEaEfig97nHHGGel0mgGACe3t7c899xzFZtXy888//x//8R8vvvhiBjUCY8ywzG644QaKxKsF4g+rCvClIgDm3XXXXRs2bFAtpM+Ry+VCVK4tCMywzDo7O3WfVLbZbPfeey8DAHP8fj99alQLacnu3bsZ1BQEZlhml1566TXXXKP9rqLW1la73c4AwLQ77rhD9U+8XH311UiXaw4CMyy/e+65Z8uWLfIlF1xwwZ133skAYC5uvfVW+T9lQbWoQCDAoNYgMMPyu+SSS2gYTJ40X3vttUiXAebhYx/72KmnnsowulzLEJjBEqgE19DQIP587rnn0sAzA4C5o8B8+umn0w9Uhbr77rsZ1CAEZrAESppppJkJ3fyWlpYLL7yQAcC87N69m5Lm66+/HulyjcIXjIBVUNL84x//+MSJE5/85CcZ1LXZ37z+wh/eYlAd73F80PUnv9u+7SNP/fCPDKrj1NPWOK88nVUHAnMFb7z6zmsvv8Og+jafbt/adP26devOWG97Pn+cQfWddubaU05fhrLZUz/64+q1a087C+1Ptdx2K5/z9ccX8f1R1fKz9HMIzMvmyf/zx2eeevX0jesYVN/N7+G58vi3X2BQfa+8+Na7rz79mvdtZsvhwsvPOPuCDQygNj3zs5dY1SAwV3bptk0XXXEGA6gv/3nk5ZNvv80AwGIw+QsAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEgRkAAMBC8BzzAuTjwc7905rFzq7hiE/69xjyCX8/21f4dTYR3Mv64j6barmeTMg72pEMOYovEbfWGZ1SvlnPUMRvoz2JOSKhNvUOJvyxxnjIJdtq2D8TkLYm/NrSm9bZc1o+2j4hf+HKVrhwOfGiiOd5LOzdk1atKFwOpjntlWmvIN0AvSntiu6B8tdlLBzMBiL+HK4gQM1CYF4Amz+S9KuWCRF37qhd7md9FGLLrmXzxZM+/oMqvs6bKzSRDBV2gYeTBgaq/haPtdv11msLJSdCuhtgxtvWdK3KBVr3gaSms1V2a56BZAerF8+PhfujU5d07dvTdq6pF2Tk3SZOr2Oq6IkW0HkLy9aSdblKl0Dq8eh/5nT66NI2FX1c9Wq0TveM0OdrHVf31GUXt6lrSPqwm+wxz619UHcKqRu6Mzqtv64862DK81m8k/V3UtP11F1N95LJV9NeQeF9aZ8HGyNhzYnR6T2LhyDf7FwTniWAwLwYMqHgTHe59HeRjY2mp3LNs75K75ibnMqxWeYys2NjsaijPVm6j93tBivKGpfSp7SU3pUakTm8vLAP9O6sTKCid4ltHQoc6ZSlksJGmNCUqJpXJjUx9gOqxroz6tCsqSR+LJnUYTJGOzzYLB6vuG+VulZMedS8dWDzJ3XUFAFpTLVBeotY8/AS3pyLZDL82UNt//Oh/+vn+3Yf2PyNPc3GayqiXcor3L6aW0si74kW0EUckf1K9wy/CZOFGOMNV+gecYU+er5isaR4a6nfV3lMdJdOdieTwvvS9e30M52PlSbqVOjJmVy/wReZ8MnKe4zpV/hoYS87IO0kvwot4YF5FmmU4bZF/FH3IqquID/hrIxC77ls5rPoCc/CITAvPrsy75yO7vRGi781dbGFyicG026POzqY8cmiS3oPb5IUnzSK32w6dyjvqxwtaJtsIE5bcwn3sWHA4B+/I4HkhPi+mUQ8z2jjs4mZjmQyXFgh1GgU9vRfLjsuOgJmtIvUexUiXyYka91Es3Rinc5ULNHtkn+SM4O842+Xb2V2PMVozdFM2LUIZV5Hs3NqMsekT7LdscifaPGaKhmFHCOu0PBMUHmr1IDZROyVu/ta2SvHW/b+5aG/+XLu73bbjdYtFq40GXO57esnWHSbHUrZD0QKf3CFDri9I5lQm7mzR3fXVNo+FnK1yZMwwz5uue2wrr7CgbjCA+6W3s6WqHprypoNP/zym1WvH5xxGK2aCe9M2T0sNubj55N67XTn7Qw3yuMu7aRjIFLYSZs/4N7f29ui7tYrR2Sk+1kc8ZHR6zCZQrkHazSz3pHpaZaj3Sy3ktmEZwlg8tcio86Xqs9ILWkyOSH8N9zlLC3nAdvbEs6wOeEf+FTHUCgcGmC9wXipakohmd5CkRoO5rqGB+z7+xOzlbc52c13m4Kft4X2Sq/cJ6D7291RPD6XFPIbfL7i53O7x5mdyc/p5eJOxPujDrdhWGaZ2H57oFwPwxPoYdRZKS2gxj3b1eVRrETNLuvoC3jSsXiZgrNpDY2FcJGfyTqbHWwRucKF20bxn35UzmWND6fBF2CxSveApTyf+tuJ9p62Mw4fuP1vf7a+rav9cDR1rOKr6BJI54GCgXAbq+uTRpxb7WZWm97fSZsNGt45+cTeqN3jTu+hDzVPwoTrNeCuuN2paGfFXaVCVIWt0eG72+dQdM2MZj2tuhGIEmte5o3hMPm7AAAQAElEQVSEwn3Ng8KZ5GWhSGS4OUb1g7Ey26Sqsnoni7fxUI9TbKPoP93MtXDVhP/8ibxQrtBvi6hfxVcwbSzcm3W7s+U/BWLCY1e0IULn2FvhqKsBGfO85L8R7Pxb5ShMSpYWs8oVXTOpj5QwlZJsXvCh2pHYS6U73k5x1O+hN9LuoBi/Iw02HyVMqq6uHC/2pjzDyZCwJ4XkwzBjtm91pgcTgTbDQ6PIN+0IGP3V8OVj4c799oGJ9tGUQad/bDTXEyiXtkxNMuoT7C+lwpQu27uTjSPRydJKFN2ZZ9jmcrh7B8fz/rnUrHjrya+wuzCIW0wF0i2FpoOXRuiy9rGFMZhUKKO4uzKjKSbPBnj82M/kWYurwx4zVTixhONj0URTIELjylPrhQVne/665bP7M9vDrvXGr+IdO6qFUDd0e8QXFus3leqcorZQRBbPqGeZ2xnOFIdL96TdB6RcTl2nURCKscJgSmArFXWDcyhs8KspjDEXNbR6WKeUrfI7rTfXMVTh4olDUcysfDyW6+jT3yZPrMWfqHsxMElBWrzZxBK3fCezneExKRmgDaY9gTJZL3XKmcP4z2Nhqoclw7bir8F4a4Sn0ZWGe5qapV5Vqteb0rtGpQEy2lSQ6V+XQoPpt7WHqO9V2oj7QBJjzDXDdmskeavJdedfyub3hDAru4AXfBS7USjiKTuPpZuM/0Yfp2EWbAkzTWzmoSVLPfGI+Qab3nGIBXmI8ugN00rx1TXHl1PzR8k91Q8zRh/BfDYnLxQXYo8yRFFq6InG4gGXUF2PpdwBap3lw3hUqmryBOhj2dDu3hMbn1PNSnijnKxa6JJaf52dTbAF0ZtUaIgaROqrDYwEE7NSGV9om3KK5szRzEYq1fGs4jf/8k9n7PnyJfxHxyVOMRTTlT3j7uiTrj3v0X+N0EkqTALa6Z3UaUx1pn15U4pfpSaYPi8HJilJUiysgI+25nqGksInjl8+R9i7N9Gq1zUv3brEY1Tkpog4xPxeiiisQodARJ8gVuZzpzab6B/x9MVL2xRzAGGe47h25lep6ynsTqHPIYZtr3SmPOXnbVCC7swNJvJGffq2UGCEctPCr/zjRvdwp/DGZcYCXKF44U31doD3cUc8QxPim1L7ySgL19we5hOeJYPAvAAmHmgpTitY5HfWPuYUKsUYzZuquroFPLQIP+hMFp0w7PuKYUMoevfKmy1+NtiANH6s9yiRuLLm5TytmevsJKOmytXdFdsZy/hDbDDKeob4pNjSH3mpytkhZvOudk9v7yKNvKrPHm9TQosSA/W2rGzXqCdEY/YUxdsCo379SFBb8vF9udv/rjjVy94kpUPN/9fdib2J/Bd1DrDQvyxmdY16M7bmMoqpO99emVgraT5xtAW9lfW6XK5InP+fLx6psE1h5ZBO9JXm9+nfyvyTmFNPpeZFMkV3XPZB1m8rDOieVe1OCtPEupN92WA/5cEGnQxtTzekzpgV7V5h0F34XOyTvUw25VNzwou5jXwnTSY8SwmBeQH0cia96hmfftmerBQDlF3pgQGj9ZTFZ0FGrxtodi6MIqCKx8A7jDPlS/H83t1O2bzYBVZMIuUMHyXSvJxNRqemmayoQN3z+ZePxKSZ3pmny8rd5xNzlCeZGU4Bk6/m7GFlaM+eMEQ3aTw9VVlBMc4GdK+LYnYun8FEg3/iCq5Q96g31Fjbj0u9fCg64umKF/7x84Zb9t5aqF6f2dbV8Td//4j7//nQ2aoXFfuXxQWqdrbE4EEgdT9Pr1spcFeedax6LR8bVvXSdB7OEfdCVf02GNFQ7oNO3FUq1aWL61NuHSl/FEaDKfofTO0hK5oOHk2pnMC7NW2RAA0kh4xya6MzU/yMGPeuZmVVKnUeYvCMnM7VLJ/wLCUE5gUwzJgrvpJ3hxUdZG1XOmMU17KTrKdP+Tnkc0eD2Txrq5gvySo/hfcZ5TVAl3Jn+rpGYsXJxsq9CrNw4W7OTk4zntvQ8B6vnJsIpTovV4Rww8c0bQ57ztQB0niqu5eaCc+AutNOg9+KYhdvBaS6t+q9tGmN4ZwRPuNmQHVK2wJdTf0z+k+pma+g8NlkXfu016W/VIGnBiguf18hSxvTGw2ge2ZrK7O8yX9K2Pv+Z/F6/Ob/vfPT32j7h0PSs1Jnfyjg9H9l8kP6j06Z+iYA3dIRf0BZuUS4J+XPQJrs4xYKp7JIrNNL070HdL7/QC+9Vgy4FkoFZsszOp1IA7qDKfqzvqVIn1T0FUqHLBX5i9eFelEDUmzWeVu9M6MdY87P8Qt8dMO5ZrOmE54lgcC8MMswNYDGC/cIM1zkN9CetP2A2UKdklDUDSkSemEejWdId+1wO92sveIvha5xXpXuGycWui83pa3dbnK6Fo+LOdat7n/E9rOuYflCm6/bHZ3rFDA1W6MjrTp7fBrOlH1goR1t2vK0qtguXZe5bzkzkvN0W7/Inf/l4S3Nf1n6/ZLb//qv2+yyMHxJs2Pyl7Os2ewZ4I9IKBYYZswBtgjy4yOsa5/ydirXS6u0OYOMuTSnT10qqGCu65uRGeH1LcWHrS004PGO8mfGmG6sLeyG9nmUihmzMepyhdmCLCjhWXQIzAuj96Sp3gioMGOw8mpmFEbRZOVQ/kSWbi3LzIOw9DkZEkZ8S4sos4wb9Ud1up9zmaxUfqhPdwhN+lO7o1ecp0o7rF5JkQkpqhGFlfW2bDAQOCc6Z6+pMN5ZjS3PYxSZPzbm6Vueityc2Nq71//ft3720Hu2yGdfTzxS+OnlybHnfP/fAg9kfufQFFtrB+tUzflaWC9tnk3EEhIKVOF2ZXWdT8SbZ5ic62P6i2eRE54FWnXy5EkGxjKpF9acsu6iK85gsNxq9UusllWZk/afR14++fbb2/5sM1tyo/Gjjis3nX3BBu2fjr9y7JXjui/acMbZZxo+MGVqWNTwyyYVNR6DISpmKmxUGHA1ovPVWnMb6FVY2FdyGm3UqJ4/z0PWjlsZZcyqQzZMrOfyvWO6o2ZG/3aAruRDz/rvu5BVBwJzBQjMUK+sGZgBakJVAzO++QsAAMBCEJgBAAAsBIEZAADAQhCYAQAALASBGQAAwEIQmAEAACwEXzBSwelnrfnJoecnx55nUH3Hj/MnWNevX89gSSzLs1IAUB4CcwWXX38W/cdgSfzFX/zF2rVrv/KVrzCod7/4P8+vP3UNAwANBGYAWGrXf+Cc1195hwHUrHXrN7GqQWAGgKV25ua19B8DAD2Y/AUAAGAhCMwAAAAWgsAMAABgIQjMAAAAFoLADAAAYCEIzAAAABaCwAwAAGAhCMwAAAAWgsAMAABgIQjMAAAAFoLADAAAYCEIzAAAABaCwAwAAGAhCMwAAAAWgsAMAABgIQjMAAAAFoLADAAAYCEIzAAAABaCwAwAAGAhCMwAAAAWgsAMAABgIQjMAAAAFoLADAAAYCEIzAAAABaCwAwAAGAhCMwAAAAWgsAMAABgIQjMAAAAFrLq5MmTDGD5vP/973/rrbfoh1WrVr388st0Q27cuJH+l35du3btd77zHQYAsJKsZQDLyuFwZDIZCsPFJS+88AL9L8Xmbdu2MQCAFQalbFhmH//4xzdv3qxdfvbZZwcCAQYAsMIgMMMyu+mmm+x2u3Y5Lbz++usZAMAKg8AMy2/37t00rixfcu65537qU59iAAArDwIzLD+3222z2eRLLrnkkuuuu44BAKw8CMxgCV1dXZs2bRJ/ph8+8YlPMACAFQmBGSyBRpovvvhi8Wen04nRZQBYsRCYwSo6Ozs3b9581llnYTI2AKxkeI4ZrOLGG288//zz33zzTaTLALCS4Zu/Fkfks7/ZeO46BmANq1ax2//qQgYANQgZ8+I465x13nvQDoJVJB96lgFAbcIYMwAAgIUgMAMAAFgIAjMAAICFIDADAABYCAIzAACAhSAwAwAAWAgCMwAAgIUgMC+LsXAwni+7RibcEs4wlo8HtWtmQsHEbPmt5RN+5TpkNhH0J/ImdobeNDym+NXb4i39F8oUl6vfdyxcXK24Bd1D0FK9abVozxWdFvnRFf5TrkbnU/HXwq5qzrPuSa58uRV0ToWpnQSA+oAvGKk6CrG9aeEn94FkqE1vFYpne9LF35w9QxG/diWKAZ3RqcJvKW+0uLJDb5tsOrpTWqekqYvNnc0fSfpLuxrM2vXXo6MYbB6aCPF/v5ECyU5vWOd4lUch7NJQ3Gdji4xiW+f+acUiozdq8EUmfOqF/DDlv9t88WRxJeoYzTjYwmVC3t6UcpFnIBl2sXnuJADUBwTm6qI41MsOJJM8PlGEDiaGI74GzVptoeRESHpBPNivvylFbFDQTzSdXar3omC5V2e9fDY3fSRH22eV5RODOc8+RumjGFydPaW/ZUbS7u6QtJUGX19PqnOPV+xuyFZTHoXBLi1coTNB57+f7dM75/M2m4hlPX2MUtioEPmd6s7OVLSzRd0jcvbo/LscrnAyGWbCjTHaPhFyMQAAhsBcZWOxqGMgKWWNrtCBUe9gxhdeSAtcyr+FxLpMNDWZMefHR6bZ1Ggm7Kq8W2OxVEdfpMHGhOBq3IeQiBWCcqtlJ1lHYNHT5YWjzorRnzKDKc++iK2BCSmsEPhVtKl5dVLbMjsJALUMgbmaqOl0bpUVfh3NzuxMnrmo1Z7e3+ndXyhdqkvZRtvjUbmQf/OacJAZxeZSYirExT7DEC50HYY6Yp2hTLJ8j0GsVMdtys5B6e+uDnfvYCLQ5hNL2f377YEJVpaYf1c1Lucmp6ZZlhlkzKUD0cMvkGr0gYrPsa1DkQb56INzPsMDcrMzOZabmWWuRdpJAKhxCMzLRJ3vqgcXKRlK97akmTz4jY2mPcX82+bb15XaO573+1RhXmfkUmi+dd6LRxc2MEEdBddAyBuMG6bgfJtsIBkX99AVmkiGtBkzFeRZ2CtVcd0DlWqz+Xi/kH+z+aF3jzkiFQLS2GjO42aDiXxbKYWVnyvxQIqbLFv3lnpFEfEdpdEHvYzZdClbetdDKbvHHlWWUtLCKIBwk8xpJwGgDiAwV5PNYZ8ekQ3fZienHe2mM0Qe2+yVysUieZgvjFxWIkVlKXzSq5hubObTuKJ2KU2vRDZYXkTDvRHNinxy1pFAMjz/dNnm72v2BxOOMiEqE97DArQ/IW9/vLV4XJWGAHQIU8nsAxPJytV+3VlacoXzKXUpqLQw4umLtzb7O8NjpcQXSTDACobAXFVtga7BYoNLcSLXNbyAAea2dvee3nCHuLV8Ym+UdQwZRBiD+qd8+JMHUcUfKTbr7Fwp0qi2ySeXafJd/fdVxkJhYrZjIGl2rF0zkVuOxtH1ZzJL0+74H8JDMxT2HGVCnWy3hYF5VVwszUtXDjoI5zNi027EgLBZeeTOhHemPMN8C774wKTR3EBzOwkA9QKBubpsQoPr9Qq/UEtq2Oymer2y+rP7wIDeSlTVHAgXtlY281PVPwW6U6CFM5R4cQAAAtFJREFUhX0VH1jieR6FkGSotP8UJ7yT6tig876Kivec8m+J0XT0MkVdHssnu4v7ZiuFPZ3tyEfui0t0nvXiefOIR3oeTMSf254sVB3mWnOmd4k1lyKxKzQ8E9wZbqQyyQJ2EgBqHwJz1enFSBWdCnAmPO+tLRgliOrgeijFevqUMcYVOuAOZvOsTR7TjTLmwk8VK72m0RD1ZHckpB/2tLGczpsQPbOadRUj94WVD7i9I5lQmzwRz4+PsK59yh5MW2jAEzSet1VeYZeKCidH70tgTO4kANQBfPMXmGDb7mH7+5VfJUaV+bTdoc20aWg8mVT+N9cxXVO75I8sTrJIAwSpXuU3bfFDc3eoAp6ttYNF9yq/1Wss3JuyNy7BPCyzOwkAdQAZM+jNIlbPEufJXCPVTmXr0RizbmVemkyuUJ2v91okigECke7wLR9pdhSnnQvouCaW5rjM7iQA1L5VJ0+eZLBg//o/nn3/vRcyAGtIPvSs/z7ckAA1CaVsAAAAC0FgBgAAsBAEZgAAAAtBYAYAALAQBGYAAAALQWAGAACwEARmAAAAC8EXjCyO11955ycHjzEAa1i1igFAjcIXjCyOmanXGYBlrDtl9ZYLNzAAqEEIzAAAABaCMWYAAAALQWAGAACwEARmAAAAC0FgBgAAsBAEZgAAAAtBYAYAALAQBGYAAAALQWAGAACwEARmAAAAC0FgBgAAsBAEZgAAAAtBYAYAALAQBGYAAAALQWAGAACwEARmAAAAC0FgBgAAsBAEZgAAAAtBYAYAALAQBGYAAAALQWAGAACwEARmAAAAC0FgBgAAsBAEZgAAAAtBYAYAALAQBGYAAAALQWAGAACwEARmAAAAC0FgBgAAsBAEZgAAAAtBYAYAALAQBGYAAAALQWAGAACwEARmAAAAC0FgBgAAsBAEZgAAAAtBYAYAALAQBGYAAAALQWAGAACwkP8fAAD//z0NfasAAAAGSURBVAMAU8QKc8qfPbIAAAAASUVORK5CYII=" alt="Mermaid 다이어그램" loading="lazy"></figure>
+<h4 id="423-layer-a">4.2.3 Layer A 근거와 안전 범위</h4>
+<ul>
+<li>BL32 역색인 25편 가운데 기전 연구는 <strong>동물 2편</strong>이다. papers.id 2588(천수상 척수손상 쥐의 배뇨근 과반사, BL32·CV3·SP6 전침, PACAP-cAMP 경로, DOI 10.1016/j.wjam.2023.05.004)과 papers.id 2593(같은 모델의 방광 평활근, 학위논문)이다. 표적 장기가 방광이므로 자궁에 대해서는 <strong>유추</strong>다.</li>
+<li>인접 혈 인체 RCT: papers.id 2222(요천부 전침과 여성 복압성 요실금, <em>JAMA</em> 2017, PMID 28655016, DOI 10.1001/jama.2017.7220). 원 논문의 표적은 중료(BL33) 부위의 천골공 심자이므로 BL32에는 인접 혈 유추(1점 상한)만 허용한다.</li>
+<li>papers.id 2599(부인과 통증 침구 선혈 데이터마이닝, 학위논문 2025)는 데이터마이닝이므로 기전 편수에 넣지 않는다(정본 6-3).</li>
+<li><strong>안전</strong>: 현대 표준 깊이에서는 S2 뒷가지와 가쪽엉치혈관 가지에 직접 닿을 수 있다(L4). 고전 3촌은 천골앞 정맥얼기와 직장에서 10mm 이내로 들어갈 수 있으므로 <strong>SI 25 ⚠</strong>로 판정했다. 천골전공 차단은 현대 신경차단 문헌에서 영상 유도로 하는 시술이다. 고전 깊이를 맨손 침으로 재현하는 것은 권고하지 않는다.</li>
+</ul>
+<h3 id="43-st30-layer-15">4.3 ST30 기충 — 서혜부 동맥·서혜관 Layer 1~5 층차 해부, 심도 환산, 안전지수</h3>
+<h4 id="431">4.3.1 정위와 동맥 실체의 교정</h4>
+<ul>
+<li>현행 정위: 서혜부, 두덩결합 위모서리 높이, 앞정중선에서 가쪽 2촌, 동맥 박동처(《针灸腧穴通考》 【定位】).</li>
+<li><strong>두 교재는 모두 심부 혈관을 '넙다리동·정맥(대퇴동맥 FMA:70248·대퇴정맥 FMA:21185)'으로 적었다.</strong> 그러나 이 높이(서혜인대 부착부 근처, 서혜부 중점의 안쪽 위)의 굵은 동맥은 <strong>외장골동맥(FMA:18805)이 서혜인대 아래에서 대퇴동맥으로 넘어가는 이행부</strong>다. FMA도 대퇴동맥을 외장골동맥의 하위 줄기로 둔다. 《针灸腧穴通考》의 해부 해설도 기충 자리의 박동을 외장골동맥으로 설명했다(3.1(6)). → <strong>B-Check ① 감점 요인</strong>(교재 명칭 층위 불일치).</li>
+<li><strong>대퇴신경(FMA:16486)은 두 교재 모두 기재하지 않았다.</strong> 대퇴신경은 동맥 바깥쪽, 엉덩근막 아래, 서혜인대 밑을 지나므로 외측으로 깊이 찌르면 위험 구조가 된다(B1-01). 이것이 고증 해설의 "외측 심자 금지"와 해부적으로 맞는 근거다([경혈해부] 해석이며 고대 의가의 의도로 돌리지 않는다).</li>
+<li>Tri-Target 주석: 박동이 뚜렷한 촉진점(서혜부 중점)과 WHO·현행 정위(정중선 가쪽 2촌)는 10mm 넘게 떨어져 있을 가능성이 있다. 본 보고서는 이 편차를 측정하지 않았으므로 Target 1≡3(문헌·현행) 하나로만 채점하고, 분기 판정은 ST30 개별 보고서로 넘긴다.</li>
+</ul>
+<h4 id="432-layer-15">4.3.2 Layer 1~5 층차표</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>구조 (FMA:ID)</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1 피부·피하</td>
+<td>엉덩아랫배신경 아랫배가지(FMA:20600, T12–L1), 갈비밑신경 앞피부가지(FMA:8914), 얕은배벽동·정맥(FMA:20734, FMA:44318)</td>
+<td>두 교재</td>
+</tr>
+<tr>
+<td>L2 널힘줄</td>
+<td>배바깥빗근 널힘줄(FMA:13335)·서혜인대(FMA:19855, 김재효 단독)</td>
+<td>김재효 교재, B1-01</td>
+</tr>
+<tr>
+<td>L3 서혜관·근층</td>
+<td>배속빗근(FMA:13891)·배가로근(FMA:15570)의 아치 섬유, 서혜관 내용물: <strong>엉덩샅굴신경(FMA:16483, L1)</strong>, <strong>음부대퇴신경 생식가지(FMA:16484, L1–L2)</strong>, 여성에서는 <strong>자궁원인대</strong>(교재·FMA 매핑 레지스트리 미기재, B1-01)</td>
+<td>두 교재 + B1</td>
+</tr>
+<tr>
+<td>L4 신경혈관속</td>
+<td>가로근막(FMA:12265), 아래배벽동·정맥(FMA:20686, FMA:21162), <strong>외장골동맥(FMA:18805)→대퇴동맥(FMA:70248)</strong>, 외장골정맥(FMA:18883)→대퇴정맥(FMA:21185), (외측) 대퇴신경(FMA:16486, 교재 미기재)</td>
+<td>FMA, B1-01</td>
+</tr>
+<tr>
+<td>L5 심부</td>
+<td>복막외 지방 → 벽측복막 → 복강(소장), 뒤쪽 엉덩허리근</td>
+<td>B1-01</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>[경혈해부] 관찰</strong>: 자궁원인대는 자궁 각부에서 나와 서혜관을 지나 대음순에서 끝나며, 음부대퇴신경 생식가지(L1–L2)를 동반한다. 기충과 자궁을 직접 잇는 유일한 해부 구조다. 《甲乙》의 "妇人无子及少腹痛"과 현대에서 해석상 접점이 될 수 있다. 다만 이것은 사후 해석이며 고전의 근거가 아니다.</li>
+<li>교재 비교: 공통 FMA 실체 9개, 공통교재 단독 1개(엉덩아랫배신경 본줄기), 김재효 단독 7개다. FMA 분절 합집합은 T12(갈비밑신경)뿐이고, L1–L2는 B1으로 보완했다.</li>
+</ul>
+<h4 id="433">4.3.3 자침 깊이 계산표</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>문헌·교재</th>
+<th>기재값</th>
+<th>환산</th>
+<th>도달 Layer (B1 추정)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>《黄帝明堂经》(황룡상 감수 편찬)·《针灸甲乙经》</td>
+<td>3푼</td>
+<td><strong>6.9mm</strong></td>
+<td>L1(피하)에 머묾</td>
+</tr>
+<tr>
+<td>《针灸腧穴通考》·두 공통교재</td>
+<td>5~10푼</td>
+<td>11.5~23.0mm</td>
+<td>L2~L3. 마른 체형에서 23mm는 L4(아래배벽혈관·외장골동맥) 접근 가능</td>
+</tr>
+<tr>
+<td>《東醫寶鑑》(《銅人》 인용)</td>
+<td><strong>0</strong></td>
+<td><strong>금침</strong></td>
+<td>—</td>
+</tr>
+<tr>
+<td>《鍼灸經驗方》</td>
+<td><strong>0</strong></td>
+<td><strong>금침</strong></td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>《黄帝明堂经》의 3푼은 고전 깊이 가운데서도 얕다. 같은 책에 "灸之不幸，使人不得息"이라는 뜸 경고가 있고, 《中国针灸证治通鉴》 수록 조문에 "禁针"이 있다(3.1(6)). 즉 <strong>고전 층차 자체가 이 혈을 얕게 다루거나 금침했다.</strong></li>
+<li><strong>SI 판정</strong>: 문헌별 자침 깊이 DB에 금침 '0'이 2건 있으므로 루브릭상 <strong>SI 0 ⚠</strong>다(게이트 3). 현대 깊이 상한 23mm도 체형에 따라 동맥층에 접근하므로 외측 심자와 큰 제삽을 금하고, 박동을 손가락으로 확인해 내측으로 비켜 찌르는 것이 해부상 필수 조건이다.</li>
+<li>Layer A: 역색인 0편, 'femoral artery'·'inguinal' 키워드 0편이다 → <strong>게이트 2(H)</strong>.</li>
+</ul>
+<h3 id="44-s1-b-check">4.4 S1 체성감각피질 표상 · 원발성 월경통 병태생리 · 체성–내장 반사 기전도와 B-Check</h3>
+<h4 id="441">4.4.1 등재 여부 감사</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>통합 DB (Layer A)</th>
+<th>Layer B 등록부</th>
+<th>처리</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1 호문쿨루스(골반·생식기·하지 표상 배열)</td>
+<td>'homunculus' 0편. 'somatosensory cortex' 9편 중 통증 일반 1편(papers.id 1108, S1의 통증 지각 역할, <em>PNAS</em> 1999)</td>
+<td>B1-02(Snell 임상신경해부학: 전도로·중추 일반)만 해당</td>
+<td>일반 체성국소 배열은 <strong>B1 보조</strong>로만 기술. 생식기 표상의 정확한 위치에 관한 연구는 <strong>통합 DB 미등재(외부 문헌 참조 범위 밖)</strong></td>
+</tr>
+<tr>
+<td>연구 SHAP 변수 '1/10 lateral'·'Most superior, medial'</td>
+<td>해당 없음</td>
+<td>해당 없음</td>
+<td>변수 정의는 NotebookLM 추출 기준이며 미검증</td>
+</tr>
+<tr>
+<td>원발성 월경통 병태생리(자궁내막 PGF2α·PGE2 과생성, 자궁근 과수축, 허혈, 바소프레신)</td>
+<td>자궁 PG 문헌 <strong>0편</strong>. 척수 PGE2 통각 처리 논문 2편(papers.id 75, 85; 무릎관절 염증 모델)은 간접 근거</td>
+<td>미등재</td>
+<td>병태생리 자체는 <strong>B1 보조(등록부 미등재)</strong> 교과서 지식으로만 서술. 기전 채점에는 쓰지 않음</td>
+</tr>
+<tr>
+<td>월경통 침구 기전</td>
+<td>동물 PD 모델 3편: papers.id 2041(CV4+SP6 전침, A20/NF-κB/NLRP3/GSDMD, PMID 41735064), 2321(SP6 전침, Piezo1, PMID 42343676), 2322(SP6 전침, miR-21-5p/A20 대식세포 극성, PMID 41741990) / 인체 RCT 1편: papers.id 2036(조절음양 뜸 CV4·SP6, 한응혈어형 PD, PMID 42343515) / 인체 관찰 1편: papers.id 3032(PD·속발성 월경통의 족삼음경 경혈 반응, PMID 37518963)</td>
+<td>B3·B4 일반</td>
+<td>Layer A로 인용. 설계 구분은 DB의 키워드 추정값이므로 원문으로 확인해야 함</td>
+</tr>
+<tr>
+<td>골반 내장통과 침</td>
+<td>papers.id 2031(CV4 전침, 골반염증성질환 통증 쥐, 교감 활성·신경염증 억제, PMID 41194515, DOI 10.1002/iid3.70299) / papers.id 2023(ST25 전침 → 골반신경절 천수 부교감, 마우스, PMID 40854853)</td>
+<td>B3-16(복부 혈 고강도 → 척수 교감)</td>
+<td>Layer A·B 병기</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="442-s1">4.4.2 S1 표상 변수에 대한 판정</h4>
+<ul>
+<li>'1/10 lateral'과 'Most superior, medial'은 혈의 체표 위치를 피질 표상 좌표로 다시 부호화한 변수로 보인다. 고전적 체성국소 배열에서 발·다리·생식기는 중심뒤이랑의 가장 위쪽·안쪽(중심옆소엽)에, 몸통·엉덩이는 그 바로 바깥쪽 볼록면에 놓인다(B1-02 보조). 따라서 이 두 변수는 <strong>Leg_hip·Back 등 신체 부위 변수와 거의 결정론적으로 묶여 있다(공선성).</strong> SHAP 기여는 같은 정보를 여러 변수로 나눈 것일 뿐, 피질 기전의 독립 증거가 아니다.</li>
+<li>자궁의 내장 구심은 주로 시상을 거쳐 섬엽·전대상피질로 투사되며, S1의 체성국소 배열 안에 뚜렷한 자리를 갖지 않는다(B1-02 보조, 통합 DB 미등재). "하지 혈 → S1에서 생식기 표상과 인접 → 자궁통 완화"라는 가설은 Layer A·B 어디에도 근거가 없다 → <strong>판정 불가(가설)</strong>.</li>
+<li>인체 신경영상 근거로 쓸 수 있는 것은 SP6 전침이 월경전증후군 환자의 편도체 기능 연결을 조절했다는 papers.id 2314(PMID 33307896, DOI 10.1080/09513590.2020.1855633)와 침 자극의 일반 뇌 반응 메타분석(B4-03)이다. 둘 다 S1 호문쿨루스 인접 가설을 지지하지는 않는다.</li>
+</ul>
+<h4 id="443">4.4.3 체성–내장 반사 기전도</h4>
+<figure class="diagram diagram-mermaid"><img src="data:image/png;base64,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" alt="Mermaid 다이어그램" loading="lazy"></figure>
+<h4 id="444-b-check-6-012-812-12-1">4.4.4 B-Check 6항목 채점표 (각 0/1/2, 부합 기준 ≥ 8/12 그리고 ①·② ≥ 1)</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>축 (P_single 표적)</th>
+<th style="text-align: center;">① 말초 실체</th>
+<th style="text-align: center;">② 분절 정합</th>
+<th style="text-align: center;">③ 구심 섬유·수용체</th>
+<th style="text-align: center;">④ 중추 경로</th>
+<th style="text-align: center;">⑤ 원심 효과 방향</th>
+<th style="text-align: center;">⑥ 인체 전환</th>
+<th style="text-align: center;">합계</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>BL32 천골전공·S2–S4</strong> (자궁·골반 / 고전 주치: 요천 냉통·'女子赤白沥')</td>
+<td style="text-align: center;">2 — FMA:8843 S2 뒷가지 exact(두 교재 공통) + B1-01 골공 경로</td>
+<td style="text-align: center;">1 — S2는 부교감 S2–S4와 정합, 자궁체부 구심 T10–L1과는 불일치. FMA 합집합 C2–S5는 뭇갈래근 때문에 판별력 없음</td>
+<td style="text-align: center;">1 — 천골신경 자극의 섬유형 근거는 동물·일반 수준(B3-04, B3-06; papers.id 2588)</td>
+<td style="text-align: center;">1 — 천수 반사 중추는 동물 방광 모델(papers.id 2588·2593)</td>
+<td style="text-align: center;">1 — 방광 효과(동물)를 자궁에 유추. 고전 주치는 대하·요천통이며 월경통이 아님</td>
+<td style="text-align: center;">1 — 인접 혈(BL33) 인체 RCT(papers.id 2222), 장기 상이</td>
+<td style="text-align: center;"><strong>7/12</strong></td>
+<td>미달 → <strong>가설</strong></td>
+</tr>
+<tr>
+<td><strong>CV4/ST29 하복부 T10–L2</strong> (자궁 / '女子绝子'·'少腹痛'·'妇人阴冷')</td>
+<td style="text-align: center;">2 — FMA:11336·FMA:8914·FMA:20600·FMA:65567·FMA:16482 exact. 단 CV4 깊은 층의 교재 차이(배곧은근집 대 가로근막)는 B1-01로 조정</td>
+<td style="text-align: center;">2 — FMA T12(ST29) + B1 T12–L1, 자궁체부 구심 T10–L1과 정합(B3-01 Head zone)</td>
+<td style="text-align: center;">1 — papers.id 2031(CV4, 쥐), B3-16(복부 혈·마우스)</td>
+<td style="text-align: center;">1 — 후각 수렴·척수 교감(B3-02, B3-03, B3-16), 동물</td>
+<td style="text-align: center;">1 — 교감 억제·신경염증 감소 → 골반통 완화(papers.id 2031, 동물). PD 모델 papers.id 2041은 CV4+SP6 배합</td>
+<td style="text-align: center;">1 — 인체 RCT papers.id 2036(CV4+SP6 배합 뜸), 단독혈 아님</td>
+<td style="text-align: center;"><strong>8/12</strong></td>
+<td><strong>부합(경계)</strong>. ⑥ = 1이므로 '동물 한정' 표지는 붙이지 않음</td>
+</tr>
+<tr>
+<td><strong>BL23~BL28 대 BL18·BL20 배수혈 분절 대비</strong> ("요천 &gt; 흉추는 분절 정합 때문"이라는 가설)</td>
+<td style="text-align: center;">2 — 각 혈 뒷가지 FMA:7053·8831·8834·8837·8840·7079·8843·8819·8825 exact</td>
+<td style="text-align: center;"><strong>0 — 상충</strong>: BL25(L3–L5)·BL27(L4–S1)은 분절 공백, BL20(T11)은 정합하는데 효과는 중앙값 이하</td>
+<td style="text-align: center;">1 — papers.id 807(개의 BL23 분절 지배 연구, <em>Am J Chin Med</em> 2007)</td>
+<td style="text-align: center;">1 — B3-02·B3-03 일반 수렴</td>
+<td style="text-align: center;">0 — 배수혈의 자궁 효과를 다룬 Layer A 없음</td>
+<td style="text-align: center;">0 — 인체 근거 없음</td>
+<td style="text-align: center;"><strong>4/12</strong></td>
+<td>미달 + 상충 → <strong>가설(반증 근거 있음)</strong></td>
+</tr>
+<tr>
+<td><strong>ST30 서혜부 동맥·L1–L2</strong> (자궁 / '妇人无子及少腹痛')</td>
+<td style="text-align: center;">1 — 신경·혈관 FMA exact. 그러나 교재의 '대퇴동맥'은 정위 높이에서 외장골동맥 이행부이고 대퇴신경은 누락</td>
+<td style="text-align: center;">2 — FMA T12 + B1 L1–L2(엉덩샅굴·음부대퇴신경), 자궁원인대 동반 → 교감 분절과 정합</td>
+<td style="text-align: center;">1 — B3-04·B3-06 일반(유추)</td>
+<td style="text-align: center;">1 — B3-02·B3-03 유추</td>
+<td style="text-align: center;">0 — Layer A 0편</td>
+<td style="text-align: center;">0 — 인체 근거 없음</td>
+<td style="text-align: center;"><strong>5/12</strong></td>
+<td>미달 → <strong>가설(H)</strong></td>
+</tr>
+<tr>
+<td>(참고) <strong>SP6 원위</strong> (자궁 / 《千金》 '女人漏下赤白及血')</td>
+<td style="text-align: center;">2 — 정강신경 FMA:19035, 뒤정강동맥 FMA:43895 exact, 두 교재 일치</td>
+<td style="text-align: center;">1 — FMA L5–S2, S2만 S2–S4와 겹침</td>
+<td style="text-align: center;">1 — Piezo1 기계감수(papers.id 2321, 쥐)</td>
+<td style="text-align: center;">2 — 인체 fMRI 편도체 연결(papers.id 2314)</td>
+<td style="text-align: center;">1 — PD 쥐 염증 억제(papers.id 2041·2322). 고전 주치는 부정출혈이며 월경통이 아님</td>
+<td style="text-align: center;">2 — 인체 RCT papers.id 2036, PCOS 전침 papers.id 1698(PMID 10716298)</td>
+<td style="text-align: center;"><strong>9/12</strong></td>
+<td><strong>부합</strong>(⑤는 동물·주치 간접)</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>기존 SP6 개별 보고서(Target 3)는 B-Check 10/12였다. 본 보고서는 표적을 '원발성 월경통'으로 좁혀 ②·⑤를 보수적으로 채점했으므로 9/12다. 두 값은 표적 장기 설정이 다르기 때문에 생긴 차이다.</p>
+</blockquote>
+<h3 id="45-4-ari-v30">4.5 핵심 4혈 ARI v3.0 프로파일 평가표</h3>
+<blockquote>
+<p>채점 주석: 채점자 A는 본 분석이다. 채점자 B는 <strong>같은 분석자가 근거 포인터를 다시 검토해 독립적으로 매긴 2차 채점</strong>이며, 독립 전문가 채점이 아니다(독립성 제한, 6.2절). 15점 이상 불일치 항목은 없었다. 통합 DB의 외부 API 동기화(정본 6-3)는 이번 세션에서 실행하지 않았으므로 $S_{reflex}$는 통합 DB 기존 수록분으로 매긴 값이며 <strong>"외부 검색 미완"</strong> 표지를 붙인다.</p>
+</blockquote>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>혈 (Target)</th>
+<th>$S_{orig}$ 하위 4항목 A / B</th>
+<th>$S_{orig}$ A / B</th>
+<th style="text-align: center;">$S_{clarity}$</th>
+<th style="text-align: center;">$S_{reflex}$</th>
+<th style="text-align: center;">SI</th>
+<th>ARI-Core A / B</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>BL32 차료</strong> (Target 1≡3; 《明堂》·현행 모두 제2 천골후공)</td>
+<td>① 100 《明堂》 정위·3촌 명시 / ② 75 대부분 《明堂》을 따르나 《千金》 '夹脊相去四寸' 등 이설 / ③ 100 이명 없음 / ④ A 75·B 100 이설을 《针灸资生经》으로 해소</td>
+<td>87.5 / 93.75</td>
+<td style="text-align: center;">75 (골성 랜드마크 명확, 두 교재 상충 없음, B1 확인, 혈위 특이 실측 없음)</td>
+<td style="text-align: center;">50 (동물 2편, B-Check 7)</td>
+<td style="text-align: center;"><strong>25 ⚠</strong> (고전 3촌이 골반면 10mm 이내)</td>
+<td>73.75 / 76.25</td>
+<td><strong>75.0 ± 1.25 (B)</strong> · 등가중치 71.9 (B, 불변)</td>
+</tr>
+<tr>
+<td><strong>ST30 기충</strong> (Target 1≡3; Tri-Target 분기는 미측정·이관)</td>
+<td>① 100 《明堂》 정위·3푼 / ② A 75·B 50 위치 3설(《素问》 毛际·《甲乙》 鼠鼷上一寸·《千金》 归来下一寸) / ③ 75 气街·阑门 혼동을 해소 / ④ 75 《针方六集》 阑门 오초 교정</td>
+<td>81.25 / 75</td>
+<td style="text-align: center;">50 (두 교재 일치하나 '대퇴동맥' 명칭이 B1과 어긋나 추론으로 조정, 대퇴신경 누락)</td>
+<td style="text-align: center;"><strong>25 (게이트 2)</strong></td>
+<td style="text-align: center;"><strong>0 ⚠</strong> (금침 '0' 2건)</td>
+<td>56.25 / 53.75</td>
+<td><strong>55.0 ± 1.25 (C·H)</strong> · 등가중치 51.0 (<strong>D, 가중치 민감</strong>)</td>
+</tr>
+<tr>
+<td><strong>CV4 관원</strong> (현행)</td>
+<td>① 100 《灵枢》·《明堂》 / ② A 100·B 75 / ③ A 50·B 75 丹田(CV4~CV7 공유)·下肓(CV6 공유) / ④ 75 《玉龙歌》 阑门 오기 교정</td>
+<td>81.25 / 81.25</td>
+<td style="text-align: center;">50 (깊은 층 교재 불일치를 B1으로 조정)</td>
+<td style="text-align: center;">75 (동물 다수 2031·2041·2045 + 인체 RCT 2036, B-Check 8)</td>
+<td style="text-align: center;"><strong>25 ⚠</strong> (《明堂》 2촌 46.0mm, 복막 관통 가능)</td>
+<td>68.75 / 68.75</td>
+<td><strong>68.75 ± 0 (C)</strong> · 등가중치 68.8 (C, 불변)</td>
+</tr>
+<tr>
+<td><strong>SP6 삼음교</strong> (Target 3: 내과 3촌)</td>
+<td>① A 75·B 50 최초 기술이 당대 《千金》(심도 미기재) / ② A 100·B 75 / ③ A 50·B 75 足太阴 경맥혈과 병합 / ④ 75 '三阴之会' 개변 교정</td>
+<td>75 / 68.75</td>
+<td style="text-align: center;">75 (두 교재 일치 + B1, 혈위 특이 실측 없음)</td>
+<td style="text-align: center;">75 (인체 2편 이상, 그러나 B-Check 9 &lt; 10)</td>
+<td style="text-align: center;">50 (직자 시 정강신경·뒤정강동맥 접촉 가능)</td>
+<td>75.0 / 72.5</td>
+<td><strong>73.75 ± 1.25 (B)</strong> · 등가중치 74.0 (B, 불변)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>표준 표기</strong>
+- <code>ARI v3.0 | ARI-Core 75.0 ± 1.25 (B) | ⚠ SI 25 | 잠정 가중치 0.40/0.35/0.25 | 민감도(등가중치): 71.9 (B, 등급 불변) | 외부 검색 미완</code> — BL32
+- <code>ARI v3.0 | ARI-Core 55.0 ± 1.25 (C·H) | ⚠ SI 0 | 잠정 가중치 0.40/0.35/0.25 | 민감도(등가중치): 51.0 (D, 가중치 민감) | 외부 검색 미완</code> — ST30
+- <code>ARI v3.0 | ARI-Core 68.75 ± 0 (C) | ⚠ SI 25 | 잠정 가중치 0.40/0.35/0.25 | 민감도(등가중치): 68.8 (C, 등급 불변) | 외부 검색 미완</code> — CV4
+- <code>ARI v3.0 | ARI-Core 73.75 ± 1.25 (B) | SI 50 | 잠정 가중치 0.40/0.35/0.25 | 민감도(등가중치): 74.0 (B, 등급 불변) | 외부 검색 미완</code> — SP6</p>
+<p><strong>게이트 적용 내역</strong>: 게이트 1(S_orig·S_clarity &lt; 50)은 4혈 모두 미적용이다. 게이트 2(Layer A 0편)는 ST30에 적용(H)했다. 게이트 3(SI ≤ 25)은 BL32·ST30·CV4에 적용(⚠)했다.</p>
+<p><strong>기존 보고서와의 정합</strong>: SP6 개별 보고서(Target 3)는 ARI-Core 75.0 ± 2.5 (B), SI 50이었다. 본 보고서의 73.75 ± 1.25와 구간이 겹치고 등급도 같다. 천추·관원 모혈 분절 보고서의 CV4 67.5 (C), SI 25는 표적이 '소장'이어서 $S_{reflex}$가 낮았다. 이번에는 월경통·골반통 Layer A(papers.id 2031·2036·2041)가 들어와 $S_{reflex}$ 75가 되었고 68.75가 되었다. 등급(C)과 ⚠는 같다.</p>
+<p><strong>해석</strong>: 연구에서 효과 최고군인 ST30이 실체 판명 신뢰도는 4혈 가운데 가장 낮고 안전지수도 가장 낮다. 반대로 네트워크 중심 혈 SP6·CV4는 실체 판명이 중간 이상이다. <strong>효과크기 순위, 중심성 순위, 해부 실체 신뢰도 순위는 서로 독립적</strong>이다.</p>
+<hr>
+<h2 id="5-11">5. 삼중 교차 판정 종합 (11대 논점 대조표) 및 차세대 임상·연구 코딩 권고</h2>
+<h3 id="51-11">5.1 11대 논점 대조표</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>논점</th>
+<th>연구 주장·결과</th>
+<th>[침구임상변증] 李世珍</th>
+<th>[황룡상 문헌고증]</th>
+<th>[경혈해부]</th>
+<th>종합</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A. 빈도·중심성 ≠ 효능</td>
+<td>무상관(r=−0.14)</td>
+<td>지지: 선혈정전(총론 L360 p.29), 6례에 7혈(각론 L9824 p.426)</td>
+<td>지지: 체간부 부위 의존, 통증은 특이성 검정에 부적합(2022)</td>
+<td>지지: 중심성 상위혈의 ARI-Core(CV4 68.75, SP6 73.75)는 평범하다. 분절 정합도 효과를 예측하지 못한다(4.1).</td>
+<td>결론은 타당하다. 혈위 무특이성으로 확장하면 과잉 해석이다.</td>
+</tr>
+<tr>
+<td>B. 혈 단위 효과크기</td>
+<td>처방 내 모든 혈에 같은 값을 매겨 평균</td>
+<td>결함: SP6 4극성(상용수혈 p.267)</td>
+<td>결함: "五位一体"</td>
+<td>결함: 같은 혈명이라도 깊이에 따라 표적 신경이 다르다(BL32: S2 뒷가지 대 골반내장신경)</td>
+<td>저자 인정 한계에 세 영역이 근거를 더한다.</td>
+</tr>
+<tr>
+<td>C. 시술 시점</td>
+<td>모델에 없음</td>
+<td>핵심 변수 누락(각론 L9608 p.419)</td>
+<td>치료 시기 판별(2016 논문)</td>
+<td>해부 영역 밖. 다만 황체기 말~월경 초의 PG 급증(B1 보조, 미등재)과 시점이 겹칠 수 있다는 가설 제기</td>
+<td>반드시 코딩해야 할 변수</td>
+</tr>
+<tr>
+<td>D. 환부혈 보사량·보법 금지</td>
+<td>모델에 없음</td>
+<td>환부 補 금지·先瀉後補(L9644·L9832)</td>
+<td>"器病治膜" 자극량–층위 규칙</td>
+<td>하복부 혈은 깊이에 따라 L1(피부)부터 L5(복막·방광)까지 다른 층을 자극한다. 깊이를 mm로 기록해야 함</td>
+<td>수기·깊이가 효과크기를 가를 수 있다.</td>
+</tr>
+<tr>
+<td>E. 양식 간 무차이</td>
+<td>H=6.10, p=0.107</td>
+<td>灸·瀉灸는 증형 따라 선택</td>
+<td>"辨证论效"</td>
+<td>뜸(피부 열 자극, L1)과 깊은 침(L4~L5)은 구심 섬유형이 다르다(B3-06)</td>
+<td>증형과 깊이를 섞어 합산해 차이가 가려졌을 수 있다.</td>
+</tr>
+<tr>
+<td>F. SHAP 기능 라벨 음(−)</td>
+<td>Activate blood 등 음(−)</td>
+<td>기능은 보사의 결과</td>
+<td>전담 혈이 없다(2016)</td>
+<td>해부 영역 밖</td>
+<td>범주 착오</td>
+</tr>
+<tr>
+<td>G. 요천·배부 SHAP 양(+), BL23/25/27/28 &gt; BL18/20</td>
+<td>부위 변수와 효과의 연관</td>
+<td>차료는 요천 방사통에 사용(p.485), 신수는 신양허·간신휴허</td>
+<td>부위 의존 원칙, 八髎 심자</td>
+<td><strong>상충</strong>: 분절 정합은 BL23·BL28·BL20에서만 성립하고 BL25·BL27은 공백. B-Check 4/12</td>
+<td>부위 효과는 인정하되 '분절 기전'으로 설명하지 않는다.</td>
+</tr>
+<tr>
+<td>H. BL62·ST30 효과 최고</td>
+<td>저중심성·고효과</td>
+<td>86혈 밖</td>
+<td>申脉은 부인과 무관, 气冲은 금자금구</td>
+<td>BL62는 자궁 분절과 비중첩. ST30은 ARI-Core 55.0 (C·H), SI 0 ⚠, Layer A 0편</td>
+<td>소표본 극단값이다. 임상 권고에서 제외한다.</td>
+</tr>
+<tr>
+<td>I. SP6 저효과</td>
+<td>빈도 1위·중앙값 이하</td>
+<td>적응성·4극성</td>
+<td>위치·주치가 바뀜, 검증 부족</td>
+<td>분절은 S2만 겹치고(◐), 실체 판명은 B(73.75). 효과는 비분절 경로 비중이 큼</td>
+<td>연구 결과는 황룡상의 의문과 같은 방향이다. 李氏는 증형 의존 상용혈로 본다.</td>
+</tr>
+<tr>
+<td>J. SP8 빈도 4위</td>
+<td>높은 Degree</td>
+<td>86혈 밖</td>
+<td>송대 음릉천 주치 오초</td>
+<td>분절 L4–S2(◐). 해부만으로 부인과 특이성을 지지할 근거 없음</td>
+<td>지침·교재 관행의 산물일 가능성이 높다.</td>
+</tr>
+<tr>
+<td>K. 연구 수준 CV 저하</td>
+<td>중심성 포함 시 0.582 → 0.524</td>
+<td>—</td>
+<td>—</td>
+<td>S1 표상 변수는 부위 변수와 공선이므로 특징 중요도의 해석을 더 흐린다(4.4.2)</td>
+<td>결론 A를 보강한다. 특징 공학을 재설계해야 한다.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="52">5.2 차세대 임상·연구 코딩 권고 (세 영역 통합)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>변수</th>
+<th>근거</th>
+<th>코딩 예</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>증형</td>
+<td>각론 통경 6증형(L9600 p.418) / "辨证论效"</td>
+<td>기체혈어·한습응어·기혈허약·혈허기체·습열조체·간신휴허</td>
+</tr>
+<tr>
+<td>혈별 보사·수기</td>
+<td>총론 L342·L344(p.28) / SP6 4극성</td>
+<td>補·瀉·平補平瀉·瀉+투천량·先瀉後補·灸·瀉+灸</td>
+</tr>
+<tr>
+<td>시술 시점</td>
+<td>각론 L9608(p.419)</td>
+<td>월경 전 일수, 행경기, 경후기</td>
+</tr>
+<tr>
+<td><strong>자침 깊이(mm)와 도달 Layer</strong></td>
+<td>"五位一体" / 4.2·4.3절</td>
+<td>BL32: 후공 입구(≤ 35mm) 대 전공 도달(영상 확인) / CV4: 복막 전(≤ 25mm) 대 관통 / ST30: 동맥 박동 확인 후 내측 비켜 찌르기 여부</td>
+</tr>
+<tr>
+<td><strong>표적 신경 분절</strong></td>
+<td>4.1절</td>
+<td>국소 분절(뒷가지·앞피부가지)을 혈마다 기록하고, FMA 전 분절 합집합은 판별 변수로 쓰지 않음</td>
+</tr>
+<tr>
+<td>침감·방사 방향</td>
+<td>상용수혈 귀래(L4323 p.177)</td>
+<td>하복부·회음·요천 방사 여부</td>
+</tr>
+<tr>
+<td>정혈 방식</td>
+<td>《灵枢·背腧》 압통 확인</td>
+<td>고정 좌표 대 압통 확인</td>
+</tr>
+<tr>
+<td>대조군 자법</td>
+<td>2012·2013 논문, B4-04·B4-05</td>
+<td>얕은 sham은 활성 대조로 분류</td>
+</tr>
+<tr>
+<td>특징 공학</td>
+<td>4.4.2</td>
+<td>S1 표상 변수와 부위 변수 중 하나만 남기고, SHAP 해석 전에 공선성 진단(VIF 등)</td>
+</tr>
+<tr>
+<td>보고 표준</td>
+<td>B4-06(STRICTA)</td>
+<td>깊이·각도·득기·자극 시간·시술자 자격 필수 보고</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="53">5.3 임상 독자를 위한 해석</h3>
+<ul>
+<li>이 연구로 "SP6·CV4를 빼도 된다"거나 "BL62·ST30을 우선 쓰라"는 결론을 내릴 수 <strong>없다.</strong></li>
+<li>李氏 기준의 실천 원칙(먼저 변병·변증, 증형에 맞는 보사, 실증은 월경 전, 허증은 월경 후, 허증이라도 환부혈은 보하지 않음)은 그대로 유효하다.</li>
+<li>해부적으로는 BL32 고전 깊이 자침과 ST30 깊은 자침을 일상 진료에 옮기지 않는다. 천골신경을 표적으로 하려면 영상 유도 시술의 영역으로 넘겨야 한다.</li>
+</ul>
+<hr>
+<h2 id="6">6. 학술적 경계 선언, 참고 서지, 공개답변 안내문 및 임상 고지</h2>
+<h3 id="61">6.1 학술적 경계 선언 (범주 착오 차단)</h3>
+<ol>
+<li>2절의 판정은 李世珍 원서의 증형·보사 체계 안에서만 내렸다. 86혈 밖 혈(SP8·BL27·BL28·BL62·ST30)의 李氏 혈성은 지어내지 않았다.</li>
+<li>3절의 해설은 고전 원문과 황룡상 고증 결론의 범위 안에 있다. 현대 신경해부를 고전 의가의 의도로 거꾸로 돌려 해석하지 않았다.</li>
+<li>4절의 분절·층차·반사 해석은 FMA 5.1.0, Layer B 등록부, 통합 DB v3.0의 근거 수준을 넘지 않는다. B-Check가 8/12 미만이거나 상충 근거가 있는 축(BL32·배수혈 대비·ST30·S1 표상)은 모두 <strong>가설</strong>로 제한했다.</li>
+<li>SHAP·ExtraTrees 모델의 통계적 타당성 자체는 세 영역 모두의 범위 밖이다. 공선성 지적은 해부 변수의 정의 수준에 그친다.</li>
+</ol>
+<h3 id="62">6.2 검증의 한계와 무결성 자기 점검</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>입력</td>
+<td>연구 수치는 NotebookLM 추출값이다. 원 논문 PDF와 Ref15는 확인하지 못했다.</td>
+</tr>
+<tr>
+<td>이중 채점</td>
+<td>2차 채점은 같은 분석자의 재검토 채점이다. 독립 전문가 채점으로 대체해야 정본 Rank 7의 이중 채점 요건을 완전히 충족한다.</td>
+</tr>
+<tr>
+<td>외부 검색</td>
+<td>정본 6-3의 필수 외부 API 동기화는 이번 세션에서 실행하지 않았다. BL32·ST30·BL23은 API 동기화 이력이 없다. 따라서 S_reflex는 예비값이고 "외부 검색 미완" 표지를 붙였다.</td>
+</tr>
+<tr>
+<td>깊이 추정</td>
+<td>BL32 전공 도달 35~60mm, ST30 동맥층 접근 깊이는 B1 규범 해부 추론이다. 혈위 특이 영상 실측(B2-10 유형)이 없다.</td>
+</tr>
+<tr>
+<td>Layer B 분류</td>
+<td>등록부의 실제 분류(B1 규범 해부 / B2 경혈 특이 해부 실증 / B3 일반 신경생리 기전 / B4 인체 전환·반증)를 따랐다.</td>
+</tr>
+<tr>
+<td>FMA 한계</td>
+<td>골반내장신경·자궁원인대·중간볼기피부신경은 매핑 레지스트리에 없으므로 FMA:ID를 붙이지 않았다. 배수혈의 분절 합집합 C2–S5는 판별력이 없다고 명시했다.</td>
+</tr>
+<tr>
+<td>정정</td>
+<td>선행 2스킬 보고서의 "八髎 2촌 이상"은 八髎 전체에 대한 고증 요약이다. 차료 자체의 《明堂》 깊이는 "刺入三寸"(69.0mm)이다(4.2.2).</td>
+</tr>
+<tr>
+<td>저작권</td>
+<td>황룡상 현대 저작의 중국어 문장은 싣지 않았다. 李氏 번역 원고는 판정에 필요한 짧은 구절만 행 번호와 함께 인용했다.</td>
+</tr>
+<tr>
+<td>공개본 규정</td>
+<td>로컬 경로·데이터 파일명·실행 명령을 싣지 않았다. 근거 포인터의 상세(행 번호·데이터셋 행)는 부속 분석 데이터북에서 관리한다.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="63">6.3 참고 서지</h3>
+<p><strong>고전 원전</strong> (4대 원전 정제 코퍼스로 글자 대조): 《黄帝内经灵枢》(寒热病·背腧) · 《黄帝明堂经》(황룡상 집교본) · 《针灸甲乙经》 卷三·卷九·卷十二 · 《备急千金要方》 卷三·卷四 · 《千金翼方》 · 《外台秘要》 · 《太平圣惠方》 · 《铜人腧穴针灸图经》 · 《针灸资生经》 · 《针方六集》 · 《针灸大成》 · 《東醫寶鑑》 · 《鍼灸經驗方》</p>
+<p><strong>원전 집성·고증서</strong>
+- 황룡상·황유민 편저, 《针灸腧穴通考》(상)·(하), 인민위생출판사, 2011.
+- 《中国针灸穴位通鉴》 · 《中国针灸证治通鉴》
+- 등양월·맹명비 총주편, 《中国针灸经络通鉴》(수정판), 청도출판사, 2004(第壹编 황룡상 집필).</p>
+<p><strong>황룡상 저서·논문</strong>
+- 황룡상, 《中国针灸学术史大纲》, 화하출판사, 2001.
+- 황룡상, 《经脉理论还原与重构大纲》, 인민위생출판사, 2016.
+- 황룡상, 《新古典针灸学大纲》, 인민위생출판사, 2022.
+- 黄龙祥, 〈《铜人腧穴针灸图经》的错误及其对后世针灸学的影响〉, 《中医杂志》, 1987.
+- 黄龙祥, 〈“足太阴”穴与三阴交〉, 《中医杂志》, 1994.
+- 黄涛·黄龙祥, 〈针灸方的分类〉, 《上海针灸杂志》, 2004.
+- 岗卫娟·黄龙祥, 〈现行《玉龙歌》中关元穴之误辨析〉, 《针刺研究》, 2009.
+- 黄龙祥·赵京生·吴中朝, 〈2006年版国家标准《腧穴名称与定位》编制说明〉, 《中国针灸》, 2009.
+- 黄龙祥·黄幼民, 〈针刺治痛证与穴位无关吗〉, 《中国中医药报》, 2012.
+- 黄龙祥·黄幼民, 〈从三个著名案例看针灸临床研究的复杂性〉, 《科学通报》, 2012.
+- 黄龙祥·黄幼民, 〈从一个针灸验方的变迁求穴位特异性研究难题之解〉, 《中国中医基础医学杂志》, 2013.
+- 张树剑·黄龙祥·赵京生 等, 〈对针灸“辨证论治”的回顾与省思〉, 《中国科技史杂志》, 2016.
+- 黄龙祥, 〈从老官山出土金伤死候简看伤科及法医学、针灸学对人体要害部位的认识〉, 《中国针灸》, 2024.
+- 黄龙祥, 〈人体调控之门的探与测——基于现代解剖学和古典针灸学的视角〉, 《现代中医临床》, 2024.</p>
+<p><strong>李世珍 저작</strong> (한국어 번역 원고 대조): 李世珍, 『常用腧穴臨床發揮』 · 李世珍·李傳岐, 『침구임상변증론치』(원저 《针灸临床辨证论治》)</p>
+<p><strong>검증 대상 연구</strong>: <em>Beyond frequency: Disentangling acupoint usage and analgesic efficacy in primary dysmenorrhea using network science and explainable machine learning</em>. <em>Complementary Therapies in Medicine</em>. 2027;104:103520.</p>
+<p><strong>Layer A — 통합 생의학 마스터 DB v3.0</strong> (설계는 DB 키워드 추정값)</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>papers.id</th>
+<th>서지 요약</th>
+<th>식별자</th>
+<th>설계</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2036</td>
+<td>조절음양 뜸(CV4·SP6), 한응혈어형 원발성 월경통 RCT, <em>Zhongguo Zhen Jiu</em> 2026</td>
+<td>PMID 42343515 · DOI 10.13703/j.0255-2930.20250623-k0004</td>
+<td>인체 RCT</td>
+</tr>
+<tr>
+<td>2041</td>
+<td>전침(CV4·SP6), PD 쥐 A20/NF-κB/NLRP3/GSDMD, 2026</td>
+<td>PMID 41735064 · DOI 10.13702/j.1000-0607.20250062</td>
+<td>동물</td>
+</tr>
+<tr>
+<td>2321</td>
+<td>감작 SP6 전침, PD 쥐 Piezo1, <em>Zhen Ci Yan Jiu</em> 2026</td>
+<td>PMID 42343676 · DOI 10.13702/j.1000-0607.20251011</td>
+<td>동물</td>
+</tr>
+<tr>
+<td>2322</td>
+<td>전침, PD 쥐 miR-21-5p/A20 대식세포 극성, 2026</td>
+<td>PMID 41741990 · DOI 10.13703/j.0255-2930.20250101-k0001</td>
+<td>동물</td>
+</tr>
+<tr>
+<td>3032</td>
+<td>PD·속발성 월경통의 족삼음경 경혈 반응, <em>Zhen Ci Yan Jiu</em> 2023</td>
+<td>PMID 37518963 · DOI 10.13702/j.1000-0607.20220468</td>
+<td>인체 관찰</td>
+</tr>
+<tr>
+<td>2031</td>
+<td>CV4 전침, 골반염증성질환 통증 쥐, 교감·신경염증 억제, <em>Immun Inflamm Dis</em> 2025</td>
+<td>PMID 41194515 · DOI 10.1002/iid3.70299</td>
+<td>동물</td>
+</tr>
+<tr>
+<td>2045</td>
+<td>격약병뜸(CV4), 자궁내막증 쥐 TGF-β/Smad, 2025</td>
+<td>PMID 41261024 · DOI 10.13702/j.1000-0607.20241136</td>
+<td>동물</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>ST25 전침 → 골반신경절 천수 부교감, 대장염 마우스, 2025</td>
+<td>PMID 40854853 · DOI 10.13702/j.1000-0607.20250151</td>
+<td>동물</td>
+</tr>
+<tr>
+<td>2588</td>
+<td>BL32·CV3·SP6 전침, 천수상 척수손상 배뇨근 과반사, <em>World J Acupunct Moxibustion</em> 2023</td>
+<td>DOI 10.1016/j.wjam.2023.05.004</td>
+<td>동물</td>
+</tr>
+<tr>
+<td>2593</td>
+<td>BL32·SP6 전침, 척수손상 쥐 방광 평활근(학위논문) 2023</td>
+<td>식별자 없음</td>
+<td>동물</td>
+</tr>
+<tr>
+<td>2222</td>
+<td>요천부 전침과 여성 복압성 요실금 RCT, <em>JAMA</em> 2017</td>
+<td>PMID 28655016 · DOI 10.1001/jama.2017.7220</td>
+<td>인체 RCT (인접 혈)</td>
+</tr>
+<tr>
+<td>2314</td>
+<td>SP6 전침, 월경전증후군 편도체 기능 연결, <em>Gynecol Endocrinol</em> 2021</td>
+<td>PMID 33307896 · DOI 10.1080/09513590.2020.1855633</td>
+<td>인체 fMRI</td>
+</tr>
+<tr>
+<td>1698</td>
+<td>다낭성난소증후군 무배란 전침, <em>Acta Obstet Gynecol Scand</em> 2000</td>
+<td>PMID 10716298 · DOI 10.1080/j.1600-0412.2000.079003180.x</td>
+<td>인체</td>
+</tr>
+<tr>
+<td>807</td>
+<td>개 신수(BL23)의 공간·분절 신경지배, <em>Am J Chin Med</em> 2007</td>
+<td>식별자 없음</td>
+<td>동물 해부</td>
+</tr>
+<tr>
+<td>405</td>
+<td>골반·천추 초음파 유도 통증 중재, <em>Tech Reg Anesth Pain Manag</em> 2013</td>
+<td>DOI 10.1053/j.trap.2014.01.014</td>
+<td>기술 종설</td>
+</tr>
+<tr>
+<td>1108</td>
+<td>통증 지각에서 S1의 역할, <em>PNAS</em> 1999</td>
+<td>식별자 없음</td>
+<td>종설</td>
+</tr>
+<tr>
+<td>75 · 85</td>
+<td>척수 프로스타글란딘의 염증성 척수 과흥분(무릎관절 모델), <em>J Neurosci</em> 2001·2004</td>
+<td>85: DOI 10.1523/jneurosci.0882-03.2004</td>
+<td>동물(간접)</td>
+</tr>
+<tr>
+<td>2599</td>
+<td>현대 침구의 '부인과 통증' 선혈 데이터마이닝(학위논문) 2025</td>
+<td>식별자 없음</td>
+<td>데이터마이닝(기전 편수 제외)</td>
+</tr>
+<tr>
+<td>1555</td>
+<td>岗卫娟·黄龙祥, 현행 《玉龙歌》 관원 오기 변석, 《针刺研究》 2009</td>
+<td>식별자 없음</td>
+<td>문헌</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Layer B — 4계층 참조 등록부 v1.0</strong> (참조 ID로만 인용): B1-01 Gray's Anatomy 42판 · B1-02 Snell 임상신경해부학 8판 · B1-03 Moore 임상해부학 8판 · B1-05 WHO 표준 경혈 위치(2008) · B2-09 2대 국내 교재 · B2-10 영상 기반 자침 심도 연구군 · B3-01 Head(1893) · B3-02 Ruch(1947) · B3-03 Foreman(1999) · B3-04 Sato &amp; Schmidt(1973) · B3-05 Sato·Sato·Schmidt(1997) · B3-06 Kagitani·Uchida·Hotta(2010) · B3-08 Le Bars(1979) · B3-09 Pomeranz &amp; Chiu(1976) · B3-10 Han(2003) · B3-11 Zhao(2008) · B3-16 Liu et al. <em>Neuron</em> 2020 · B4-03 Chae et al.(2013) · B4-04 Vickers et al.(2018) · B4-05 Choi·Jiang·Longhurst(2012) · B4-06 STRICTA(2010)</p>
+<p><strong>해부 온톨로지</strong>: Foundational Model of Anatomy (FMA) 5.1.0, University of Washington Structural Informatics Group.</p>
+<h3 id="64">6.4 공개답변 안내문</h3>
+<blockquote>
+<p><em>"본 보고서의 문헌고증 부분은 황룡상 교수 저작의 고증 결론을 참고하여 독자적으로 작성한 해설이며, 현대 저작물의 문장을 옮겨 싣지 않았습니다. 원문으로 인용한 구절은 저작권이 소멸한 고전 원전에 한합니다. 상세한 논증과 원문은 표기된 정식 출판 도서와 학술논문을 참조하시기 바랍니다."</em></p>
+</blockquote>
+<h3 id="65">6.5 임상 고지</h3>
+<p>본 보고서는 학술 검토와 임상 판단을 돕는 자료이며, 최종 진단과 시술은 면허 의료인이 결정한다. 원발성 월경통으로 진단하기 전에 자궁내막증·자궁근종 같은 속발성 원인을 감별해야 한다. 기충(ST30)은 외장골동맥에서 대퇴동맥으로 넘어가는 부위와 대퇴신경 가까이에 있으며 고전에 금침 기록이 있으므로, 깊게 찌르거나 외측으로 찌르거나 크게 제삽하지 않는다. 차료(BL32)를 고전 깊이(3촌, 69.0mm)로 찌르면 천골앞 정맥얼기·직장에 닿을 수 있다. 관원(CV4)·귀래(ST29) 등 하복부 혈의 깊은 자침은 복막·방광 손상 위험이 있으니 시술 전에 배뇨시킨다. 임신 가능성이 있으면 귀래·삼음교·합곡 등의 금기를 따른다.</p>
+<hr>
+<p><em>작성: 원광대학교 한의과대학 경혈학교실 · [경혈해부] Framework v2.7 / ARI v3.0 · 2026-12-21</em></p>
+<p class="meta">생성: 2026-12-21 21:19 · 원광대학교 한의과대학 경혈학교실 (Wonkwang University College of Korean Medicine, Dept. Meridian &amp; Acupoint)</p>
+</article>
+</main>
+<div class="lightbox-modal" id="lightboxModal">
+  <span class="lightbox-close" id="lightboxClose">&times;</span>
+  <img id="lightboxImg" src="" alt="Enlarged view">
+</div>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});"></script>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: true, theme: dark ? "dark" : "default" });
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const modal = document.getElementById('lightboxModal');
+  const modalImg = document.getElementById('lightboxImg');
+  const closeBtn = document.getElementById('lightboxClose');
+  if (modal && modalImg) {
+    document.querySelectorAll('article img').forEach(img => {
+      img.addEventListener('click', () => {
+        modalImg.src = img.src;
+        modalImg.alt = img.alt || 'Enlarged diagram';
+        modal.classList.add('active');
+      });
+    });
+    modal.addEventListener('click', (e) => {
+      if (e.target !== modalImg) {
+        modal.classList.remove('active');
+      }
+    });
+    if (closeBtn) {
+      closeBtn.addEventListener('click', () => modal.classList.remove('active'));
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('active')) {
+        modal.classList.remove('active');
+      }
+    });
+  }
+});
+</script>
+</body>
+</html>
