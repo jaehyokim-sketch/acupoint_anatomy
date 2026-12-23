@@ -10,11 +10,10 @@ sync_claude_skill.py — C:\\workspace 작업을 Google Drive 정본 기준으�
   <DRIVE>/.claude/skills/acupoint-anatomy/**                       → <WORKSPACE>/.claude/skills/acupoint-anatomy/   (전체 미러)
   <DRIVE>/.claude/workspace_CLAUDE.md                              → <WORKSPACE>/CLAUDE.md
   <DRIVE>/워크스페이스_운영_상세지침.md                               → <WORKSPACE>/워크스페이스_운영_상세지침.md   (CLAUDE.md 세부 절차)
-  <DRIVE>/FMA_3D_해부_통합설정_가이드.md                             → <WORKSPACE>/FMA_3D_해부_통합설정_가이드.md
+  <DRIVE>/FMA_3D_해부_통합설정_가이드.md                             → <WORKSPACE>/FMA_3D_해부_통합설정_가이드.md   ([FMA 3D] 스킬·에이전트 설정은 16절)
   <DRIVE>/.claude/skills/fma-3d/**                                 → <WORKSPACE>/.claude/skills/fma-3d/   ([FMA 3D] 스킬, 파일 단위)
   <DRIVE>/.claude/agents/**                                        → <WORKSPACE>/.claude/agents/   (서브에이전트 정의, 파일 단위)
   <DRIVE>/.claude/skills/baemunhong-donguibogam/**                 → <WORKSPACE>/.claude/skills/baemunhong-donguibogam/   ([배문홍] 스킬, 파일 단위)
-  <DRIVE>/FMA_3D_스킬_에이전트_설정_가이드.md                         → <WORKSPACE>/FMA_3D_스킬_에이전트_설정_가이드.md
   <DRIVE>/GOYANGSOON_삼성노트북_미러PC_워크스페이스_동기화_지침서.md     → <WORKSPACE>/같은 이름   (미러 PC 동기화 지침서)
   <DRIVE>/01_Framework/{정본·등록부·DB 설계}.md                     → <REPO>/framework/
   <DRIVE>/.agents/skills/acupoint-anatomy/SKILL.md                 → <REPO>/skill/SKILL.md
@@ -77,9 +76,13 @@ WORKSPACE_FILES = [  # (Drive 기준 상대경로, 워크스페이스 기준 상
     (".claude/workspace_CLAUDE.md", "CLAUDE.md"),
     ("워크스페이스_운영_상세지침.md", "워크스페이스_운영_상세지침.md"),   # CLAUDE.md에서 옮긴 세부 절차 (2026-12-23, 토큰 절감)
     ("FMA_3D_해부_통합설정_가이드.md", "FMA_3D_해부_통합설정_가이드.md"),   # FMA·3D·SMPL-X·Acupoint_US 새 PC 설정 (VS Code·Antigravity)
-    ("FMA_3D_스킬_에이전트_설정_가이드.md", "FMA_3D_스킬_에이전트_설정_가이드.md"),   # [FMA 3D] 스킬·fma-3d-modeler 에이전트 설정 (2026-11-05)
     ("GOYANGSOON_삼성노트북_미러PC_워크스페이스_동기화_지침서.md",
      "GOYANGSOON_삼성노트북_미러PC_워크스페이스_동기화_지침서.md"),   # 미러 PC 동기화 지침서 (2026-12-03)
+]
+RETIRED_WORKSPACE_FILES = [  # 폐지된 워크스페이스 문서 — 로컬 사본이 있으면 skill_sync_backup에 보관한 뒤 지운다 (2026-12-23 문서 통합)
+    "FMA_3D_스킬_에이전트_설정_가이드.md",          # → FMA_3D_해부_통합설정_가이드.md 16절
+    "워크스페이스_Git_Drive_통합관리_가이드.md",    # → 워크스페이스_운영_상세지침.md 7·8절
+    "미러PC_Pylance_탐색제외_설정_지침서.md",       # → 미러 PC 동기화 지침서 2-9절
 ]
 DATA_FILES = [  # (Drive 02_Master_Datasets 기준, 저장소 data/ 기준) — 바이트 단위 미러
     ("경혈_생의학_신경반사_마스터DB.json", "경혈_생의학_신경반사_마스터DB.json"),
@@ -263,6 +266,14 @@ def main():
         if not check:
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, dst)
+
+    for name in RETIRED_WORKSPACE_FILES:
+        old = ws / name
+        if old.is_file():
+            actions.append(("로컬 보관·삭제(폐지 문서)", f"워크스페이스 {name}"))
+            if not check:
+                backup(old, f"workspace/retired/{name}")
+                old.unlink()
 
     if not check:
         state_path.parent.mkdir(parents=True, exist_ok=True)
