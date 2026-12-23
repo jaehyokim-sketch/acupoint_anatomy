@@ -83,6 +83,7 @@ RETIRED_WORKSPACE_FILES = [  # 폐지된 워크스페이스 문서 — 로컬 �
     "FMA_3D_스킬_에이전트_설정_가이드.md",          # → FMA_3D_해부_통합설정_가이드.md 16절
     "워크스페이스_Git_Drive_통합관리_가이드.md",    # → 워크스페이스_운영_상세지침.md 7·8절
     "미러PC_Pylance_탐색제외_설정_지침서.md",       # → 미러 PC 동기화 지침서 2-9절
+    "CLAUDE_API_가이드.md",                          # 낡은 API 안내(키 일부 포함) → 워크스페이스_운영_상세지침.md 8절
 ]
 DATA_FILES = [  # (Drive 02_Master_Datasets 기준, 저장소 data/ 기준) — 바이트 단위 미러
     ("경혈_생의학_신경반사_마스터DB.json", "경혈_생의학_신경반사_마스터DB.json"),
