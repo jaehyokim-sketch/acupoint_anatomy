@@ -9,12 +9,13 @@ sync_claude_skill.py — C:\\workspace 작업을 Google Drive 정본 기준으�
   ① 스킬 규칙·지침
   <DRIVE>/.claude/skills/acupoint-anatomy/**                       → <WORKSPACE>/.claude/skills/acupoint-anatomy/   (전체 미러)
   <DRIVE>/.claude/workspace_CLAUDE.md                              → <WORKSPACE>/CLAUDE.md
-  <DRIVE>/워크스페이스_운영_상세지침.md                               → <WORKSPACE>/워크스페이스_운영_상세지침.md   (CLAUDE.md 세부 절차)
-  <DRIVE>/FMA_3D_해부_통합설정_가이드.md                             → <WORKSPACE>/FMA_3D_해부_통합설정_가이드.md   ([FMA 3D] 스킬·에이전트 설정은 16절)
+  <SETTINGS>/워크스페이스_운영_상세지침.md                            → <WORKSPACE>/워크스페이스_운영_상세지침.md   (CLAUDE.md 세부 절차)
+  <SETTINGS>/FMA_3D_해부_통합설정_가이드.md                          → <WORKSPACE>/FMA_3D_해부_통합설정_가이드.md   ([FMA 3D] 스킬·에이전트 설정은 16절)
   <DRIVE>/.claude/skills/fma-3d/**                                 → <WORKSPACE>/.claude/skills/fma-3d/   ([FMA 3D] 스킬, 파일 단위)
   <DRIVE>/.claude/agents/**                                        → <WORKSPACE>/.claude/agents/   (서브에이전트 정의, 파일 단위)
   <DRIVE>/.claude/skills/baemunhong-donguibogam/**                 → <WORKSPACE>/.claude/skills/baemunhong-donguibogam/   ([배문홍] 스킬, 파일 단위)
-  <DRIVE>/GOYANGSOON_삼성노트북_미러PC_워크스페이스_동기화_지침서.md     → <WORKSPACE>/같은 이름   (미러 PC 동기화 지침서)
+  <SETTINGS>/GOYANGSOON_삼성노트북_미러PC_워크스페이스_동기화_지침서.md  → <WORKSPACE>/같은 이름   (미러 PC 동기화 지침서)
+  (<SETTINGS> = <DRIVE>의 상위(내 드라이브)/작업설정동기화 — 워크스페이스 설정·동기화 지침 정본 폴더, 2026-12-23 도서 번역 루트에서 옮김)
   <DRIVE>/01_Framework/{정본·등록부·DB 설계}.md                     → <REPO>/framework/
   <DRIVE>/.agents/skills/acupoint-anatomy/SKILL.md                 → <REPO>/skill/SKILL.md
   <DRIVE>/.claude/skills/acupoint-anatomy/scripts/fma/**           → <REPO>/scripts/fma/   (MCP 서버가 불러오는 FMA 스크립트, 파일 단위)
@@ -74,6 +75,9 @@ WORKSPACE_TREES = [  # (Drive 기준 폴더, 워크스페이스 기준 폴더) �
 ]
 WORKSPACE_FILES = [  # (Drive 기준 상대경로, 워크스페이스 기준 상대경로)
     (".claude/workspace_CLAUDE.md", "CLAUDE.md"),
+]
+SETTINGS_DIR = "작업설정동기화"   # 내 드라이브 아래 워크스페이스 설정·동기화 지침 정본 폴더 (2026-12-23, 도서 번역 루트에서 옮김)
+SETTINGS_FILES = [  # (SETTINGS_DIR 기준 상대경로, 워크스페이스 기준 상대경로)
     ("워크스페이스_운영_상세지침.md", "워크스페이스_운영_상세지침.md"),   # CLAUDE.md에서 옮긴 세부 절차 (2026-12-23, 토큰 절감)
     ("FMA_3D_해부_통합설정_가이드.md", "FMA_3D_해부_통합설정_가이드.md"),   # FMA·3D·SMPL-X·Acupoint_US 새 PC 설정 (VS Code·Antigravity)
     ("GOYANGSOON_삼성노트북_미러PC_워크스페이스_동기화_지침서.md",
@@ -231,6 +235,8 @@ def main():
     targets += [(drive / "02_Master_Datasets" / d, repo / "data" / r, f"data:{r}", f"데이터 data/{r}",
                  f"repo/data/{r}", repo.name, True) for d, r in DATA_FILES]
     targets += [(drive / d, ws / w, f"ws:{w}", f"워크스페이스 {w}", f"workspace/{w}", None, False) for d, w in WORKSPACE_FILES]
+    targets += [(drive.parent / SETTINGS_DIR / d, ws / w, f"ws:{w}", f"워크스페이스 {w}", f"workspace/{w}", None, False)
+                for d, w in SETTINGS_FILES]
     targets += [(src, ws / w / rel, f"ws:{w}/{rel}", f"워크스페이스 {w}/{rel}", f"workspace/{w}/{rel}", None, False)
                 for d, w in WORKSPACE_TREES for rel, src in sorted(skill_files(drive / d).items())]
     for d, w in WORKSPACE_TREES:

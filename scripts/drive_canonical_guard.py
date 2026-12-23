@@ -9,6 +9,7 @@ Drive 정본과 그 로컬 미러를 고치지 못하게 막는다. 편집 PC에
 막는 경로 (미러 PC)
   - Drive `도서 번역`의 정본 폴더: .claude · .agents · 01_Framework · 02_Master_Datasets · 01_도서_번역_및_원전
   - Drive(내 드라이브) 어디든 지침 파일: CLAUDE.md · AGENTS.md · GEMINI.md, .claude/ · .agents/ 아래
+  - Drive(내 드라이브) `작업설정동기화` 폴더 전체(워크스페이스 설정·동기화 지침 정본, 2026-12-23)
   - 로컬 미러: C:/workspace/CLAUDE.md, C:/workspace/.claude/skills/**, acupoint_anatomy의 framework/·skill/SKILL.md·
     미러 데이터(data/), huanglongxiang-scholar의 skill/·.agents/, 다른 저장소의 최상위 지침 파일·.claude/·.agents/
   (워크스페이스 C:/workspace/.claude/settings.json·각 settings.local.json 같은 PC별 설정, 산출물·코드는 막지 않는다)
@@ -24,7 +25,7 @@ from pathlib import Path
 if sys.stdout and hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from sync_claude_skill import DATA_FILES, OWN_SYNC_REPOS, REPO_FILES  # noqa: E402
+from sync_claude_skill import DATA_FILES, OWN_SYNC_REPOS, REPO_FILES, SETTINGS_DIR  # noqa: E402
 
 WORKSPACE = Path(__file__).resolve().parents[2]
 REPO = Path(__file__).resolve().parents[1]
@@ -53,6 +54,8 @@ def protected(path: str, policy: dict) -> str | None:
         top = rel.split("/")[0]
         if top.lower() in {d.lower() for d in policy.get("canonical_dirs_in_project", [])}:
             return f"Drive 정본 폴더({top})"
+    if under(path, DRIVE.parent / SETTINGS_DIR) is not None:
+        return f"Drive 설정·동기화 지침 정본({SETTINGS_DIR})"
     rel = under(path, DRIVE.parent)
     if rel is not None:
         parts = rel.lower().split("/")
