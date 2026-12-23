@@ -5,7 +5,7 @@
     "description": "국제 공인 신경반사 회로, 랜드마크 논문(PMID/DOI), 로컬 소장 논문 역색인 및 외부 API 수집 논문이 통합된 단일 마스터 데이터셋 (v3.0: papers 레지스트리 + 영구 ID + manifest 증분 동기화)",
     "integrated_at": "2026-10-03T18:11:53.767363",
     "total_acupoints_indexed": 292,
-    "total_local_papers": 2253,
+    "total_local_papers": 2252,
     "source_local_dir": "G:\\내 드라이브\\학습자료\\실험 및 연구 논문",
     "sync_log": [
       {
@@ -2272,21 +2272,42 @@
         "added": 5,
         "duration_ms": 8447,
         "note": "merged_into_existing=2 batch_dups=5 rejected_not_mentioned=6 sources={'pubmed': 'ok', 'openalex': 'ok', 'crossref': 'ok'}"
+      },
+      {
+        "ts": "2026-12-20T03:02:58",
+        "trigger": "batch",
+        "action": "enrich",
+        "source": "pubmed",
+        "http_status": 200,
+        "fetched": 136,
+        "added": 6
+      },
+      {
+        "ts": "2026-12-20T03:02:58",
+        "trigger": "batch",
+        "action": "scan-local",
+        "source": "local",
+        "http_status": null,
+        "fetched": 2446,
+        "added": 0,
+        "deduped": 0,
+        "duration_ms": 170450,
+        "note": "updated=0 moved=0 missing=0 enriched=6"
       }
     ],
     "schema_version": 3,
     "migrated_at": "2026-10-04T08:13:36",
     "last_local_scan": {
-      "at": "2026-12-15T16:49:22",
+      "at": "2026-12-20T03:02:58",
       "files_seen": 2446,
-      "added": 346,
+      "added": 0,
       "updated": 0,
-      "moved": 74,
-      "missing": 2,
-      "unchanged": 2026,
-      "duplicates_marked": 26,
-      "enriched": 0,
-      "duration_ms": 44307
+      "moved": 0,
+      "missing": 0,
+      "unchanged": 2446,
+      "duplicates_marked": 0,
+      "enriched": 6,
+      "duration_ms": 170450
     },
     "last_api_sync": {
       "at": "2026-12-15T16:49:40",
@@ -2299,9 +2320,9 @@
     },
     "counts": {
       "papers_total": 3017,
-      "local_active": 2253,
+      "local_active": 2252,
       "local_missing": 95,
-      "local_duplicate": 219,
+      "local_duplicate": 220,
       "external": 450,
       "acupoints_indexed": 292
     },
@@ -3052,8 +3073,7 @@
       2420,
       2600,
       2706,
-      2715,
-      2859
+      2715
     ],
     "CV1": [
       1323,
@@ -4178,7 +4198,6 @@
       2854,
       2856,
       2857,
-      2859,
       2860,
       2866,
       2871,
@@ -4224,7 +4243,6 @@
       2815,
       2826,
       2855,
-      2859,
       2867,
       2877,
       2915,
@@ -4272,7 +4290,6 @@
       2797,
       2808,
       2855,
-      2859,
       2860,
       2862,
       2867,
@@ -7738,7 +7755,7 @@
       "updated_at": "2026-10-23T23:52:46",
       "ext": ".pdf",
       "file_size": 99236,
-      "mtime": 1618467021.633,
+      "mtime": 1791024106.007,
       "content_hash": "dde228d438aa9fefaf8abd49f48fb69a6fac51c5",
       "text_extracted": true,
       "also_found_in": [
@@ -23718,7 +23735,7 @@
       "updated_at": "2026-10-23T23:55:25",
       "ext": ".pdf",
       "file_size": 670023,
-      "mtime": 1640592507.0,
+      "mtime": 1791024106.113,
       "content_hash": "422603db4d9d335cd226263938984b2cbd98a29c",
       "text_extracted": true,
       "also_found_in": [
@@ -53347,7 +53364,7 @@
       "updated_at": "2026-10-23T23:53:36",
       "ext": ".pdf",
       "file_size": 427442,
-      "mtime": 1686292654.0,
+      "mtime": 1790024515.286,
       "content_hash": "ae220fe0d701149d57274b81a5b90155f882ee2e",
       "text_extracted": true
     },
@@ -53381,7 +53398,7 @@
       "updated_at": "2026-10-23T23:53:17",
       "ext": ".pdf",
       "file_size": 11676833,
-      "mtime": 1624243939.0,
+      "mtime": 1790025901.465,
       "content_hash": "f9e3e203cfc2e1326482c269d484fda6dc67698e",
       "text_extracted": true
     },
@@ -53421,7 +53438,7 @@
       "updated_at": "2026-10-23T23:55:36",
       "ext": ".pdf",
       "file_size": 1751688,
-      "mtime": 1696936168.0,
+      "mtime": 1790024515.383,
       "content_hash": "e9748b0460282acdc1bae00526b455242736a2d3",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:39"
@@ -53456,7 +53473,7 @@
       "updated_at": "2026-10-23T23:54:18",
       "ext": ".pdf",
       "file_size": 1851839,
-      "mtime": 1631498634.0,
+      "mtime": 1790024515.393,
       "content_hash": "91a9dfd1c973276d8bdb5c950934028018dd7551",
       "text_extracted": true
     },
@@ -53490,7 +53507,7 @@
       "updated_at": "2026-10-23T23:54:58",
       "ext": ".pdf",
       "file_size": 1830595,
-      "mtime": 1521201434.0,
+      "mtime": 1790025901.458,
       "content_hash": "488faaf38de5db624204a2390b5677816724ede9",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:40"
@@ -53525,7 +53542,7 @@
       "updated_at": "2026-10-23T23:55:48",
       "ext": ".pdf",
       "file_size": 657469,
-      "mtime": 1775905317.955,
+      "mtime": 1790025901.374,
       "content_hash": "53469f90ee9f299556dfe49490ae14f70447f3ae",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:41"
@@ -53563,7 +53580,7 @@
       "updated_at": "2026-10-23T23:54:28",
       "ext": ".pdf",
       "file_size": 610257,
-      "mtime": 1651453967.0,
+      "mtime": 1790025785.734,
       "content_hash": "b25b5733616af20e3dbdd454cb6a5a4aeafbd55c",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:43"
@@ -53634,7 +53651,7 @@
       "updated_at": "2026-10-23T23:55:21",
       "ext": ".pdf",
       "file_size": 1322211,
-      "mtime": 1642840991.0,
+      "mtime": 1790025648.505,
       "content_hash": "958c4462fc274bbe51b1717f43992661293da534",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:44"
@@ -53669,7 +53686,7 @@
       "updated_at": "2026-10-23T23:55:46",
       "ext": ".pdf",
       "file_size": 932662,
-      "mtime": 1754377086.0,
+      "mtime": 1790025901.341,
       "content_hash": "4e87452ed5f945beb33cafa173bf1b5833203b51",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:45"
@@ -53704,7 +53721,7 @@
       "updated_at": "2026-10-23T23:55:28",
       "ext": ".pdf",
       "file_size": 132844,
-      "mtime": 1691051477.0,
+      "mtime": 1790025648.495,
       "content_hash": "dc848d17051816a554186e44c06699e193eed776",
       "text_extracted": true
     },
@@ -53740,7 +53757,7 @@
       "updated_at": "2026-10-23T23:55:16",
       "ext": ".pdf",
       "file_size": 1663503,
-      "mtime": 1617372479.0,
+      "mtime": 1790025648.205,
       "content_hash": "ba79fd3ecccdf6b49b1147107528c17cf9a20e2e",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:46"
@@ -53775,7 +53792,7 @@
       "updated_at": "2026-10-23T23:55:22",
       "ext": ".pdf",
       "file_size": 633513,
-      "mtime": 1618034171.0,
+      "mtime": 1790025648.517,
       "content_hash": "ee548912c4bb2d29b2b00bbcb5bfa916855dc0c4",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:47"
@@ -53810,7 +53827,7 @@
       "updated_at": "2026-10-23T23:55:23",
       "ext": ".pdf",
       "file_size": 4026682,
-      "mtime": 1640068616.0,
+      "mtime": 1790025648.609,
       "content_hash": "dd44b9afc5daa5c495d934d7d36037818875a358",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:48"
@@ -53847,7 +53864,7 @@
       "updated_at": "2026-10-23T23:51:51",
       "ext": ".pdf",
       "file_size": 398769,
-      "mtime": 1702088506.0,
+      "mtime": 1790025901.48,
       "content_hash": "7515aba06bbf48cdc1e36471f9c553ff7fcec6da",
       "text_extracted": true
     },
@@ -53881,7 +53898,7 @@
       "updated_at": "2026-10-23T23:52:21",
       "ext": ".pdf",
       "file_size": 2091809,
-      "mtime": 1618037097.0,
+      "mtime": 1790024939.416,
       "content_hash": "b4cc7194887b9e4f394e74a0e8d2a42ccbe2bf83",
       "text_extracted": true
     },
@@ -53915,7 +53932,7 @@
       "updated_at": "2026-10-23T23:52:51",
       "ext": ".pdf",
       "file_size": 1447573,
-      "mtime": 1730895047.0,
+      "mtime": 1790025594.367,
       "content_hash": "98f82ad84109432c542b865dd14b86d178f7157f",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:49"
@@ -53954,7 +53971,7 @@
       "updated_at": "2026-10-23T23:53:08",
       "ext": ".pdf",
       "file_size": 235517,
-      "mtime": 1686292405.0,
+      "mtime": 1790025839.484,
       "content_hash": "5c1e197edc2d03ed98ef4cde22117c5df5aeab6c",
       "text_extracted": true
     },
@@ -53988,7 +54005,7 @@
       "updated_at": "2026-10-23T23:53:12",
       "ext": ".pdf",
       "file_size": 170926,
-      "mtime": 1696215617.0,
+      "mtime": 1790025839.632,
       "content_hash": "e58607fedfe9d8054a22eb884946250d8355f6e8",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:56"
@@ -54029,7 +54046,7 @@
       "updated_at": "2026-10-23T23:53:21",
       "ext": ".pdf",
       "file_size": 753465,
-      "mtime": 1618037689.0,
+      "mtime": 1790025840.005,
       "content_hash": "7376aab2f8317611e279e65e8e3cf33eee2ed470",
       "text_extracted": true
     },
@@ -54067,7 +54084,7 @@
       "updated_at": "2026-10-23T23:53:56",
       "ext": ".pdf",
       "file_size": 601495,
-      "mtime": 1618033778.0,
+      "mtime": 1790025829.598,
       "content_hash": "951c054d5a6a946e825ffe379aa61eddad0f92de",
       "text_extracted": true
     },
@@ -54101,7 +54118,7 @@
       "updated_at": "2026-10-23T23:54:30",
       "ext": ".pdf",
       "file_size": 1745182,
-      "mtime": 1618037307.0,
+      "mtime": 1790025785.784,
       "content_hash": "e6bd3108b33960721bc110513f5b3674f1d31518",
       "text_extracted": true
     },
@@ -54135,7 +54152,7 @@
       "updated_at": "2026-10-23T23:54:35",
       "ext": ".pdf",
       "file_size": 2543647,
-      "mtime": 1696215948.0,
+      "mtime": 1790025785.938,
       "content_hash": "7d9b710c59cacf49a58c22aab72050d773ad544c",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:57"
@@ -54170,7 +54187,7 @@
       "updated_at": "2026-10-23T23:54:47",
       "ext": ".pdf",
       "file_size": 1008460,
-      "mtime": 1642841154.0,
+      "mtime": 1790025687.543,
       "content_hash": "7f35563f8b8fcd6b5f02add0d7178ef07dd026ed",
       "text_extracted": true
     },
@@ -54204,7 +54221,7 @@
       "updated_at": "2026-10-23T23:54:48",
       "ext": ".pdf",
       "file_size": 168430,
-      "mtime": 1642841208.0,
+      "mtime": 1790025687.549,
       "content_hash": "e9bd201fcea13a4bace21b36102b546a5cda3721",
       "text_extracted": true
     },
@@ -54240,7 +54257,7 @@
       "updated_at": "2026-10-23T23:55:00",
       "ext": ".pdf",
       "file_size": 442838,
-      "mtime": 1621253465.0,
+      "mtime": 1790025687.996,
       "content_hash": "7ce5b19f0cce3156dcd2eb521ae36eec4110edce",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:11:58"
@@ -54277,7 +54294,7 @@
       "updated_at": "2026-10-23T23:55:08",
       "ext": ".pdf",
       "file_size": 2464710,
-      "mtime": 1600821092.0,
+      "mtime": 1790025647.859,
       "content_hash": "c0273425267d4717b5963f2d1f6ded9037065fc5",
       "text_extracted": true
     },
@@ -54311,7 +54328,7 @@
       "updated_at": "2026-10-23T23:52:21",
       "ext": ".pdf",
       "file_size": 1440385,
-      "mtime": 1624244017.0,
+      "mtime": 1790024939.48,
       "content_hash": "e1eab5cda5e65e2ba58437abada4a5c419938584",
       "text_extracted": true
     },
@@ -54383,7 +54400,7 @@
       "updated_at": "2026-10-23T23:55:48",
       "ext": ".pdf",
       "file_size": 1450990,
-      "mtime": 1776067803.924,
+      "mtime": 1790024515.397,
       "content_hash": "4285400107f28b894d60ea36fb48234223efa0cb",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:12:00"
@@ -54822,7 +54839,7 @@
       "updated_at": "2026-10-23T23:55:37",
       "ext": ".pdf",
       "file_size": 527603,
-      "mtime": 1788952330.097,
+      "mtime": 1790025901.008,
       "content_hash": "761d3150cfcc76d53f7da707393e7d0dd92cf052",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:12:09"
@@ -54857,7 +54874,7 @@
       "updated_at": "2026-10-23T23:55:49",
       "ext": ".pdf",
       "file_size": 3123364,
-      "mtime": 1789383371.855,
+      "mtime": 1790025901.397,
       "content_hash": "2c538c1b32b9e09f75646a950bf88a3c834cf665",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:12:11"
@@ -54892,7 +54909,7 @@
       "updated_at": "2026-10-23T23:54:47",
       "ext": ".pdf",
       "file_size": 3449871,
-      "mtime": 1789329272.0,
+      "mtime": 1790025687.536,
       "content_hash": "6b4cf6899af4de2ab656f193c4b17e700a2a68f0",
       "text_extracted": true
     },
@@ -54929,7 +54946,7 @@
       "updated_at": "2026-10-23T23:53:21",
       "ext": ".pdf",
       "file_size": 1087538,
-      "mtime": 1789388058.792,
+      "mtime": 1790025839.978,
       "content_hash": "308227ff8314d56adf17a2e592f5f59edfe9ed9a",
       "text_extracted": true
     },
@@ -56851,7 +56868,7 @@
       "updated_at": "2026-10-23T23:55:49",
       "ext": ".pdf",
       "file_size": 1089151,
-      "mtime": 1774222027.0,
+      "mtime": 1790578778.143,
       "content_hash": "024937d24027b26b62bc0a5ff450e8d928ab6892",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:12"
@@ -56968,7 +56985,7 @@
       "updated_at": "2026-10-23T23:54:13",
       "ext": ".pdf",
       "file_size": 875946,
-      "mtime": 1348825027.0,
+      "mtime": 1790578778.004,
       "content_hash": "762c83b4eebf8bb5fdb7c746408dfdc90bf718c6",
       "text_extracted": true
     },
@@ -57007,7 +57024,7 @@
       "updated_at": "2026-10-23T23:54:13",
       "ext": ".pdf",
       "file_size": 1339725,
-      "mtime": 1333944683.0,
+      "mtime": 1790578778.007,
       "content_hash": "766d69ce31668aac7395d3621e3cb1096a0c746e",
       "text_extracted": true
     },
@@ -57077,7 +57094,7 @@
       "updated_at": "2026-10-23T23:54:14",
       "ext": ".pdf",
       "file_size": 545595,
-      "mtime": 1345513282.0,
+      "mtime": 1790578778.01,
       "content_hash": "b43b2604df33cfa8a039aa20ed27571f573c1998",
       "text_extracted": true
     },
@@ -57151,7 +57168,7 @@
       "updated_at": "2026-10-23T23:54:14",
       "ext": ".pdf",
       "file_size": 1008829,
-      "mtime": 1357095375.0,
+      "mtime": 1790578778.012,
       "content_hash": "7f111f2d31cba92d341165e287f16dd1816214d6",
       "text_extracted": true
     },
@@ -57188,7 +57205,7 @@
       "updated_at": "2026-10-23T23:54:27",
       "ext": ".pdf",
       "file_size": 1614246,
-      "mtime": 1365040678.0,
+      "mtime": 1790578778.02,
       "content_hash": "250439c6554b1408e4bc14530f8af65b906edef1",
       "text_extracted": true
     },
@@ -57229,7 +57246,7 @@
       "updated_at": "2026-10-23T23:54:27",
       "ext": ".pdf",
       "file_size": 1458352,
-      "mtime": 1365040726.0,
+      "mtime": 1790578778.022,
       "content_hash": "d724082cf91ff2128df2a7d8dc4a957558dd31ed",
       "text_extracted": true
     },
@@ -57351,7 +57368,7 @@
       "updated_at": "2026-10-23T23:54:27",
       "ext": ".pdf",
       "file_size": 376054,
-      "mtime": 1373596527.0,
+      "mtime": 1790578778.025,
       "content_hash": "34f10bb691d9100951c0d29f48e5da5baab9cddf",
       "text_extracted": true
     },
@@ -57385,7 +57402,7 @@
       "updated_at": "2026-10-23T23:54:30",
       "ext": ".pdf",
       "file_size": 1221437,
-      "mtime": 1365990809.0,
+      "mtime": 1790578778.016,
       "content_hash": "098fb6ea92ed86fa2828e6a618d8c165e9519e0c",
       "text_extracted": true
     },
@@ -57522,7 +57539,7 @@
       "updated_at": "2026-10-23T23:54:38",
       "ext": ".pdf",
       "file_size": 3811104,
-      "mtime": 1447284466.0,
+      "mtime": 1790578778.031,
       "content_hash": "9e46f77874bf95f0315334da199667e2035d93d6",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:17"
@@ -57561,7 +57578,7 @@
       "updated_at": "2026-10-23T23:54:39",
       "ext": ".pdf",
       "file_size": 2744818,
-      "mtime": 1427419862.0,
+      "mtime": 1790578778.028,
       "content_hash": "f089ce4918d16a14d8ebd3b6587edeaaf145f8ff",
       "text_extracted": true,
       "api_linked_acupoints": [
@@ -57606,7 +57623,7 @@
       "updated_at": "2026-10-23T23:54:46",
       "ext": ".pdf",
       "file_size": 771250,
-      "mtime": 1483407252.0,
+      "mtime": 1790578778.037,
       "content_hash": "fa52e6b03fbde4e57acc973f9a73c042801d8be9",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:25"
@@ -57646,7 +57663,7 @@
       "updated_at": "2026-10-23T23:54:46",
       "ext": ".pdf",
       "file_size": 850513,
-      "mtime": 1466591477.0,
+      "mtime": 1790578778.035,
       "content_hash": "c043cdf712b88909fe156fdeb685082117fda694",
       "text_extracted": true,
       "api_linked_acupoints": [
@@ -57685,7 +57702,7 @@
       "updated_at": "2026-10-23T23:54:46",
       "ext": ".pdf",
       "file_size": 1678716,
-      "mtime": 1474884947.0,
+      "mtime": 1790578778.04,
       "content_hash": "171d9ef3bb7151c90de65acd0e8edb530ad51d53",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:27"
@@ -57755,7 +57772,7 @@
       "updated_at": "2026-10-23T23:54:56",
       "ext": ".pdf",
       "file_size": 2763985,
-      "mtime": 1486425434.0,
+      "mtime": 1790578778.061,
       "content_hash": "320d82f6ec277e5ebe78d300cb4d26edeb56e1cd",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:30"
@@ -57792,7 +57809,7 @@
       "updated_at": "2026-10-23T23:54:54",
       "ext": ".pdf",
       "file_size": 1858381,
-      "mtime": 1491567678.0,
+      "mtime": 1790578778.056,
       "content_hash": "5f616bd7a73276a6c395edebbf0f8f681ce61dc0",
       "text_extracted": true,
       "api_linked_acupoints": [
@@ -57830,7 +57847,7 @@
       "updated_at": "2026-10-23T23:54:56",
       "ext": ".pdf",
       "file_size": 1845560,
-      "mtime": 1506390646.0,
+      "mtime": 1790578778.043,
       "content_hash": "e5384bae97cb658e0d68fc569a33a1ef3481e66e",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:32"
@@ -57867,7 +57884,7 @@
       "updated_at": "2026-10-23T23:54:56",
       "ext": ".pdf",
       "file_size": 676915,
-      "mtime": 1491209280.0,
+      "mtime": 1790578778.045,
       "content_hash": "5cfc9df157ac2b52c3e57ef6d29627beb50580bf",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:33"
@@ -57902,7 +57919,7 @@
       "updated_at": "2026-10-23T23:54:57",
       "ext": ".pdf",
       "file_size": 2378937,
-      "mtime": 1484798176.0,
+      "mtime": 1790578778.05,
       "content_hash": "220fec2863f74c4ea7beecce59e4f0df8426b7df",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:34"
@@ -57937,7 +57954,7 @@
       "updated_at": "2026-10-23T23:54:58",
       "ext": ".pdf",
       "file_size": 1141011,
-      "mtime": 1510625187.0,
+      "mtime": 1790578778.053,
       "content_hash": "aac71d6b287a16471622e0c5252659bf58b20fd3",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:35"
@@ -57972,7 +57989,7 @@
       "updated_at": "2026-10-23T23:55:01",
       "ext": ".pdf",
       "file_size": 787481,
-      "mtime": 1507809240.0,
+      "mtime": 1790578778.059,
       "content_hash": "d5c41d7acb10576a6a1d8012446b73d5b9b92f5f",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:36"
@@ -58010,7 +58027,7 @@
       "updated_at": "2026-10-23T23:55:04",
       "ext": ".pdf",
       "file_size": 4642636,
-      "mtime": 1515903830.0,
+      "mtime": 1790578778.077,
       "content_hash": "3cd84c13e49311c7e8b75224835dd766bbeeee5e",
       "text_extracted": true,
       "api_linked_acupoints": [
@@ -58054,7 +58071,7 @@
       "updated_at": "2026-10-23T23:55:03",
       "ext": ".pdf",
       "file_size": 441261,
-      "mtime": 1528580923.0,
+      "mtime": 1790578778.066,
       "content_hash": "e67c80a96c3e6d21238d6d2003963ab56e6e9d8a",
       "text_extracted": true,
       "api_linked_acupoints": [
@@ -58099,7 +58116,7 @@
       "updated_at": "2026-10-23T23:55:05",
       "ext": ".pdf",
       "file_size": 810444,
-      "mtime": 1522648885.0,
+      "mtime": 1790578778.069,
       "content_hash": "91bb6225cdcd937d9dcfcd3d909f7ee6f7d1f97b",
       "text_extracted": true,
       "api_linked_acupoints": [
@@ -58143,7 +58160,7 @@
       "updated_at": "2026-10-23T23:55:05",
       "ext": ".pdf",
       "file_size": 2738872,
-      "mtime": 1546386995.0,
+      "mtime": 1790578778.072,
       "content_hash": "5b1f78d829220fe69a58e175250a69d4ebb23a20",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:41"
@@ -58178,7 +58195,7 @@
       "updated_at": "2026-10-23T23:55:06",
       "ext": ".pdf",
       "file_size": 205686,
-      "mtime": 1554781896.0,
+      "mtime": 1790578778.075,
       "content_hash": "a9a4f91ea1f5baf979e80abc0d2bc3c164ba5174",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:42"
@@ -58213,7 +58230,7 @@
       "updated_at": "2026-10-23T23:55:16",
       "ext": ".pdf",
       "file_size": 4491408,
-      "mtime": 1591754664.0,
+      "mtime": 1790578778.084,
       "content_hash": "3c24abb093069dbe571427894c64fa7ac6741eee",
       "text_extracted": true
     },
@@ -58247,7 +58264,7 @@
       "updated_at": "2026-10-23T23:55:12",
       "ext": ".pdf",
       "file_size": 345354,
-      "mtime": 1561021526.0,
+      "mtime": 1790578778.081,
       "content_hash": "e799555565e20a9edcec7ac80f66f462fc7a99a2",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:43"
@@ -58284,7 +58301,7 @@
       "updated_at": "2026-10-23T23:55:17",
       "ext": ".pdf",
       "file_size": 611884,
-      "mtime": 1596928535.0,
+      "mtime": 1790578778.087,
       "content_hash": "d684b165a8d1dfa48e69bdbc02729fc4a7149bc8",
       "text_extracted": true,
       "api_linked_acupoints": [
@@ -58326,7 +58343,7 @@
       "updated_at": "2026-10-23T23:55:29",
       "ext": ".pdf",
       "file_size": 823015,
-      "mtime": 1641187617.0,
+      "mtime": 1790578778.09,
       "content_hash": "07368271e66eca08a03f4bc8204bf495e2557b7f",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:45"
@@ -58361,7 +58378,7 @@
       "updated_at": "2026-10-23T23:55:29",
       "ext": ".pdf",
       "file_size": 15471421,
-      "mtime": 1649636006.0,
+      "mtime": 1790578778.093,
       "content_hash": "bb8d79b3adb5dc77507106c70a1c33f0b394c50a",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:48"
@@ -58430,7 +58447,7 @@
       "updated_at": "2026-10-23T23:55:29",
       "ext": ".pdf",
       "file_size": 1287575,
-      "mtime": 1638507363.0,
+      "mtime": 1790578778.096,
       "content_hash": "adc622de0e746916d86f41442e5f9835bb70588c",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:49"
@@ -58465,7 +58482,7 @@
       "updated_at": "2026-10-23T23:55:31",
       "ext": ".pdf",
       "file_size": 1391298,
-      "mtime": 1657775430.0,
+      "mtime": 1790578778.112,
       "content_hash": "3a205f3bf0815e60f820d35d99ed27c0948675c7",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:50"
@@ -58542,7 +58559,7 @@
       "updated_at": "2026-10-23T23:55:32",
       "ext": ".pdf",
       "file_size": 2392486,
-      "mtime": 1662511047.0,
+      "mtime": 1790578778.115,
       "content_hash": "fb2886408c13cc620abeb53cd61c677a065827d5",
       "text_extracted": true,
       "api_linked_acupoints": [
@@ -58580,7 +58597,7 @@
       "updated_at": "2026-10-23T23:55:32",
       "ext": ".pdf",
       "file_size": 768303,
-      "mtime": 1653455109.0,
+      "mtime": 1790578778.1,
       "content_hash": "9e5ad6c1548b9a6b5497a4209dc748d06458d2cc",
       "text_extracted": true,
       "enrich_checked_at": "2026-11-02T12:48:39"
@@ -58615,7 +58632,7 @@
       "updated_at": "2026-10-23T23:55:32",
       "ext": ".pdf",
       "file_size": 270128,
-      "mtime": 1646263037.0,
+      "mtime": 1790578778.103,
       "content_hash": "49d33dd58ab9a4d25354eb0903317188ec66466f",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:52"
@@ -58650,7 +58667,7 @@
       "updated_at": "2026-10-23T23:55:33",
       "ext": ".pdf",
       "file_size": 435421,
-      "mtime": 1672119181.0,
+      "mtime": 1790578778.106,
       "content_hash": "b9a5cfc73f50f35d63d97473eddccca7fc3fbace",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:13:59"
@@ -58685,7 +58702,7 @@
       "updated_at": "2026-10-23T23:55:33",
       "ext": ".pdf",
       "file_size": 1883403,
-      "mtime": 1664178170.0,
+      "mtime": 1790578778.109,
       "content_hash": "3bcafa64f1265061b4015f696d29550547b1c298",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:14:00"
@@ -58763,7 +58780,7 @@
       "updated_at": "2026-10-23T23:55:39",
       "ext": ".pdf",
       "file_size": 32874696,
-      "mtime": 1689130098.0,
+      "mtime": 1790578778.119,
       "content_hash": "0950e412bb8465defd1f5d0312d5180407653cf4",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:14:02"
@@ -58798,7 +58815,7 @@
       "updated_at": "2026-10-23T23:55:39",
       "ext": ".pdf",
       "file_size": 4639179,
-      "mtime": 1700007928.0,
+      "mtime": 1790578778.13,
       "content_hash": "0bdbb9be8c29fb40bcca7dbada365b0e8369122d",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:14:03"
@@ -58833,7 +58850,7 @@
       "updated_at": "2026-10-23T23:55:39",
       "ext": ".pdf",
       "file_size": 464102,
-      "mtime": 1703815241.0,
+      "mtime": 1790578778.134,
       "content_hash": "f6c3e34c593b131b7fd68fa6c7907974de2d88c4",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:14:04"
@@ -58914,7 +58931,7 @@
       "updated_at": "2026-10-23T23:55:41",
       "ext": ".pdf",
       "file_size": 1019413,
-      "mtime": 1677544439.0,
+      "mtime": 1790578778.137,
       "content_hash": "6c4312b7615588b09df6df15f33af4eb81e27c90",
       "text_extracted": true,
       "api_linked_acupoints": [
@@ -58952,7 +58969,7 @@
       "updated_at": "2026-10-23T23:55:46",
       "ext": ".pdf",
       "file_size": 301835,
-      "mtime": 1752105499.0,
+      "mtime": 1790578778.14,
       "content_hash": "73b540a7972b1d148ff6f8e9ccd87acb3bde2646",
       "text_extracted": true,
       "enrich_checked_at": "2026-10-25T03:14:07"
@@ -63909,7 +63926,7 @@
       "updated_at": "2026-10-23T23:55:27",
       "ext": ".pdf",
       "file_size": 71054,
-      "mtime": 1790385952.386,
+      "mtime": 1790577875.376,
       "content_hash": "1c7a437b4a0d596386723e52896c42d9479b7a72",
       "text_extracted": true
     },
@@ -88356,7 +88373,7 @@
       "filename": "2009_中医药管理杂志_杨金生 王莹莹 张丽 黄龙祥 张立剑_非物质文化遗产针灸项目传承人才培养的现状与思考.pdf",
       "ext": ".pdf",
       "file_size": 234570,
-      "mtime": 1790385916.775,
+      "mtime": 1790386307.087,
       "content_hash": "1d7672490c1dc6222211f68e33022ef684505f24",
       "parsed_filename": {
         "year": 2009,
@@ -88517,7 +88534,7 @@
       "filename": "2009_中国针灸学会2009学术年会_杨金生 王莹莹 张丽 黄龙祥 张立剑_非物质文化遗产针灸项目传承人才培养的现状与思考(会议).pdf",
       "ext": ".pdf",
       "file_size": 296085,
-      "mtime": 1790385921.728,
+      "mtime": 1790386307.092,
       "content_hash": "abdb175528a66e4791512c51f8d34a9ef28fd037",
       "parsed_filename": {
         "year": 2009,
@@ -89007,7 +89024,7 @@
       "filename": "2012_中华中医药杂志_董国锋 刘平 李俊德 武晓冬 黄龙祥_论中医药技术性贸易壁垒及其破除和构建的两大利器：标准化与知识产权.pdf",
       "ext": ".pdf",
       "file_size": 179607,
-      "mtime": 1790385939.886,
+      "mtime": 1790386307.097,
       "content_hash": "e5b00441bc5c0f249b0552ecae3fb170af24b580",
       "parsed_filename": {
         "year": 2012,
@@ -89153,7 +89170,7 @@
       "filename": "2012_全国中医药博士生优秀论文集_董国锋 刘平 李俊德 武晓冬 黄龙祥_论中医药技术性贸易壁垒及其破除和构建的两大利器：标准化与知识产权(会议).pdf",
       "ext": ".pdf",
       "file_size": 179623,
-      "mtime": 1790385945.408,
+      "mtime": 1790386307.102,
       "content_hash": "3c4371837b38d2d7b9aa5306c38e4a5c84af58b1",
       "parsed_filename": {
         "year": 2012,
@@ -89920,7 +89937,7 @@
       "filename": "2022_2022年中国针灸学会年会论文集_李宝金 等 黄龙祥_建国以后经外奇穴文献理论研究概况述评.pdf",
       "ext": ".pdf",
       "file_size": 884521,
-      "mtime": 1790385953.136,
+      "mtime": 1790386307.107,
       "content_hash": "880923453c21906426635d507f3032b6209167ed",
       "parsed_filename": {
         "year": 2022,
@@ -110971,7 +110988,7 @@
       "filename": "2026_中医药文化_谭源生 黄龙祥_象学：中医知识体系的独立认识论范式.pdf",
       "ext": ".pdf",
       "file_size": 1310402,
-      "mtime": 1794094077.173,
+      "mtime": 1794095177.841,
       "content_hash": "11d42024a286f45f9f1be3f8c47c9644f011abe3",
       "parsed_filename": {
         "year": null,
@@ -111069,17 +111086,27 @@
       "status": "duplicate",
       "title": "2014-Ramsay DS & Woods SC-Clarifying the roles of homeostasis and allostasis in Physiological Regulation",
       "authors": "",
-      "journal": "",
-      "year": null,
-      "volume_issue": "",
+      "journal": "Psychol Rev",
+      "year": 2014,
+      "volume_issue": "121(2): 225-47",
       "doi": "10.1037/a0035942",
-      "pmid": "",
+      "pmid": "24730599",
       "abstract_snippet": "Clarifying the Roles of Homeostasis and Allostasis in Physiological Regulation Douglas S. Ramsay1,2,3 and Stephen C. Woods4 1Department of Oral Health Sciences, University of Washington, Seattle, Washington, USA 2Department of Orthodontics, University of Washington, Seattle, Washington, USA 3Departm",
       "snippet": "Clarifying the Roles of Homeostasis and Allostasis in Physiological Regulation Douglas S. Ramsay1,2,3 and Stephen C. Woods4 1Department of Oral Health Sciences, University of Washington, Seattle, Washington, USA 2Department of Orthodontics, University of Washington, Seattle, Washington, USA 3Departm",
       "detected_acupoints": [],
       "keywords": [],
-      "mesh": [],
-      "language": "",
+      "mesh": [
+        "Adaptation, Physiological",
+        "Allostasis",
+        "Body Temperature Regulation",
+        "Feedback, Physiological",
+        "Homeostasis",
+        "Humans",
+        "Hyperalgesia",
+        "Obesity",
+        "Opioid-Related Disorders"
+      ],
+      "language": "eng",
       "evidence_level": null,
       "file_path": "2014-Ramsay DS & Woods SC-Clarifying the roles of homeostasis and allostasis in Physiological Regulation.pdf",
       "filename": "2014-Ramsay DS & Woods SC-Clarifying the roles of homeostasis and allostasis in Physiological Regulation.pdf",
@@ -111095,8 +111122,14 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:44",
-      "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 533
+      "updated_at": "2026-12-20T03:00:14",
+      "duplicate_of": 533,
+      "enrich_checked_at": "2026-12-20T03:00:13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24730599/",
+      "official_title": "Clarifying the roles of homeostasis and allostasis in physiological regulation.",
+      "also_found_in": [
+        "pubmed"
+      ]
     },
     {
       "id": 2685,
@@ -111140,19 +111173,32 @@
       "status": "active",
       "title": "天回医简中的犮法_何仙童",
       "authors": "",
-      "journal": "",
-      "year": null,
-      "volume_issue": "",
+      "journal": "Zhongguo Zhen Jiu",
+      "year": 2025,
+      "volume_issue": "45(10): 1512-1518",
       "doi": "10.13703/j.0255-2930.20241030-k0002",
-      "pmid": "",
+      "pmid": "41074531",
       "abstract_snippet": "·1512· 中国针灸2025 年10 月第45 卷第10 期Chinese Acupuncture & Moxibustion，Oct. 2025，Vol. 45 No. 10 DOI：10.13703/j.0255-2930.20241030-k0002 引用格式：何仙童, 柳长华, 高峰. 天回医简中的犮法［J］. 中国针灸, 2025, 45（10）: 1512-1518. 天回医简中的犮法* 何仙童1，柳长华2✉，高 峰1 （1 四川中医药高等专科学校，绵阳621000；2 成都中医药大学，四川成都610075） 2012 年，成都天回镇汉墓出土了一千多支医学 竹简。历时约十载，20",
       "snippet": "·1512· 中国针灸2025 年10 月第45 卷第10 期Chinese Acupuncture & Moxibustion，Oct. 2025，Vol. 45 No. 10 DOI：10.13703/j.0255-2930.20241030-k0002 引用格式：何仙童, 柳长华, 高峰. 天回医简中的犮法［J］. 中国针灸, 2025, 45（10）: 1512-1518. 天回医简中的犮法* 何仙童1，柳长华2✉，高 峰1 （1 四川中医药高等专科学校，绵阳621000；2 成都中医药大学，四川成都610075） 2012 年，成都天回镇汉墓出土了一千多支医学 竹简。历时约十载，20",
       "detected_acupoints": [
         "BL7"
       ],
-      "keywords": [],
-      "mesh": [],
-      "language": "",
+      "keywords": [
+        "Tianhui medical bamboo slips",
+        "bafa"
+      ],
+      "mesh": [
+        "Acupuncture Points",
+        "Acupuncture Therapy",
+        "Books",
+        "China",
+        "History, Ancient",
+        "Humans",
+        "Medicine in Literature",
+        "Medicine, Chinese Traditional",
+        "Meridians"
+      ],
+      "language": "chi",
       "evidence_level": null,
       "file_path": "天回医简中的犮法_何仙童.pdf",
       "filename": "天回医简中的犮法_何仙童.pdf",
@@ -111168,7 +111214,13 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:44",
-      "updated_at": "2026-12-15T16:48:44"
+      "updated_at": "2026-12-20T03:00:17",
+      "enrich_checked_at": "2026-12-20T03:00:15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41074531/",
+      "official_title": "Bafa in Tianhui medical bamboo slips]",
+      "also_found_in": [
+        "pubmed"
+      ]
     },
     {
       "id": 2687,
@@ -111394,7 +111446,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:45",
-      "updated_at": "2026-12-15T16:48:45"
+      "updated_at": "2026-12-15T16:48:45",
+      "enrich_checked_at": "2026-12-20T03:00:18"
     },
     {
       "id": 2693,
@@ -111434,7 +111487,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:45",
-      "updated_at": "2026-12-15T16:48:45"
+      "updated_at": "2026-12-15T16:48:45",
+      "enrich_checked_at": "2026-12-20T03:00:19"
     },
     {
       "id": 2694,
@@ -111511,7 +111565,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:45",
-      "updated_at": "2026-12-15T16:48:45"
+      "updated_at": "2026-12-15T16:48:45",
+      "enrich_checked_at": "2026-12-20T03:00:20"
     },
     {
       "id": 2696,
@@ -111545,7 +111600,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:45",
-      "updated_at": "2026-12-15T16:48:45"
+      "updated_at": "2026-12-15T16:48:45",
+      "enrich_checked_at": "2026-12-20T03:00:21"
     },
     {
       "id": 2697,
@@ -111618,7 +111674,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:45",
-      "updated_at": "2026-12-15T16:48:45"
+      "updated_at": "2026-12-15T16:48:45",
+      "enrich_checked_at": "2026-12-20T03:00:23"
     },
     {
       "id": 2699,
@@ -111654,7 +111711,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:46",
-      "updated_at": "2026-12-15T16:48:46"
+      "updated_at": "2026-12-15T16:48:46",
+      "enrich_checked_at": "2026-12-20T03:00:24"
     },
     {
       "id": 2700,
@@ -111732,7 +111790,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:46",
-      "updated_at": "2026-12-15T16:48:46"
+      "updated_at": "2026-12-15T16:48:46",
+      "enrich_checked_at": "2026-12-20T03:00:25"
     },
     {
       "id": 2702,
@@ -111808,7 +111867,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:46",
-      "updated_at": "2026-12-15T16:48:46"
+      "updated_at": "2026-12-15T16:48:46",
+      "enrich_checked_at": "2026-12-20T03:00:27"
     },
     {
       "id": 2704,
@@ -111883,7 +111943,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:46",
-      "updated_at": "2026-12-15T16:48:46"
+      "updated_at": "2026-12-15T16:48:46",
+      "enrich_checked_at": "2026-12-20T03:00:28"
     },
     {
       "id": 2706,
@@ -112036,7 +112097,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:47",
-      "updated_at": "2026-12-15T16:48:47"
+      "updated_at": "2026-12-15T16:48:47",
+      "enrich_checked_at": "2026-12-20T03:00:29"
     },
     {
       "id": 2710,
@@ -112072,7 +112134,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:47",
-      "updated_at": "2026-12-15T16:48:47"
+      "updated_at": "2026-12-15T16:48:47",
+      "enrich_checked_at": "2026-12-20T03:00:30"
     },
     {
       "id": 2711,
@@ -112144,7 +112207,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:47",
-      "updated_at": "2026-12-15T16:48:47"
+      "updated_at": "2026-12-15T16:48:47",
+      "enrich_checked_at": "2026-12-20T03:00:31"
     },
     {
       "id": 2713,
@@ -112269,7 +112333,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:47",
-      "updated_at": "2026-12-15T16:48:47"
+      "updated_at": "2026-12-15T16:48:47",
+      "enrich_checked_at": "2026-12-20T03:00:32"
     },
     {
       "id": 2716,
@@ -112383,7 +112448,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:48",
-      "updated_at": "2026-12-15T16:48:48"
+      "updated_at": "2026-12-15T16:48:48",
+      "enrich_checked_at": "2026-12-20T03:00:33"
     },
     {
       "id": 2719,
@@ -112541,7 +112607,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:48",
-      "updated_at": "2026-12-15T16:48:48"
+      "updated_at": "2026-12-15T16:48:48",
+      "enrich_checked_at": "2026-12-20T03:00:34"
     },
     {
       "id": 2723,
@@ -112617,7 +112684,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:48",
-      "updated_at": "2026-12-15T16:48:48"
+      "updated_at": "2026-12-15T16:48:48",
+      "enrich_checked_at": "2026-12-20T03:00:36"
     },
     {
       "id": 2725,
@@ -112769,7 +112837,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:49",
-      "updated_at": "2026-12-15T16:48:49"
+      "updated_at": "2026-12-15T16:48:49",
+      "enrich_checked_at": "2026-12-20T03:00:37"
     },
     {
       "id": 2729,
@@ -112813,7 +112882,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:49",
-      "updated_at": "2026-12-15T16:48:49"
+      "updated_at": "2026-12-15T16:48:49",
+      "enrich_checked_at": "2026-12-20T03:00:38"
     },
     {
       "id": 2730,
@@ -112962,7 +113032,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:49",
-      "updated_at": "2026-12-15T16:48:49"
+      "updated_at": "2026-12-15T16:48:49",
+      "enrich_checked_at": "2026-12-20T03:00:39"
     },
     {
       "id": 2734,
@@ -113156,7 +113227,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:49",
-      "updated_at": "2026-12-15T16:48:49"
+      "updated_at": "2026-12-15T16:48:49",
+      "enrich_checked_at": "2026-12-20T03:00:41"
     },
     {
       "id": 2739,
@@ -113270,7 +113342,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:50",
-      "updated_at": "2026-12-15T16:48:50"
+      "updated_at": "2026-12-15T16:48:50",
+      "enrich_checked_at": "2026-12-20T03:00:42"
     },
     {
       "id": 2742,
@@ -113349,7 +113422,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:50",
-      "updated_at": "2026-12-15T16:48:50"
+      "updated_at": "2026-12-15T16:48:50",
+      "enrich_checked_at": "2026-12-20T03:00:43"
     },
     {
       "id": 2744,
@@ -113661,7 +113735,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:51",
-      "updated_at": "2026-12-15T16:48:51"
+      "updated_at": "2026-12-15T16:48:51",
+      "enrich_checked_at": "2026-12-20T03:00:44"
     },
     {
       "id": 2752,
@@ -113698,7 +113773,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:51",
-      "updated_at": "2026-12-15T16:48:51"
+      "updated_at": "2026-12-15T16:48:51",
+      "enrich_checked_at": "2026-12-20T03:00:45"
     },
     {
       "id": 2753,
@@ -113738,7 +113814,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:51",
-      "updated_at": "2026-12-15T16:48:51"
+      "updated_at": "2026-12-15T16:48:51",
+      "enrich_checked_at": "2026-12-20T03:00:46"
     },
     {
       "id": 2754,
@@ -113777,7 +113854,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:51",
-      "updated_at": "2026-12-15T16:48:51"
+      "updated_at": "2026-12-15T16:48:51",
+      "enrich_checked_at": "2026-12-20T03:00:47"
     },
     {
       "id": 2755,
@@ -113888,7 +113966,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:51",
-      "updated_at": "2026-12-15T16:48:51"
+      "updated_at": "2026-12-15T16:48:51",
+      "enrich_checked_at": "2026-12-20T03:00:49"
     },
     {
       "id": 2758,
@@ -113963,7 +114042,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:51",
-      "updated_at": "2026-12-15T16:48:51"
+      "updated_at": "2026-12-15T16:48:51",
+      "enrich_checked_at": "2026-12-20T03:00:50"
     },
     {
       "id": 2760,
@@ -113999,7 +114079,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:51",
-      "updated_at": "2026-12-15T16:48:51"
+      "updated_at": "2026-12-15T16:48:51",
+      "enrich_checked_at": "2026-12-20T03:00:51"
     },
     {
       "id": 2761,
@@ -114036,7 +114117,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:52",
-      "updated_at": "2026-12-15T16:48:52"
+      "updated_at": "2026-12-15T16:48:52",
+      "enrich_checked_at": "2026-12-20T03:00:52"
     },
     {
       "id": 2762,
@@ -114110,7 +114192,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:52",
-      "updated_at": "2026-12-15T16:48:52"
+      "updated_at": "2026-12-15T16:48:52",
+      "enrich_checked_at": "2026-12-20T03:00:53"
     },
     {
       "id": 2764,
@@ -114264,7 +114347,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:52",
-      "updated_at": "2026-12-15T16:48:52"
+      "updated_at": "2026-12-15T16:48:52",
+      "enrich_checked_at": "2026-12-20T03:00:55"
     },
     {
       "id": 2768,
@@ -114349,7 +114433,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:52",
-      "updated_at": "2026-12-15T16:48:52"
+      "updated_at": "2026-12-15T16:48:52",
+      "enrich_checked_at": "2026-12-20T03:00:56"
     },
     {
       "id": 2770,
@@ -114390,7 +114475,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:53",
-      "updated_at": "2026-12-15T16:48:53"
+      "updated_at": "2026-12-15T16:48:53",
+      "enrich_checked_at": "2026-12-20T03:00:57"
     },
     {
       "id": 2771,
@@ -114429,7 +114515,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:53",
-      "updated_at": "2026-12-15T16:48:53"
+      "updated_at": "2026-12-15T16:48:53",
+      "enrich_checked_at": "2026-12-20T03:00:58"
     },
     {
       "id": 2772,
@@ -114476,7 +114563,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:53",
-      "updated_at": "2026-12-15T16:48:53"
+      "updated_at": "2026-12-15T16:48:53",
+      "enrich_checked_at": "2026-12-20T03:00:59"
     },
     {
       "id": 2773,
@@ -114667,7 +114755,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:53",
-      "updated_at": "2026-12-15T16:48:53"
+      "updated_at": "2026-12-15T16:48:53",
+      "enrich_checked_at": "2026-12-20T03:01:01"
     },
     {
       "id": 2778,
@@ -114785,7 +114874,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:54",
-      "updated_at": "2026-12-15T16:48:54"
+      "updated_at": "2026-12-15T16:48:54",
+      "enrich_checked_at": "2026-12-20T03:01:02"
     },
     {
       "id": 2781,
@@ -114826,7 +114916,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:54",
-      "updated_at": "2026-12-15T16:48:54"
+      "updated_at": "2026-12-15T16:48:54",
+      "enrich_checked_at": "2026-12-20T03:01:03"
     },
     {
       "id": 2782,
@@ -114908,7 +114999,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:54",
-      "updated_at": "2026-12-15T16:48:54"
+      "updated_at": "2026-12-15T16:48:54",
+      "enrich_checked_at": "2026-12-20T03:01:04"
     },
     {
       "id": 2784,
@@ -115056,7 +115148,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:54",
-      "updated_at": "2026-12-15T16:48:54"
+      "updated_at": "2026-12-15T16:48:54",
+      "enrich_checked_at": "2026-12-20T03:01:06"
     },
     {
       "id": 2788,
@@ -115136,7 +115229,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:54",
-      "updated_at": "2026-12-15T16:48:54"
+      "updated_at": "2026-12-15T16:48:54",
+      "enrich_checked_at": "2026-12-20T03:01:07"
     },
     {
       "id": 2790,
@@ -115177,7 +115271,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:55",
-      "updated_at": "2026-12-15T16:48:55"
+      "updated_at": "2026-12-15T16:48:55",
+      "enrich_checked_at": "2026-12-20T03:01:08"
     },
     {
       "id": 2791,
@@ -115255,7 +115350,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:55",
-      "updated_at": "2026-12-15T16:48:55"
+      "updated_at": "2026-12-15T16:48:55",
+      "enrich_checked_at": "2026-12-20T03:01:09"
     },
     {
       "id": 2793,
@@ -115295,7 +115391,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:55",
-      "updated_at": "2026-12-15T16:48:55"
+      "updated_at": "2026-12-15T16:48:55",
+      "enrich_checked_at": "2026-12-20T03:01:11"
     },
     {
       "id": 2794,
@@ -115375,7 +115472,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:55",
-      "updated_at": "2026-12-15T16:48:55"
+      "updated_at": "2026-12-15T16:48:55",
+      "enrich_checked_at": "2026-12-20T03:01:12"
     },
     {
       "id": 2796,
@@ -115420,7 +115518,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:55",
-      "updated_at": "2026-12-15T16:48:55"
+      "updated_at": "2026-12-15T16:48:55",
+      "enrich_checked_at": "2026-12-20T03:01:13"
     },
     {
       "id": 2797,
@@ -115746,7 +115845,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:56",
-      "updated_at": "2026-12-15T16:48:56"
+      "updated_at": "2026-12-15T16:48:56",
+      "enrich_checked_at": "2026-12-20T03:01:14"
     },
     {
       "id": 2805,
@@ -115783,7 +115883,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:56",
-      "updated_at": "2026-12-15T16:48:56"
+      "updated_at": "2026-12-15T16:48:56",
+      "enrich_checked_at": "2026-12-20T03:01:15"
     },
     {
       "id": 2806,
@@ -115941,7 +116042,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:57",
-      "updated_at": "2026-12-15T16:48:57"
+      "updated_at": "2026-12-15T16:48:57",
+      "enrich_checked_at": "2026-12-20T03:01:16"
     },
     {
       "id": 2810,
@@ -116099,7 +116201,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:57",
-      "updated_at": "2026-12-15T16:48:57"
+      "updated_at": "2026-12-15T16:48:57",
+      "enrich_checked_at": "2026-12-20T03:01:18"
     },
     {
       "id": 2814,
@@ -116219,7 +116322,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:57",
-      "updated_at": "2026-12-15T16:48:57"
+      "updated_at": "2026-12-15T16:48:57",
+      "enrich_checked_at": "2026-12-20T03:01:19"
     },
     {
       "id": 2817,
@@ -116287,7 +116391,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:58",
-      "updated_at": "2026-12-15T16:48:58"
+      "updated_at": "2026-12-15T16:48:58",
+      "enrich_checked_at": "2026-12-20T03:01:20"
     },
     {
       "id": 2819,
@@ -116325,7 +116430,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:58",
-      "updated_at": "2026-12-15T16:48:58"
+      "updated_at": "2026-12-15T16:48:58",
+      "enrich_checked_at": "2026-12-20T03:01:22"
     },
     {
       "id": 2820,
@@ -116486,7 +116592,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:58",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 502
+      "duplicate_of": 502,
+      "enrich_checked_at": "2026-12-20T03:01:23"
     },
     {
       "id": 2824,
@@ -116526,7 +116633,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:58",
-      "updated_at": "2026-12-15T16:48:58"
+      "updated_at": "2026-12-15T16:48:58",
+      "enrich_checked_at": "2026-12-20T03:01:24"
     },
     {
       "id": 2825,
@@ -116718,7 +116826,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:59",
-      "updated_at": "2026-12-15T16:48:59"
+      "updated_at": "2026-12-15T16:48:59",
+      "enrich_checked_at": "2026-12-20T03:01:25"
     },
     {
       "id": 2830,
@@ -117140,7 +117249,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:48:59",
-      "updated_at": "2026-12-15T16:48:59"
+      "updated_at": "2026-12-15T16:48:59",
+      "enrich_checked_at": "2026-12-20T03:01:26"
     },
     {
       "id": 2841,
@@ -117179,7 +117289,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:00",
-      "updated_at": "2026-12-15T16:49:00"
+      "updated_at": "2026-12-15T16:49:00",
+      "enrich_checked_at": "2026-12-20T03:01:28"
     },
     {
       "id": 2842,
@@ -117217,7 +117328,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:00",
-      "updated_at": "2026-12-15T16:49:00"
+      "updated_at": "2026-12-15T16:49:00",
+      "enrich_checked_at": "2026-12-20T03:01:29"
     },
     {
       "id": 2843,
@@ -117256,7 +117368,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:00",
-      "updated_at": "2026-12-15T16:49:00"
+      "updated_at": "2026-12-15T16:49:00",
+      "enrich_checked_at": "2026-12-20T03:01:31"
     },
     {
       "id": 2844,
@@ -117497,7 +117610,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:00",
-      "updated_at": "2026-12-15T16:49:00"
+      "updated_at": "2026-12-15T16:49:00",
+      "enrich_checked_at": "2026-12-20T03:01:32"
     },
     {
       "id": 2850,
@@ -117614,11 +117728,11 @@
       "status": "active",
       "title": "Shen_2011_Locating_Baihui_GV20_MRI_3D_eCAM",
       "authors": "",
-      "journal": "",
-      "year": null,
-      "volume_issue": "",
+      "journal": "Evid Based Complement Alternat Med",
+      "year": 2011,
+      "volume_issue": "2011(): 362494",
       "doi": "10.1093/ecam/neq047",
-      "pmid": "",
+      "pmid": "21785620",
       "abstract_snippet": "Hindawi Publishing Corporation Evidence-Based Complementary and Alternative Medicine Volume 2011, Article ID 362494, 6 pages doi:10.1093/ecam/neq047 Original Article Locating the Acupoint Baihui (GV20) Beneath the Cerebral Cortex with MRI Reconstructed 3D Neuroimages Ein-Yiao Shen,1, 2 Fun-Jou Chen,",
       "snippet": "Hindawi Publishing Corporation Evidence-Based Complementary and Alternative Medicine Volume 2011, Article ID 362494, 6 pages doi:10.1093/ecam/neq047 Original Article Locating the Acupoint Baihui (GV20) Beneath the Cerebral Cortex with MRI Reconstructed 3D Neuroimages Ein-Yiao Shen,1, 2 Fun-Jou Chen,",
       "detected_acupoints": [
@@ -117627,7 +117741,7 @@
       ],
       "keywords": [],
       "mesh": [],
-      "language": "",
+      "language": "eng",
       "evidence_level": null,
       "file_path": "백회 GV20/Shen_2011_Locating_Baihui_GV20_MRI_3D_eCAM.pdf",
       "filename": "Shen_2011_Locating_Baihui_GV20_MRI_3D_eCAM.pdf",
@@ -117643,7 +117757,13 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:01",
-      "updated_at": "2026-12-15T16:49:01"
+      "updated_at": "2026-12-20T03:01:34",
+      "enrich_checked_at": "2026-12-20T03:01:33",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21785620/",
+      "official_title": "Locating the Acupoint Baihui (GV20) Beneath the Cerebral Cortex with MRI Reconstructed 3D Neuroimages.",
+      "also_found_in": [
+        "pubmed"
+      ]
     },
     {
       "id": 2854,
@@ -117651,11 +117771,11 @@
       "status": "active",
       "title": "Yang_2022_GV20_ST36_cerebral_ischemia_rats_FrontBehavNeurosci",
       "authors": "",
-      "journal": "",
-      "year": null,
-      "volume_issue": "",
+      "journal": "Front Behav Neurosci",
+      "year": 2022,
+      "volume_issue": "16(): 909512",
       "doi": "10.3389/fnbeh.2022.909512",
-      "pmid": "",
+      "pmid": "35775011",
       "abstract_snippet": "ORIGINAL RESEARCH published: 14 June 2022 doi: 10.3389/fnbeh.2022.909512 Edited by: Feng Zhang, Third Hospital of Hebei Medical University, China Reviewed by: Sachchida Nand Rai, University of Allahabad, India Yulan Xiong, UConn Health, United States Guang Xia Ni, Nanjing University of Chinese Medic",
       "snippet": "ORIGINAL RESEARCH published: 14 June 2022 doi: 10.3389/fnbeh.2022.909512 Edited by: Feng Zhang, Third Hospital of Hebei Medical University, China Reviewed by: Sachchida Nand Rai, University of Allahabad, India Yulan Xiong, UConn Health, United States Guang Xia Ni, Nanjing University of Chinese Medic",
       "detected_acupoints": [
@@ -117665,9 +117785,15 @@
         "ST3",
         "ST36"
       ],
-      "keywords": [],
+      "keywords": [
+        "acupuncture",
+        "behavioral activity",
+        "electroacupuncture",
+        "ischemic stroke",
+        "neurovascular regeneration"
+      ],
       "mesh": [],
-      "language": "",
+      "language": "eng",
       "evidence_level": null,
       "file_path": "백회 GV20/Yang_2022_GV20_ST36_cerebral_ischemia_rats_FrontBehavNeurosci.pdf",
       "filename": "Yang_2022_GV20_ST36_cerebral_ischemia_rats_FrontBehavNeurosci.pdf",
@@ -117683,7 +117809,13 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:01",
-      "updated_at": "2026-12-15T16:49:01"
+      "updated_at": "2026-12-20T03:01:37",
+      "enrich_checked_at": "2026-12-20T03:01:35",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35775011/",
+      "official_title": "Acupuncture at GV20 and ST36 Improves the Recovery of Behavioral Activity in Rats Subjected to Cerebral Ischemia/Reperfusion Injury.",
+      "also_found_in": [
+        "pubmed"
+      ]
     },
     {
       "id": 2855,
@@ -117834,7 +117966,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:02",
-      "updated_at": "2026-12-15T16:49:02"
+      "updated_at": "2026-12-15T16:49:02",
+      "enrich_checked_at": "2026-12-20T03:01:38"
     },
     {
       "id": 2859,
@@ -117842,11 +117975,11 @@
       "status": "duplicate",
       "title": "基于头部督脉经穴表面形态学...穴定位法考辨：以百会穴为例_沈怡",
       "authors": "",
-      "journal": "",
-      "year": null,
-      "volume_issue": "",
+      "journal": "Zhongguo Zhen Jiu",
+      "year": 2026,
+      "volume_issue": "46(6): 924-928",
       "doi": "10.13703/j.0255-2930.20250402-k0003",
-      "pmid": "",
+      "pmid": "42343518",
       "abstract_snippet": "·924· 中国针灸2026 年6 月第46 卷第6 期Chinese Acupuncture & Moxibustion，Jun. 2026，Vol. 46 No. 6 DOI：10.13703/j.0255-2930.20250402-k0003 引用格式：沈怡, 周一舫, 孙克兴. 基于头部督脉经穴表面形态学特征腧穴定位法考辨： 以百会穴为例［J］. 中国针灸, 2026, 46（6）: 924-928. 基于头部督脉经穴表面形态学特征腧穴定位法考辨： 以百会穴为例* 沈 怡1△，周一舫2，孙克兴2✉ （1 上海中医药大学附属上海市中医医院，上海200071；2 上海交通大学医学院附属上",
       "snippet": "·924· 中国针灸2026 年6 月第46 卷第6 期Chinese Acupuncture & Moxibustion，Jun. 2026，Vol. 46 No. 6 DOI：10.13703/j.0255-2930.20250402-k0003 引用格式：沈怡, 周一舫, 孙克兴. 基于头部督脉经穴表面形态学特征腧穴定位法考辨： 以百会穴为例［J］. 中国针灸, 2026, 46（6）: 924-928. 基于头部督脉经穴表面形态学特征腧穴定位法考辨： 以百会穴为例* 沈 怡1△，周一舫2，孙克兴2✉ （1 上海中医药大学附属上海市中医医院，上海200071；2 上海交通大学医学院附属上",
       "detected_acupoints": [
@@ -117855,9 +117988,26 @@
         "GV23",
         "GV24"
       ],
-      "keywords": [],
-      "mesh": [],
-      "language": "",
+      "keywords": [
+        "Point GV20 (Baihui)",
+        "acupoints",
+        "body surface morphology",
+        "governor vessel",
+        "hair whorl",
+        "interosseous depression"
+      ],
+      "mesh": [
+        "Acupuncture Points",
+        "Adolescent",
+        "Child",
+        "Female",
+        "Hair",
+        "Head",
+        "Humans",
+        "Male",
+        "Meridians"
+      ],
+      "language": "chi",
       "evidence_level": null,
       "file_path": "백회 GV20/基于头部督脉经穴表面形态学...穴定位法考辨：以百会穴为例_沈怡.pdf",
       "filename": "基于头部督脉经穴表面形态学...穴定位法考辨：以百会穴为例_沈怡.pdf",
@@ -117873,9 +118023,15 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:02",
-      "updated_at": "2026-12-15T16:50:59",
+      "updated_at": "2026-12-20T03:01:40",
       "duplicate_of": 1961,
-      "duplicate_reason": "local full-text copy of external record id 1961 (same DOI 10.13703/j.0255-2930.20250402-k0003); keeper is cited by the GV20 report"
+      "duplicate_reason": "local full-text copy of external record id 1961 (same DOI 10.13703/j.0255-2930.20250402-k0003); keeper is cited by the GV20 report",
+      "enrich_checked_at": "2026-12-20T03:01:39",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42343518/",
+      "official_title": "Identification and investigation of acupoint localization based on the surface morphological characteristics of governor vessel on the head: taking Baihui (GV20) as an example]",
+      "also_found_in": [
+        "pubmed"
+      ]
     },
     {
       "id": 2860,
@@ -117883,11 +118039,11 @@
       "status": "active",
       "title": "基于神经示踪探究督脉头面部...三叉神经节的定位和分布规律_张震",
       "authors": "",
-      "journal": "",
-      "year": null,
-      "volume_issue": "",
+      "journal": "Zhongguo Zhen Jiu",
+      "year": 2026,
+      "volume_issue": "46(5): 805-810",
       "doi": "10.13703/j.0255-2930.20241209-k0002",
-      "pmid": "",
+      "pmid": "42116785",
       "abstract_snippet": "中国针灸2026 年5 月第46 卷第5 期Chinese Acupuncture & Moxibustion，May 2026，Vol. 46 No. 5 ·805· DOI：10.13703/j.0255-2930.20241209-k0002 引用格式：张震, 何腾, 颜靖岚, 等. 基于神经示踪探究督脉头面部腧穴在三叉神经节的定位 和分布规律［J］. 中国针灸, 2026, 46（5）: 805-810. 基于神经示踪探究督脉头面部腧穴在三叉神经节的定位 和分布规律* 张 震1,2△，何 腾1,2，颜靖岚1,2,3,4，布 雨1,2，商祚祥1,2，李康帅1,2，陈永君1,2,3,4✉ ",
       "snippet": "中国针灸2026 年5 月第46 卷第5 期Chinese Acupuncture & Moxibustion，May 2026，Vol. 46 No. 5 ·805· DOI：10.13703/j.0255-2930.20241209-k0002 引用格式：张震, 何腾, 颜靖岚, 等. 基于神经示踪探究督脉头面部腧穴在三叉神经节的定位 和分布规律［J］. 中国针灸, 2026, 46（5）: 805-810. 基于神经示踪探究督脉头面部腧穴在三叉神经节的定位 和分布规律* 张 震1,2△，何 腾1,2，颜靖岚1,2,3,4，布 雨1,2，商祚祥1,2，李康帅1,2，陈永君1,2,3,4✉ ",
       "detected_acupoints": [
@@ -117896,9 +118052,25 @@
         "GV24",
         "GV26"
       ],
-      "keywords": [],
-      "mesh": [],
-      "language": "",
+      "keywords": [
+        "acupoints on the head and face",
+        "distribution pattern of acupoints",
+        "governor vessel",
+        "neurotracing",
+        "the governor vessel enters the brain"
+      ],
+      "mesh": [
+        "Acupuncture Points",
+        "Animals",
+        "Face",
+        "Head",
+        "Humans",
+        "Male",
+        "Mice",
+        "Mice, Inbred C57BL",
+        "Trigeminal Ganglion"
+      ],
+      "language": "chi",
       "evidence_level": null,
       "file_path": "백회 GV20/基于神经示踪探究督脉头面部...三叉神经节的定位和分布规律_张震.pdf",
       "filename": "基于神经示踪探究督脉头面部...三叉神经节的定位和分布规律_张震.pdf",
@@ -117914,7 +118086,13 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:02",
-      "updated_at": "2026-12-15T16:49:02"
+      "updated_at": "2026-12-20T03:01:42",
+      "enrich_checked_at": "2026-12-20T03:01:41",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42116785/",
+      "official_title": "Localization and distribution pattern in trigeminal ganglia for the acupoints of governor vessel on the head and face based on neurotracing]",
+      "also_found_in": [
+        "pubmed"
+      ]
     },
     {
       "id": 2861,
@@ -117986,7 +118164,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:03",
-      "updated_at": "2026-12-15T16:49:03"
+      "updated_at": "2026-12-15T16:49:03",
+      "enrich_checked_at": "2026-12-20T03:01:43"
     },
     {
       "id": 2863,
@@ -118137,7 +118316,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:03",
-      "updated_at": "2026-12-15T16:49:03"
+      "updated_at": "2026-12-15T16:49:03",
+      "enrich_checked_at": "2026-12-20T03:01:44"
     },
     {
       "id": 2867,
@@ -118253,7 +118433,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:03",
-      "updated_at": "2026-12-15T16:49:03"
+      "updated_at": "2026-12-15T16:49:03",
+      "enrich_checked_at": "2026-12-20T03:01:46"
     },
     {
       "id": 2870,
@@ -118331,7 +118512,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:03",
-      "updated_at": "2026-12-15T16:49:03"
+      "updated_at": "2026-12-15T16:49:03",
+      "enrich_checked_at": "2026-12-20T03:01:47"
     },
     {
       "id": 2872,
@@ -118706,7 +118888,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:04",
-      "updated_at": "2026-12-15T16:49:04"
+      "updated_at": "2026-12-15T16:49:04",
+      "enrich_checked_at": "2026-12-20T03:01:48"
     },
     {
       "id": 2882,
@@ -118826,7 +119009,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:05",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 2796
+      "duplicate_of": 2796,
+      "enrich_checked_at": "2026-12-20T03:01:49"
     },
     {
       "id": 2885,
@@ -118867,7 +119051,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:05",
-      "updated_at": "2026-12-15T16:49:05"
+      "updated_at": "2026-12-15T16:49:05",
+      "enrich_checked_at": "2026-12-20T03:01:50"
     },
     {
       "id": 2886,
@@ -118908,7 +119093,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:05",
-      "updated_at": "2026-12-15T16:49:05"
+      "updated_at": "2026-12-15T16:49:05",
+      "enrich_checked_at": "2026-12-20T03:01:51"
     },
     {
       "id": 2887,
@@ -118942,7 +119128,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:05",
-      "updated_at": "2026-12-15T16:49:05"
+      "updated_at": "2026-12-15T16:49:05",
+      "enrich_checked_at": "2026-12-20T03:01:52"
     },
     {
       "id": 2888,
@@ -118988,7 +119175,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:05",
-      "updated_at": "2026-12-15T16:49:05"
+      "updated_at": "2026-12-15T16:49:05",
+      "enrich_checked_at": "2026-12-20T03:01:53"
     },
     {
       "id": 2889,
@@ -119069,7 +119257,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:06",
-      "updated_at": "2026-12-15T16:49:06"
+      "updated_at": "2026-12-15T16:49:06",
+      "enrich_checked_at": "2026-12-20T03:01:55"
     },
     {
       "id": 2891,
@@ -119117,7 +119306,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:06",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 2772
+      "duplicate_of": 2772,
+      "enrich_checked_at": "2026-12-20T03:01:56"
     },
     {
       "id": 2892,
@@ -119163,7 +119353,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:06",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 2796
+      "duplicate_of": 2796,
+      "enrich_checked_at": "2026-12-20T03:01:57"
     },
     {
       "id": 2893,
@@ -119201,7 +119392,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:06",
-      "updated_at": "2026-12-15T16:49:06"
+      "updated_at": "2026-12-15T16:49:06",
+      "enrich_checked_at": "2026-12-20T03:01:58"
     },
     {
       "id": 2894,
@@ -119280,7 +119472,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:06",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 2787
+      "duplicate_of": 2787,
+      "enrich_checked_at": "2026-12-20T03:01:59"
     },
     {
       "id": 2896,
@@ -119315,7 +119508,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:06",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 2804
+      "duplicate_of": 2804,
+      "enrich_checked_at": "2026-12-20T03:02:00"
     },
     {
       "id": 2897,
@@ -119543,7 +119737,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:07",
-      "updated_at": "2026-12-15T16:49:07"
+      "updated_at": "2026-12-15T16:49:07",
+      "enrich_checked_at": "2026-12-20T03:02:01"
     },
     {
       "id": 2903,
@@ -119582,7 +119777,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:07",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 502
+      "duplicate_of": 502,
+      "enrich_checked_at": "2026-12-20T03:02:03"
     },
     {
       "id": 2904,
@@ -119736,7 +119932,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:07",
-      "updated_at": "2026-12-15T16:49:07"
+      "updated_at": "2026-12-15T16:49:07",
+      "enrich_checked_at": "2026-12-20T03:02:04"
     },
     {
       "id": 2908,
@@ -119860,7 +120057,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:08",
-      "updated_at": "2026-12-15T16:49:08"
+      "updated_at": "2026-12-15T16:49:08",
+      "enrich_checked_at": "2026-12-20T03:02:05"
     },
     {
       "id": 2911,
@@ -119931,7 +120129,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:08",
-      "updated_at": "2026-12-15T16:49:08"
+      "updated_at": "2026-12-15T16:49:08",
+      "enrich_checked_at": "2026-12-20T03:02:06"
     },
     {
       "id": 2913,
@@ -119973,7 +120172,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:08",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 502
+      "duplicate_of": 502,
+      "enrich_checked_at": "2026-12-20T03:02:07"
     },
     {
       "id": 2914,
@@ -120019,7 +120219,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:08",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 502
+      "duplicate_of": 502,
+      "enrich_checked_at": "2026-12-20T03:02:08"
     },
     {
       "id": 2915,
@@ -120065,7 +120266,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:09",
-      "updated_at": "2026-12-15T16:49:09"
+      "updated_at": "2026-12-15T16:49:09",
+      "enrich_checked_at": "2026-12-20T03:02:09"
     },
     {
       "id": 2916,
@@ -120105,7 +120307,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:09",
-      "updated_at": "2026-12-15T16:49:09"
+      "updated_at": "2026-12-15T16:49:09",
+      "enrich_checked_at": "2026-12-20T03:02:10"
     },
     {
       "id": 2917,
@@ -120145,7 +120348,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:09",
-      "updated_at": "2026-12-15T16:49:09"
+      "updated_at": "2026-12-15T16:49:09",
+      "enrich_checked_at": "2026-12-20T03:02:12"
     },
     {
       "id": 2918,
@@ -120260,7 +120464,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:09",
-      "updated_at": "2026-12-15T16:49:09"
+      "updated_at": "2026-12-15T16:49:09",
+      "enrich_checked_at": "2026-12-20T03:02:13"
     },
     {
       "id": 2921,
@@ -120300,7 +120505,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:10",
-      "updated_at": "2026-12-15T16:49:10"
+      "updated_at": "2026-12-15T16:49:10",
+      "enrich_checked_at": "2026-12-20T03:02:14"
     },
     {
       "id": 2922,
@@ -120345,7 +120551,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:10",
-      "updated_at": "2026-12-15T16:49:10"
+      "updated_at": "2026-12-15T16:49:10",
+      "enrich_checked_at": "2026-12-20T03:02:15"
     },
     {
       "id": 2923,
@@ -120423,7 +120630,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:10",
-      "updated_at": "2026-12-15T16:49:10"
+      "updated_at": "2026-12-15T16:49:10",
+      "enrich_checked_at": "2026-12-20T03:02:16"
     },
     {
       "id": 2925,
@@ -120460,7 +120668,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:10",
-      "updated_at": "2026-12-15T16:49:10"
+      "updated_at": "2026-12-15T16:49:10",
+      "enrich_checked_at": "2026-12-20T03:02:17"
     },
     {
       "id": 2926,
@@ -120756,7 +120965,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:11",
-      "updated_at": "2026-12-15T16:49:11"
+      "updated_at": "2026-12-15T16:49:11",
+      "enrich_checked_at": "2026-12-20T03:02:18"
     },
     {
       "id": 2934,
@@ -120796,7 +121006,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:11",
-      "updated_at": "2026-12-15T16:49:11"
+      "updated_at": "2026-12-15T16:49:11",
+      "enrich_checked_at": "2026-12-20T03:02:19"
     },
     {
       "id": 2935,
@@ -120830,7 +121041,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:11",
-      "updated_at": "2026-12-15T16:49:11"
+      "updated_at": "2026-12-15T16:49:11",
+      "enrich_checked_at": "2026-12-20T03:02:21"
     },
     {
       "id": 2936,
@@ -121158,7 +121370,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:12",
-      "updated_at": "2026-12-15T16:49:12"
+      "updated_at": "2026-12-15T16:49:12",
+      "enrich_checked_at": "2026-12-20T03:02:22"
     },
     {
       "id": 2944,
@@ -121270,7 +121483,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:13",
-      "updated_at": "2026-12-15T16:49:13"
+      "updated_at": "2026-12-15T16:49:13",
+      "enrich_checked_at": "2026-12-20T03:02:23"
     },
     {
       "id": 2947,
@@ -121307,7 +121521,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:13",
-      "updated_at": "2026-12-15T16:49:13"
+      "updated_at": "2026-12-15T16:49:13",
+      "enrich_checked_at": "2026-12-20T03:02:24"
     },
     {
       "id": 2948,
@@ -121343,7 +121558,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:13",
-      "updated_at": "2026-12-15T16:49:13"
+      "updated_at": "2026-12-15T16:49:13",
+      "enrich_checked_at": "2026-12-20T03:02:25"
     },
     {
       "id": 2949,
@@ -121538,7 +121754,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:13",
-      "updated_at": "2026-12-15T16:49:13"
+      "updated_at": "2026-12-15T16:49:13",
+      "enrich_checked_at": "2026-12-20T03:02:26"
     },
     {
       "id": 2954,
@@ -121733,7 +121950,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:14",
-      "updated_at": "2026-12-15T16:49:14"
+      "updated_at": "2026-12-15T16:49:14",
+      "enrich_checked_at": "2026-12-20T03:02:27"
     },
     {
       "id": 2959,
@@ -121774,7 +121992,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:14",
-      "updated_at": "2026-12-15T16:49:14"
+      "updated_at": "2026-12-15T16:49:14",
+      "enrich_checked_at": "2026-12-20T03:02:29"
     },
     {
       "id": 2960,
@@ -121815,7 +122034,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:14",
-      "updated_at": "2026-12-15T16:49:14"
+      "updated_at": "2026-12-15T16:49:14",
+      "enrich_checked_at": "2026-12-20T03:02:30"
     },
     {
       "id": 2961,
@@ -121943,7 +122163,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:14",
-      "updated_at": "2026-12-15T16:49:14"
+      "updated_at": "2026-12-15T16:49:14",
+      "enrich_checked_at": "2026-12-20T03:02:31"
     },
     {
       "id": 2964,
@@ -122022,7 +122243,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:15",
-      "updated_at": "2026-12-15T16:49:15"
+      "updated_at": "2026-12-15T16:49:15",
+      "enrich_checked_at": "2026-12-20T03:02:32"
     },
     {
       "id": 2966,
@@ -122138,7 +122360,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:15",
-      "updated_at": "2026-12-15T16:49:15"
+      "updated_at": "2026-12-15T16:49:15",
+      "enrich_checked_at": "2026-12-20T03:02:33"
     },
     {
       "id": 2969,
@@ -122177,7 +122400,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:15",
-      "updated_at": "2026-12-15T16:49:15"
+      "updated_at": "2026-12-15T16:49:15",
+      "enrich_checked_at": "2026-12-20T03:02:34"
     },
     {
       "id": 2970,
@@ -122217,7 +122441,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:15",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 2969
+      "duplicate_of": 2969,
+      "enrich_checked_at": "2026-12-20T03:02:36"
     },
     {
       "id": 2971,
@@ -122366,7 +122591,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:16",
-      "updated_at": "2026-12-15T16:49:16"
+      "updated_at": "2026-12-15T16:49:16",
+      "enrich_checked_at": "2026-12-20T03:02:37"
     },
     {
       "id": 2975,
@@ -122406,7 +122632,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:16",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 2974
+      "duplicate_of": 2974,
+      "enrich_checked_at": "2026-12-20T03:02:38"
     },
     {
       "id": 2976,
@@ -122887,7 +123114,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:18",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 1564
+      "duplicate_of": 1564,
+      "enrich_checked_at": "2026-12-20T03:02:39"
     },
     {
       "id": 2988,
@@ -122993,7 +123221,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:18",
-      "updated_at": "2026-12-15T16:49:18"
+      "updated_at": "2026-12-15T16:49:18",
+      "enrich_checked_at": "2026-12-20T03:02:40"
     },
     {
       "id": 2991,
@@ -123029,7 +123258,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:18",
-      "updated_at": "2026-12-15T16:49:18"
+      "updated_at": "2026-12-15T16:49:18",
+      "enrich_checked_at": "2026-12-20T03:02:41"
     },
     {
       "id": 2992,
@@ -123071,7 +123301,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:18",
-      "updated_at": "2026-12-15T16:49:18"
+      "updated_at": "2026-12-15T16:49:18",
+      "enrich_checked_at": "2026-12-20T03:02:42"
     },
     {
       "id": 2993,
@@ -123147,7 +123378,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:19",
-      "updated_at": "2026-12-15T16:49:19"
+      "updated_at": "2026-12-15T16:49:19",
+      "enrich_checked_at": "2026-12-20T03:02:43"
     },
     {
       "id": 2995,
@@ -123338,7 +123570,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:19",
-      "updated_at": "2026-12-15T16:49:19"
+      "updated_at": "2026-12-15T16:49:19",
+      "enrich_checked_at": "2026-12-20T03:02:44"
     },
     {
       "id": 3000,
@@ -123378,7 +123611,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:19",
-      "updated_at": "2026-12-15T16:49:19"
+      "updated_at": "2026-12-15T16:49:19",
+      "enrich_checked_at": "2026-12-20T03:02:45"
     },
     {
       "id": 3001,
@@ -123488,7 +123722,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:20",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 2767
+      "duplicate_of": 2767,
+      "enrich_checked_at": "2026-12-20T03:02:46"
     },
     {
       "id": 3004,
@@ -123524,7 +123759,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:20",
-      "updated_at": "2026-12-15T16:49:20"
+      "updated_at": "2026-12-15T16:49:20",
+      "enrich_checked_at": "2026-12-20T03:02:48"
     },
     {
       "id": 3005,
@@ -123645,7 +123881,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:20",
-      "updated_at": "2026-12-15T16:49:20"
+      "updated_at": "2026-12-15T16:49:20",
+      "enrich_checked_at": "2026-12-20T03:02:49"
     },
     {
       "id": 3008,
@@ -123683,7 +123920,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:20",
-      "updated_at": "2026-12-15T16:49:20"
+      "updated_at": "2026-12-15T16:49:20",
+      "enrich_checked_at": "2026-12-20T03:02:50"
     },
     {
       "id": 3009,
@@ -123801,7 +124039,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:20",
-      "updated_at": "2026-12-15T16:49:20"
+      "updated_at": "2026-12-15T16:49:20",
+      "enrich_checked_at": "2026-12-20T03:02:51"
     },
     {
       "id": 3012,
@@ -123875,7 +124114,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:20",
-      "updated_at": "2026-12-15T16:49:20"
+      "updated_at": "2026-12-15T16:49:20",
+      "enrich_checked_at": "2026-12-20T03:02:52"
     },
     {
       "id": 3014,
@@ -123911,7 +124151,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:21",
-      "updated_at": "2026-12-15T16:49:21"
+      "updated_at": "2026-12-15T16:49:21",
+      "enrich_checked_at": "2026-12-20T03:02:53"
     },
     {
       "id": 3015,
@@ -123974,7 +124215,7 @@
       "filename": "2026_中国针灸_黄龙祥_老官山医简“石犮”法在《黄帝内经》的传承创新及当代意义.pdf",
       "ext": ".pdf",
       "file_size": 1152328,
-      "mtime": 1794094045.282,
+      "mtime": 1794095177.836,
       "content_hash": "0f33c56a33211e09dfc0c2a485430756d1613f9d",
       "parsed_filename": {
         "year": 2026,
@@ -123984,7 +124225,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:21",
-      "updated_at": "2026-12-15T16:49:21"
+      "updated_at": "2026-12-15T16:49:21",
+      "enrich_checked_at": "2026-12-20T03:02:54"
     },
     {
       "id": 3017,
@@ -124233,7 +124475,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:22",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 2783
+      "duplicate_of": 2783,
+      "enrich_checked_at": "2026-12-20T03:02:55"
     },
     {
       "id": 3023,
@@ -124349,7 +124592,8 @@
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:22",
       "updated_at": "2026-12-15T16:49:22",
-      "duplicate_of": 2805
+      "duplicate_of": 2805,
+      "enrich_checked_at": "2026-12-20T03:02:56"
     },
     {
       "id": 3026,
@@ -124430,7 +124674,8 @@
       },
       "text_extracted": true,
       "added_at": "2026-12-15T16:49:22",
-      "updated_at": "2026-12-15T16:49:22"
+      "updated_at": "2026-12-15T16:49:22",
+      "enrich_checked_at": "2026-12-20T03:02:58"
     },
     {
       "id": 3028,
@@ -128234,10 +128479,9 @@
       1586,
       2600,
       2706,
-      2715,
-      2859
+      2715
     ],
-    "local_papers_count": 8,
+    "local_papers_count": 7,
     "local_papers_sample": [
       {
         "id": 502,
@@ -129935,7 +130179,7 @@
       {
         "id": 2860,
         "filename": "基于神经示踪探究督脉头面部...三叉神经节的定位和分布规律_张震.pdf",
-        "year": null,
+        "year": 2026,
         "doi": "10.13703/j.0255-2930.20241209-k0002"
       }
     ],
@@ -134149,13 +134393,13 @@
       {
         "id": 2853,
         "filename": "Shen_2011_Locating_Baihui_GV20_MRI_3D_eCAM.pdf",
-        "year": null,
+        "year": 2011,
         "doi": "10.1093/ecam/neq047"
       },
       {
         "id": 2854,
         "filename": "Yang_2022_GV20_ST36_cerebral_ischemia_rats_FrontBehavNeurosci.pdf",
-        "year": null,
+        "year": 2022,
         "doi": "10.3389/fnbeh.2022.909512"
       },
       {
@@ -134771,7 +135015,6 @@
       2854,
       2856,
       2857,
-      2859,
       2860,
       2866,
       2871,
@@ -134780,7 +135023,7 @@
       2878,
       2922
     ],
-    "local_papers_count": 32,
+    "local_papers_count": 31,
     "local_papers_sample": [
       {
         "id": 381,
@@ -135035,7 +135278,6 @@
       2815,
       2826,
       2855,
-      2859,
       2867,
       2877,
       2915,
@@ -135045,7 +135287,7 @@
       2955,
       2962
     ],
-    "local_papers_count": 34,
+    "local_papers_count": 33,
     "local_papers_sample": [
       {
         "id": 287,
@@ -135128,7 +135370,6 @@
       2797,
       2808,
       2855,
-      2859,
       2860,
       2862,
       2867,
@@ -135149,7 +135390,7 @@
       2954,
       2962
     ],
-    "local_papers_count": 53,
+    "local_papers_count": 52,
     "local_papers_sample": [
       {
         "id": 287,
@@ -135258,7 +135499,7 @@
       {
         "id": 2860,
         "filename": "基于神经示踪探究督脉头面部...三叉神经节的定位和分布规律_张震.pdf",
-        "year": null,
+        "year": 2026,
         "doi": "10.13703/j.0255-2930.20241209-k0002"
       }
     ],
@@ -141769,7 +142010,7 @@
       {
         "id": 2854,
         "filename": "Yang_2022_GV20_ST36_cerebral_ischemia_rats_FrontBehavNeurosci.pdf",
-        "year": null,
+        "year": 2022,
         "doi": "10.3389/fnbeh.2022.909512"
       }
     ],
@@ -148891,7 +149132,7 @@
     "1981(추정)_대한한의학회지_강병기_命門相火에 對한 考察.pdf": {
       "id": 1317,
       "size": 398769,
-      "mtime": 1702088506.0,
+      "mtime": 1790025901.48,
       "hash": "7515aba06bbf48cdc1e36471f9c553ff7fcec6da"
     },
     "1983_山东中医学院学报_黄龙祥_对“‘阳生阴长,阳杀阴藏’管见”之管见.pdf": {
@@ -150709,7 +150950,7 @@
     "1999_경희대학교 한의과대학_차웅석_중풍에 관한 문헌적 연구.pdf": {
       "id": 1330,
       "size": 1440385,
-      "mtime": 1624244017.0,
+      "mtime": 1790024939.48,
       "hash": "e1eab5cda5e65e2ba58437abada4a5c419938584"
     },
     "1999_대한외관과학회지_윤정훈_合谷(LI4), 三間(LI3)의 電針刺戟이 顔面部 領域 溫度變化에 미치는 影響.pdf": {
@@ -150757,7 +150998,7 @@
     "1999_동신대학교 한의과대학_나웅인_영추위기실상에 대한 연구.pdf": {
       "id": 1318,
       "size": 2091809,
-      "mtime": 1618037097.0,
+      "mtime": 1790024939.416,
       "hash": "b4cc7194887b9e4f394e74a0e8d2a42ccbe2bf83"
     },
     "1999_사회과학논총_김철수_永遠한 智慧와 첨단 과학지식 간의 만남 - 새로운 학문 방향의 모색.pdf": {
@@ -152095,7 +152336,7 @@
     "2002_Neuroscience Letters_Mori H_Unique Immunomodulation by Electro-acupuncture in Humans Possibly via Stimulation of the Autonomic Nervous System.pdf": {
       "id": 17,
       "size": 99236,
-      "mtime": 1618467021.633,
+      "mtime": 1791024106.007,
       "hash": "dde228d438aa9fefaf8abd49f48fb69a6fac51c5"
     },
     "2002_Neuroscience Research_Liao JM_Electroacupuncture at Hoku Elicits Dual Effect on Autonomic Nervous System in Anesthetized Rats.pdf": {
@@ -152323,7 +152564,7 @@
     "2003_CRANIO_Fernandes PRB_The Anatomical Relationship Between the Position of the Auriculotemporal Nerve and Mandibular Condyle.pdf": {
       "id": 1319,
       "size": 1447573,
-      "mtime": 1730895047.0,
+      "mtime": 1790025594.367,
       "hash": "98f82ad84109432c542b865dd14b86d178f7157f"
     },
     "2003_European Journal of Applied Physiology_Sandberg M_Effects of Acupuncture on Skin and Muscle Blood Flow in Healthy Subjects.pdf": {
@@ -153169,7 +153410,7 @@
     "2005_针灸临床杂志_郭尧杰_论天应穴的临床探查和刺法.pdf": {
       "id": 1320,
       "size": 235517,
-      "mtime": 1686292405.0,
+      "mtime": 1790025839.484,
       "hash": "5c1e197edc2d03ed98ef4cde22117c5df5aeab6c"
     },
     "2005_대한경락경혈학회지_김연진_千金方의 鍼灸處方用穴의 一般規律 硏究.pdf": {
@@ -153331,7 +153572,7 @@
     "2006_Journal of Orthopaedic Surgery_Tindall AJ_Prevalence and Surgical Significance of a High-Origin Anterior Tibial Artery.pdf": {
       "id": 1321,
       "size": 170926,
-      "mtime": 1696215617.0,
+      "mtime": 1790025839.632,
       "hash": "e58607fedfe9d8054a22eb884946250d8355f6e8"
     },
     "2006_Journal of Pharmacological Sciences_Kawakita K_How Do Acupuncture and Moxibustion Act - Focusing on the Progress in Japanese Acupuncture Research.pdf": {
@@ -153571,7 +153812,7 @@
     "2006_대한한의학원전학회지_방정균_『傷寒論』의 “中風”과 “傷寒”에 대한 考察.pdf": {
       "id": 1304,
       "size": 11676833,
-      "mtime": 1624243939.0,
+      "mtime": 1790025901.465,
       "hash": "f9e3e203cfc2e1326482c269d484fda6dc67698e"
     },
     "2006_대한한의학회지_한진안_양릉천-현종 전침치료가 뇌경색환자 및 정상인의 뇌혈류에 미치는 영향.pdf": {
@@ -153811,7 +154052,7 @@
     "2007_대한경락경혈학회지_조용주_영위와 기경맥의 상관성 연구.pdf": {
       "id": 1322,
       "size": 753465,
-      "mtime": 1618037689.0,
+      "mtime": 1790025840.005,
       "hash": "7376aab2f8317611e279e65e8e3cf33eee2ed470"
     },
     "2007_대한의료기공학회지_김태우_東醫寶鑑의 身形臟腑圖와 精氣神의 關聯性에 關한 硏究.pdf": {
@@ -153823,7 +154064,7 @@
     "2007_대한침구학회지_변혁_X-ray를 통한 예풍(翳風)과 하관(下關)에서의 안전한 자침 깊이에 대한 고찰.pdf": {
       "id": 1346,
       "size": 1087538,
-      "mtime": 1789388058.792,
+      "mtime": 1790025839.978,
       "hash": "308227ff8314d56adf17a2e592f5f59edfe9ed9a"
     },
     "2007_대한침구학회지_신정철_足少陽膽經 正格 刺鍼이 白鼠의 腦血流力學 變動에 미치는 영향.pdf": {
@@ -154507,7 +154748,7 @@
     "2009_吉林中医药_尹萍_“以痛为腧”含义演变探析.pdf": {
       "id": 1303,
       "size": 427442,
-      "mtime": 1686292654.0,
+      "mtime": 1790024515.286,
       "hash": "ae220fe0d701149d57274b81a5b90155f882ee2e"
     },
     "2009_天津中医药_王玉香_浅论肾气天癸太冲脉在月经产生机制中的作用.pdf": {
@@ -155053,7 +155294,7 @@
     "2010_동의생리병리학회지_송지청_營氣의 생성에 대한 고찰.pdf": {
       "id": 1323,
       "size": 601495,
-      "mtime": 1618033778.0,
+      "mtime": 1790025829.598,
       "hash": "951c054d5a6a946e825ffe379aa61eddad0f92de"
     },
     "2010_동의신경정신과학회지_이승기_한방정신요법과 서구 정신요법의 비교연구.pdf": {
@@ -155635,7 +155876,7 @@
     "2012_Korean Journal of Acupuncture_김민욱_『備急千金要方』 鍼灸篇으로 구성한 經穴 네트워크에 공간적 위치 변수가 미치는 영향.pdf": {
       "id": 1403,
       "size": 875946,
-      "mtime": 1348825027.0,
+      "mtime": 1790578778.004,
       "hash": "762c83b4eebf8bb5fdb7c746408dfdc90bf718c6"
     },
     "2012_Korean Journal of Acupuncture_박지은_득기와 침의 항소양 효과 간의 상관관계 분석.pdf": {
@@ -155647,7 +155888,7 @@
     "2012_Korean Journal of Acupuncture_박태현_견비통에 대한 침치료 무작위 대조군 연구(RCT)의 고찰 - Jadad Scale과 개정 STRICTA를 중심으로.pdf": {
       "id": 1404,
       "size": 1339725,
-      "mtime": 1333944683.0,
+      "mtime": 1790578778.007,
       "hash": "766d69ce31668aac7395d3621e3cb1096a0c746e"
     },
     "2012_Korean Journal of Acupuncture_손인철_九鍼歌 譯釋.pdf": {
@@ -155659,13 +155900,13 @@
     "2012_Korean Journal of Acupuncture_신정훈_경근 치료방법 중 견인요법과 척추측만증에 대한 문헌적 고찰.pdf": {
       "id": 1406,
       "size": 545595,
-      "mtime": 1345513282.0,
+      "mtime": 1790578778.01,
       "hash": "b43b2604df33cfa8a039aa20ed27571f573c1998"
     },
     "2012_Korean Journal of Acupuncture_유윤조_흰쥐의 성별과 주령에 따른 足三里 胃兪 中脘 配穴 施灸가 小腸 수송능에 미치는 효과.pdf": {
       "id": 1408,
       "size": 1008829,
-      "mtime": 1357095375.0,
+      "mtime": 1790578778.012,
       "hash": "7f111f2d31cba92d341165e287f16dd1816214d6"
     },
     "2012_Korean Journal of Acupuncture_이순호_경락경혈 의학정보의 시각화 방법에 대한 역사적 고찰.pdf": {
@@ -155815,7 +156056,7 @@
     "2012_대한한의학원전학회지_이상협_A Study on the Notion of Shanghanlun Greater Yang Disease from Ke-qin's Taiyangbingjie.pdf": {
       "id": 1306,
       "size": 1851839,
-      "mtime": 1631498634.0,
+      "mtime": 1790024515.393,
       "hash": "91a9dfd1c973276d8bdb5c950934028018dd7551"
     },
     "2012_동양문화연구_성호준_조선 후기 儒醫 李圭晙의 心에 관한 硏究.pdf": {
@@ -156037,25 +156278,25 @@
     "2013_Korean Journal of Acupuncture_김재효_서평 - 그림으로 읽는 한의학 침구경락 (황룡상, 황유민 저).pdf": {
       "id": 1413,
       "size": 376054,
-      "mtime": 1373596527.0,
+      "mtime": 1790578778.025,
       "hash": "34f10bb691d9100951c0d29f48e5da5baab9cddf"
     },
     "2013_Korean Journal of Acupuncture_손인철_한의학에서의 생명에 대한 이해.pdf": {
       "id": 1409,
       "size": 1614246,
-      "mtime": 1365040678.0,
+      "mtime": 1790578778.02,
       "hash": "250439c6554b1408e4bc14530f8af65b906edef1"
     },
     "2013_Korean Journal of Acupuncture_양승범_수술적 방법으로 유도된 3단계 高度 발목염좌 모델에서 穴位에 따른 전침효과의 비교.pdf": {
       "id": 1410,
       "size": 1458352,
-      "mtime": 1365040726.0,
+      "mtime": 1790578778.022,
       "hash": "d724082cf91ff2128df2a7d8dc4a957558dd31ed"
     },
     "2013_Medical Acupuncture_Longhurst J_Acupuncture's Cardiovascular Actions - A Mechanistic Perspective.pdf": {
       "id": 1309,
       "size": 610257,
-      "mtime": 1651453967.0,
+      "mtime": 1790025785.734,
       "hash": "b25b5733616af20e3dbdd454cb6a5a4aeafbd55c"
     },
     "2013_NeuroImage_Garrison KA_Real-time fMRI links subjective experience with brain activity during focused attention.pdf": {
@@ -156133,13 +156374,13 @@
     "2013_大田大學校 韓醫學硏究所 論文集_이태경_根結과 衛氣와의 關係.pdf": {
       "id": 1324,
       "size": 1745182,
-      "mtime": 1618037307.0,
+      "mtime": 1790025785.784,
       "hash": "e6bd3108b33960721bc110513f5b3674f1d31518"
     },
     "2013_경락경혈학교재편찬위원회_전국한의과대학_경락경혈학실습지침서.pdf": {
       "id": 1414,
       "size": 1221437,
-      "mtime": 1365990809.0,
+      "mtime": 1790578778.016,
       "hash": "098fb6ea92ed86fa2828e6a618d8c165e9519e0c"
     },
     "2013_경락경혈학회지_양승범 외_발목염좌.pdf": {
@@ -156265,7 +156506,7 @@
     "2014_Journal of Ultrasound_Varghese A_Ultrasound of Tibialis Anterior Muscle and Tendon - Anatomy, Technique of Examination, Normal and Pathologic Appearance.pdf": {
       "id": 1325,
       "size": 2543647,
-      "mtime": 1696215948.0,
+      "mtime": 1790025785.938,
       "hash": "7d9b710c59cacf49a58c22aab72050d773ad544c"
     },
     "2014_KHIDI_정안나_일본의 보건의료 정책 및 연구개발전략에 대한 분석 및 시사점 - 아베정부 수립 이후 중장기 전략을 중심으로.pdf": {
@@ -156409,7 +156650,7 @@
     "2015_Evidence-Based Complementary and Alternative Medicine_Baral S_The Ameliorating Effect of Myrrh on Scopolamine-Induced Memory Impairments in Mice.pdf": {
       "id": 1418,
       "size": 3811104,
-      "mtime": 1447284466.0,
+      "mtime": 1790578778.031,
       "hash": "9e46f77874bf95f0315334da199667e2035d93d6"
     },
     "2015_Evidence-Based Complementary and Alternative Medicine_Yin CS_Deqi Is Double-Faced - The Acupuncture Practitioner's and the Subject's Perspective.pdf": {
@@ -156421,7 +156662,7 @@
     "2015_Korean Journal of Acupuncture_양승범_흰쥐의 발목염좌에 대한 전침, 온침 및 고주파온침 자극별 진통 효과의 비교.pdf": {
       "id": 1419,
       "size": 2744818,
-      "mtime": 1427419862.0,
+      "mtime": 1790578778.028,
       "hash": "f089ce4918d16a14d8ebd3b6587edeaaf145f8ff"
     },
     "2015_Korean Journal of Acupuncture_정혜진_초기 경맥명칭을 통해 살펴본 경락음양개념의 의의.pdf": {
@@ -156679,19 +156920,19 @@
     "2016_Korean Journal of Acupuncture_김현호_기계학습을 적용한 자기보고 증상 기반의 어혈 변증 모델 구축.pdf": {
       "id": 1422,
       "size": 1678716,
-      "mtime": 1474884947.0,
+      "mtime": 1790578778.04,
       "hash": "171d9ef3bb7151c90de65acd0e8edb530ad51d53"
     },
     "2016_Korean Journal of Acupuncture_양승범_발목염좌 급성기에 봉독 약침의 용량에 따른 진통 및 회복에 미치는 효과.pdf": {
       "id": 1420,
       "size": 771250,
-      "mtime": 1483407252.0,
+      "mtime": 1790578778.037,
       "hash": "fa52e6b03fbde4e57acc973f9a73c042801d8be9"
     },
     "2016_Korean Journal of Acupuncture_양승범_출혈성 쇼크 흰쥐 모델에서 경혈 지압이 혈압과 심박수 변화에 미치는 영향.pdf": {
       "id": 1421,
       "size": 850513,
-      "mtime": 1466591477.0,
+      "mtime": 1790578778.035,
       "hash": "c043cdf712b88909fe156fdeb685082117fda694"
     },
     "2016_Nature Reviews Neuroscience_Koch C_Neural correlates of consciousness - progress and problems.pdf": {
@@ -156721,13 +156962,13 @@
     "2016_The Lancet Gastroenterology & Hepatology_Coffey JC_The mesentery - structure, function, and role in disease.pdf": {
       "id": 1345,
       "size": 3449871,
-      "mtime": 1789329272.0,
+      "mtime": 1790025687.536,
       "hash": "6b4cf6899af4de2ab656f193c4b17e700a2a68f0"
     },
     "2016_World Journal of Acupuncture-Moxibustion_Jiang S_The historical source of “Trigger Points” - classical Ashi points.pdf": {
       "id": 1326,
       "size": 1008460,
-      "mtime": 1642841154.0,
+      "mtime": 1790025687.543,
       "hash": "7f35563f8b8fcd6b5f02add0d7178ef07dd026ed"
     },
     "2016_上海针灸杂志_郜莉_梅花针灸学派学术思想浅读.pdf": {
@@ -156751,7 +156992,7 @@
     "2016_中国针灸_姜姗_“阿是”本义与“阿是穴”由来.pdf": {
       "id": 1327,
       "size": 168430,
-      "mtime": 1642841208.0,
+      "mtime": 1790025687.549,
       "hash": "e9bd201fcea13a4bace21b36102b546a5cda3721"
     },
     "2016_中国针灸_徐春花_头皮针流派比较及发挥.pdf": {
@@ -156949,7 +157190,7 @@
     "2017_Evidence-Based Complementary and Alternative Medicine_Lee GE_Deqi Induction by HT7 Acupuncture Alters Theta and Alpha Band Coherence in Human Healthy Subjects.pdf": {
       "id": 1425,
       "size": 1858381,
-      "mtime": 1491567678.0,
+      "mtime": 1790578778.056,
       "hash": "5f616bd7a73276a6c395edebbf0f8f681ce61dc0"
     },
     "2017_Expert Review of Gastroenterology & Hepatology_Coffey JC_Defining the mesentery as an organ and what this means for understanding its roles in digestive disorders.pdf": {
@@ -157003,13 +157244,13 @@
     "2017_Korean Journal of Acupuncture_양승범_온침의 열전달 특성에 대한 실험적 해석.pdf": {
       "id": 1426,
       "size": 1845560,
-      "mtime": 1506390646.0,
+      "mtime": 1790578778.043,
       "hash": "e5384bae97cb658e0d68fc569a33a1ef3481e66e"
     },
     "2017_Korean Journal of Acupuncture_최석준_흰쥐의 급성 발목삠에서 테이핑요법이 cFos 단백의 발현과 통증억제에 미치는 영향.pdf": {
       "id": 1427,
       "size": 676915,
-      "mtime": 1491209280.0,
+      "mtime": 1790578778.045,
       "hash": "5cfc9df157ac2b52c3e57ef6d29627beb50580bf"
     },
     "2017_Korean Journal of Physiology & Pharmacology_Lee GW_Reduction of long-term potentiation at Schaffer collateral-CA1 synapses in the rat hippocampus at the acute stage of vestibular compensation.pdf": {
@@ -157027,7 +157268,7 @@
     "2017_Molecules_Bastola T_Cearoin Induces Autophagy, ERK Activation and Apoptosis via ROS Generation in SH-SY5Y Neuroblastoma Cells.pdf": {
       "id": 1424,
       "size": 2763985,
-      "mtime": 1486425434.0,
+      "mtime": 1790578778.061,
       "hash": "320d82f6ec277e5ebe78d300cb4d26edeb56e1cd"
     },
     "2017_Muscle & Nerve_Krzesniak-Swinarska M_Neuromuscular Ultrasound for Evaluation of Scapular Winging.pdf": {
@@ -157039,7 +157280,7 @@
     "2017_Neurobiology of Aging_Baral S_Quercetin-3-O-glucuronide promotes the proliferation and migration of neural stem cells.pdf": {
       "id": 1428,
       "size": 2378937,
-      "mtime": 1484798176.0,
+      "mtime": 1790578778.05,
       "hash": "220fec2863f74c4ea7beecce59e4f0df8426b7df"
     },
     "2017_PAIN_Garcia RG_Modulation of Brainstem Activity and Connectivity by Respiratory-Gated Auricular Vagal Afferent Nerve Stimulation in Migraine Patients.pdf": {
@@ -157069,7 +157310,7 @@
     "2017_Phytomedicine_Seo J_Vitis labruscana leaf extract ameliorates scopolamine-induced impairments with activation of Akt, ERK and CREB in mice.pdf": {
       "id": 1429,
       "size": 1141011,
-      "mtime": 1510625187.0,
+      "mtime": 1790578778.053,
       "hash": "aac71d6b287a16471622e0c5252659bf58b20fd3"
     },
     "2017_Redox Biology_Scheele C_Metabolic regulation and the anti-obesity perspectives of human brown fat.pdf": {
@@ -157087,7 +157328,7 @@
     "2017_The Journal of Neuroscience_Boly M_Are the Neural Correlates of Consciousness in the Front or in the Back of the Cerebral Cortex - Clinical and Neuroimaging Evidence.pdf": {
       "id": 1307,
       "size": 1830595,
-      "mtime": 1521201434.0,
+      "mtime": 1790025901.458,
       "hash": "488faaf38de5db624204a2390b5677816724ede9"
     },
     "2017_上海针灸杂志_张立志_从针灸真髓初探泽田派针灸诊治思想.pdf": {
@@ -157171,7 +157412,7 @@
     "2017_동의생리병리학회지_계강윤_絡脈의 槪念과 十五絡脈의 성립과 구성에 대한 象數學的 고찰.pdf": {
       "id": 1328,
       "size": 442838,
-      "mtime": 1621253465.0,
+      "mtime": 1790025687.996,
       "hash": "7ce5b19f0cce3156dcd2eb521ae36eec4110edce"
     },
     "2017_동의생리병리학회지_김명현_현대 한의학의 장부 개념과 구성 체계에 관한 연구.pdf": {
@@ -157189,7 +157430,7 @@
     "2017_동의신경정신과학회지_정세인_생쥐에서 치자시탕(梔子豉湯)의 항스트레스 효과에 대한 연구.pdf": {
       "id": 1430,
       "size": 787481,
-      "mtime": 1507809240.0,
+      "mtime": 1790578778.059,
       "hash": "d5c41d7acb10576a6a1d8012446b73d5b9b92f5f"
     },
     "2017_민족문화_오준호_17-18세기 조선의 鍼, 그 종류와 형태.pdf": {
@@ -157267,13 +157508,13 @@
     "2018_European Journal of Integrative Medicine_Chu H_Determining maximal safe needling depth based on anthropometric measurements - Focusing on acupoint GB21.pdf": {
       "id": 1432,
       "size": 441261,
-      "mtime": 1528580923.0,
+      "mtime": 1790578778.066,
       "hash": "e67c80a96c3e6d21238d6d2003963ab56e6e9d8a"
     },
     "2018_Evidence-Based Complementary and Alternative Medicine_Chu H_Change of Safe Needling Depth at Acupoint GB21 according to Posture and Breathing.pdf": {
       "id": 1431,
       "size": 4642636,
-      "mtime": 1515903830.0,
+      "mtime": 1790578778.077,
       "hash": "3cd84c13e49311c7e8b75224835dd766bbeeee5e"
     },
     "2018_International Review of Neurobiology_Blasini M_The Role of Patient-Practitioner Relationships in Placebo and Nocebo Phenomena.pdf": {
@@ -157321,7 +157562,7 @@
     "2018_Korean Journal of Acupuncture_김민선_경두개 전침과 발효황금 병행 투여가 흰쥐의 허혈성 뇌세포 손상에 미치는 효과.pdf": {
       "id": 1434,
       "size": 2738872,
-      "mtime": 1546386995.0,
+      "mtime": 1790578778.072,
       "hash": "5b1f78d829220fe69a58e175250a69d4ebb23a20"
     },
     "2018_Korean Journal of Acupuncture_안상우_에도시대 동인에 나타난 조선 침구학의 영향 - 최근 입수한 동인 K-1과 동인 K-2, 동인 K-3를 중심으로.pdf": {
@@ -157333,7 +157574,7 @@
     "2018_Korean Journal of Acupuncture_양승범_발목염좌에 배혈에 따른 전침과 고주파온침의 진통효과.pdf": {
       "id": 1433,
       "size": 810444,
-      "mtime": 1522648885.0,
+      "mtime": 1790578778.069,
       "hash": "91bb6225cdcd937d9dcfcd3d909f7ee6f7d1f97b"
     },
     "2018_Korean Journal of Acupuncture_이병렬_전완부 골도분촌법에 관한 연구.pdf": {
@@ -157357,7 +157598,7 @@
     "2018_Medicine_Cheong MJ_Clinical effects of mindfulness meditation and cognitive behavioral therapy standardized for insomnia.pdf": {
       "id": 1435,
       "size": 205686,
-      "mtime": 1554781896.0,
+      "mtime": 1790578778.075,
       "hash": "a9a4f91ea1f5baf979e80abc0d2bc3c164ba5174"
     },
     "2018_NeuroImage Clinical_Jung WM_Brain Activation During the Expectations of Sensory Experience for Cutaneous Electrical Stimulation.pdf": {
@@ -157417,7 +157658,7 @@
     "2018_亚太传统医药_方燕平_肌筋膜链与经筋比较研究.pdf": {
       "id": 1329,
       "size": 2464710,
-      "mtime": 1600821092.0,
+      "mtime": 1790025647.859,
       "hash": "c0273425267d4717b5963f2d1f6ded9037065fc5"
     },
     "2018_浙江中医药大学学报_田合禄_《黄帝内经》三焦说探源.pdf": {
@@ -157549,7 +157790,7 @@
     "2019_Integrative Medicine Research_Cheong MJ_Validation of the Core Seven-Emotions Inventory - short form.pdf": {
       "id": 1437,
       "size": 345354,
-      "mtime": 1561021526.0,
+      "mtime": 1790578778.081,
       "hash": "e799555565e20a9edcec7ac80f66f462fc7a99a2"
     },
     "2019_International Journal of Hypertension_Li J_The Mechanism of Acupuncture in Treating Essential Hypertension - A Narrative Review.pdf": {
@@ -157693,13 +157934,13 @@
     "2019_대한한의학원전학회지_이상협_唐宗海의 六經 氣化學說에 대한 硏究 - 傷寒論淺注補正을 중심으로.pdf": {
       "id": 1314,
       "size": 1663503,
-      "mtime": 1617372479.0,
+      "mtime": 1790025648.205,
       "hash": "ba79fd3ecccdf6b49b1147107528c17cf9a20e2e"
     },
     "2019_마음인문학 학술총서_장진영_증상별 마음치유방법론.pdf": {
       "id": 1436,
       "size": 4491408,
-      "mtime": 1591754664.0,
+      "mtime": 1790578778.084,
       "hash": "3c24abb093069dbe571427894c64fa7ac6741eee"
     },
     "2019_인문논총_김성수_20세기 한의학의 '신'(新) 고전 탄생 - 이제마(李濟馬)와 사상의학(四象醫學).pdf": {
@@ -157753,7 +157994,7 @@
     "2020_Integrative Medicine Research_Go HI_What is the source of pressure pain during abdominal examination in Korean Medicine - A study of anatomical structures.pdf": {
       "id": 1438,
       "size": 611884,
-      "mtime": 1596928535.0,
+      "mtime": 1790578778.087,
       "hash": "d684b165a8d1dfa48e69bdbc02729fc4a7149bc8"
     },
     "2020_Korean Journal of Acupuncture_금유정_특정혈 취혈법에 대한 고찰 - LU7의 자침 깊이와 BL62 KI6 혈위를 중심으로.pdf": {
@@ -157849,7 +158090,7 @@
     "2020_按摩与康复医学_刘文豪_“以痛为输”本意与阿是穴辨析.pdf": {
       "id": 1311,
       "size": 1322211,
-      "mtime": 1642840991.0,
+      "mtime": 1790025648.505,
       "hash": "958c4462fc274bbe51b1717f43992661293da534"
     },
     "2020_针刺研究_李宝金 孟醒 武晓冬 黄龙祥_“经外奇穴”概念演变与术语规范化问题探讨.pdf": {
@@ -157891,7 +158132,7 @@
     "2020_척추신경추나의학회지_김규섭_위기영기의 순환에 관한 수기의학적 소고.pdf": {
       "id": 1315,
       "size": 633513,
-      "mtime": 1618034171.0,
+      "mtime": 1790025648.517,
       "hash": "ee548912c4bb2d29b2b00bbcb5bfa916855dc0c4"
     },
     "2020_한국의사학회지_안상우_鍼灸要覽의 鍼灸要穴解에 대한 문헌고찰.pdf": {
@@ -157939,7 +158180,7 @@
     "2021_European Journal of Radiology_Shen YT_Artificial intelligence in ultrasound.pdf": {
       "id": 1316,
       "size": 4026682,
-      "mtime": 1640068616.0,
+      "mtime": 1790025648.609,
       "hash": "dd44b9afc5daa5c495d934d7d36037818875a358"
     },
     "2021_Frontiers in Neuroscience_Ding D_Research on the Glial-Lymphatic System and Its Relationship With Alzheimer's Disease.pdf": {
@@ -157981,7 +158222,7 @@
     "2021_Korean Journal of Acupuncture_조은별_공최(LU6)를 활용한 치질치료의 근거에 대한 문헌고찰.pdf": {
       "id": 461,
       "size": 670023,
-      "mtime": 1640592507.0,
+      "mtime": 1791024106.113,
       "hash": "422603db4d9d335cd226263938984b2cbd98a29c"
     },
     "2021_Medicine_Yang Z_Does Patient's Expectation Benefit Acupuncture Treatment.pdf": {
@@ -158041,7 +158282,7 @@
     "2021_中医文献杂志_黄龙祥_中医古籍校勘的新思考与新探索 (2).pdf": {
       "id": 1588,
       "size": 71054,
-      "mtime": 1790385952.386,
+      "mtime": 1790577875.376,
       "hash": "1c7a437b4a0d596386723e52896c42d9479b7a72"
     },
     "2021_中医文献杂志_黄龙祥_中医古籍校勘的新思考与新探索(续).pdf": {
@@ -158059,7 +158300,7 @@
     "2021_中医文献杂志_黄龙祥_中医古籍校勘的新思考与新探索.pdf": {
       "id": 1313,
       "size": 132844,
-      "mtime": 1691051477.0,
+      "mtime": 1790025648.495,
       "hash": "dc848d17051816a554186e44c06699e193eed776"
     },
     "2021_中国针灸_李永明_汉代十一脉到十二经脉转变的解剖依据.pdf": {
@@ -158101,13 +158342,13 @@
     "2021_대한연부조직한의학회지_박정수_부침법 - 임상활용 및 동향과 시술법을 중심으로.pdf": {
       "id": 1440,
       "size": 15471421,
-      "mtime": 1649636006.0,
+      "mtime": 1790578778.093,
       "hash": "bb8d79b3adb5dc77507106c70a1c33f0b394c50a"
     },
     "2021_대한한의학회지_이주현_침도 치료를 중심으로 시행한 한의복합치료 후 호전을 보인 일차성 두통 환자 4례에 대한 증례보고.pdf": {
       "id": 1442,
       "size": 1287575,
-      "mtime": 1638507363.0,
+      "mtime": 1790578778.096,
       "hash": "adc622de0e746916d86f41442e5f9835bb70588c"
     },
     "2021_동아시아불교문화_신경희_라이프스타일의학의 관점에서 본 불교.pdf": {
@@ -158119,7 +158360,7 @@
     "2021_동의신경정신과학회지_임정화_뇌파를 평가도구로 사용한 침 중재 임상연구 동향.pdf": {
       "id": 1439,
       "size": 823015,
-      "mtime": 1641187617.0,
+      "mtime": 1790578778.09,
       "hash": "07368271e66eca08a03f4bc8204bf495e2557b7f"
     },
     "2021_치의신보_이연희_심장질환에 의한 비치성 치통의 원인과 치료.pdf": {
@@ -158179,7 +158420,7 @@
     "2022_Diagnostics_Cho E_Implementation of Objective Structured Clinical Examination on Diagnostic Musculoskeletal Ultrasonography Training in Undergraduate Traditional Korean Medicine Education - An Action Research.pdf": {
       "id": 1443,
       "size": 1391298,
-      "mtime": 1657775430.0,
+      "mtime": 1790578778.112,
       "hash": "3a205f3bf0815e60f820d35d99ed27c0948675c7"
     },
     "2022_Frontiers in Integrative Neuroscience_Porges SW_Polyvagal Theory - A Science of Safety.pdf": {
@@ -158191,7 +158432,7 @@
     "2022_Healthcare_Chu H_An Observational Study Using Ultrasound to Assess Allowable Needle Insertion Range of Acupoint CV12.pdf": {
       "id": 1444,
       "size": 2392486,
-      "mtime": 1662511047.0,
+      "mtime": 1790578778.115,
       "hash": "fb2886408c13cc620abeb53cd61c677a065827d5"
     },
     "2022_Integrative Medicine Research_Ho RST_Patients' Perceptions on Non-Specific Effects of Acupuncture - Qualitative Comparison Between Responders and Non-Responders.pdf": {
@@ -158203,13 +158444,13 @@
     "2022_Journal of Acupuncture Research_Cho E_Development of an Objective Structured Clinical Examination Checklist and a Post-Education Questionnaire for Musculoskeletal Ultrasound Training Focusing on Volar Wrist and Carpal Tunnel Syndrome.pdf": {
       "id": 1445,
       "size": 768303,
-      "mtime": 1653455109.0,
+      "mtime": 1790578778.1,
       "hash": "9e5ad6c1548b9a6b5497a4209dc748d06458d2cc"
     },
     "2022_Journal of Acupuncture Research_Kang K_Usage Status and Regional Variations of Acupotomy in a Korean Medicine Clinic - A Single-Center, Retrospective Analysis of Medical Records.pdf": {
       "id": 1446,
       "size": 270128,
-      "mtime": 1646263037.0,
+      "mtime": 1790578778.103,
       "hash": "49d33dd58ab9a4d25354eb0903317188ec66466f"
     },
     "2022_Journal of Acupuncture and Meridian Studies_Lee IS_Exploring Acupuncture Actions in the Body and Brain.pdf": {
@@ -158233,13 +158474,13 @@
     "2022_Korean Journal of Acupuncture_조은별_경혈학실습 체제적 교수설계를 위한 RPISD 모형 적용 연구.pdf": {
       "id": 1448,
       "size": 1883403,
-      "mtime": 1664178170.0,
+      "mtime": 1790578778.109,
       "hash": "3bcafa64f1265061b4015f696d29550547b1c298"
     },
     "2022_Korean Journal of Acupuncture_조은별_역량중심 경혈학실습 교육을 위한 교수학습매뉴얼 개발 및 활용방안.pdf": {
       "id": 1447,
       "size": 435421,
-      "mtime": 1672119181.0,
+      "mtime": 1790578778.106,
       "hash": "b9a5cfc73f50f35d63d97473eddccca7fc3fbace"
     },
     "2022_Science Advances_Huzard D_The Impact of C-Tactile Low-Threshold Mechanoreceptors on Affective Touch and Social Interactions in Mice.pdf": {
@@ -158317,7 +158558,7 @@
     "2022_한국의사학회지_정유옹_「승정원일기」를 통해 살펴본 현종에 대한 오수혈 활용.pdf": {
       "id": 1305,
       "size": 1751688,
-      "mtime": 1696936168.0,
+      "mtime": 1790024515.383,
       "hash": "e9748b0460282acdc1bae00526b455242736a2d3"
     },
     "2023_Alternative Therapies in Health and Medicine_Ye M_Questioning the Fundamentals of Jiao's Scalp Acupuncture - Point-positioning Based on the Hypothesis of the Cerebral Cortex's Functional Zone.pdf": {
@@ -158365,7 +158606,7 @@
     "2023_Frontiers in Neurology_Yu WL_Changes of Local Microenvironment and Systemic Immunity After Acupuncture Stimulation During Inflammation - A Literature Review of Animal Studies.pdf": {
       "id": 1343,
       "size": 527603,
-      "mtime": 1788952330.097,
+      "mtime": 1790025901.008,
       "hash": "761d3150cfcc76d53f7da707393e7d0dd92cf052"
     },
     "2023_International Journal of Environmental Research and Public Health_Ricci V_Ultrasound Imaging and Guidance for Cervical Myofascial Pain - A Narrative Review.pdf": {
@@ -158389,7 +158630,7 @@
     "2023_Journal of Korean Medical Society of Acupotomology_강경호_초음파 중재 하 황색인대 침도시술 방법에 대한 프로토콜.pdf": {
       "id": 1450,
       "size": 32874696,
-      "mtime": 1689130098.0,
+      "mtime": 1790578778.119,
       "hash": "0950e412bb8465defd1f5d0312d5180407653cf4"
     },
     "2023_Journal of Pain Research_Chae H_Effectiveness and Safety of Acupotomy Treatment on Shoulder Pain - 25 Multicenter Retrospective Study.pdf": {
@@ -158401,13 +158642,13 @@
     "2023_Korean Journal of Acupuncture_김청수_부침 이해를 위한 문헌 비교 - 경근, 근막동통이론, 완과침 그리고 부침.pdf": {
       "id": 1451,
       "size": 4639179,
-      "mtime": 1700007928.0,
+      "mtime": 1790578778.13,
       "hash": "0bdbb9be8c29fb40bcca7dbada365b0e8369122d"
     },
     "2023_Korean Journal of Acupuncture_남연경_한방용 뜸기구 표준화 동향.pdf": {
       "id": 1452,
       "size": 464102,
-      "mtime": 1703815241.0,
+      "mtime": 1790578778.134,
       "hash": "f6c3e34c593b131b7fd68fa6c7907974de2d88c4"
     },
     "2023_Korean Journal of Acupuncture_이서영_훈침의 미주신경 실신 측면으로 이해와 적절한 예방과 조치.pdf": {
@@ -158455,7 +158696,7 @@
     "2023_Perspectives on Integrative Medicine_Chu H_An Observational Study on the Anatomical Characteristics of Acupoint CV23 (Lianquan) with Ultrasonography.pdf": {
       "id": 1453,
       "size": 1019413,
-      "mtime": 1677544439.0,
+      "mtime": 1790578778.137,
       "hash": "6c4312b7615588b09df6df15f33af4eb81e27c90"
     },
     "2023_Springer (Progress in Inflammation Research Vol.90)_Coffey JC_The Mesentery and Inflammation.pdf": {
@@ -158635,13 +158876,13 @@
     "2024_한의학교육학회지_조은별_Bridging the gap between acupuncture training and clinical practice - A case analysis of group project in a Meridian & Acupoint class in Korea.pdf": {
       "id": 1454,
       "size": 301835,
-      "mtime": 1752105499.0,
+      "mtime": 1790578778.14,
       "hash": "73b540a7972b1d148ff6f8e9ccd87acb3bde2646"
     },
     "2025_East Asian Science, Technology and Society_Kim T_Ontology and Acupuncture - East Asian Analogism and an Emerging Acupuncture Method in South Korea.pdf": {
       "id": 1312,
       "size": 932662,
-      "mtime": 1754377086.0,
+      "mtime": 1790025901.341,
       "hash": "4e87452ed5f945beb33cafa173bf1b5833203b51"
     },
     "2025_Human Pathology_Theise ND_Evidence of Interstitial Continuity Within and Beyond the Human Pancreas.pdf": {
@@ -158695,7 +158936,7 @@
     "2025_대한신경과학회지_김대훈_감응력과 도덕적 지위 - 안토니오 다마지오의 느낌과 니콜라스 험프리의 센티언스에 관한 비교.pdf": {
       "id": 1308,
       "size": 657469,
-      "mtime": 1775905317.955,
+      "mtime": 1790025901.374,
       "hash": "53469f90ee9f299556dfe49490ae14f70447f3ae"
     },
     "2026_Antiquity_Ling X_Surgical Anaesthesia in Ming China - Scientific Analysis of Aconitine Residues on Medical Instruments.pdf": {
@@ -158713,7 +158954,7 @@
     "2026_European Journal of Integrative Medicine_Park J_Factors Influencing Thermal Stimulation Patterns of Indirect Moxibustion Devices - An Agarose Phantom Study.pdf": {
       "id": 1332,
       "size": 1450990,
-      "mtime": 1776067803.924,
+      "mtime": 1790024515.397,
       "hash": "4285400107f28b894d60ea36fb48234223efa0cb"
     },
     "2026_Frontiers in Physiology_Xia Y_The Fascial-Interstitial System and the Sanjiao-Mocou System - An Analogy-Based Hypothesis for the Anatomical Basis of Meridian Pathways.pdf": {
@@ -158731,13 +158972,13 @@
     "2026_Nature Communications_Kim H_Wireless IoT-Enabled Microneedle Electroceutical for Personalized and Connected Pain Management.pdf": {
       "id": 1344,
       "size": 3123364,
-      "mtime": 1789383371.855,
+      "mtime": 1790025901.397,
       "hash": "2c538c1b32b9e09f75646a950bf88a3c834cf665"
     },
     "2026_PLoS ONE_Cho E_Implementing a competency-based acupuncture training program in Korean Medicine education.pdf": {
       "id": 1400,
       "size": 1089151,
-      "mtime": 1774222027.0,
+      "mtime": 1790578778.143,
       "hash": "024937d24027b26b62bc0a5ff450e8d928ab6892"
     },
     "Americnan Journal of Acupuncture/AmericanJournalOfAcupuncture_1979.pdf": {
@@ -163033,7 +163274,7 @@
     "황룡상 교수 논문 모음/2009_中医药管理杂志_杨金生 王莹莹 张丽 黄龙祥 张立剑_非物质文化遗产针灸项目传承人才培养的现状与思考.pdf": {
       "id": 2149,
       "size": 234570,
-      "mtime": 1790385916.775,
+      "mtime": 1790386307.087,
       "hash": "1d7672490c1dc6222211f68e33022ef684505f24"
     },
     "황룡상 교수 논문 모음/2009_中国中医基础医学杂志_王勇 黄龙祥_承淡安《中国针灸治疗学》版本及引用文献考.pdf": {
@@ -163063,7 +163304,7 @@
     "황룡상 교수 논문 모음/2009_中国针灸学会2009学术年会_杨金生 王莹莹 张丽 黄龙祥 张立剑_非物质文化遗产针灸项目传承人才培养的现状与思考(会议).pdf": {
       "id": 2153,
       "size": 296085,
-      "mtime": 1790385921.728,
+      "mtime": 1790386307.092,
       "hash": "abdb175528a66e4791512c51f8d34a9ef28fd037"
     },
     "황룡상 교수 논문 모음/2009_中国针灸学会文献专业委员会学术年会_黄龙祥 武晓冬_释难解惑,开启“明堂”之窗——读李鼎新版《针灸学释难》(会议).pdf": {
@@ -163141,7 +163382,7 @@
     "황룡상 교수 논문 모음/2012_中华中医药杂志_董国锋 刘平 李俊德 武晓冬 黄龙祥_论中医药技术性贸易壁垒及其破除和构建的两大利器：标准化与知识产权.pdf": {
       "id": 2166,
       "size": 179607,
-      "mtime": 1790385939.886,
+      "mtime": 1790386307.097,
       "hash": "e5b00441bc5c0f249b0552ecae3fb170af24b580"
     },
     "황룡상 교수 논문 모음/2012_中国中医基础医学杂志_王莹莹 黄龙祥 杨金生_历代痧之病名及其内涵研究.pdf": {
@@ -163165,7 +163406,7 @@
     "황룡상 교수 논문 모음/2012_全国中医药博士生优秀论文集_董国锋 刘平 李俊德 武晓冬 黄龙祥_论中医药技术性贸易壁垒及其破除和构建的两大利器：标准化与知识产权(会议).pdf": {
       "id": 2170,
       "size": 179623,
-      "mtime": 1790385945.408,
+      "mtime": 1790386307.102,
       "hash": "3c4371837b38d2d7b9aa5306c38e4a5c84af58b1"
     },
     "황룡상 교수 논문 모음/2012_科学通报_黄龙祥 黄幼民_从三个著名案例看针灸临床研究的复杂性.pdf": {
@@ -163285,7 +163526,7 @@
     "황룡상 교수 논문 모음/2022_2022年中国针灸学会年会论文集_李宝金 等 黄龙祥_建国以后经外奇穴文献理论研究概况述评.pdf": {
       "id": 2190,
       "size": 884521,
-      "mtime": 1790385953.136,
+      "mtime": 1790386307.107,
       "hash": "880923453c21906426635d507f3032b6209167ed"
     },
     "황룡상 교수 논문 모음/2022_中国针灸_武晓冬 黄龙祥 赵京生_《经穴名称与定位》(GB-T 12346-2021)标准解读.pdf": {
@@ -163381,7 +163622,7 @@
     "황룡상 교수 논문 모음/2026_中医药文化_谭源生 黄龙祥_象学：中医知识体系的独立认识论范式.pdf": {
       "id": 2681,
       "size": 1310402,
-      "mtime": 1794094077.173,
+      "mtime": 1794095177.841,
       "hash": "11d42024a286f45f9f1be3f8c47c9644f011abe3"
     },
     "황룡상 교수 논문 모음/2026_中国针灸_黄龙祥_经络原胚、明堂源泉、医经支架——汉以前针灸经方新探.pdf": {
@@ -163393,7 +163634,7 @@
     "황룡상 교수 논문 모음/2026_中国针灸_黄龙祥_老官山医简“石犮”法在《黄帝内经》的传承创新及当代意义.pdf": {
       "id": 3016,
       "size": 1152328,
-      "mtime": 1794094045.282,
+      "mtime": 1794095177.836,
       "hash": "0f33c56a33211e09dfc0c2a485430756d1613f9d"
     },
     "황룡상 교수 논문 모음/_구_파일명_중복_보관/1993_中国针灸_黄龙祥_经络学说的由来 (사본).pdf": {
