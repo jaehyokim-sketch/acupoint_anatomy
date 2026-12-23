@@ -9,6 +9,7 @@ sync_claude_skill.py — C:\\workspace 작업을 Google Drive 정본 기준으�
   ① 스킬 규칙·지침
   <DRIVE>/.claude/skills/acupoint-anatomy/**                       → <WORKSPACE>/.claude/skills/acupoint-anatomy/   (전체 미러)
   <DRIVE>/.claude/workspace_CLAUDE.md                              → <WORKSPACE>/CLAUDE.md
+  <DRIVE>/워크스페이스_운영_상세지침.md                               → <WORKSPACE>/워크스페이스_운영_상세지침.md   (CLAUDE.md 세부 절차)
   <DRIVE>/FMA_3D_해부_통합설정_가이드.md                             → <WORKSPACE>/FMA_3D_해부_통합설정_가이드.md
   <DRIVE>/.claude/skills/fma-3d/**                                 → <WORKSPACE>/.claude/skills/fma-3d/   ([FMA 3D] 스킬, 파일 단위)
   <DRIVE>/.claude/agents/**                                        → <WORKSPACE>/.claude/agents/   (서브에이전트 정의, 파일 단위)
@@ -74,6 +75,7 @@ WORKSPACE_TREES = [  # (Drive 기준 폴더, 워크스페이스 기준 폴더) �
 ]
 WORKSPACE_FILES = [  # (Drive 기준 상대경로, 워크스페이스 기준 상대경로)
     (".claude/workspace_CLAUDE.md", "CLAUDE.md"),
+    ("워크스페이스_운영_상세지침.md", "워크스페이스_운영_상세지침.md"),   # CLAUDE.md에서 옮긴 세부 절차 (2026-12-23, 토큰 절감)
     ("FMA_3D_해부_통합설정_가이드.md", "FMA_3D_해부_통합설정_가이드.md"),   # FMA·3D·SMPL-X·Acupoint_US 새 PC 설정 (VS Code·Antigravity)
     ("FMA_3D_스킬_에이전트_설정_가이드.md", "FMA_3D_스킬_에이전트_설정_가이드.md"),   # [FMA 3D] 스킬·fma-3d-modeler 에이전트 설정 (2026-11-05)
     ("GOYANGSOON_삼성노트북_미러PC_워크스페이스_동기화_지침서.md",
