@@ -142,7 +142,7 @@
         "jaehyokim-sketch",
         "239284588+jaehyokim-sketch@users.noreply.github.com"
       ],
-      "_note": "GitHub Actions Agent SDK 연동(SETUP-OTHER-PC.md). Drive 배포 없음, Drive 자료 반입 금지."
+      "_note": "GitHub Actions Agent SDK Issue 봇 — 2026-12-23 사용 중지(워크플로 비활성화·Secret 삭제, 기록용 보관). Drive 배포 없음, Drive 자료 반입 금지."
     },
     {
       "name": "kmed-journal",
