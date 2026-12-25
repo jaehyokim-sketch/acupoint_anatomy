@@ -28,6 +28,9 @@ header{padding:18px 24px 10px;border-bottom:1px solid var(--line);background:var
 header h1{margin:0;font-size:20px;letter-spacing:-.01em}
 header h1 .hz{font-weight:700}
 header p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.head-row{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+.lec-link{font-size:13px;color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--soft);white-space:nowrap}
+.lec-link:hover{border-color:var(--accent)}
 .notice{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--seal-soft);color:var(--ink);font-size:13px;border-left:3px solid var(--seal)}
 nav.tabs{display:flex;gap:4px;padding:0 24px;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;overflow-x:auto}
 nav.tabs button{border:0;background:none;padding:12px 14px;font:inherit;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
@@ -113,7 +116,10 @@ footer{color:var(--muted);font-size:12px;padding:16px 24px;border-top:1px solid 
 </head>
 <body>
 <header>
-  <h1>澔林 김경식 명예교수의 침구진료 시뮬레이터</h1>
+  <div class="head-row">
+    <h1>澔林 김경식 명예교수의 침구진료 시뮬레이터</h1>
+    <a class="lec-link noprint" href="%EA%B9%80%EA%B2%BD%EC%8B%9D_%EA%B5%90%EC%88%98%EB%8B%98_%EC%B9%A8%EA%B5%AC%ED%95%99%EC%B4%9D%EB%A1%A0_%EA%B0%95%EC%9D%98%EC%A0%95%EB%A6%AC.html" target="_blank" rel="noopener" title="澔林 김경식 명예교수의 침구의학 총론 강의 (새 창)">📖 침구의학 총론 강의 ↗</a>
+  </div>
   <p>원전: 김경식, 《鍼灸治療要鑑(正經의 鍼灸應用)》, 2008 (S1) · 규칙: 「김경식 침구처방 공리 v0.2」 · 보조: 《東醫臨床指鍼》(1998, S6), 《침구치료 처방집》(2010, S7)</p>
   <div class="notice"><b>교육·문헌 연구용입니다.</b> 이 도구는 원전에 실린 처방을 조건에 맞게 다시 보여 줄 뿐, 실제 환자의 진단이나 시술을 정하지 않습니다. 모든 결과는 한의사의 검토가 필요합니다(공리 §5, §7). 입력한 정보는 이 파일 밖으로 전송되지 않습니다.</div>
 </header>
