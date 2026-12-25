@@ -1,0 +1,2835 @@
+# S7(2010 침구치료 처방집 靑色) 대조표 — v0.2 §1.4 원칙 적용
+meta:
+  title: S7(2010 침구치료 처방집) 靑色 처방 대조표
+  version: '2026-12-25'
+  source:
+    S7: '《침구치료 처방집》, 원광대학교 한의과대학 경혈학교실 편, 2010 — 2010_침구치료 처방집.hwp. 범례: 靑色 = 김경식 교수, 黑色 = 침구학(중국). 이 표는 靑色 글자만 다룬다.'
+    text: HWP추출/2010_침구치료 처방집.txt (src_line = 이 파일의 줄 번호, 색 구간 {B:…}=靑色)
+    S1: 《鍼灸治療要鑑》 김경식, 2008 (冊 쪽)
+    S6: 《東醫臨床指鍼》 김경식, 1998 (冊 쪽)
+    compared_with: S6_보조후보.yaml의 S1·S6 기본혈·가감(수동 보정본)
+    document: S7_2010처방집_대조.md
+  rule: Kim_KyungSik_Acupuncture_Axioms_v0.2.md §1.4 — S7은 독립 개정판이 아니라 S6·S1을 옮겨 적은 교육용 편집본이다. 처방의 기본값을 바꾸지 않고, 2010년에 어떤 판이 교육되었는지 보여 주는 전승 증거로만 쓴다.
+  fields:
+    lineage: S6 / S6+ / S6* / S1 / S1* / MIX / COMMON (scripts/s7_build.py 머리 설명)
+    merged_from_S6: S6에서 或加·대체혈·加穴이던 혈을 S7이 처방 줄에 함께 적은 것. 기본혈로 승격하지 않는다
+    base: S7 처방 줄의 혈(괄호 대체혈·或加 뒤 제외). 加가 같은 줄에 있는 盜汗·遺精·遺尿는 加 앞까지
+    S1/S6.base_points_not_in_S7: 대응 항목 기본혈 중 S7에 없는 혈
+    S1/S6.S7_points_not_in_*: S7 기본혈 중 대응 항목 기본혈에 없는 혈
+  usage:
+  - 같은 항목은 여전히 S1을 기본값으로 쓴다(v0.2 §1.3). S7이 S6과 같다는 이유로 S6 혈을 기본혈로 올리지 않는다.
+  - S6에만 있는 항목(虛暈·厥逆頭痛·熱厥頭痛·胸痺·鼻衄·乾脇痛 등)이 S7에도 실려 있으면, S6 처방을 그대로 쓰는 근거(§1.3-3)가 2010년까지 이어졌다고 표시할 수 있다.
+  - S6*·S1* 변이(note)는 그 자체로 처방 근거가 아니다. §8 C9로 기록하고, 출력에서는 「2010 처방집 표기」로만 언급한다.
+  - S7에서 S1 계열(lineage S1·S1*·MIX)인 항목은 S1 기본값과 일치하므로 추가 조치가 없다. S7 표기가 S1과 다른 부분(頭風 巨刺, 眼球乾燥症 照海)은 S1을 따른다.
+  limits:
+  - HWP 글자색으로 靑色을 골랐다. 원본에서 한 줄 안에 색이 섞인 경우 검정 부분은 하위 항목 이름으로 처리했다.
+  - 혈명 인식은 사전 기반이라 text와 대조해 쓸 것.
+  - S2(《침구학강의》, 2005)는 확인한 항목(齒痛·積心痛·眼球疼痛·眼昏·偸鍼·眼瞼下垂·鼻淵·頭風·腎虛腰痛·捻挫·盜汗)에서 S6과 같았다. S7의 S6 계열 처방이 S6과 S2 중 어느 쪽에서 왔는지는 가리지 않았다.
+  counts:
+    blocks: 122
+    COMMON: 4
+    MIX: 2
+    S1: 3
+    S1*: 1
+    S6: 91
+    S6*: 5
+    S6+: 16
+blocks:
+- id: S7-001
+  item: 氣病通用
+  label: null
+  src_line: 18
+  text:
+  - 氣海 合谷 足三里 中脘
+  - 內傷胸痛 加 內關
+  base: [氣海, 合谷, 足三里, 中脘]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 氣
+    page: 冊 249
+    pair: S1S6-080
+    base_points_not_in_S7: [太衝]
+    S7_points_not_in_S1: []
+  S6:
+    item: 氣
+    page: 冊 23
+    pair: S1S6-080
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-002
+  item: 自汗
+  label: null
+  src_line: 21
+  text:
+  - 合谷 復溜 足三里
+  base: [合谷, 復溜, 足三里]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 自 汗
+    page: 冊 268
+    pair: S1S6-084
+    base_points_not_in_S7: [止汗穴]
+    S7_points_not_in_S1: []
+  S6:
+    item: 自汗
+    page: 冊 40
+    pair: S1S6-084
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-003
+  item: 盜汗
+  label: null
+  src_line: 23
+  text:
+  - 合谷 陰郄 復溜(太谿) 膏肓 加 腎兪 肺兪 後谿
+  base: [合谷, 陰郄, 復溜, 膏肓]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [膏肓]
+  S1:
+    item: 盜 汗
+    page: 冊 270
+    pair: S1S6-085
+    base_points_not_in_S7: [止汗穴, 足三里]
+    S7_points_not_in_S1: [膏肓]
+  S6:
+    item: 盜汗
+    page: 冊 42
+    pair: S1S6-085
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [膏肓]
+- id: S7-004
+  item: 胸痺痛
+  label: null
+  src_line: 140
+  text:
+  - 先 心兪 厥陰兪 瀉血 或加 巨闕 膻中 後 大陵 通里
+  - 痰壅阻 加 足三里
+  base: [心兪, 厥陰兪]
+  base_optional: [巨闕, 膻中, 大陵, 通里]
+  lineage: S6
+  note: S6 冊 181
+  S1: null
+  S6:
+    item: 胸痺(痛)證
+    page: 冊 181
+    pair: S6_only
+    base_points_not_in_S7: [大陵, 通里]
+    S7_points_not_in_S6: []
+- id: S7-005
+  item: 心痛
+  label: 七情心痛
+  src_line: 145
+  text:
+  - 內關 合谷 太衝 太谿 中渚 足三里 太淵 太白
+  - 心悸者 加 神門 陽陵泉
+  base: [內關, 合谷, 太衝, 太谿, 中渚, 足三里, 太淵, 太白]
+  base_optional: []
+  lineage: S6
+  S1: null
+  S6:
+    item: 七情心痛
+    page: 冊 182
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-006
+  item: 心痛
+  label: 脾心痛(膵臟炎 포함)
+  src_line: 147
+  text:
+  - 合谷 足三里 公孫 太衝
+  - 胸痞; 或 心下痛 加 內關
+  - 急性 加 地機
+  - 血滯 加 三陰交
+  - 痰飮 및 漉漉有聲 加 中脘
+  base: [合谷, 足三里, 公孫, 太衝]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 脾心痛 (膵臟炎類도 해당)
+    page: 冊 149
+    pair: S1S6-041
+    base_points_not_in_S7: [內關]
+    S7_points_not_in_S1: [太衝]
+  S6:
+    item: 脾心痛(膵臟炎類도 해당)
+    page: 冊 184
+    pair: S1S6-041
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-007
+  item: 心痛
+  label: 胃心痛
+  src_line: 152
+  text:
+  - 合谷 太衝 足三里 三陰交 內關
+  - 痰飮 加 中脘
+  base: [合谷, 太衝, 足三里, 三陰交, 內關]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 胃心痛
+    page: 冊 150
+    pair: S1S6-042
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: [太衝, 三陰交]
+  S6:
+    item: 胃心痛
+    page: 冊 187
+    pair: S1S6-042
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-008
+  item: 心痛
+  label: 腎心痛
+  src_line: 154
+  text:
+  - 合谷 足三里 公孫 關元
+  - 連背痛 加 後谿 申脈
+  - 消化不良 加 太衝
+  - 心下痛 胸痞 加 內關
+  base: [合谷, 足三里, 公孫, 關元]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 腎心痛
+    page: 冊 152
+    pair: S1S6-043
+    base_points_not_in_S7: [內關, 照海]
+    S7_points_not_in_S1: [公孫]
+  S6:
+    item: 腎心痛
+    page: 冊 188
+    pair: S1S6-043
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-009
+  item: 心痛
+  label: 積心痛
+  src_line: 158
+  text:
+  - 胃陽瀉血
+  - 合谷 內關 足三里 太衝
+  base: [胃陽, 合谷, 內關, 足三里, 太衝]
+  base_optional: []
+  lineage: S6*
+  note: S6 冊 190의 膕部瀉血(委陽)을 「胃陽瀉血」로 적음. 委陽의 오식으로 보임
+  S1:
+    item: 積心痛
+    page: 冊 154
+    pair: S1S6-044
+    base_points_not_in_S7: [委陽]
+    S7_points_not_in_S1: [胃陽]
+  S6:
+    item: 積心痛
+    page: 冊 190
+    pair: S1S6-044
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [胃陽]
+- id: S7-010
+  item: 食積胃脘痛
+  label: null
+  src_line: 172
+  text:
+  - 合谷 足三里 太衝
+  - 漉漉有聲 加 中脘
+  - 胸痞 加 內關
+  base: [合谷, 足三里, 太衝]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 食積胃脘痛
+    page: 冊 156
+    pair: S1S6-045
+    base_points_not_in_S7: [內關]
+    S7_points_not_in_S1: []
+  S6:
+    item: 食積胃脘痛
+    page: 冊 192
+    pair: S1S6-045
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-011
+  item: 胃痙攣
+  label: null
+  src_line: 176
+  text: [合谷 太衝 梁丘]
+  base: [合谷, 太衝, 梁丘]
+  base_optional: []
+  lineage: COMMON
+  note: S1 冊 158 = S6 冊 193 (合谷·太衝·梁丘)
+  S1:
+    item: 胃痙攣
+    page: 冊 158
+    pair: S1S6-046
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 胃痙攣
+    page: 冊 193
+    pair: S1S6-046
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-012
+  item: 腹痛
+  label: 寒腹痛
+  src_line: 184
+  text:
+  - 魚際 公孫 合谷 足三里
+  - 下腹痛 加 關元
+  - 臍腹痛 加 三陰交
+  - 挾滯 加 太衝
+  - 泄 加 天樞
+  base: [魚際, 公孫, 合谷, 足三里]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 寒腹痛
+    page: 冊 171
+    pair: S1S6-053
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 寒腹痛
+    page: 冊 203
+    pair: S1S6-053
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-013
+  item: 腹痛
+  label: 積冷腹痛
+  src_line: 192
+  text:
+  - 足三里 中脘 公孫 合谷
+  - 臍腹痛 加 氣海
+  - 下腹痛 加 關元
+  base: [足三里, 中脘, 公孫, 合谷]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 積冷腹痛
+    page: 冊 173
+    pair: S1S6-054
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 積冷腹痛
+    page: 冊 206
+    pair: S1S6-054
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-014
+  item: 腹痛
+  label: 食積腹痛
+  src_line: 195
+  text: [足三里 四關, 痰飮 加 中脘, 泄 加 天樞, 胸痞 加 內關]
+  base: [足三里, 合谷, 太衝]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 食積腹痛 (神經性 大腸證候군 類도 해당)
+    page: 冊 174
+    pair: S1S6-055
+    base_points_not_in_S7: [內關, 公孫]
+    S7_points_not_in_S1: [太衝]
+  S6:
+    item: 食積腹痛
+    page: 冊 207
+    pair: S1S6-055
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-015
+  item: 腹痛
+  label: 痰飮腹痛
+  src_line: 202
+  text:
+  - 合谷 足三里 中脘 太白
+  - 挾滯 消化不良 加 太衝
+  - 小便不利 加 陰陵泉
+  base: [合谷, 足三里, 中脘, 太白]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 痰飮腹痛 (痰積腹痛)
+    page: 冊 176
+    pair: S1S6-056
+    base_points_not_in_S7: [豊隆, 內關]
+    S7_points_not_in_S1: [足三里, 太白]
+  S6:
+    item: 痰飮腹痛(痰積腹痛)
+    page: 冊 209
+    pair: S1S6-056
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-016
+  item: 腹中狹窄
+  label: null
+  src_line: 208
+  text:
+  - 足三里 合谷 中渚 內關 公孫
+  base: [足三里, 合谷, 中渚, 內關, 公孫]
+  base_optional: []
+  lineage: S6
+  S1: null
+  S6:
+    item: 腹中狹窄
+    page: 冊 210
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-017
+  item: 腹皮의 痲痺와 痛症
+  label: null
+  src_line: 210
+  text:
+  - 中渚 足三里 三陰交 合谷
+  base: [中渚, 足三里, 三陰交, 合谷]
+  base_optional: []
+  lineage: S6
+  S1: null
+  S6:
+    item: 腹皮의 痲痺와 痛症
+    page: 冊 212
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-018
+  item: 泄瀉
+  label: (急性)
+  src_line: 214
+  text:
+  - 足三里 三陰交 天樞 支溝
+  - 泄瀉腹痛 加 合谷 太衝
+  - 濕熱 加 陰陵泉 上巨虛
+  - 寒濕泄 加 中脘 氣海 水分 各灸
+  - 虛泄 加 關元
+  - 嘔逆 加 合谷 內關
+  base: [足三里, 三陰交, 天樞, 支溝]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 急性泄瀉
+    page: 冊 284
+    pair: S1S6-089
+    base_points_not_in_S7: [陰陵泉]
+    S7_points_not_in_S1: [支溝]
+  S6:
+    item: 急性泄瀉
+    page: 冊 56
+    pair: S1S6-089
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-019
+  item: 泄瀉
+  label: (慢性)
+  src_line: 223
+  text:
+  - 足三里 氣海 中脘
+  - 腎泄 加 關元 命門 腎兪
+  - 脾虛 加 十字灸( 水分 氣海 天樞) 脾兪 大腸兪
+  base: [足三里, 氣海, 中脘]
+  base_optional: []
+  lineage: S6*
+  note: S6 冊 57 기본혈 4혈 중 天樞가 빠짐(脾虛 加 十字灸에는 天樞가 있음)
+  S1:
+    item: 慢性泄瀉
+    page: 冊 284
+    pair: S1S6-090
+    base_points_not_in_S7: [三陰交, 關元, 天樞]
+    S7_points_not_in_S1: [氣海, 中脘]
+  S6:
+    item: 慢性泄瀉
+    page: 冊 57
+    pair: S1S6-090
+    base_points_not_in_S7: [天樞]
+    S7_points_not_in_S6: []
+- id: S7-020
+  item: 便秘
+  label: null
+  src_line: 242
+  text:
+  - 關元 天樞 支溝 照海 上巨虛
+  - 風熱 加 合谷 風池
+  - 氣鬱結 加 氣海 行間 中脘
+  - 氣血虛 加 足三里
+  - 血結 加 三陰交
+  - 血燥 加 大敦
+  - 老人秘 加 腎兪 命門 足三里
+  - 氣秘 加 大敦 陽陵泉
+  base: [關元, 天樞, 支溝, 照海, 上巨虛]
+  base_optional: []
+  lineage: S6*
+  note: '氣秘 加 大敦·陽陵泉: S6 冊 60은 大敦·陰陵泉, S1 冊 287 氣鬱秘는 大敦·陽陵泉·合谷. 이 가감만 S1과 같음'
+  S1:
+    item: 便 秘
+    page: 冊 287
+    pair: S1S6-091
+    base_points_not_in_S7: [商陽, 大敦, 太衝]
+    S7_points_not_in_S1: []
+  S6:
+    item: 便秘
+    page: 冊 60
+    pair: S1S6-091
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-021
+  item: 脫肛
+  label: null
+  src_line: 259
+  text:
+  - 百會 足三里 合谷 大腸兪
+  - 肛腫痛 加 列缺 三陰交
+  - 元氣下陷 加 氣海 灸 或 關元 灸
+  - 痔 加 承山 間使(二白)
+  base: [百會, 足三里, 合谷, 大腸兪]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 脫肛
+    page: 冊 242
+    pair: S1S6-078
+    base_points_not_in_S7: [氣海, 承山, 後谿]
+    S7_points_not_in_S1: [大腸兪]
+  S6:
+    item: 脫肛證
+    page: 冊 277
+    pair: S1S6-078
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-022
+  item: 腸風 臟毒
+  label: null
+  src_line: 277
+  text:
+  - 大腸兪 上巨虛 天樞 承山 長强
+  base: [大腸兪, 上巨虛, 天樞, 承山, 長强]
+  base_optional: []
+  lineage: S6
+  S1: null
+  S6:
+    item: 腸風과 臟毒證
+    page: 冊 275
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-023
+  item: 脇痛
+  label: 氣鬱
+  src_line: 279
+  text:
+  - 支溝 陽陵泉 太衝
+  - 肝腫 加 旁谷
+  base: [支溝, 陽陵泉, 太衝]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 氣鬱脇痛
+    page: 冊 161
+    pair: S1S6-048
+    base_points_not_in_S7: [足臨泣, 行間, 足三里]
+    S7_points_not_in_S1: []
+  S6:
+    item: 氣鬱脇痛
+    page: 冊 196
+    pair: S1S6-048
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-024
+  item: 脇痛
+  label: 食積
+  src_line: 283
+  text:
+  - 合谷 足三里 太衝 陽陵泉 臨泣
+  base: [合谷, 足三里, 太衝, 陽陵泉, 足臨泣]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [足臨泣]
+  S1:
+    item: 食積脇痛
+    page: 冊 167
+    pair: S1S6-051
+    base_points_not_in_S7: [內關]
+    S7_points_not_in_S1: [陽陵泉]
+  S6:
+    item: 食積脇痛
+    page: 冊 199
+    pair: S1S6-051
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [足臨泣]
+- id: S7-025
+  item: 脇痛
+  label: 痰飮
+  src_line: 286
+  text:
+  - 支溝 陽陵泉 豊隆 中脘 內關
+  base: [支溝, 陽陵泉, 豊隆, 中脘, 內關]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [內關]
+  S1:
+    item: 痰飮脇痛
+    page: 冊 164
+    pair: S1S6-050
+    base_points_not_in_S7: [太衝, 合谷, 三陰交]
+    S7_points_not_in_S1: [內關]
+  S6:
+    item: 痰飮脇痛
+    page: 冊 198
+    pair: S1S6-050
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [內關]
+- id: S7-026
+  item: 脇痛
+  label: 瘀血
+  src_line: 290
+  text:
+  - 支溝 陽陵泉 行間 三陰交
+  base: [支溝, 陽陵泉, 行間, 三陰交]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 197과 같음. S6·S1 冊 163·S2의 「地溝」는 支溝의 오식으로 처리(§8 C9). S7은 支溝로 바르게 적음
+  S1:
+    item: 瘀血脇痛
+    page: 冊 163
+    pair: S1S6-049
+    base_points_not_in_S7: [太衝]
+    S7_points_not_in_S1: [行間]
+  S6:
+    item: 瘀血脇痛
+    page: 冊 197
+    pair: S1S6-049
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-027
+  item: 脇痛
+  label: 乾脇痛(脇下一點疼痛)
+  src_line: 298
+  text:
+  - 足三里 肝兪 腎兪 三陰交 太衝 太谿
+  base: [足三里, 肝兪, 腎兪, 三陰交, 太衝, 太谿]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [太衝, 太谿]
+  S1: null
+  S6:
+    item: 乾脇痛
+    page: 冊 201
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [太衝, 太谿]
+- id: S7-028
+  item: 驚悸(心悸)
+  label: null
+  src_line: 326
+  text:
+  - 神門 陽陵泉 豊隆
+  - 心兪, 脾兪
+  - 思慮過多 加 三陰交
+  - 漉漉有聲 加 中脘
+  - 痰火食積 加 內關
+  - 怔忡 및 心澹澹大動 去 豊隆 加 足三里 大陵 太谿 太衝
+  base: [神門, 陽陵泉, 豊隆, 心兪, 脾兪]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [心兪, 脾兪]
+  S1:
+    item: 驚 悸
+    page: 冊 254
+    pair: S1S6-081
+    base_points_not_in_S7: [足三里]
+    S7_points_not_in_S1: [豊隆, 心兪, 脾兪]
+  S6:
+    item: ※驚悸와 怔忡과의 差異
+    page: 冊 27
+    pair: S1S6-081
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [心兪, 脾兪]
+- id: S7-029
+  item: 不眠
+  label: null
+  src_line: 348
+  text:
+  - 三陰交 陰陵泉 隱白 神門
+  - 陰陽不和 加 申脈 照海
+  - 心悸亢進 加 內關
+  - 心腎不交 加 腎兪, 太谿
+  - 脾胃不和 加 足三里
+  - 情志鬱結 加 太衝
+  - 心膽虛怯 加 陽陵泉
+  base: [三陰交, 陰陵泉, 隱白, 神門]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 不 眠
+    page: 冊 259
+    pair: S1S6-082
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: [陰陵泉]
+  S6:
+    item: 不眠
+    page: 冊 32
+    pair: S1S6-082
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-030
+  item: 梅核氣
+  label: null
+  src_line: 369
+  text:
+  - 合谷 間使 足三里 照海
+  - 痰積 및 胃氣上逆者 加 中脘
+  - 腹中 漉漉有聲 加 中脘
+  - 無食積者 足三里를 豊隆으로 代
+  base: [合谷, 間使, 足三里, 照海]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 梅核氣
+    page: 冊 129
+    pair: S1S6-034
+    base_points_not_in_S7: [豊隆, 中脘]
+    S7_points_not_in_S1: [足三里]
+  S6:
+    item: 梅核氣
+    page: 冊 163
+    pair: S1S6-034
+    base_points_not_in_S7: [豊隆]
+    S7_points_not_in_S6: []
+- id: S7-031
+  item: 癃閉 (소변불통)
+  label: (虛證)
+  src_line: 414
+  text:
+  - 陰谷 委陽 氣海 足三里
+  - 腎氣虧虛 加 關元
+  base: [陰谷, 委陽, 氣海, 足三里]
+  base_optional: []
+  lineage: COMMON
+  note: S1 冊 278 = S6 冊 48 (陰谷·委陽·氣海·足三里, 腎氣虧損 加 關元)
+  S1:
+    item: 小便不通 (虛證)
+    page: 冊 278
+    pair: S1S6-087
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 小便不通(虛證)
+    page: 冊 48
+    pair: S1S6-087
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-032
+  item: 癃閉 (소변불통)
+  label: (實證)
+  src_line: 417
+  text:
+  - 三陰交 陰陵泉 中極 中渚 足三里
+  - 大便不通 去 中渚 加 照海 支溝
+  - 濕熱下注 加 太衝
+  - 小便赤澁 加 兌端
+  - 口燥口渴 加 太淵
+  - 口無渴 加 太谿
+  base: [三陰交, 陰陵泉, 中極, 中渚, 足三里]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [足三里]
+  S1:
+    item: 小便不通 (小便不利, 小便難澁)
+    page: 冊 276
+    pair: S1S6-086
+    base_points_not_in_S7: [膀胱兪]
+    S7_points_not_in_S1: [中渚]
+  S6:
+    item: 小便不通(實證)
+    page: 冊 46
+    pair: S1S6-086
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [足三里]
+- id: S7-033
+  item: 陽痿 (발기부전증)
+  label: null
+  src_line: 429
+  text:
+  - 三陰交, 關元, 氣海, 腎兪
+  - 中氣不足 加 足三里
+  - 命門火衰 加 命門
+  - 心火動 加 神門
+  base: [三陰交, 關元, 氣海, 腎兪]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 陰痿
+    page: 冊 234
+    pair: S1S6-075
+    base_points_not_in_S7: [足三里, 太衝, 照海]
+    S7_points_not_in_S1: [氣海, 腎兪]
+  S6:
+    item: 陽痿
+    page: 冊 20
+    pair: S1S6-075
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-034
+  item: 陰痿(음위)
+  label: null
+  src_line: 434
+  text:
+  - 三陰交 足三里 關元 腎兪
+  - 命門火衰 加 命門
+  base: [三陰交, 足三里, 關元, 腎兪]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 陰痿
+    page: 冊 234
+    pair: S1S6-075
+    base_points_not_in_S7: [太衝, 照海]
+    S7_points_not_in_S1: [腎兪]
+  S6:
+    item: 陰痿證
+    page: 冊 264
+    pair: S1S6-075
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-035
+  item: 遺精
+  label: null
+  src_line: 437
+  text:
+  - 三陰交, 關元, 腎兪, 神門, 大陵, 加 心兪, 志室
+  base: [三陰交, 關元, 腎兪, 神門, 大陵]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 遺精 (早漏 및 神經性 性機能 障碍 포함)
+    page: 冊 245
+    pair: S1S6-079
+    base_points_not_in_S7: [足三里, 太谿]
+    S7_points_not_in_S1: [大陵]
+  S6:
+    item: 泄精, 遺精(조루 및 신경성 기능장애 포함)
+    page: 冊 17
+    pair: S1S6-079
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-036
+  item: 疝氣
+  label: 寒疝
+  src_line: 443
+  text:
+  - 關元 大敦 三陰交
+  - 陰囊까지 牽引痛 加 氣海
+  - 睾丸 緊硬 囊縮 小腹引痛 加 太衝 瀉
+  - 腎氣作痛 加 照海
+  - 氣疝 加 氣海
+  - 小腸氣痛 加 歸來
+  - 狐疝 加 列缺 合谷 中脘
+  - 小便不通 加 足三里
+  - 睾丸暴腫痛 加 合谷 列缺
+  base: [關元, 大敦, 三陰交]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 疝病
+    page: 冊 231
+    pair: S1S6-074
+    base_points_not_in_S7: [太衝, 足三里]
+    S7_points_not_in_S1: []
+  S6:
+    item: 寒疝證
+    page: 冊 259
+    pair: S1S6-074
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-037
+  item: 疝氣
+  label: 筋疝
+  src_line: 462
+  text:
+  - 關元 三陰交 太衝 足三里 照海
+  - 心火 加 神門
+  base: [關元, 三陰交, 太衝, 足三里, 照海]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 疝病
+    page: 冊 231
+    pair: S1S6-074
+    base_points_not_in_S7: [大敦]
+    S7_points_not_in_S1: [照海]
+  S6:
+    item: 筋疝
+    page: 冊 262
+    pair: S1S6-074
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-038
+  item: 頭
+  label: 頭風
+  src_line: 468
+  text:
+  - 合谷 足三里(豊隆) 後谿 申脈 巨刺
+  - 偏頭痛 加 外關 臨泣 巨刺
+  - 巓頂痛 加 太谿 行間 兩刺
+  - 頭部의 穴을 사용할 때에는 奇經八脈에 속한 穴을 選擇
+  base: [合谷, 足三里, 後谿, 申脈]
+  base_optional: [豊隆]
+  lineage: MIX
+  note: 혈 구성(足三里(豊隆), 或加 風池 없음)은 S6 冊 66 계열, 刺法 표기는 S1 冊 40 방식. 단 기본혈을 S1의 兩刺가 아닌 巨刺로 적음
+  S1:
+    item: 頭風證
+    page: 冊 40
+    pair: S1S6-001
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 頭風證
+    page: 冊 66
+    pair: S1S6-001
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-039
+  item: 頭
+  label: 偏頭痛
+  src_line: 472
+  text:
+  - 列缺 合谷 或加 頭維 風池
+  - 痰盛者 加 豊隆( 食積者 代 足三里 )
+  - 血虛 加 太衝
+  - 痰積 및 漉漉有聲 加 中脘
+  - 瘀血 加 三陰交
+  - 消化不良 加 太衝 足三里
+  - 편두통이 오래되어 大便燥, 眼目赤 眩暈이 발생하는 것은 肺가 肝氣를 乘하여 鬱血이 壅塞한 것이니
+  - 加 太淵(瀉) 三陰交(補)
+  - 外感頭痛 加 外關 臨泣 合谷
+  base: [列缺, 合谷]
+  base_optional: [頭維, 風池]
+  lineage: S6
+  note: S6 冊 74 (外感頭痛 外關·臨泣·合谷 포함)
+  S1:
+    item: 偏頭痛
+    page: 冊 45
+    pair: S1S6-003
+    base_points_not_in_S7: [外關, 俠谿, 足三里, 內關, 太衝, 太淵, 三陰交]
+    S7_points_not_in_S1: []
+  S6:
+    item: 偏頭痛
+    page: 冊 74
+    pair: S1S6-003
+    base_points_not_in_S7: [太淵, 三陰交, 外關, 足臨泣]
+    S7_points_not_in_S6: []
+- id: S7-040
+  item: 頭
+  label: 後頭痛
+  src_line: 483
+  text:
+  - 後谿 申脈 合谷 或加 風池
+  - 風熱 加 列缺
+  - 痰飮 加 足三里 中脘
+  - 肝陽上亢 加 太衝
+  base: [後谿, 申脈, 合谷]
+  base_optional: [風池]
+  lineage: S6
+  S1:
+    item: 後頭痛
+    page: 冊 48
+    pair: S1S6-004
+    base_points_not_in_S7: [足三里, 太衝]
+    S7_points_not_in_S1: []
+  S6:
+    item: 後頭痛
+    page: 冊 76
+    pair: S1S6-004
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-041
+  item: 頭
+  label: 風寒頭痛
+  src_line: 487
+  text:
+  - 外關 合谷 或加 風池 頭維
+  - 熱 加 列缺
+  base: [外關, 合谷]
+  base_optional: [風池, 頭維]
+  lineage: S6
+  S1:
+    item: 風寒頭痛
+    page: 冊 53
+    pair: S1S6-006
+    base_points_not_in_S7: [列缺, 風門]
+    S7_points_not_in_S1: [外關]
+  S6:
+    item: 風寒頭痛
+    page: 冊 77
+    pair: S1S6-006
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-042
+  item: 頭
+  label: 厥逆頭痛(찬바람을 쐬면 頭痛이 심해지며, 齒痛을 겸함)
+  src_line: 491
+  text:
+  - 外關 合谷 申脈 足三里 曲鬢 或加 風池 風府 上星
+  base: [外關, 合谷, 申脈, 足三里, 曲鬢]
+  base_optional: [風池, 風府, 上星]
+  lineage: S6
+  S1: null
+  S6:
+    item: 厥逆頭痛
+    page: 冊 79
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-043
+  item: 頭
+  label: 痰厥頭痛
+  src_line: 492
+  text:
+  - 合谷 豊隆 列缺
+  - 嘔吐 胸痞 加 內關
+  - 消化不良 加 太衝 足三里
+  - 漉漉有聲 加 中脘
+  - 喘證 加 三陰交
+  - 中脘部壓痛 加 中脘
+  - 發熱 加 頭維
+  base: [合谷, 豊隆, 列缺]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 痰厥頭痛
+    page: 冊 54
+    pair: S1S6-007
+    base_points_not_in_S7: [足三里, 公孫, 中脘]
+    S7_points_not_in_S1: [豊隆]
+  S6:
+    item: 痰厥頭痛
+    page: 冊 80
+    pair: S1S6-007
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-044
+  item: 頭
+  label: 氣厥頭痛
+  src_line: 499
+  text:
+  - 合谷 足三里 氣海 腎兪 脾兪 百會 肝兪
+  - 저혈압환자는 禁鍼
+  - 氣虛頭痛은 太陽穴部位 痛症
+  - 血虛頭痛은 魚尾穴部位 痛症
+  base: [合谷, 足三里, 氣海, 腎兪, 脾兪, 百會, 肝兪]
+  base_optional: []
+  lineage: S6*
+  note: S6 冊 83에 肝兪를 더함. 氣虛頭痛(太陽穴)·血虛頭痛(魚尾穴) 부위 문장은 S6 冊 83 본문에 있음
+  S1:
+    item: 氣厥頭痛
+    page: 冊 56
+    pair: S1S6-008
+    base_points_not_in_S7: [俠谿, 關元]
+    S7_points_not_in_S1: [氣海, 腎兪, 脾兪, 百會, 肝兪]
+  S6:
+    item: 氣厥頭痛
+    page: 冊 83
+    pair: S1S6-008
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [肝兪]
+- id: S7-045
+  item: 頭
+  label: 熱厥頭痛
+  src_line: 505
+  text:
+  - 列缺 合谷 或加 風池 頭維 外關
+  - 有痰飮者 加 足三里
+  base: [列缺, 合谷]
+  base_optional: [風池, 頭維, 外關]
+  lineage: S6
+  S1: null
+  S6:
+    item: 熱厥頭痛
+    page: 冊 85
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-046
+  item: 頭
+  label: 腎厥頭痛(陰虛痛, 頭頂에 熱感이 있고, 머리가 텅빈 것같으며 承漿穴부위가 연기에 쐰것같다.)
+  src_line: 507
+  text:
+  - 關元
+  - 灸 足三里 太衝 太谿 或 肝兪 腎兪灸
+  base: [關元, 足三里, 太衝, 太谿, 肝兪, 腎兪]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 頂巓頭痛
+    page: 冊 51
+    pair: S1_only
+    base_points_not_in_S7: [合谷, 中渚]
+    S7_points_not_in_S1: [肝兪, 腎兪]
+  S6:
+    item: 陰虛痛(腎厥頭痛)
+    page: 冊 87
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-047
+  item: 頭
+  label: 尾稜骨痛
+  src_line: 509
+  text:
+  - 合谷 列缺 豊隆(足三里) 或加 申脈 足臨泣
+  - 夜甚者 加 太衝
+  base: [合谷, 列缺, 豊隆]
+  base_optional: [足三里, 申脈, 足臨泣]
+  lineage: S6
+  S1:
+    item: 眉稜骨痛
+    page: 冊 49
+    pair: S1S6-005
+    base_points_not_in_S7: [足三里, 公孫]
+    S7_points_not_in_S1: [豊隆]
+  S6:
+    item: 眉稜骨痛
+    page: 冊 88
+    pair: S1S6-005
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-048
+  item: 口眼喎斜
+  label: null
+  src_line: 536
+  text:
+  - 完骨部位痛症
+  - 先完骨部 瀉血( 或 膽經井穴 瀉血)
+  - 合谷 足三里 中渚 臨泣 或加 曲池
+  - 口喎者 加 地倉 頰車
+  - 脣喎者 加 太衝 人中
+  - 眼不合者 加 後谿(絲竹空 攢竹)
+  - 이마주름 消失者 加 頭維 攢竹 陽白
+  - 유양돌기 疼痛者 加 翳風
+  - 耳後疼痛이 없는 경우 - 合谷 足三里 外關
+  base: [完骨, 合谷, 足三里, 中渚, 足臨泣, 外關]
+  base_optional: [曲池]
+  lineage: S6
+  S1:
+    item: 面 癱 (口眼喎斜)
+    page: 冊 67
+    pair: S1S6-012
+    base_points_not_in_S7: [足竅陰, 液門, 內庭, 太衝, 地倉, 頰車]
+    S7_points_not_in_S1: [中渚, 足臨泣, 外關]
+  S6:
+    item: 面癱 (口眼喎斜)
+    page: 冊 103
+    pair: S1S6-012
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-049
+  item: 顔面痙攣
+  label: null
+  src_line: 548
+  text:
+  - 足竅陰 點刺出血
+  - 合谷 太衝 足臨泣 足三里 耳門 聽宮 聽會
+  base: [足竅陰, 合谷, 太衝, 足臨泣, 足三里, 耳門, 聽宮, 聽會]
+  base_optional: []
+  lineage: S6
+  S1: null
+  S6:
+    item: 顔面痙攣
+    page: 冊 107
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-050
+  item: 眩暈
+  label: 痰暈
+  src_line: 554
+  text:
+  - 足三里 公孫 中脘 合谷 兩刺
+  - 嘔吐 加 內關,
+  - 動悸 加 陽陵泉,
+  - 心下痞 및 消化不良 加 太衝
+  - 項强 加 後谿 申脈
+  base: [足三里, 公孫, 中脘, 合谷]
+  base_optional: []
+  lineage: MIX
+  note: 기본혈(足三里·公孫·中脘·合谷 兩刺)과 加減 3개는 S1 冊 43, 項强 加 後谿·申脈만 S6 冊 69
+  S1:
+    item: 痰 暈
+    page: 冊 43
+    pair: S1S6-002
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 痰暈
+    page: 冊 69
+    pair: S1S6-002
+    base_points_not_in_S7: [豊隆]
+    S7_points_not_in_S6: [足三里, 合谷]
+- id: S7-051
+  item: 眩暈
+  label: 虛暈
+  src_line: 560
+  text:
+  - ① 足三里 脾兪 百會 氣海 中脘
+  - 心悸 加 神門
+  - 食慾不振 加 少府
+  - 氣血不足 加 關元
+  - ② 太谿 太衝 百會 或加 肝兪 腎兪 氣海
+  - 惡心煩躁 加 內關 足三里
+  - 肝陽上亢者 加 俠谿 風池
+  - 低血壓, 失血過多者 禁
+  base: [足三里, 脾兪, 百會, 氣海, 中脘, 太谿, 太衝]
+  base_optional: [肝兪, 腎兪]
+  lineage: S6
+  note: S6 冊 70~71 ①·②
+  S1: null
+  S6:
+    item: 虛暈
+    page: 冊 70
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-052
+  item: 胃風證
+  label: null
+  src_line: 579
+  text:
+  - 合谷 足三里 外關 臨泣
+  - 消化不良 加 太衝
+  - 心下疼痛 加 內關
+  - 小便不利 加 陰陵泉
+  - 面黑 加 崑崙
+  base: [合谷, 足三里, 外關, 足臨泣]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 胃風證
+    page: 冊 61
+    pair: S1S6-010
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 胃風證
+    page: 冊 96
+    pair: S1S6-010
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-053
+  item: 消化不良性 面腫
+  label: null
+  src_line: 585
+  text:
+  - 合谷 足三里 太衝 臨泣
+  - 漉漉有聲 및 痰盛 加 中脘
+  - 小便不利 加 陰陵泉
+  base: [合谷, 足三里, 太衝, 足臨泣]
+  base_optional: []
+  lineage: S6
+  S1: null
+  S6:
+    item: 消化不良性 面腫(食後 자고나면 얼굴이 붓는것)
+    page: 冊 98
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-054
+  item: 面痛
+  label: null
+  src_line: 591
+  text:
+  - 合谷 內庭(或 代 足三里) 太衝
+  - 面垢者 加 崑崙
+  - 面腫 加 臨泣
+  - 消化不良 加 太衝 中脘
+  - 1枝痛 加 外關 臨泣 攢竹 陽白
+  - 2枝痛 加 崑崙 四白 顴髎
+  - 3枝痛 加 地倉 承漿
+  - 嚥下困難 加 完骨部位 瀉血
+  base: [合谷, 內庭, 太衝]
+  base_optional: [足三里]
+  lineage: S6
+  S1:
+    item: 面 痛 (顔面神經痛, 三叉神經痛포함)
+    page: 冊 64
+    pair: S1S6-011
+    base_points_not_in_S7: [足竅陰, 液門]
+    S7_points_not_in_S1: []
+  S6:
+    item: 面痛 (顔面神經痛, 三叉神經痛포함)
+    page: 冊 100
+    pair: S1S6-011
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-055
+  item: 面熱證
+  label: 實證
+  src_line: 600
+  text:
+  - '- 合谷 足三里 通里'
+  - 消化不良 加 太衝
+  - 胸痞 加 內關
+  base: [合谷, 足三里, 通里]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 94 ① 實證 + 가감
+  S1:
+    item: 面熱證
+    page: 冊 59
+    pair: S1S6-009
+    base_points_not_in_S7: [照海, 太衝, 液門]
+    S7_points_not_in_S1: []
+  S6:
+    item: 面熱證
+    page: 冊 94
+    pair: S1S6-009
+    base_points_not_in_S7: [照海]
+    S7_points_not_in_S6: []
+- id: S7-056
+  item: 面熱證
+  label: 虛證
+  src_line: 603
+  text:
+  - '- 合谷 足三里 照海'
+  base: [合谷, 足三里, 照海]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 94 ② 陰虛
+  S1:
+    item: 面熱證
+    page: 冊 59
+    pair: S1S6-009
+    base_points_not_in_S7: [通里, 太衝, 液門]
+    S7_points_not_in_S1: []
+  S6:
+    item: 面熱證
+    page: 冊 94
+    pair: S1S6-009
+    base_points_not_in_S7: [通里]
+    S7_points_not_in_S6: []
+- id: S7-057
+  item: 腰痛
+  label: 腎虛腰痛
+  src_line: 609
+  text:
+  - 腎兪 委中 陽池
+  - 委中 委陽 飛揚의 압통점 확인후 瀉血
+  - 委陽穴 壓痛者 加 三焦兪
+  - 飛揚穴 壓痛者 加 志室 太谿
+  - 腎敗者 加 關元 足三里
+  - 志室部 壓痛者 加 飛揚 太谿
+  - 三焦兪 壓痛者 加 委陽
+  base: [腎兪, 委中, 陽池, 委陽, 飛揚]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 腎虛腰痛
+    page: 冊 179
+    pair: S1S6-057
+    base_points_not_in_S7: [後谿, 崑崙, 太谿, 中渚]
+    S7_points_not_in_S1: [陽池, 委陽, 飛揚]
+  S6:
+    item: 腎虛腰痛證
+    page: 冊 215
+    pair: S1S6-057
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-058
+  item: 腰痛
+  label: 捻挫腰痛
+  src_line: 618
+  text:
+  - 太陽經筋 - 養老 攢竹
+  - 督脈經筋 - 後谿 承漿
+  - 瘀血 加 三陰交 合谷
+  - 膕部痛者 加 膕部 壓痛點 瀉血
+  base: [養老, 攢竹, 後谿, 承漿]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 捻挫腰痛
+    page: 冊 186
+    pair: S1S6-059
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: [後谿, 承漿]
+  S6:
+    item: 捻挫腰痛
+    page: 冊 217
+    pair: S1S6-059
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-059
+  item: 腰痛
+  label: 食積腰痛
+  src_line: 622
+  text:
+  - 合谷 太衝 足三里 委中 陽池
+  base: [合谷, 太衝, 足三里, 委中, 陽池]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 食積腰痛
+    page: 冊 183
+    pair: S1S6-058
+    base_points_not_in_S7: [內關, 足臨泣, 後谿, 申脈]
+    S7_points_not_in_S1: [太衝, 委中, 陽池]
+  S6:
+    item: 食積腰痛
+    page: 冊 219
+    pair: S1S6-058
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-060
+  item: 腰痛
+  label: 風腰痛(요통이 좌우로 轉移疼痛하여 심하면 兩足部를 견인한다)
+  src_line: 624
+  text: [後谿 委中 中渚]
+  base: [後谿, 委中, 中渚]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 風腰痛
+    page: 冊 188
+    pair: S1S6-060
+    base_points_not_in_S7: [申脈, 足臨泣]
+    S7_points_not_in_S1: [委中, 中渚]
+  S6:
+    item: 風腰痛
+    page: 冊 220
+    pair: S1S6-060
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-061
+  item: 腰痛
+  label: 腰脚痛(椎間板病變)
+  src_line: 636
+  text:
+  - 後谿 申脈 然谷 (或加 委中)
+  - 2腰椎下 加 陰交
+  - 3腰椎下 加 氣海(足三里)
+  - 4腰椎下 加 天樞(上巨虛)
+  - 5腰椎下 加 關元(下巨虛)
+  - 腎虛 去 然谷 加 陽池 太谿 足三里 關元
+  - 腎邪氣 加 委中 腎兪
+  - 腎兪壓痛 加 委中 陽池
+  - 三焦兪壓痛 加 委陽 太谿
+  - 志室壓痛 加 飛揚 太谿
+  - 氣海兪壓痛 加 足三里
+  - 關元兪壓痛 加 下巨虛
+  - 膀胱兪壓痛 加 委中
+  - 小腸兪壓痛 加 下巨虛
+  - 大腸兪壓痛 加 上巨虛
+  - 委中壓痛 加 腎兪 或 委中瀉血
+  - 委陽壓痛 加 三焦兪 或 委陽瀉血
+  - 飛揚壓痛 加 志室 或 飛揚瀉血
+  - 跗陽 壓痛 加 攢竹 혹 跗陽 瀉血
+  - 坐骨壓痛 加 中渚 或 坐骨壓痛點瀉血
+  - 膀胱經形 加 攢竹
+  - 膽經形 加 翳風 中渚
+  - 胃經形 加 曲池 迎香
+  - 脾經形 加 神門 太淵
+  - 腎經形 加 大陵
+  - 仰俯困難 加 攢竹
+  - 咳嗽痛增 加 陽陵泉
+  - '그외 보조혈 : 長强 八髎 秩邊 腎兪 關元兪 大腸兪 氣海兪'
+  base: [後谿, 申脈, 然谷, 長强, 秩邊, 腎兪, 關元兪, 大腸兪, 氣海兪]
+  base_optional: [委中]
+  lineage: S6
+  note: S6 冊 221~224 腰脚痛(椎間板病變) 經形·壓痛點 가감과 같음. 다만 飛揚壓痛은 S6 冊 224의 「加 膀胱兪(絡穴論)」 대신 「加 志室」(S6 冊 215 腎虛腰痛의 飛揚 壓痛者 加 志室·太谿와 같은 혈). S2도 膀胱兪
+  S1:
+    item: 陰蹻脈
+    page: 冊 194
+    pair: S1S6-061
+    base_points_not_in_S7: [中渚, 足臨泣, 委中, 太谿, 崑崙]
+    S7_points_not_in_S1: [然谷, 長强, 秩邊, 關元兪, 大腸兪, 氣海兪]
+  S6:
+    item: 陰蹻脈
+    page: 冊 224
+    pair: S1S6-061
+    base_points_not_in_S7: [陰交, 中髎, 上髎, 下髎]
+    S7_points_not_in_S6: []
+- id: S7-062
+  item: 捻挫
+  label: 頸部
+  src_line: 669
+  text: [後谿 申脈]
+  base: [後谿, 申脈]
+  base_optional: []
+  lineage: COMMON
+  note: S1 冊 135 = S6 冊 281 (後谿·申脈). 或加 中渚·陽陵泉 없음
+  S1:
+    item: 項部捻挫
+    page: 冊 135
+    pair: S1S6-037
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 項部捻挫
+    page: 冊 281
+    pair: S1S6-037
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-063
+  item: 捻挫
+  label: 腰部
+  src_line: 670
+  text:
+  - '足太陽經 : 養老 攢竹 ( 或 跗陽 )'
+  base: [養老, 攢竹]
+  base_optional: [跗陽]
+  lineage: S6
+  note: S6 冊 281 足太陽經傷筋 養老·攢竹(或 加 跗陽)
+  S1:
+    item: 捻挫腰痛
+    page: 冊 186
+    pair: S1S6-059
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 腰部捻挫
+    page: 冊 281
+    pair: S1S6-059
+    base_points_not_in_S7: [後谿, 承漿]
+    S7_points_not_in_S6: []
+- id: S7-064
+  item: 捻挫
+  label: 督脈
+  src_line: 671
+  text: [後谿 攢竹 承漿]
+  base: [後谿, 攢竹, 承漿]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 捻挫腰痛
+    page: 冊 186
+    pair: S1S6-059
+    base_points_not_in_S7: [養老]
+    S7_points_not_in_S1: [後谿, 承漿]
+  S6:
+    item: 腰部捻挫
+    page: 冊 281
+    pair: S1S6-059
+    base_points_not_in_S7: [養老]
+    S7_points_not_in_S6: []
+- id: S7-065
+  item: 捻挫
+  label: 脇部
+  src_line: 672
+  text: [支溝 陽陵泉]
+  base: [支溝, 陽陵泉]
+  base_optional: []
+  lineage: COMMON
+  note: S1 冊 168 = S6 冊 281 (支溝·陽陵泉)
+  S1:
+    item: 脇部捻挫 (肋間神經痛等)
+    page: 冊 168
+    pair: S1S6-052
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 脇部捻挫
+    page: 冊 281
+    pair: S1S6-052
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-066
+  item: 捻挫
+  label: 胸部
+  src_line: 673
+  text:
+  - 曲池 足三里
+  - 足少陰經 加 大陵
+  - 足太陰經 加 神門
+  - 任脈 加 人中
+  base: [曲池, 足三里]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 胸部捻挫
+    page: 冊 159
+    pair: S1S6-047
+    base_points_not_in_S7: [列缺, 內庭]
+    S7_points_not_in_S1: [足三里]
+  S6:
+    item: 胸部捻挫
+    page: 冊 282
+    pair: S1S6-047
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-067
+  item: 捻挫
+  label: 上肢部
+  src_line: 677
+  text:
+  - 患側 背兪穴 ( 肺兪 心兪 부위)에 硬結 및 壓痛點이 있으면 먼저 瀉血
+  - 手陽明經 - 地倉 厲兌 (代 足三里)
+  - 手太陽經 - 睛明(代 攢竹 ) 或加 跗陽
+  - 手少陽經 - 聽會 俠谿
+  - 手太陰經 - 中封
+  - 手少陰經 - 三陰交
+  - 手厥陰經 - 然谷
+  base: [地倉, 厲兌, 睛明, 聽會, 俠谿, 中封, 三陰交, 然谷]
+  base_optional: [肺兪, 心兪, 足三里, 攢竹, 跗陽]
+  lineage: S6
+  note: S6 冊 282 (S1에 上肢部 經筋별 처방 없음)
+  S1: null
+  S6:
+    item: 上肢部諸捻挫(肘, 腕, 五指 關節)
+    page: 冊 282
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-068
+  item: 捻挫
+  label: 下肢部
+  src_line: 684
+  text:
+  - 足少陽經 - 顱息 (翳風) 聽會 俠谿
+  - 足陽明經 - 迎香(地倉) 曲池
+  - 足太陽經 - 攢竹 養老
+  - 足太陰經 - 神門
+  - 足厥陰經 - 太淵
+  - 足少陰經 - 內關(大陵)
+  base: [顱息, 聽會, 俠谿, 迎香, 曲池, 攢竹, 養老, 神門, 太淵, 內關]
+  base_optional: [翳風, 地倉, 大陵]
+  lineage: S6+
+  merged_from_S6: [聽會, 俠谿, 曲池, 養老]
+  note: S6 冊 283의 或加·대체혈을 처방 줄에 함께 적음. 陰經은 S6처럼 手經 1혈(S1 冊 219는 2혈)
+  S1:
+    item: 下肢部 諸捻挫 (足踝關節, 足五指關節)
+    page: 冊 219
+    pair: S1S6-068
+    base_points_not_in_S7: [翳風, 中渚, 三陰交, 中封, 照海]
+    S7_points_not_in_S1: [顱息, 聽會, 俠谿]
+  S6:
+    item: 下肢部諸捻挫(足踝, 足五指, 膝 等의 關節)
+    page: 冊 283
+    pair: S1S6-068
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [聽會, 俠谿, 曲池, 養老]
+- id: S7-069
+  item: 頸項
+  label: null
+  src_line: 691
+  text:
+  - 後谿 申脈 或加 陽陵泉 中渚
+  - 脊强 加 中渚 委中
+  - 頸部强 加 列缺 合谷
+  base: [後谿, 申脈]
+  base_optional: [陽陵泉, 中渚]
+  lineage: S6
+  S1:
+    item: 項强
+    page: 冊 134
+    pair: S1S6-036
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 項强
+    page: 冊 167
+    pair: S1S6-036
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-070
+  item: 頸椎椎間板脫出症
+  label: null
+  src_line: 697
+  text:
+  - 後谿 申脈 大陵 中渚 承漿
+  - 肩背痛臂臑 內前廉痛 臂厥 加 太衝 太淵
+  - 臂臑前廉痛 食指不仁及痛 加 足三里 合谷
+  - 臂臑後廉痛 肩臂外側疼痛 或 小指次指不用 加 陽陵泉
+  - 手少陰經形 加 三陰交 神門
+  - 臂臑內廉痛 肘臂拘攣 頭項强直 加 照海
+  - 腎虛 加 太谿
+  - 氣虛 加 足三里
+  - 氣血滯 加 四關
+  base: [後谿, 申脈, 大陵, 中渚, 承漿]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 頸椎椎間板脫出症
+    page: 冊 137
+    pair: S1S6-038
+    base_points_not_in_S7: [合谷, 絶骨]
+    S7_points_not_in_S1: [大陵, 承漿]
+  S6:
+    item: 頸椎椎間板脫出症
+    page: 冊 171
+    pair: S1S6-038
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-071
+  item: 背痛
+  label: null
+  src_line: 707
+  text:
+  - 太陽經에 濕邪侵犯
+  - 後谿 申脈
+  - 肺邪氣 加 曲池
+  - 腎邪氣 加 中渚 委中
+  - 痰飮 寒濕 加 足三里(豊隆 中脘)
+  base: [後谿, 申脈]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 175의 ①~④ 증형을 한 처방 + 가감으로 줄임
+  S1:
+    item: 背痛
+    page: 冊 141
+    pair: S1S6-039
+    base_points_not_in_S7: [合谷, 曲池, 中渚, 足三里, 中脘]
+    S7_points_not_in_S1: []
+  S6:
+    item: 背痛
+    page: 冊 175
+    pair: S1S6-039
+    base_points_not_in_S7: [曲池, 中渚, 委中, 足三里]
+    S7_points_not_in_S6: []
+- id: S7-072
+  item: 傴僂 및 項背脊强痛
+  label: null
+  src_line: 713
+  text:
+  - 太谿 委中 後谿 人中 崑崙
+  - 傴僂 加 風池 絶骨
+  base: [太谿, 委中, 後谿, 人中, 崑崙]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [崑崙]
+  S1:
+    item: 項背脊强痛
+    page: 冊 143
+    pair: S1S6-040
+    base_points_not_in_S7: [足三里, 中渚, 絶骨, 申脈]
+    S7_points_not_in_S1: [委中, 崑崙]
+  S6:
+    item: 背傴僂 및 項背脊强痛
+    page: 冊 178
+    pair: S1S6-040
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [崑崙]
+- id: S7-073
+  item: 肩臂痛
+  label: null
+  src_line: 718
+  text:
+  - 痰飮 - 豊隆 中脘
+  - 氣血滯 - 尺松 合谷
+  - 胸椎病變이면 흉추정골법
+  - 手太陽經筋 加 申脈(承山) 養老 肩貞
+  - 手陽明經筋 加 淸溪 合谷 肩髃
+  - 手少陽經筋 加 陽陵泉 肩髎
+  - 手太陰經筋 加 太衝(尺松)
+  - 通用方) 尺松 淸溪
+  - 痰 加 中脘
+  - 氣血滯 加 合谷
+  - 天宗穴 瀉血
+  base: [豊隆, 中脘, 太衝, 合谷, 天宗]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 240의 증형(痰飮·氣血滯·胸椎)·通用方·經筋별 加穴 구조와 같음
+  S1:
+    item: 肩臂痛 (五十肩 肩關節 病變)
+    page: 冊 206
+    pair: S1S6-064
+    base_points_not_in_S7: [申脈]
+    S7_points_not_in_S1: [中脘, 天宗]
+  S6:
+    item: 肩臂痛(五十肩)
+    page: 冊 240
+    pair: S1S6-064
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [天宗]
+- id: S7-074
+  item: Tennis elbow
+  label: null
+  src_line: 730
+  text:
+  - 患側 背兪硬結點 瀉血 後 地倉 足三里 或加 曲池
+  base: [地倉, 足三里]
+  base_optional: [曲池]
+  lineage: S6
+  S1:
+    item: 肘關節痛 (Tennis elbow, epicondylitis 等으로 因한 疼痛 등)
+    page: 冊 209
+    pair: S1S6-065
+    base_points_not_in_S7: [後谿, 申脈, 中渚, 絶骨]
+    S7_points_not_in_S1: [地倉, 足三里]
+  S6:
+    item: 肘關節外側上髁炎 (Tennis elbow, epicondylitis 等으로 因한 疼痛)
+    page: 冊 243
+    pair: S1S6-065
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-075
+  item: 橈骨空起部挾窄(挾窄性건초염)
+  label: null
+  src_line: 732
+  text:
+  - 患側 背兪 壓痛點瀉血 後 中封 太淵
+  - 食指痛者 加 厲兌
+  base: [中封, 太淵]
+  base_optional: []
+  lineage: S6
+  S1: null
+  S6:
+    item: 橈骨空起部挾窄 (挾窄性 腱鞘炎)
+    page: 冊 243
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-076
+  item: 食指紅腫
+  label: null
+  src_line: 737
+  text:
+  - 背部 壓痛點 瀉血 後 中渚
+  - 母指 加 中封
+  - 食指 加 地倉
+  - 中指 加 然谷
+  - 小指 加 睛明 三陰交
+  base: [中渚]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 243
+  S1: null
+  S6:
+    item: 手指腫紅
+    page: 冊 243
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-077
+  item: 脚氣
+  label: null
+  src_line: 743
+  text:
+  - 足三里 絶骨 三陰交 陽陵泉
+  - 足脛腫大 加 陰陵泉
+  - 三陽經腫痛 寒熱發 加 外關 足臨泣
+  - 筋攣 加 陽陵泉
+  - 脾虛 加 脾兪 胃兪
+  base: [足三里, 絶骨, 三陰交, 陽陵泉]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 脚氣 (一名 壅疾, 脚痛 脛腨痛)
+    page: 冊 213
+    pair: S1S6-066
+    base_points_not_in_S7: [太衝]
+    S7_points_not_in_S1: [陽陵泉]
+  S6:
+    item: 脚氣
+    page: 冊 247
+    pair: S1S6-066
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-078
+  item: 痿證(다발성신경염, 소아마비, 급성척수염, 진행성근위축, 중추신경감염 등)
+  label: null
+  src_line: 749
+  text:
+  - 四肢無力 -八脈交會穴(外關瀉, 7穴補)
+  - 合谷 曲池 腕骨 足三里 絶骨 太衝
+  - 肺熱 加 尺澤 肺兪
+  - 肝腎虛 加 腎兪 照海 肝兪
+  - 濕熱 加 陰陵泉
+  - 兩足痠麻 加 太谿 內庭
+  base: [合谷, 曲池, 腕骨, 足三里, 絶骨, 太衝]
+  base_optional: [外關]
+  lineage: S6
+  S1:
+    item: 痿病證
+    page: 冊 215
+    pair: S1S6-067
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: [曲池, 腕骨]
+  S6:
+    item: 痿病證
+    page: 冊 250
+    pair: S1S6-067
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-079
+  item: 濕性膝關節腫痛(急性)
+  label: null
+  src_line: 766
+  text:
+  - 委中 行間 陰陵泉 陽陵泉 足三里
+  - 膝上方腫痛 加 陰市
+  - 瘀血 加 三陰交
+  base: [委中, 行間, 陰陵泉, 陽陵泉, 足三里]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 濕性關節腫痛 (急性, 慢性)
+    page: 冊 222
+    pair: S1S6-069
+    base_points_not_in_S7: [合谷]
+    S7_points_not_in_S1: [委中]
+  S6:
+    item: 濕性關節腫痛(急性)
+    page: 冊 253
+    pair: S1S6-069
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-080
+  item: 慢性(퇴행성 류마티스양 관절염)
+  label: null
+  src_line: 770
+  text:
+  - 合谷 太衝 陰陵泉 陽陵泉 絶骨 足三里
+  - 鶴頂 膝眼은 신중히 使用
+  - 膝上方腫痛 加 陰市 或加 梁丘
+  - 瘀血 加 三陰交
+  - 膝內廉痛 加 神門
+  - 膝外廉痛 加 翳風
+  base: [合谷, 太衝, 陰陵泉, 陽陵泉, 絶骨, 足三里]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 255
+  S1:
+    item: 慢性 (退行性)
+    page: 冊 224
+    pair: S1S6-070
+    base_points_not_in_S7: [中渚]
+    S7_points_not_in_S1: []
+  S6:
+    item: 慢性(退行性 류마티스양 關節炎)
+    page: 冊 255
+    pair: S1S6-070
+    base_points_not_in_S7: [鶴頂, 膝眼]
+    S7_points_not_in_S6: []
+- id: S7-081
+  item: 膝冷
+  label: null
+  src_line: 791
+  text: [足三里 灸]
+  base: [足三里]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 膝冷
+    page: 冊 226
+    pair: S1S6-071
+    base_points_not_in_S7: [太衝, 太谿]
+    S7_points_not_in_S1: []
+  S6:
+    item: 膝冷
+    page: 冊 257
+    pair: S1S6-071
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-082
+  item: 膕部痛 (오금부위통증)
+  label: null
+  src_line: 793
+  text: [腎兪 三焦兪]
+  base: [腎兪, 三焦兪]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 膕部痛 (一名 오금이 아픈 것)
+    page: 冊 228
+    pair: S1S6-072
+    base_points_not_in_S7: [後谿]
+    S7_points_not_in_S1: []
+  S6:
+    item: 膕部痛
+    page: 冊 257
+    pair: S1S6-072
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-083
+  item: 筋骨痛(발뒤꿈치통증)
+  label: null
+  src_line: 795
+  text: [神門]
+  base: [神門]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 足踵痛 (발뒤축의 땅에 닿는 부분, 足跟炎에 해당)
+    page: 冊 229
+    pair: S1S6-073
+    base_points_not_in_S7: [三陰交]
+    S7_points_not_in_S1: []
+  S6:
+    item: 跟骨의 跖面痛(뒷꿈치의 跖面)
+    page: 冊 257
+    pair: S1S6-073
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-084
+  item: 頭生白屑(비듬)
+  label: null
+  src_line: 797
+  text: [曲池 列缺]
+  base: [曲池, 列缺]
+  base_optional: []
+  lineage: S6
+  S1: null
+  S6:
+    item: 頭生白屑
+    page: 冊 91
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-085
+  item: 面瘡 (여드름 등)
+  label: null
+  src_line: 799
+  text:
+  - 合谷 足三里 曲池 或加 太衝
+  base: [合谷, 足三里, 曲池]
+  base_optional: [太衝]
+  lineage: S6
+  S1: null
+  S6:
+    item: 面瘡
+    page: 冊 107
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-086
+  item: 痔瘡(痔疾)
+  label: null
+  src_line: 821
+  text:
+  - 承山(會陽) 三陰交 合谷 足三里 長强
+  - 便秘 加 支溝 照海
+  - 脫肛 加 百會
+  - 痔出血 加 間使
+  - 脫肛腫痛 加 列缺 後谿
+  base: [承山, 三陰交, 合谷, 足三里, 長强]
+  base_optional: [會陽]
+  lineage: S6
+  S1:
+    item: 痔疾
+    page: 冊 239
+    pair: S1S6-077
+    base_points_not_in_S7: [會陽, 列缺, 照海]
+    S7_points_not_in_S1: []
+  S6:
+    item: 痔疾
+    page: 冊 271
+    pair: S1S6-077
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-087
+  item: 帶狀疱疹
+  label: null
+  src_line: 872
+  text:
+  - 合谷 外關 曲池 太衝 三陰交
+  - 腰脇 加 支溝 內關
+  - 頭面 加 內庭
+  - 腰以下 加 血海
+  base: [合谷, 外關, 曲池, 太衝, 三陰交]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 帶狀疱疹
+    page: 冊 203
+    pair: S1S6-063
+    base_points_not_in_S7: [隱白]
+    S7_points_not_in_S1: []
+  S6:
+    item: 帶狀疱疹
+    page: 冊 233
+    pair: S1S6-063
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-088
+  item: 風疹(蕁麻疹, 癮疹 )
+  label: null
+  src_line: 877
+  text:
+  - 曲池 合谷 天井 血海 足三里
+  - 食傷 加 足三里
+  - 濕甚 加 陰陵泉
+  - 皮膚赤色 加 膈兪
+  - 風熱甚 加 大椎
+  base: [曲池, 合谷, 天井, 血海, 足三里]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 癮疹
+    page: 冊 201
+    pair: S1S6-062
+    base_points_not_in_S7: [隱白, 三陰交, 內關]
+    S7_points_not_in_S1: [天井, 血海]
+  S6:
+    item: 癮疹
+    page: 冊 231
+    pair: S1S6-062
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-089
+  item: 婦人陰腫 陰痒 陰瘡
+  label: null
+  src_line: 932
+  text:
+  - 三陰交 中極 大敦 長强 至陰
+  base: [三陰交, 中極, 大敦, 長强, 至陰]
+  base_optional: []
+  lineage: S6
+  S1: null
+  S6:
+    item: 婦人陰腫, 陰痒, 陰瘡
+    page: 冊 266
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-090
+  item: 陰挺(자궁하수)
+  label: null
+  src_line: 985
+  text:
+  - 陰交 太衝 合谷 三陰交 照海
+  - 中氣下陷 가 足三里 關元
+  base: [陰交, 太衝, 合谷, 三陰交, 照海, 足三里, 關元]
+  base_optional: []
+  lineage: S6
+  merged_from_S6: [足三里, 關元]
+  note: S6 冊 268. 「中氣下陷 加」를 「가」로 적음
+  S1:
+    item: 陰挺
+    page: 冊 236
+    pair: S1S6-076
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: [合谷]
+  S6:
+    item: 陰挺과 陰脫
+    page: 冊 268
+    pair: S1S6-076
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [足三里, 關元]
+- id: S7-091
+  item: 遺尿(夜尿)
+  label: null
+  src_line: 1043
+  text:
+  - 關元 足三里 三陰交 加 腎兪 三焦兪 膀胱兪
+  - 多夢 加 神門 太谿
+  - 肺氣虛 加 太淵
+  - 三焦閉塞 加 陽池
+  base: [關元, 足三里, 三陰交]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 遺 尿 (小便不禁)
+    page: 冊 280
+    pair: S1S6-088
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 遺尿(夜尿, 小便不禁)
+    page: 冊 50
+    pair: S1S6-088
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-092
+  item: 外障(肝臟積熱)
+  label: null
+  src_line: 1057
+  text:
+  - 先 太陽 攢竹 迎香 點刺出血
+  - 後 合谷 太衝 臨泣 至陰 照海
+  base: [太陽, 攢竹, 迎香, 合谷, 太衝, 足臨泣, 至陰, 照海]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 肝臟積熱
+    page: 冊 72
+    pair: S1S6-013
+    base_points_not_in_S7: [申脈]
+    S7_points_not_in_S1: [至陰]
+  S6:
+    item: 肝臟積熱
+    page: 冊 111
+    pair: S1S6-013
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-093
+  item: 努肉攀睛
+  label: null
+  src_line: 1062
+  text:
+  - 先刺 睛明(代 攢竹 ) 太陽 迎香 少澤 大敦 出血
+  - 後 合谷 太衝 臨泣 肝兪
+  base: [睛明, 太陽, 迎香, 少澤, 大敦, 合谷, 太衝, 足臨泣, 肝兪]
+  base_optional: [攢竹]
+  lineage: S6
+  S1:
+    item: 努肉攀睛
+    page: 冊 75
+    pair: S1S6-014
+    base_points_not_in_S7: [攢竹, 承泣]
+    S7_points_not_in_S1: [睛明, 迎香, 大敦, 肝兪]
+  S6:
+    item: 努肉攀睛
+    page: 冊 113
+    pair: S1S6-014
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-094
+  item: 兩瞼粘睛
+  label: null
+  src_line: 1065
+  text:
+  - 太陽 攢竹 迎香 點刺出血, 大小骨空
+  - 合谷 太衝 臨泣
+  - 眼瞼爛者 加 隱白 後谿 三間
+  base: [太陽, 攢竹, 迎香, 大小骨空, 合谷, 太衝, 足臨泣]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [太陽, 攢竹, 迎香, 大小骨空]
+  note: S6 冊 115의 目眶 點刺出血 부위(太陽·攢竹·迎香 等)를 혈명으로 적고, 或加 大小骨空을 함께 적음
+  S1:
+    item: 兩瞼粘睛 (爛弦風)
+    page: 冊 77
+    pair: S1S6-015
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: [大小骨空]
+  S6:
+    item: 兩瞼粘睛(爛弦風)
+    page: 冊 115
+    pair: S1S6-015
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [太陽, 攢竹, 迎香, 大小骨空]
+- id: S7-095
+  item: 瞼生風粟
+  label: null
+  src_line: 1069
+  text:
+  - 隱白 大敦 點刺出血 合谷 太衝 臨泣
+  - 上眼瞼 加 後谿
+  - 下眼瞼 加 三間
+  base: [隱白, 大敦, 合谷, 太衝, 足臨泣]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 瞼生風粟 (眼瞼疱疹)
+    page: 冊 80
+    pair: S1S6-016
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 瞼生風粟(眼瞼疱疹)
+    page: 冊 116
+    pair: S1S6-016
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-096
+  item: 漏睛膿出
+  label: null
+  src_line: 1073
+  text:
+  - 先 隱白 後谿 三間 點刺出血 或加 大小骨空
+  - 後 臨泣 合谷 神門(頭維)
+  base: [隱白, 後谿, 三間, 足臨泣, 合谷, 神門]
+  base_optional: [大小骨空, 頭維]
+  lineage: S6
+  S1:
+    item: 淚睛膿出 (淚囊炎)
+    page: 冊 82
+    pair: S1S6-017
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: [後谿, 三間]
+  S6:
+    item: 涙睛膿出(涙囊炎)
+    page: 冊 117
+    pair: S1S6-017
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-097
+  item: 風起喎偏
+  label: 內斜視
+  src_line: 1076
+  text:
+  - '- 風池 太陽 點刺出血 球后 合谷'
+  base: [風池, 太陽, 球后, 合谷]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 119 (球後=球后)
+  S1: null
+  S6:
+    item: 風起喎偏
+    page: 冊 119
+    pair: S6_only
+    base_points_not_in_S7: [攢竹, 健明]
+    S7_points_not_in_S6: []
+- id: S7-098
+  item: 風起喎偏
+  label: 外斜視
+  src_line: 1077
+  text:
+  - '- 風池 攢竹 點刺出血 健明 合谷'
+  base: [風池, 攢竹, 健明, 合谷]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 119
+  S1: null
+  S6:
+    item: 風起喎偏
+    page: 冊 119
+    pair: S6_only
+    base_points_not_in_S7: [太陽, 球后]
+    S7_points_not_in_S6: []
+- id: S7-099
+  item: 天行目赤
+  label: null
+  src_line: 1081
+  text:
+  - 先 太陽 攢竹 迎香 隱白 後谿 三間 點刺出血
+  - 補助穴 合谷 太衝 臨泣
+  - 結膜作瘙目爛者 加 大小骨空
+  base: [太陽, 攢竹, 迎香, 隱白, 後谿, 三間, 合谷, 太衝, 足臨泣]
+  base_optional: []
+  lineage: S6
+  merged_from_S6: [攢竹, 合谷, 太衝, 足臨泣]
+  note: S6 冊 120과 같음(補助穴 合谷·太衝·臨泣 표기도 같음)
+  S1:
+    item: 天行赤目 (流行性 結膜炎 類)
+    page: 冊 84
+    pair: S1S6-018
+    base_points_not_in_S7: [睛明, 承泣, 二間]
+    S7_points_not_in_S1: [迎香, 三間, 太衝, 足臨泣]
+  S6:
+    item: 天行赤目
+    page: 冊 120
+    pair: S1S6-018
+    base_points_not_in_S7: [睛明]
+    S7_points_not_in_S6: [攢竹, 合谷, 太衝, 足臨泣]
+- id: S7-100
+  item: 倒睫拳毛
+  label: null
+  src_line: 1087
+  text:
+  - 隱白 點刺出血
+  - 上眼瞼 加 後谿
+  - 下眼瞼 加 三間
+  - 或 內瞼을 뒤집어 點刺出血
+  - 太衝 合谷 足三里 臨泣
+  base: [隱白, 太衝, 合谷, 足三里, 足臨泣]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [太衝, 合谷, 足三里, 足臨泣]
+  note: S6 冊 122의 補助穴(太衝·合谷·足三里·臨泣)을 「補助穴」 표지 없이 적음
+  S1:
+    item: 倒睫拳毛
+    page: 冊 86
+    pair: S1S6-019
+    base_points_not_in_S7: [大敦, 公孫]
+    S7_points_not_in_S1: [足三里, 足臨泣]
+  S6:
+    item: 倒睫拳毛
+    page: 冊 122
+    pair: S1S6-019
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [太衝, 合谷, 足三里, 足臨泣]
+- id: S7-101
+  item: 偸鍼(麥粒腫, 다래끼)
+  label: null
+  src_line: 1093
+  text:
+  - 隱白巨刺 點刺出血
+  - 上眼瞼 加 後谿巨刺
+  - 下眼瞼 加 二間巨刺
+  - 內眥 加 大陵巨刺(或 手掌間穴)
+  base: [隱白]
+  base_optional: []
+  lineage: S1
+  note: 隱白·後谿·二間·大陵 巨刺 = S1 冊 88. S6 冊 123은 下瞼 三間이고 刺法 표기가 없음
+  S1:
+    item: 偸 鍼 (麥粒腫, 눈다래끼)
+    page: 冊 88
+    pair: S1S6-020
+    base_points_not_in_S7: [後谿, 二間, 大陵]
+    S7_points_not_in_S1: []
+  S6:
+    item: 偸鍼(다래끼)
+    page: 冊 123
+    pair: S1S6-020
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-102
+  item: 眼球疼痛
+  label: null
+  src_line: 1098
+  text:
+  - 合谷 太衝 臨泣 申脈 照海
+  - '偏側痛: 巨刺, 兩側痛: 兩刺'
+  base: [合谷, 太衝, 足臨泣, 申脈, 照海]
+  base_optional: []
+  lineage: S1
+  note: S1 冊 90과 같음. S6 冊 124는 晝甚·夜甚 구분(合谷·淸冷淵 / 合谷·照海·申脈)
+  S1:
+    item: 眼球疼痛
+    page: 冊 90
+    pair: S1S6-021
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 眼球疼痛
+    page: 冊 124
+    pair: S1S6-021
+    base_points_not_in_S7: [淸冷淵, 頭維, 攢竹]
+    S7_points_not_in_S6: [太衝, 足臨泣]
+- id: S7-103
+  item: 안구건조증
+  label: null
+  src_line: 1103
+  text:
+  - '申脈 照海: 平補平瀉'
+  - '照海 足三里 合谷: 運氣補法'
+  base: [申脈, 照海, 足三里, 合谷]
+  base_optional: []
+  lineage: S1*
+  note: S1 冊 92 「❖ 眼球乾燥症」(申脈·後谿 平補平瀉 / 照海·足三里·合谷·太衝 運氣補法)에서 後谿 자리에 照海를 적고 太衝이 빠짐. S6에는 항목이 없음
+  S1:
+    item: ❖ 眼球乾燥症 (眼昏 앞)
+    page: 冊 92
+    pair: S1_only
+    base_points_not_in_S7: [後谿, 太衝]
+    S7_points_not_in_S1: []
+  S6: null
+- id: S7-104
+  item: 眼昏 (급성시신경쇠약 포함)
+  label: null
+  src_line: 1109
+  text:
+  - 足三里 合谷 光明 太衝 申脈 照海 兩刺
+  - 或 加 肝兪 膽兪 腎兪
+  base: [足三里, 合谷, 光明, 太衝, 申脈, 照海]
+  base_optional: [肝兪, 膽兪, 腎兪]
+  lineage: S1
+  note: S1 冊 92와 같음. S6 冊 124는 光明·合谷·足三里·太衝·陽池·肝兪·腎兪 + 補助穴
+  S1:
+    item: 眼 昏 (急性視神經衰弱 포함)
+    page: 冊 92
+    pair: S1S6-022
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 眼昏
+    page: 冊 124
+    pair: S1S6-022
+    base_points_not_in_S7: [陽池, 肝兪, 腎兪]
+    S7_points_not_in_S6: [申脈, 照海]
+- id: S7-105
+  item: 眼瞼痙攣
+  label: null
+  src_line: 1113
+  text:
+  - 先 大敦 隱白 點刺出血 患處部 點刺出血
+  - 後 合谷 太衝 腕骨 太白
+  - 上 加 後谿, 下 加 三間
+  base: [大敦, 隱白, 合谷, 太衝, 腕骨, 太白]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 眼瞼痙攣
+    page: 冊 96
+    pair: S1S6-024
+    base_points_not_in_S7: [足三里]
+    S7_points_not_in_S1: [大敦, 隱白, 合谷, 太衝, 腕骨, 太白]
+  S6:
+    item: 眼瞼痙攣
+    page: 冊 128
+    pair: S1S6-024
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-106
+  item: 眼瞼下垂
+  label: null
+  src_line: 1117
+  text:
+  - 解谿 合谷 後谿 攢竹
+  base: [解谿, 合谷, 後谿, 攢竹]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [合谷, 後谿, 攢竹]
+  S1:
+    item: 眼瞼下垂
+    page: 冊 95
+    pair: S1S6-023
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: [攢竹]
+  S6:
+    item: 眼瞼下垂
+    page: 冊 129
+    pair: S1S6-023
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [合谷, 後谿, 攢竹]
+- id: S7-107
+  item: 鼻淵證 (축농증)
+  label: null
+  src_line: 1123
+  text:
+  - 合谷 列缺 上星 太衝 風池 迎香
+  - 肺不安 加 足通谷
+  - 調中氣 濕痰熱 加 足三里
+  - 痰火 및 消化不良 加 足三里 太衝
+  base: [合谷, 列缺, 上星, 太衝, 風池, 迎香]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [風池, 迎香]
+  S1:
+    item: 鼻淵證
+    page: 冊 106
+    pair: S1S6-026
+    base_points_not_in_S7: [足三里]
+    S7_points_not_in_S1: [風池, 迎香]
+  S6:
+    item: 鼻淵證
+    page: 冊 137
+    pair: S1S6-026
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [風池, 迎香]
+- id: S7-108
+  item: 鼻鼽 (축농증)
+  label: null
+  src_line: 1131
+  text:
+  - 合谷 迎香 上星 足三里
+  - 發熱者 加 曲池
+  base: [合谷, 迎香, 上星, 足三里]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [迎香]
+  S1:
+    item: 鼻鼽
+    page: 冊 108
+    pair: S1S6-027
+    base_points_not_in_S7: [列缺]
+    S7_points_not_in_S1: []
+  S6:
+    item: 鼻鼽
+    page: 冊 140
+    pair: S1S6-027
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [迎香]
+- id: S7-109
+  item: 鼻痔
+  label: null
+  src_line: 1136
+  text:
+  - 上星 合谷 足三里(內庭) 太衝 迎香 通天
+  base: [上星, 合谷, 足三里, 太衝, 迎香, 通天]
+  base_optional: [內庭]
+  lineage: S6+
+  merged_from_S6: [通天]
+  S1: null
+  S6:
+    item: 鼻痔
+    page: 冊 142
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [通天]
+- id: S7-110
+  item: 鼻瘡
+  label: null
+  src_line: 1138
+  text:
+  - 上星 迎香 少商 曲池 合谷
+  base: [上星, 迎香, 少商, 曲池, 合谷]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [合谷]
+  S1:
+    item: 鼻瘡
+    page: 冊 110
+    pair: S1S6-028
+    base_points_not_in_S7: [印堂, 足三里]
+    S7_points_not_in_S1: [上星, 曲池]
+  S6:
+    item: 鼻瘡
+    page: 冊 144
+    pair: S1S6-028
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [合谷]
+- id: S7-111
+  item: 鼻衄 ( 습관성 비출혈 )
+  label: null
+  src_line: 1140
+  text: [上星 合谷 天府]
+  base: [上星, 合谷, 天府]
+  base_optional: []
+  lineage: S6
+  S1: null
+  S6:
+    item: 鼻衄
+    page: 冊 145
+    pair: S6_only
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-112
+  item: 口糜證 (구강염)
+  label: (實證)
+  src_line: 1146
+  text:
+  - 先刺 隱白 少澤 點刺出血
+  - 後刺 合谷 足三里
+  - 舌炎者 加 少衝
+  base: [隱白, 少澤, 合谷, 足三里]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 148 實證
+  S1:
+    item: 口糜證 (急慢性 口內炎類)
+    page: 冊 115
+    pair: S1S6-029
+    base_points_not_in_S7: [少衝, 內關, 太衝, 公孫, 照海]
+    S7_points_not_in_S1: [少澤]
+  S6:
+    item: 口糜證
+    page: 冊 148
+    pair: S1S6-029
+    base_points_not_in_S7: [太白, 太衝, 少衝]
+    S7_points_not_in_S6: []
+- id: S7-113
+  item: 口糜證 (구강염)
+  label: (虛證)
+  src_line: 1149
+  text:
+  - 合谷 太白 足三里 太衝
+  - 舌炎者 加 神門
+  - 或 隱白 少衝 點刺出血
+  base: [合谷, 太白, 足三里, 太衝, 隱白, 少衝]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 148 虛症
+  S1:
+    item: 口糜證 (急慢性 口內炎類)
+    page: 冊 115
+    pair: S1S6-029
+    base_points_not_in_S7: [內關, 公孫, 照海]
+    S7_points_not_in_S1: [太白]
+  S6:
+    item: 口糜證
+    page: 冊 148
+    pair: S1S6-029
+    base_points_not_in_S7: [少澤]
+    S7_points_not_in_S6: []
+- id: S7-114
+  item: 舌腫(瘡) 舌上芒刺
+  label: null
+  src_line: 1155
+  text:
+  - 少衝 隱白 點刺出血 後 合谷 大陵 太白 足三里
+  - 舌裂出血 加 內關 太衝 三陰交
+  - 脣腫 脣瘡 加 隱白 點刺出血
+  base: [少衝, 隱白, 合谷, 大陵, 太白, 足三里]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 舌腫 (瘡), 舌上芒刺 (혓바늘 돋는 것)
+    page: 冊 117
+    pair: S1S6-030
+    base_points_not_in_S7: [內關, 公孫]
+    S7_points_not_in_S1: [合谷, 大陵, 太白]
+  S6:
+    item: 舌腫(瘡), 舌上芒刺
+    page: 冊 151
+    pair: S1S6-030
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-115
+  item: 齒痛
+  label: null
+  src_line: 1159
+  text:
+  - 二間 內庭 (足三里)
+  - 風熱 加 外關 曲池, 腎虛 加 太谿 行間 足三里
+  - 瘀血 加 三陰交, 痰痛 加 豊隆 足三里, 寒痛 加 曲鬢
+  base: [二間, 內庭]
+  base_optional: [足三里]
+  lineage: S6*
+  note: '風熱 加 外關·曲池: S6 冊 154는 外關·風池, S1 冊 123은 外關'
+  S1:
+    item: 齒痛
+    page: 冊 123
+    pair: S1S6-031
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: []
+  S6:
+    item: 齒痛
+    page: 冊 154
+    pair: S1S6-031
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-116
+  item: 單乳蛾 雙乳蛾
+  label: null
+  src_line: 1167
+  text:
+  - 少商 點刺出血 合谷
+  - 熱甚者 加 曲池 十宣穴
+  - 纏喉風 加 關衝 足三里
+  - 急喉痺 加 少澤
+  base: [少商, 合谷]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 喉核腫 (偏桃腺炎)
+    page: 冊 126
+    pair: S1S6-032
+    base_points_not_in_S7: [照海]
+    S7_points_not_in_S1: []
+  S6:
+    item: 單乳蛾 雙乳蛾
+    page: 冊 158
+    pair: S1S6-032
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-117
+  item: 咽喉腫痛
+  label: 實熱
+  src_line: 1172
+  text:
+  - 少商 關衝 少衝
+  - 合谷 足三里 神門 魚際 液門
+  - 發熱者 加 曲池 外關
+  - 咳嗽者 加 太淵
+  base: [少商, 關衝, 少衝, 合谷, 足三里, 神門, 魚際, 液門]
+  base_optional: []
+  lineage: S6+
+  merged_from_S6: [少衝]
+  S1:
+    item: 咽喉腫痛 (纏喉風)
+    page: 冊 128
+    pair: S1S6-033
+    base_points_not_in_S7: [照海, 太衝]
+    S7_points_not_in_S1: [關衝, 少衝, 神門, 魚際, 液門]
+  S6:
+    item: 實熱咽喉腫痛
+    page: 冊 160
+    pair: S1S6-033
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [少衝]
+- id: S7-118
+  item: 咽喉腫痛
+  label: 陰虛
+  src_line: 1177
+  text:
+  - 照海 太衝 三陰交
+  - 肺熱 加 魚際
+  - 咽喉腫痛 甚者 加 少商 點刺出血
+  - 喉痛咽乾者 加 液門
+  base: [照海, 太衝, 三陰交]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 咽喉腫痛 (纏喉風)
+    page: 冊 128
+    pair: S1S6-033
+    base_points_not_in_S7: [少商, 合谷, 足三里]
+    S7_points_not_in_S1: [三陰交]
+  S6:
+    item: 陰虛咽喉腫痛
+    page: 冊 162
+    pair: S1S6-033
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
+- id: S7-119
+  item: 신경성 식도마비(연하곤란증)
+  label: null
+  src_line: 1184
+  text:
+  - 先 完骨 瀉血 中脘
+  - 後 合谷 間使 足三里
+  - 咽嗌腫 實 - 少衝 關衝
+  - 虛 - 照海
+  base: [完骨, 中脘, 合谷, 間使, 足三里, 少衝, 關衝, 照海]
+  base_optional: []
+  lineage: S6
+  merged_from_S6: [少衝, 關衝, 照海]
+  note: S6 冊 165 (咽嗌腫 實·虛 가감 포함)
+  S1:
+    item: 嚥下困難 (神經性食道麻痺類)
+    page: 冊 131
+    pair: S1S6-035
+    base_points_not_in_S7: []
+    S7_points_not_in_S1: [合谷, 間使, 少衝, 關衝, 照海]
+  S6:
+    item: 嚥下困難(神經性食道麻痺)
+    page: 冊 165
+    pair: S1S6-035
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: [少衝, 關衝, 照海]
+- id: S7-120
+  item: 耳鳴 耳聾
+  label: (實證)
+  src_line: 1191
+  text:
+  - 中渚 足三里 臨泣 聽會 翳風
+  - 肝膽火者 加 太衝 丘墟
+  - 耳鳴不絶者 加 聽宮 合谷
+  - 外感風熱 加 外關
+  base: [中渚, 足三里, 足臨泣, 聽會, 翳風]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 131 ① 實證 + 가감
+  S1:
+    item: 耳鳴
+    page: 冊 99
+    pair: S1S6-025
+    base_points_not_in_S7: [後谿, 聽宮, 太谿, 關元]
+    S7_points_not_in_S1: [聽會]
+  S6:
+    item: 耳鳴
+    page: 冊 131
+    pair: S1S6-025
+    base_points_not_in_S7: [關元, 腎兪, 耳門]
+    S7_points_not_in_S6: []
+- id: S7-121
+  item: 耳鳴 耳聾
+  label: (虛證)
+  src_line: 1197
+  text:
+  - 足三里 中渚 關元 腎兪 翳風 耳門
+  - 腎虛 加 太谿
+  - 膽虛 加 聽會 三陰交
+  base: [足三里, 中渚, 關元, 腎兪, 翳風, 耳門]
+  base_optional: []
+  lineage: S6
+  note: S6 冊 131 ② 虛證 + 가감
+  S1:
+    item: 耳鳴
+    page: 冊 99
+    pair: S1S6-025
+    base_points_not_in_S7: [足臨泣, 後谿, 聽宮, 太谿]
+    S7_points_not_in_S1: [腎兪, 耳門]
+  S6:
+    item: 耳鳴
+    page: 冊 131
+    pair: S1S6-025
+    base_points_not_in_S7: [足臨泣, 聽會]
+    S7_points_not_in_S6: []
+- id: S7-122
+  item: 風寒失音
+  label: null
+  src_line: 1205
+  text:
+  - 列缺 合谷 神門 照海
+  - 痰嗽 加 豊隆, 冷嗽 加 三陰交, 喉痺 加 豊隆, 腎虛 去 照海 加 太谿
+  - 咽喉腫痛 加 少商點刺出血
+  base: [列缺, 合谷, 神門, 照海]
+  base_optional: []
+  lineage: S6
+  S1:
+    item: 雜病失音
+    page: 冊 262
+    pair: S1S6-083
+    base_points_not_in_S7: [湧泉, 間使, 豊隆, 三陰交, 通里, 太谿]
+    S7_points_not_in_S1: []
+  S6:
+    item: 風寒失音
+    page: 冊 36
+    pair: S1S6-083
+    base_points_not_in_S7: []
+    S7_points_not_in_S6: []
