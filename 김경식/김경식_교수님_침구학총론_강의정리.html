@@ -1,0 +1,2893 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>澔林 김경식 명예교수의 침구의학 총론 강의</title>
+<style>
+
+:root {
+  --bg: #faf8f3;
+  --surface: #ffffff;
+  --surface-alt: #f4f1e8;
+  --surface-tint: #eef5f1;
+  --border: #e2ddd0;
+  --border-strong: #c9c1ae;
+  --text: #1f2421;
+  --text-muted: #57605a;
+  --primary: #1b4d3e;
+  --primary-light: #e7f2ee;
+  --primary-mid: #2c6e58;
+  --accent: #9a3412;
+  --accent-bg: #fef3eb;
+  --accent-border: #f2c6a5;
+  --info: #1d4ed8;
+  --info-bg: #eff6ff;
+  --info-border: #bfdbfe;
+  --gold: #854d0e;
+  --gold-bg: #fefce8;
+  --gold-border: #fde047;
+  --shadow: 0 2px 10px rgba(27, 45, 38, 0.06);
+  --radius: 10px;
+  --font-size: 16px;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1419;
+  --surface: #171e26;
+  --surface-alt: #1e2732;
+  --surface-tint: #152620;
+  --border: #2a3542;
+  --border-strong: #3d4d5e;
+  --text: #e6ecf1;
+  --text-muted: #9aa7b5;
+  --primary: #4db896;
+  --primary-light: #162c25;
+  --primary-mid: #3a9d7d;
+  --accent: #fb923c;
+  --accent-bg: #2a1c12;
+  --accent-border: #6c3a1a;
+  --info: #60a5fa;
+  --info-bg: #152236;
+  --info-border: #26426e;
+  --gold: #facc15;
+  --gold-bg: #252110;
+  --gold-border: #5c4e12;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: var(--font-size); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.78;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Header */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 10px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.menu-btn {
+  display: none;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 7px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+.brand-title {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--primary);
+  letter-spacing: -0.02em;
+}
+.brand-sub {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  background: var(--surface-alt);
+  padding: 2px 8px;
+  border-radius: 99px;
+  border: 1px solid var(--border);
+}
+.topbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 4px 10px;
+  gap: 6px;
+}
+.search-wrap input {
+  border: none;
+  background: transparent;
+  color: var(--text);
+  outline: none;
+  font-size: 0.88rem;
+  width: 210px;
+}
+.search-count {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  min-width: 44px;
+  text-align: right;
+}
+.search-nav-btn, .ctrl-btn {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 7px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: background 0.15s, border-color 0.15s;
+}
+.search-nav-btn:hover, .ctrl-btn:hover {
+  background: var(--primary-light);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.search-nav-btn { padding: 2px 7px; }
+
+/* Layout */
+.layout {
+  display: grid;
+  grid-template-columns: 285px minmax(0, 1fr);
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: calc(100vh - 58px);
+}
+
+/* Sidebar TOC */
+.sidebar {
+  position: sticky;
+  top: 58px;
+  height: calc(100vh - 58px);
+  overflow-y: auto;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  padding: 18px 14px 40px;
+}
+.toc-part-title {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--primary);
+  text-transform: uppercase;
+  margin: 16px 0 6px 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+.toc-part-title:first-child { margin-top: 2px; }
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc-list a {
+  display: block;
+  padding: 5px 10px;
+  border-radius: 6px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.84rem;
+  line-height: 1.4;
+  transition: background 0.12s, color 0.12s;
+}
+.toc-list a:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+.toc-list a.active {
+  background: var(--primary-light);
+  color: var(--primary);
+  font-weight: 700;
+}
+.toc-sub {
+  padding-left: 14px;
+  margin: 2px 0 4px;
+}
+.toc-sub a { font-size: 0.79rem; padding: 3px 10px; }
+
+/* Main Content */
+.main {
+  padding: 28px 36px 80px;
+  max-width: 1020px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Hero Banner */
+.hero {
+  background: linear-gradient(135deg, #163d31 0%, #1f5c4a 60%, #27536b 100%);
+  color: #f8fafc;
+  border-radius: 14px;
+  padding: 32px 34px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+}
+.hero-kicker {
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  opacity: 0.85;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 1.9rem;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+.hero p {
+  margin: 0;
+  font-size: 0.95rem;
+  opacity: 0.92;
+  max-width: 760px;
+}
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin: 14px 0 12px;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 9px;
+  font-size: 0.9rem;
+}
+.hero-meta-item strong {
+  opacity: 0.82;
+  font-weight: 600;
+  margin-right: 6px;
+}
+.hero-badge {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+  padding: 3px 11px;
+  border-radius: 99px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* Filter Bar */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  align-items: center;
+}
+.filter-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-right: 4px;
+}
+.filter-chip {
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  border-radius: 99px;
+  padding: 4px 13px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.filter-chip.active, .filter-chip:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+/* Part Banner */
+.part-banner {
+  margin: 42px 0 20px;
+  padding: 14px 20px;
+  border-left: 5px solid var(--primary);
+  background: var(--primary-light);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+.part-banner .part-kicker {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--primary);
+  letter-spacing: 0.06em;
+}
+.part-banner h2 {
+  margin: 2px 0 0;
+  font-size: 1.42rem;
+  color: var(--text);
+  border: none;
+  padding: 0;
+}
+
+/* Chapter & Section Cards */
+.chapter {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 26px 28px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 76px;
+}
+.chapter > h2 {
+  margin: 0 0 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--primary);
+  font-size: 1.32rem;
+  color: var(--primary);
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.chapter > h2 .ch-tag {
+  font-size: 0.76rem;
+  font-weight: 700;
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 2px 9px;
+  border-radius: 99px;
+}
+.chapter h3 {
+  margin: 22px 0 10px;
+  font-size: 1.1rem;
+  color: var(--text);
+  padding-left: 10px;
+  border-left: 3.5px solid var(--primary-mid);
+  scroll-margin-top: 76px;
+}
+.chapter h4 {
+  margin: 16px 0 8px;
+  font-size: 0.99rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+.chapter p { margin: 8px 0; }
+.chapter ul, .chapter ol {
+  margin: 6px 0 10px;
+  padding-left: 22px;
+}
+.chapter li { margin: 4px 0; }
+
+/* Semantic Boxes */
+.case-card {
+  background: var(--info-bg);
+  border: 1px solid var(--info-border);
+  border-left: 4px solid var(--info);
+  border-radius: 8px;
+  padding: 13px 16px;
+  margin: 12px 0;
+}
+.case-card .box-title {
+  font-weight: 800;
+  color: var(--info);
+  font-size: 0.92rem;
+  margin-bottom: 6px;
+}
+
+.warn-box {
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 13px 16px;
+  margin: 12px 0;
+}
+.warn-box .box-title {
+  font-weight: 800;
+  color: var(--accent);
+  font-size: 0.92rem;
+  margin-bottom: 6px;
+}
+
+.key-box {
+  background: var(--surface-tint);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  padding: 13px 16px;
+  margin: 12px 0;
+}
+.key-box .box-title {
+  font-weight: 800;
+  color: var(--primary);
+  font-size: 0.92rem;
+  margin-bottom: 6px;
+}
+
+.classic-quote {
+  font-family: "Noto Serif KR", "Batang", "HCR Batang", Georgia, serif;
+  background: var(--surface-alt);
+  border-left: 4px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+  padding: 11px 16px;
+  margin: 10px 0;
+  font-size: 0.96rem;
+}
+.classic-quote .src {
+  display: inline-block;
+  font-family: "Pretendard", "Malgun Gothic", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-left: 6px;
+}
+
+.poem-block {
+  font-family: "Noto Serif KR", "Batang", serif;
+  background: var(--gold-bg);
+  border: 1px solid var(--gold-border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 10px 0;
+  line-height: 1.85;
+}
+.poem-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: baseline;
+}
+.poem-hanja {
+  font-weight: 700;
+  color: var(--gold);
+  min-width: 155px;
+}
+
+/* Footnotes */
+.fn-ref {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--primary);
+  background: var(--primary-light);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0 4px;
+  margin: 0 2px;
+  vertical-align: super;
+  line-height: 1.3;
+  cursor: help;
+}
+.fn-note {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  background: var(--surface-alt);
+  border-left: 3px solid var(--border-strong);
+  padding: 6px 12px;
+  margin: 6px 0 10px 10px;
+  border-radius: 0 6px 6px 0;
+}
+.fn-note strong { color: var(--primary); }
+
+/* Hierarchy / Branch Tree */
+.tree-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 8px 0;
+}
+.tree-row {
+  display: flex;
+  gap: 10px;
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--border);
+  align-items: baseline;
+}
+.tree-row:last-child { border-bottom: none; }
+.tree-key {
+  font-weight: 700;
+  color: var(--primary);
+  min-width: 150px;
+  flex-shrink: 0;
+}
+
+/* Tables */
+.table-wrap {
+  overflow-x: auto;
+  margin: 14px 0;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.89rem;
+  background: var(--surface);
+}
+caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: var(--primary);
+  padding: 8px 12px;
+  background: var(--surface-alt);
+  border-bottom: 1px solid var(--border);
+}
+th, td {
+  padding: 8px 11px;
+  border: 1px solid var(--border);
+  vertical-align: middle;
+  line-height: 1.55;
+}
+th {
+  background: var(--primary-light);
+  color: var(--text);
+  font-weight: 700;
+  text-align: center;
+}
+tbody tr:nth-child(even) td { background: rgba(0, 0, 0, 0.018); }
+[data-theme="dark"] tbody tr:nth-child(even) td { background: rgba(255, 255, 255, 0.025); }
+.tc { text-align: center; }
+.vert-table td {
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.35;
+  padding: 6px 5px;
+  font-size: 0.84rem;
+}
+
+/* SVG Diagrams */
+.diagram-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 14px 0;
+  text-align: center;
+}
+.diagram-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+  text-align: left;
+}
+.diagram-box svg {
+  max-width: 100%;
+  height: auto;
+}
+.diagram-caption {
+  font-size: 0.81rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+/* Formula / Acupoint Pill */
+.rx {
+  display: inline-block;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-weight: 700;
+  padding: 0 6px;
+  border-radius: 5px;
+  font-size: 0.93em;
+}
+.pt {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* Search Highlight */
+mark.search-hit {
+  background: #fde047;
+  color: #111827;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+mark.search-hit.current {
+  background: #f97316;
+  color: #ffffff;
+  outline: 2px solid #ea580c;
+}
+
+/* Filter Hidden State */
+.filtered-hide { display: none !important; }
+
+/* Back to top */
+.to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 90;
+}
+.to-top.show { display: flex; }
+
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+  .menu-btn { display: inline-flex; }
+  .sidebar {
+    position: fixed;
+    left: -300px;
+    top: 56px;
+    width: 285px;
+    z-index: 95;
+    transition: left 0.22s ease;
+    box-shadow: 6px 0 24px rgba(0, 0, 0, 0.2);
+  }
+  .sidebar.open { left: 0; }
+  .main { padding: 18px 16px 64px; }
+  .chapter { padding: 18px 16px; }
+  .search-wrap input { width: 135px; }
+}
+
+@media print {
+  .topbar, .sidebar, .filter-bar, .to-top { display: none !important; }
+  .layout { display: block; }
+  .main { max-width: 100%; padding: 0; }
+  .chapter { box-shadow: none; break-inside: avoid-page; border-color: #bbb; }
+  .hero { background: #1b4d3e !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-left">
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="목차 열기">☰ 목차</button>
+    <span class="brand-title">澔林 김경식 명예교수의 침구의학 총론 강의</span>
+    <span class="brand-sub">총론 기초 · 제1~15장 · 보사수기법</span>
+    <a href="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/%EA%B9%80%EA%B2%BD%EC%8B%9D/%EA%B9%80%EA%B2%BD%EC%8B%9D_%EA%B5%90%EC%88%98%EB%8B%98_%EC%B9%A8%EA%B5%AC%ED%95%99%EC%B4%9D%EB%A1%A0_%EA%B0%95%EC%9D%98%EC%A0%95%EB%A6%AC.html/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;" title="Views 열람 횟수"><img src="https://hits.sh/jaehyokim-sketch.github.io/acupoint_anatomy/%EA%B9%80%EA%B2%BD%EC%8B%9D/%EA%B9%80%EA%B2%BD%EC%8B%9D_%EA%B5%90%EC%88%98%EB%8B%98_%EC%B9%A8%EA%B5%AC%ED%95%99%EC%B4%9D%EB%A1%A0_%EA%B0%95%EC%9D%98%EC%A0%95%EB%A6%AC.html.svg?style=flat-square&label=%EC%A1%B0%ED%9A%8C%EC%88%98&color=2563eb&labelColor=0f172a" alt="Views" style="height:20px;vertical-align:middle;border-radius:3px;" /></a>
+  </div>
+  <div class="topbar-controls">
+    <div class="search-wrap">
+      <input type="search" id="searchInput" placeholder="경혈·처방·병증 검색 (예: 後谿, 偏頭痛)" aria-label="본문 검색">
+      <span class="search-count" id="searchCount"></span>
+      <button class="search-nav-btn" id="searchPrev" type="button" title="이전 검색 결과">▲</button>
+      <button class="search-nav-btn" id="searchNext" type="button" title="다음 검색 결과">▼</button>
+    </div>
+    <button class="ctrl-btn" id="fontDec" type="button" title="글자 작게">A-</button>
+    <button class="ctrl-btn" id="fontInc" type="button" title="글자 크게">A+</button>
+    <button class="ctrl-btn" id="themeBtn" type="button">🌙 다크</button>
+    <button class="ctrl-btn" type="button" onclick="window.print()">🖨️ 인쇄</button>
+  </div>
+</header>
+
+<div class="layout">
+  
+<nav class="sidebar" id="sidebar" aria-label="강의 목차">
+  <div class="toc-part-title">서론 · 기초학설</div>
+  <ul class="toc-list">
+    <li><a href="#intro-therapy">漢方療法 및 기초 개관</a></li>
+    <li><a href="#intro-zangxiang">藏象學說 (相通論 · 八虛論)</a></li>
+    <li><a href="#intro-meridian">經絡學說 (接經 · 六合 · 經別 · 標本 · 五輸)</a></li>
+    <li><a href="#intro-five-elem">五行學說 및 施術者 준칙</a></li>
+  </ul>
+
+  <div class="toc-part-title">제1부 침구학 총론 (제1장~제12장)</div>
+  <ul class="toc-list">
+    <li><a href="#ch1">제1장 鍼灸의 意義</a></li>
+    <li><a href="#ch2">제2장 鍼灸의 作用</a></li>
+    <li><a href="#ch3">제3장 鍼灸의 起源과 發展 (九鍼)</a></li>
+    <li><a href="#ch4">제4장 鍼療法과 應用</a></li>
+    <li><a href="#ch5">제5장 灸療法과 應用</a></li>
+    <li><a href="#ch6">제6장 附缸療法과 應用</a></li>
+    <li><a href="#ch7">제7장 刺鍼副作用 및 處置</a></li>
+    <li><a href="#ch8">제8장 刺鍼禁忌</a></li>
+    <li><a href="#ch9">제9장 針刺戟의 氣至感應</a></li>
+    <li><a href="#ch10">제10장 鍼灸治療의 原則</a></li>
+    <li><a href="#ch11">제11장 鍼治療前의 準備</a></li>
+    <li><a href="#ch12">제12장 刺鍼의 方法 (1~8절)</a></li>
+  </ul>
+
+  <div class="toc-part-title">제2부 침자법 · 배혈원칙</div>
+  <ul class="toc-list">
+    <li><a href="#ch13">제13장 各種 針刺法 (九刺·十二刺·五刺)</a></li>
+    <li><a href="#ch15">제15장 治療穴位의 選定 (配穴原則)</a></li>
+  </ul>
+
+  <div class="toc-part-title">제3부 刺鍼의 補瀉手技法</div>
+  <ul class="toc-list">
+    <li><a href="#sugi-sec1">제1절 補瀉意義와 作用 (天·人·地)</a></li>
+    <li><a href="#sugi-sec2">제2절 基本 補瀉手技法 (9법)</a></li>
+    <li><a href="#sugi-sec3">제3절 綜合補瀉手技法</a>
+      <ul class="toc-list toc-sub">
+        <li><a href="#sugi-1">① 運氣法 (運氣瀉法)</a></li>
+        <li><a href="#sugi-2">② 提氣法 (瀉法)</a></li>
+        <li><a href="#sugi-3">③ 中氣法 &amp; 腹診 · ④ 留氣法</a></li>
+        <li><a href="#sugi-5">⑤ 子午搗臼法 (先補後瀉)</a></li>
+        <li><a href="#sugi-tongguan">通關四法 (⑥靑龍·⑦白虎·⑧蒼龜·⑨赤鳳)</a></li>
+        <li><a href="#sugi-23a">㉓ 通關交經法 (先補後瀉)</a></li>
+        <li><a href="#sugi-10">⑩⑪ 龍虎交戰法 (1·2법)</a></li>
+        <li><a href="#sugi-12">⑫ 龍虎交騰法 (補瀉兼用)</a></li>
+        <li><a href="#sugi-13">⑬ 燒山火法 (補法)</a></li>
+        <li><a href="#sugi-14">⑭ 透天凉法 (瀉法)</a></li>
+        <li><a href="#sugi-19">⑲ 龍虎升降法 (先補後瀉)</a></li>
+        <li><a href="#sugi-23b">㉓ 迎隨補瀉鍼法 類型 3種</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="toc-part-title">부록</div>
+  <ul class="toc-list">
+    <li><a href="#appendix-advice">김경식 교수님의 당부말씀 &amp; 핵심 요약</a></li>
+  </ul>
+</nav>
+
+
+  <main class="main" id="mainContent">
+    <section class="hero">
+      <div class="hero-kicker">원광대학교 한의과대학</div>
+      <h1>澔林 김경식 명예교수의 침구의학 총론 강의</h1>
+      <div class="hero-meta">
+        <div class="hero-meta-item"><strong>강의 녹취 시점</strong>1998년</div>
+        <div class="hero-meta-item"><strong>강의 장소</strong>원광대학교 한의과대학</div>
+      </div>
+      <p>漢方療法·藏象·經絡·五行 기초학설부터 鍼灸總論(제1장~제12장), 各種 針刺法(제13장), 治療穴位 選定(제15장), 刺鍼의 補瀉手技法(기본 9법 및 종합 16법)과 임상 당부말씀까지 통합 정리한 학술 강의자료입니다.</p>
+      <div class="hero-badges">
+        <span class="hero-badge">총론 1·2 통합본</span>
+        <span class="hero-badge">확장한자 100% 원문 복원</span>
+        <span class="hero-badge">핵심 도표 · 인라인 도해 7종</span>
+        <span class="hero-badge">원문 각주 27항 완비</span>
+      </div>
+    </section>
+
+    <div class="filter-bar" role="toolbar" aria-label="보기 필터">
+      <span class="filter-label">보기 필터:</span>
+      <button class="filter-chip active" type="button" data-filter="all">전체 보기</button>
+      <button class="filter-chip" type="button" data-filter="sugi">보사수기법 집중</button>
+      <button class="filter-chip" type="button" data-filter="cases">임상례 · 처방 포함 장</button>
+      <button class="filter-chip" type="button" data-filter="tables">도표 · 도해 포함 장</button>
+    </div>
+
+    
+<div class="part-banner" id="part-0">
+  <div class="part-kicker">FOUNDATIONS</div>
+  <h2>서론 · 침구학 기초학설 (漢方療法 · 藏象 · 經絡 · 五行)</h2>
+</div>
+
+<!-- 1. 漢方療法 -->
+<section class="chapter" id="intro-therapy">
+  <h2>漢方療法</h2>
+  <div class="tree-box">
+    <div class="tree-row"><span class="tree-key">1. 內治法 (藥物療法)</span><span>약물처방 (약물 이용) — <strong>原理는 同一</strong></span></div>
+    <div class="tree-row"><span class="tree-key">2. 外治法 (鍼灸療法)</span><span>침구처방 (경락 이용) — <strong>原理는 同一</strong></span></div>
+    <div class="tree-row"><span class="tree-key">3. 導引按蹻法</span><span>기공·물리치료 등 — 주로 經絡을 이용</span></div>
+  </div>
+
+  <div class="case-card">
+    <div class="box-title">임상 적용 예 — 놀래서 가슴이 두근두근할 때 (怔忡)</div>
+    <ul>
+      <li><strong>약물요법:</strong> <span class="rx">加味溫膽湯</span> (장부상통론에 의해 구성된 처방)</li>
+      <li><strong>침구요법:</strong> 담을 위주로 함. <span class="pt">陽陵泉</span> (담경 — 腑病은 合穴로 치료), <span class="pt">神門</span> (심경)</li>
+    </ul>
+  </div>
+
+  <p><strong>침구학(針灸學)을 하기 위해 꼭 알아야 할 핵심 기초:</strong> 藏象學說 · 經絡學說 · 五行學說</p>
+</section>
+
+<!-- 2. 藏象學說 -->
+<section class="chapter" id="intro-zangxiang">
+  <h2>藏象學說</h2>
+  <p>먼저 臟象論을 이해하기 위해서는 다음 8가지를 알아야 한다.</p>
+  <ol>
+    <li><strong>장부의 정의와 기능</strong></li>
+    <li><strong>장부와 장부 간의 관계</strong>
+      <div class="case-card">
+        <div class="box-title">장부 상관관계 임상 예</div>
+        <ul>
+          <li><strong>血:</strong> 心 · 肝 · 脾가 관여</li>
+          <li><strong>浮腫:</strong> 肺 · 脾 · 腎이 관여
+            <ul>
+              <li><span class="rx">加減胃苓湯</span> — 脾 · 腎에 有病</li>
+              <li><span class="rx">加苓五皮散</span> — 肺 · 腎에 有病</li>
+              <li><span class="rx">五苓散</span> — 腎에 有病</li>
+              <li><span class="rx">補中治濕湯</span> — 脾에 有病</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </li>
+    <li><strong>장부의 기능분류</strong></li>
+    <li><strong>장부의 상합(표리)</strong></li>
+    <li><strong>장부의 상통(相通)</strong> — 五臟의 불안한 것을 腑가 폐색되기 때문에
+      <div class="table-wrap">
+        <table>
+          <caption>臟腑相通論 치법 정리</caption>
+          <thead>
+            <tr><th>相通 臟腑</th><th>臟病 치법</th><th>腑病 치법</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="tc"><strong>心 — 膽</strong></td><td>心病 → 溫膽爲主</td><td>膽病 → 補心爲主</td></tr>
+            <tr><td class="tc"><strong>肝 — 大腸</strong></td><td>肝病 → 大腸疏通을 爲主</td><td>大腸病 → 平肝爲主</td></tr>
+            <tr><td class="tc"><strong>脾 — 小腸</strong></td><td>脾病 → 小腸火를 瀉</td><td>小腸病 → 潤脾土</td></tr>
+            <tr><td class="tc"><strong>肺 — 膀胱</strong></td><td>肺病 → 淸利爲主</td><td>膀胱病 → 潤肺爲主</td></tr>
+            <tr><td class="tc"><strong>腎 — 三焦</strong></td><td>腎病 → 三焦調理를 爲主</td><td>三焦病 → 補腎爲主</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="case-card">
+        <div class="box-title">臟腑相通 임상 예</div>
+        <ul>
+          <li><span class="pt">合谷</span>이 肝病을 치료한다.</li>
+          <li>대장암은 거의 간으로 전이되고, 간암도 대장으로 전이된다.</li>
+          <li>소장병을 고치려면 <strong>潤脾</strong>를 먼저 한다. 가령 십이지장궤양일 때 潤脾시키고 보조적으로 소장화를 써주면 되지, 염증성으로만 치료해서는 안 된다. 그래서 먼저 脾經을 다스린다.</li>
+        </ul>
+      </div>
+    </li>
+    <li><strong>장부의 상호상생관계</strong> — 『소문·음양응상대론』 참조</li>
+    <li><strong>장부의 상호제약관계</strong> — 『소문·오장생성론』 참조</li>
+    <li><strong>八虛論 (內臟과 四肢와의 관계)</strong>
+      <ul>
+        <li>① 心肺의 사기는 <strong>兩肘</strong>에 留(入)</li>
+        <li>② 肝의 사기는 <strong>兩脇</strong>에 留</li>
+        <li>③ 脾의 사기는 <strong>兩股(髀)</strong>에 留</li>
+        <li>④ 腎의 사기는 <strong>兩膕</strong>에 留</li>
+      </ul>
+      <div class="case-card">
+        <div class="box-title">八虛論 임상 응용 예 (임상에서 ①·④를 가장 많이 사용)</div>
+        <ul>
+          <li>디스크 환자가 <strong>膕部</strong>에 통증 → 신허보다는 <strong>腎邪氣</strong>에 의한 것.</li>
+          <li>膕部 통증 부위별 취혈:
+            <ul>
+              <li><span class="pt">委中</span> 부위 통증 → 刺 <span class="pt">腎兪</span> / 반대로 腎兪 통증 → 刺 <span class="pt">委中</span></li>
+              <li><span class="pt">委陽</span> 부위 통증 → 刺 <span class="pt">三焦兪</span> / 반대로 三焦兪 통증 → 刺 <span class="pt">委陽</span></li>
+            </ul>
+            이처럼 같은 디스크라도 어느 부위가 아프냐에 따라 자침 부위가 달라진다.
+          </li>
+          <li>모든 肺邪氣에 의한 병(피부병도 포함)은 <strong>兩肘</strong>에 통증이 있으므로 <span class="pt">曲池</span>를 자침한다. <em>[靈樞·邪客篇]</em></li>
+          <li><strong>Tennis elbow</strong>는 肺兪 부근에 반응점이 나타난다. 간혹 心兪 부근에서도 압통점이 나타난다.<br>
+            ⇒ 방광경 제2선의 취혈 자세를 취하고 압통점을 찾아 <strong>경결점이 있으면 사혈</strong>하고, 경결점이 없고 단순히 압통점만 있으면 거기에 자침하고 보조적으로 접경론에 의해서 하나 더 자침한다. (대단히 많이 사용)</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
+
+  <div class="key-box">
+    <div class="box-title">필히 구분 — 장부 명칭 유무에 따른 경락 응용</div>
+    <div class="tree-box">
+      <div class="tree-row"><span class="tree-key">手太陰肺經</span><span><strong>장부의 반응노선</strong> — <strong>治神</strong>(장부가 간직하는 神)을 목적. 장부의 평형을 목적.</span></div>
+      <div class="tree-row"><span class="tree-key">手太陰經</span><span><strong>우리 몸의 기혈운행노선</strong> — <strong>調氣</strong>를 목적. 경락소통을 목적 (氣鬱).</span></div>
+    </div>
+    <p>장부 명칭이 들어 있는 경락과 장부 명칭이 없는 경락을 달리 임상에 응용하여야 한다.</p>
+  </div>
+</section>
+
+<!-- 3. 經絡學說 -->
+<section class="chapter" id="intro-meridian">
+  <h2>經絡學說</h2>
+  <p>경락학설을 이해하기 위해서는 먼저 다음 6가지를 알아야 한다.</p>
+
+  <h3>1. 경락의 유주</h3>
+  <ul>
+    <li>체표로 흐르는 본경 외에 체내에서 흐르는 <strong>裡經</strong>까지 이해하여야 한다. 즉 본경과 支別을 이해하여야 한다.</li>
+    <li>동통질환 시 소속 경락을 알기 위해 유주를 꼭 알아야 한다.</li>
+  </ul>
+  <div class="case-card">
+    <div class="box-title">임상 예 — 음식상에 內關을 자침하는 이유</div>
+    <p>심포경이 <strong>膻中</strong>을 거쳐서 關元까지 정중선으로 통과하기 때문이고, 심포경을 놓는 큰 이유는 <strong>肝膽眞火(相火)</strong>를 끄기 때문이다.</p>
+  </div>
+
+  <h3>2. 患部와 臟腑·經絡과의 관계</h3>
+  <div class="case-card">
+    <div class="box-title">예1) 鼻病 (축농증)</div>
+    <ul>
+      <li><strong>병인:</strong> 膽熱移熱於腦 등 여러 가지</li>
+      <li><strong>장부적 관점:</strong>
+        <ul>
+          <li>鼻를 肺가 주관</li>
+          <li>鼻根에서 위경이 교차하고 중앙토에 속한다 (內經에 說 “鼻는 脾也”)</li>
+          <li>방광이 폐와 상통</li>
+        </ul>
+      </li>
+      <li><strong>치료 방법:</strong>
+        <ul>
+          <li><span class="rx">보중익기탕</span> — 중앙토가 약할 경우</li>
+          <li><span class="rx">육미지황탕</span> 가미 — 상통론에 의거해서(폐와 방광)</li>
+          <li>단순히 담열을 瀉해 줌</li>
+        </ul>
+      </li>
+      <li><strong>경락적 관점:</strong> 鼻根에서 족양명경이 교차하고 迎香穴 부위에 수양명경(<span class="pt">합곡</span>), 정중선으로 독맥(<span class="pt">상성</span>) → 가장 기본적인 穴.</li>
+    </ul>
+  </div>
+  <div class="case-card">
+    <div class="box-title">예2) 中風에서 先刺 膀胱經하는 이유</div>
+    <p>⇒ <strong>膀胱經만이 유일하게 入腦</strong>한다.</p>
+  </div>
+
+  <h3>3. 十二經脈流走銜接 (傳注)</h3>
+
+  <h4>① 表裏相傳 (表裏接經)</h4>
+  <ul>
+    <li>陰·陽經의 接合으로 이뤄짐.</li>
+    <li>陽經 — 主表·六腑 / 陰經 — 主裡·五臟</li>
+    <li>腑와 臟의 반응노선이 서로 連絡되는 것을 말한다.</li>
+    <li>⇒ <strong>表裏臟腑에서 臟과 腑의 平衡을 목적</strong>으로 한다. (原絡補瀉가 대표적이다.)</li>
+    <li>예) 肺經에 有病 → 先 大腸經, 後 肺經 / 大腸經에 有病 → 先 肺經, 後 大腸經</li>
+  </ul>
+
+  <div class="table-wrap">
+    <table class="vert-table">
+      <caption>表裏接經 도표</caption>
+      <thead>
+        <tr>
+          <th colspan="2">手食指端</th>
+          <th colspan="2">足大趾內側端</th>
+          <th colspan="2">手小指端</th>
+          <th colspan="2">足小指端</th>
+          <th colspan="2">手四指端</th>
+          <th colspan="2">足大趾外側端</th>
+          <th>表裏接經</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>手<br>太<br>陰<br>肺<br>經</td>
+          <td>手<br>陽<br>明<br>大<br>腸<br>經</td>
+          <td>足<br>陽<br>明<br>胃<br>經</td>
+          <td>足<br>太<br>陰<br>脾<br>經</td>
+          <td>手<br>少<br>陰<br>心<br>經</td>
+          <td>手<br>太<br>陽<br>小<br>腸<br>經</td>
+          <td>足<br>太<br>陽<br>膀<br>胱<br>經</td>
+          <td>足<br>少<br>陰<br>腎<br>經</td>
+          <td>手<br>厥<br>陰<br>心<br>包<br>經</td>
+          <td>手<br>少<br>陽<br>三<br>焦<br>經</td>
+          <td>足<br>少<br>陽<br>膽<br>經</td>
+          <td>足<br>厥<br>陰<br>肝<br>經</td>
+          <td>手<br>太<br>陰<br>肺<br>經</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td colspan="2">鼻傍</td>
+          <td colspan="2">心中</td>
+          <td colspan="2">內眼角</td>
+          <td colspan="2">胸中</td>
+          <td colspan="2">外眼角</td>
+          <td colspan="2">肺內</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4>② 上下相傳 (接經) — 對稱으로 이뤄짐</h4>
+  <ul>
+    <li>手經과 足經이 서로 對稱으로 相傳하는 것이다.
+      <ul>
+        <li><strong>陰經</strong>은 胸部에서 대칭으로 상접하고 있다.</li>
+        <li><strong>陽經</strong>은 頭面에서 대칭으로 상접하고 있다.</li>
+      </ul>
+    </li>
+    <li>⇒ <strong>氣血循環障碍로 일어나는 모든 疼痛의 치료를 목적</strong>으로 한다.</li>
+  </ul>
+  <div class="case-card">
+    <div class="box-title">上下接經 임상 예</div>
+    <ul>
+      <li><strong>腰痛捻挫:</strong> 무거운 것을 들다가 방광경근을 상한 것 (독맥염좌 제외). 족태양경상이므로 수태양경에 자침.
+        <br>先 <span class="pt">後谿</span>(수혈이 모든 통증을 주관) 或 <span class="pt">養老</span>(급성일 때) → 주혈 / 後 방광경상의 <span class="pt">攢竹</span> → 보조혈</li>
+      <li><strong>발목捻挫 (膽經):</strong> <span class="pt">丘虛穴</span> 부위에 多發 → 先 수소양경상의 <span class="pt">翳風</span></li>
+    </ul>
+  </div>
+
+  <div class="table-wrap">
+    <table class="vert-table">
+      <caption>上下接經 도표</caption>
+      <thead>
+        <tr>
+          <th colspan="2">手食指端</th>
+          <th colspan="2">足大趾內側端</th>
+          <th colspan="2">手小指端</th>
+          <th colspan="2">足小指端</th>
+          <th colspan="2">手四指端</th>
+          <th colspan="2">足大趾外側端</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>手<br>太<br>陰<br>經</td>
+          <td>手<br>陽<br>明<br>經</td>
+          <td>足<br>陽<br>明<br>經</td>
+          <td>足<br>太<br>陰<br>經</td>
+          <td>手<br>少<br>陰<br>經</td>
+          <td>手<br>太<br>陽<br>經</td>
+          <td>足<br>太<br>陽<br>經</td>
+          <td>足<br>少<br>陰<br>經</td>
+          <td>手<br>厥<br>陰<br>經</td>
+          <td>手<br>少<br>陽<br>經</td>
+          <td>足<br>少<br>陽<br>經</td>
+          <td>足<br>厥<br>陰<br>經</td>
+          <td>手<br>太<br>陰<br>經</td>
+        </tr>
+        <tr>
+          <th>上下接經</th>
+          <td colspan="2">鼻傍</td>
+          <td colspan="2">心中</td>
+          <td colspan="2">內眼角</td>
+          <td colspan="2">胸中</td>
+          <td colspan="2">外眼角</td>
+          <td colspan="2">肺內</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4>③ 上下相合 (通經 · 12經六合)</h4>
+  <ul>
+    <li>手足陰經과 手足陽經이 서로 대칭으로 결합하는 것이다.</li>
+    <li>陽經은 接經과 동일하다. 그래서 陽經은 治療가 쉽다.</li>
+    <li>⇒ <strong>외사가 내부로 침범해서 일어나는 모든 질병의 치료를 목적</strong>으로 한다 (장부까지 침범해서 영향을 미칠 때 사용).</li>
+  </ul>
+  <div class="case-card">
+    <div class="box-title">六合(通經) 임상 예</div>
+    <ul>
+      <li><strong>체해서 동통이 올 때:</strong> 刺 <span class="pt">合谷</span>(手陽明) · <span class="pt">足三里</span>(足陽明) → 通胃腑</li>
+      <li><strong>태음한사로 인한 복통</strong>(밥을 먹고 찬 데에 누워서 생기는 동통): 刺 <span class="pt">公孫</span>·<span class="pt">內關</span> 或 <span class="pt">公孫</span>(足太陰)·<span class="pt">魚際</span>(手太陰)</li>
+    </ul>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <caption>六合 (通經) 표</caption>
+      <thead><tr><th>手經</th><th>銜接部位</th><th>足經</th></tr></thead>
+      <tbody>
+        <tr><td class="tc">手太陰</td><td class="tc"><strong>中府</strong></td><td class="tc">足太陰</td></tr>
+        <tr><td class="tc">手少陰</td><td class="tc"><strong>心中</strong></td><td class="tc">足少陰</td></tr>
+        <tr><td class="tc">手厥陰</td><td class="tc"><strong>天池</strong></td><td class="tc">足厥陰</td></tr>
+        <tr><td class="tc">手太陽</td><td class="tc"><strong>睛明</strong></td><td class="tc">足太陽</td></tr>
+        <tr><td class="tc">手少陽</td><td class="tc"><strong>瞳子髎</strong></td><td class="tc">足少陽</td></tr>
+        <tr><td class="tc">手陽明</td><td class="tc"><strong>迎香</strong></td><td class="tc">足陽明</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>4. 12經別</h3>
+  <div class="table-wrap">
+    <table>
+      <caption>十二經別 일람표</caption>
+      <thead><tr><th>구분</th><th>經名</th><th>別入部</th><th>別行部</th><th>出合部</th><th>合流部</th></tr></thead>
+      <tbody>
+        <tr><td class="tc"><strong>一合</strong></td><td>足太陽<br>足少陰</td><td>膝窩 肛門<br>膝窩</td><td>膀胱 腎 心<br>帶脈 舌本</td><td>項</td><td class="tc">足太陽</td></tr>
+        <tr><td class="tc"><strong>二合</strong></td><td>足少陽<br>足厥陰</td><td>陰毛際 季脇<br>陰毛際</td><td>膽 肝 心<br>經別과 幷行</td><td>頤 外眼角</td><td class="tc">足少陽</td></tr>
+        <tr><td class="tc"><strong>三合</strong></td><td>足陽明<br>足太陰</td><td>髀 腹裡<br>髀</td><td>脾 胃 心<br>陽明經別과 俱行 貫舌本</td><td>口 目系</td><td class="tc">足陽明</td></tr>
+        <tr><td class="tc"><strong>四合</strong></td><td>手太陽<br>手少陰</td><td>肩解 腋窩<br>腋窩의 兩筋間</td><td>小腸 心<br>心</td><td>顔面 內眼角</td><td class="tc">手太陽</td></tr>
+        <tr><td class="tc"><strong>五合</strong></td><td>手少陽<br>手厥陰</td><td>頭頂 缺盆<br>淵腋下三寸</td><td>三焦 胸中<br>胸中 三焦</td><td>耳後 完骨下</td><td class="tc">手少陽</td></tr>
+        <tr><td class="tc"><strong>六合</strong></td><td>手陽明<br>手太陰</td><td>肩髃 柱骨<br>淵腋 手少陰之前</td><td>大腸 肺<br>肺 大腸</td><td>缺盆 喉嚨</td><td class="tc">手陽明</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>12경맥의 <strong>表裏同屬關係</strong>를 강화한다.</li>
+    <li><strong>頭面部</strong> 경맥의 중요성을 높인다.</li>
+    <li>12경맥의 분포와 聯繫部位를 稠密케 한다.</li>
+  </ul>
+
+  <h3>5. 12經脈標本 (捻挫治療) — 上下接經을 따른다</h3>
+  <div class="table-wrap">
+    <table>
+      <caption>十二經脈 標本腧穴 표</caption>
+      <thead>
+        <tr><th>經名</th><th>本部腧穴 (四肢)</th><th>標部腧穴 (軀幹)</th><th>經名</th><th>本部腧穴 (四肢)</th><th>標部腧穴 (軀幹)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>足太陽<br>手太陽</td>
+          <td>跗陽(申脈·承山)<br>養老(後谿)</td>
+          <td>睛明(攢竹)<br>攢竹</td>
+          <td>足太陰<br>手少陰</td>
+          <td>三陰交<br>神門</td>
+          <td>脾兪, 廉泉<br>心兪</td>
+        </tr>
+        <tr>
+          <td>足少陽<br>手少陽</td>
+          <td>俠谿, 竅陰(陽陵泉)<br>中渚(支溝)</td>
+          <td>聽會 &gt; 廉泉<br>翳風 &gt; 絲竹空</td>
+          <td>足少陰<br>手厥陰</td>
+          <td>照海, 然谷<br>內關 &lt; 大陵</td>
+          <td>腎兪<br>天池</td>
+        </tr>
+        <tr>
+          <td>足陽明<br>手陽明</td>
+          <td>厲兌 &lt; 內庭<br>曲池 &gt; 臂臑</td>
+          <td>地倉, 人迎<br>迎香(地倉), 承漿</td>
+          <td>手太陰<br>足厥陰</td>
+          <td>太淵<br>中封(太衝)</td>
+          <td>中府<br>肝兪</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="key-box">
+    <div class="box-title">標本 捻挫 치료 대원칙</div>
+    <ul>
+      <li><strong>軀幹捻挫</strong> → 先取 接經의 四肢穴, 後取 循經의 軀幹穴</li>
+      <li><strong>四肢捻挫</strong> → 先取 接經의 軀幹穴, 後取 循經의 四肢穴</li>
+    </ul>
+  </div>
+
+  <div class="case-card">
+    <div class="box-title">捻挫 臨床例 (①~⑦)</div>
+    <ol>
+      <li><strong>腰部捻挫:</strong>
+        <ul>
+          <li>督脈經筋 — <span class="pt">後谿</span>(通于督脈), <span class="pt">承漿</span> 或 <span class="pt">人中</span></li>
+          <li>足太陽經筋 — 先取 <span class="pt">養老</span>(手太陽), 後取 <span class="pt">攢竹</span>(足太陽)</li>
+        </ul>
+      </li>
+      <li><strong>脇部捻挫 (주로 足少陽經):</strong> 先取 手少陽經(<span class="pt">支溝</span> &gt; <span class="pt">中渚</span>), 後取 足少陽經(<span class="pt">陽陵泉</span> &gt; <span class="pt">俠谿</span>)</li>
+      <li><strong>項部捻挫:</strong> 督脈經과 같이 相合, 주로 足太陽經이 지배. <span class="pt">後谿</span>(通于督脈), <span class="pt">中渚</span>(手少陽經), <span class="pt">申脈</span> &gt; <span class="pt">跗陽</span>(足太陽經)</li>
+      <li><strong>足踝關節捻挫:</strong>
+        <ul>
+          <li>足少陽經筋 — 先取 <span class="pt">翳風</span>(手少陽經), 後取 <span class="pt">俠谿</span>(足少陽經)</li>
+          <li>발뒤꿈치는 足少陰腎經보다는 <strong>足太陰脾經</strong>으로 치료하는 것이 더 효과가 좋다.</li>
+          <li>陰經은 四肢取穴만 해도 된다. 가령 足太陰脾經上으로 염좌했을 때 先取 <span class="pt">神門</span>, 後取 <span class="pt">三陰交</span></li>
+        </ul>
+      </li>
+      <li><strong>尾骨捻挫:</strong> 항문에 손가락을 집어넣고 위로 올리면서 내뺀다.</li>
+      <li><strong>가슴뼈 염좌:</strong> 카이로프랙틱을 이용한다.</li>
+      <li><strong>上肢의 捻挫:</strong> 반드시 患側 足太陽經 背部兪穴 — <span class="pt">心兪</span>·<span class="pt">肺兪</span> 높이의 硬結點을 확인하고 압통점이 있으면 <strong>先 瀉血, 後 刺鍼</strong>한다.</li>
+    </ol>
+  </div>
+
+  <h3>6. 五輸穴과 原絡郄募穴</h3>
+  <div class="table-wrap">
+    <table>
+      <caption>五輸穴 · 原絡郄募兪穴 주치 및 특성</caption>
+      <thead>
+        <tr><th>井</th><th>滎</th><th>兪</th><th>經</th><th>合</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>① 心下滿, 神志病, 心下煩悶, 肝木病<br>② 病在臟者: 장부의 울체에 의한 질환 즉 장부 자체의 기능실조</td>
+          <td>① 身熱, 心大熱, 發熱, 心火病<br>② 病變于色者: 발병 초기와 원발성 통증(신열통)에 주로 이용. 열병으로 인해 색이 변하는 질환 또는 그 질환의 발병 초기</td>
+          <td>① 體重節痛(진발성 신경통), 風濕痺痛, 脾土病<br>② 病時間時甚者</td>
+          <td>① 喘咳寒熱, 咽喉部病證, 肺金病<br>② 病變于音者: 장부가 아닌 어떤 기관의 병변 (침구경위 참조)</td>
+          <td>① 逆氣而洩, 腸胃六腑病證<br>② 經滿而血者, 病在胃及飮食不節得病者</td>
+        </tr>
+        <tr><th>原</th><th>絡</th><th>郄</th><th>腹募</th><th>背兪</th></tr>
+        <tr>
+          <td>① 장부 자체의 기 이상으로 오는 질환으로써 본장부의 허실병증을 치료.<br>② 장과 부의 原穴을 동시에 사용 또는 부의 合穴과 짝을 이뤄 자침.</td>
+          <td>경락의 표리관계에 의해서 장부상합 즉 음장과 양장의 유관병증을 치료.</td>
+          <td>동통을 수반한 급성질환 (기혈의 순환이 순간적으로 제대로 되지 않는 질환, 즉 기혈의 경기운행이 곡절되어 제대로 흐르지 않는 급성질환)</td>
+          <td>육장육부의 음양편성을 調整하는 작용</td>
+          <td>장부에 대하여 영향이 비교적 크고 장부기능의 조정에 대하여 관여하며 장부와 더불어 유관한 周身과 五官의 질환을 치료함.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 4. 五行學說 & 施術者 준칙 -->
+<section class="chapter" id="intro-five-elem">
+  <h2>五行學說 및 施術者 刺鍼 준칙</h2>
+
+  <h3>1. 五行針法 (사암침법)</h3>
+  <p>→ <strong>오행의 병리변화에 의해 일어난 질병에만</strong> 이용한다.</p>
+  <ol>
+    <li><strong>相剋의 관계:</strong> 예를 들어 생리적인 木剋土가 안 되어서 일어나는 병변은 목의 힘이 약해 제대로 토를 극하지 못한 것이므로 <strong>목을 보하고 토를 사</strong>한다.</li>
+    <li><strong>相生의 관계:</strong> 예를 들어 水生木이 안 되어서 일어나는 병변은 <strong>수를 보하고 목을 보</strong>한다.</li>
+    <li><strong>相乘의 관계:</strong> 예를 들어 木乘土해서 일어나는 병변은 <strong>목을 사하고 토를 보</strong>한다.</li>
+    <li><strong>相侮의 관계:</strong> 비교적 병이 간단하니 신경 쓰지 않아도 된다.</li>
+  </ol>
+
+  <div class="case-card">
+    <div class="box-title">脾虛에 쓰는 처방 비교</div>
+    <div class="tree-box">
+      <div class="tree-row"><span class="tree-key"><span class="rx">香砂六君子湯</span></span><span><strong>火生土</strong>가 안 될 경우에 用 (익지인이 火生土 작용을 함). <span class="pt">合谷</span>·<span class="pt">足三里</span>(六經相通으로 通胃腑) + 心經의 <span class="pt">少府</span></span></div>
+      <div class="tree-row"><span class="tree-key"><span class="rx">蔘朮健脾湯</span></span><span><strong>木乘土</strong>로 올 경우에 用. <span class="pt">合谷</span>·<span class="pt">足三里</span> + 肝經의 <span class="pt">太衝</span></span></div>
+    </div>
+  </div>
+
+  <h3>施術者가 刺鍼할 때 반드시 지켜야 할 사항</h3>
+  <ol>
+    <li><strong>정확한 取穴</strong>
+      <ul>
+        <li><strong>① 姿勢:</strong> 穴位가 형성되게 하려는 목적. 예) <span class="pt">耳門</span>·<span class="pt">聽宮</span> 자침 시 開口한다.</li>
+        <li><strong>② 定穴:</strong> 穴位를 고정시킨다.
+          <ul>
+            <li>體表標志에 의한 방법 — 고정적인 방법(예: <span class="pt">養老</span>) / 활동적인 방법(예: <span class="pt">合谷</span>)</li>
+            <li>다른 穴을 먼저 정해야 취혈할 수 있는 것:
+              <ul>
+                <li><span class="pt">外關</span> — 大陵穴 부위에서 肘關節 쪽으로 兩筋 사이를 훑어내리다가 함몰점이 나타나면 內關이고 그 반대편이 外關이다.</li>
+                <li><span class="pt">三陰交</span> — 膽經의 絶骨을 먼저 잡은 다음 그 반대편이 三陰交이다.</li>
+              </ul>
+            </li>
+            <li>等身寸法 · 指寸法</li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li><strong>刺鍼</strong>
+      <ul>
+        <li><strong>① 深度:</strong> <strong>得氣</strong>가 가장 잘 되는 깊이에 자침한다.</li>
+        <li><strong>② 方向:</strong> <strong>行氣</strong>가 잘 되는 방향으로 한다. 일반적으로 병소 부위를 향하게 한다.</li>
+      </ul>
+    </li>
+    <li><strong>刺戟</strong>
+      <ul>
+        <li><strong>① 方法:</strong> 補法(<span class="rx">人蔘養榮湯</span>의 군약 인삼 작용에 비유) · 瀉法(<span class="rx">平胃散</span>의 사하는 작용에 비유) · 補瀉兼用</li>
+        <li><strong>② 刺戟量:</strong> 藥處方에서의 藥量과 같은 것이다.
+          <ul>
+            <li>主穴과 補助穴의 자극량 차이가 있다. 예를 들어 담경 염좌 시 主穴인 翳風은 많이 자극하고 담경혈은 補助穴로 主穴보다 적게 자극한다.</li>
+            <li>침을 맞고 자극을 주는 동안에 모든 病所部位를 動氣시킨다 (<strong>動氣鍼法</strong>).</li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+  </ol>
+
+  <div class="case-card">
+    <div class="box-title">臨床例 — 肩臂痛 (五十肩)</div>
+    <ul>
+      <li><strong>양방적:</strong> 활액낭에 염증이 생기거나 유착된 것.</li>
+      <li><strong>한방적 3가지 병인:</strong>
+        <ul>
+          <li>痰飮 — 刺 <span class="pt">豊隆</span> · <span class="pt">中脘</span></li>
+          <li>氣血凝滯</li>
+          <li>胸椎病變 — 아무리 자침해도 안 된다.</li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<div class="part-banner" id="part-1">
+  <div class="part-kicker">PART I · 침구학 총론</div>
+  <h2>제1부 침구학 총론 (제1장 ~ 제12장)</h2>
+</div>
+
+<!-- 제1장 -->
+<section class="chapter" id="ch1">
+  <h2>第 1 章 鍼灸의 意義</h2>
+  <div class="key-box">
+    <div class="box-title">導引按蹻法</div>
+    <ul>
+      <li><strong>① 導引 (기공요법):</strong> 『內經·異法方宜論』에서 2가지로 나누어 설명
+        <ul>
+          <li><strong>調搖筋骨:</strong> 筋骨을 당겨서 근육이나 관절을 정상적으로 회복시키는 것 (예: 기공체조)</li>
+          <li><strong>引欠:</strong> 맑은 공기를 심호흡하는 것으로 단전호흡과 비슷 (예: 기공요법)</li>
+        </ul>
+      </li>
+      <li><strong>② 按蹻:</strong> 추나(整骨法)·안마(지압 포함)를 통틀어 말하며 모두 손을 통해 이뤄진다.</li>
+    </ul>
+  </div>
+  <ul>
+    <li><strong>針</strong>은 각종 針具를 이용한 <strong>機械的刺戟</strong>이고, <strong>灸</strong>는 艾葉이나 각종 약물을 이용하여 체표의 일정한 부위를 燒灼·熏熨하는 <strong>溫熱性刺戟</strong>이다.</li>
+  </ul>
+  <div class="classic-quote">“針所不爲 灸之所宜” <span class="src">[靈樞·官能篇]</span><br>침을 사용하기에 부적합한 증상이 있을 때는 뜸으로 대신한다.</div>
+  <p>약물을 복용하지 않고도 우리 몸이 自力補瀉 기능을 상실할 때 질병을 예방·치료할 수 있다.</p>
+</section>
+
+<!-- 제2장 -->
+<section class="chapter" id="ch2">
+  <h2>第 2 章 鍼灸의 作用</h2>
+  <h3>刺鍼의 목표 — 調氣 · 治神</h3>
+  <ol>
+    <li><strong>調氣:</strong> 경락의 傳導를 통하여 經絡·臟腑의 氣의 偏勝을 조절하여 [有餘]·[不足] 등의 不協調狀態를 協調狀態로 회복시키는 것. 氣血의 運行을 調和하여 정상적으로 소통시키는 것이다.</li>
+    <li><strong>治神:</strong> 調氣의 功效를 높이고 경락 중의 기혈 운행을 강화하여 생체의 각 기관 조직의 기능실조를 조절하는 치료 목적을 달성하는 것 (기능실조로 인한 제반 질환 치료).</li>
+    <li><strong>刺鍼의 부수적인 목적 — 補虛瀉實 (調氣治神의 결과):</strong> 扶正去邪를 말하며, 우리 몸에 필요한 정기는 도와주고 필요 없는 사기는 없애주는 것. 生體의 各 臟腑器官의 기능이 偏盛된 것을 調氣한다.</li>
+  </ol>
+
+  <div class="tree-box">
+    <div class="tree-row"><span class="tree-key">針法 vs 灸法 차이</span><span><strong>針法:</strong> 기구를 이용한 자극요법 (급성질환 · 실증 · 열증에 많이 활용)<br><strong>灸法:</strong> 溫熱刺戟을 이용하는 방법 (만성질환 · 한증 · 허증에 주로 이용; 豫防·保健 작용이 더 강함). <em>※ 그러나 꼭 그런 것만은 아니다.</em></span></div>
+    <div class="tree-row"><span class="tree-key">예방·보건 임상 예</span><span>등산에 갔다 온 후 피로할 때 <span class="pt">足三里</span>를 灸해 주는 것이 박카스 한 병보다 낫고, 그냥 자극만 시켜줘도 좋다.</span></div>
+  </div>
+</section>
+
+<!-- 제3장 -->
+<section class="chapter" id="ch3">
+  <h2>第 3 章 鍼灸의 起源과 發展</h2>
+  <h3>1. 鍼灸의 起源</h3>
+  <ul>
+    <li>針法의 기원은 인류의 원시사회에서 비롯되었다.</li>
+    <li>灸法의 발명은 인류가 불을 이용할 줄 알게 된 이후였다.</li>
+    <li>부항요법을 요즘에 <strong>‘淨血療法’</strong>이라고도 한다.</li>
+  </ul>
+
+  <h3>2. 九鍼</h3>
+  <p>『內經』의 『鍼解篇』에 자세히 나오며, <strong>毫針과 圓利鍼</strong>이 가장 많이 사용된다.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>九鍼 일람표</caption>
+      <thead><tr><th>명칭</th><th>形狀</th><th>宇宙(應)</th><th>人體(所)</th><th>主病</th></tr></thead>
+      <tbody>
+        <tr><td class="tc"><strong>鑱鍼</strong></td><td>1.6寸. 말단의 1分이 예리하다.</td><td class="tc">天</td><td class="tc">皮膚</td><td>病在皮膚</td></tr>
+        <tr><td class="tc"><strong>圓鍼</strong></td><td>1.6寸. 圓柱形의 鍼體. 침끝은 卵圓形.</td><td class="tc">地</td><td class="tc">肉</td><td>分肉之間의 氣病</td></tr>
+        <tr><td class="tc"><strong>鍉鍼</strong></td><td>3.5寸. 鍼頭가 黍粟(기장)形으로 둥글고 날카롭게 뾰족하지는 않다.</td><td class="tc">人</td><td class="tc">脈</td><td>경맥을 按壓하는데 쓴다 (深刺해서는 안 된다). 取氣令邪出</td></tr>
+        <tr><td class="tc"><strong>鋒鍼</strong></td><td>1.6寸. 圓柱形의 鍼體. 鍼頭는 예리한 三角形.</td><td class="tc">時*</td><td class="tc">筋</td><td>癰腫熱出</td></tr>
+        <tr><td class="tc"><strong>鈹鍼</strong></td><td>4寸. 폭이 2.5寸. 劍形.</td><td class="tc">音*</td><td class="tc">骨</td><td>癰腫大膿出</td></tr>
+        <tr><td class="tc"><strong>圓利鍼</strong></td><td>1.6寸. 鍼頭는 약간 큰데 鍼體는 도리어 細小하며 둥글고 예리하다.</td><td class="tc">律*</td><td class="tc">人의 陰陽(氣)</td><td>調陰陽</td></tr>
+        <tr><td class="tc"><strong>毫鍼</strong></td><td>3.6寸. 鍼體가 아주 가늘다.</td><td class="tc">星*</td><td class="tc">益精</td><td>寒熱痛痺在絡</td></tr>
+        <tr><td class="tc"><strong>長鍼</strong></td><td>7寸.</td><td class="tc">風</td><td class="tc">除風(人體四肢)</td><td>深邪遠痺證</td></tr>
+        <tr><td class="tc"><strong>大鍼</strong></td><td>4寸. 鍼體가 굵고 둥글다.</td><td class="tc">野</td><td class="tc">九竅</td><td>氣가 관절에 정류되어 있는 곳</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>*時:</strong> 사계절에 따라 八風이 경맥 중에 침입한 후에 사라지지 않는 병을 치료하기 위해 鋒鍼을 사용한다는 의미.</li>
+    <li><strong>*音:</strong> 冬節과 夏節 즉 子午를 의미하니 寒熱(陰陽)이 상쟁해서 일어나는 질병에 쓴다는 의미. 鋒鍼은 出熱이 목적이고 鈹鍼은 破膿이 목적이다.</li>
+    <li><strong>*律:</strong> 음양과 사시를 말한다. 여기서의 음은 三陰, 양은 三陽이다.</li>
+    <li><strong>*星:</strong> 우리 몸의 七竅를 말한다.</li>
+    <li>『상한론』의 기록 중에 <strong>溫針</strong>이 있는데, 이는 毫針의 鍼尾에 艾絨을 연소하는 방법으로 자침과 艾灸를 종합해서 응용한 것이다.</li>
+  </ul>
+  <div class="classic-quote">“左肓之上 膏之下 攻之不可 達之不及 ……” <span class="src">[左傳]</span><br>→ 심장 주위에는 뜸을 뜨지 않는다.</div>
+</section>
+
+<!-- 제4장 -->
+<section class="chapter" id="ch4">
+  <h2>第 4 章 鍼療法과 應用</h2>
+  <h3>1. 毫鍼療法 — 針의 구조와 규격</h3>
+  <div class="diagram-box">
+    <div class="diagram-title">도해 1. 毫鍼의 구조 (5부위)</div>
+    <svg viewBox="0 0 680 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="호침의 구조">
+      <defs>
+        <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#94a3b8"/><stop offset="50%" stop-color="#e2e8f0"/><stop offset="100%" stop-color="#64748b"/>
+        </linearGradient>
+        <linearGradient id="handle" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#b45309"/><stop offset="50%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#78350f"/>
+        </linearGradient>
+      </defs>
+      <!-- Needle tip (針尖) -->
+      <polygon points="35,60 90,56 90,64" fill="url(#steel)" stroke="#334155" stroke-width="1"/>
+      <!-- Needle body (鍼體/針身) -->
+      <rect x="90" y="56" width="290" height="8" fill="url(#steel)" stroke="#334155" stroke-width="1"/>
+      <!-- Needle root (針根) -->
+      <rect x="380" y="54" width="22" height="12" fill="#475569" stroke="#1e293b" stroke-width="1"/>
+      <!-- Needle handle (針柄) -->
+      <rect x="402" y="51" width="185" height="18" rx="2" fill="url(#handle)" stroke="#78350f" stroke-width="1.2"/>
+      <!-- Coils on handle -->
+      <g stroke="#78350f" stroke-width="1" opacity="0.65">
+        <line x1="416" y1="51" x2="416" y2="69"/><line x1="430" y1="51" x2="430" y2="69"/><line x1="444" y1="51" x2="444" y2="69"/>
+        <line x1="458" y1="51" x2="458" y2="69"/><line x1="472" y1="51" x2="472" y2="69"/><line x1="486" y1="51" x2="486" y2="69"/>
+        <line x1="500" y1="51" x2="500" y2="69"/><line x1="514" y1="51" x2="514" y2="69"/><line x1="528" y1="51" x2="528" y2="69"/>
+        <line x1="542" y1="51" x2="542" y2="69"/><line x1="556" y1="51" x2="556" y2="69"/><line x1="570" y1="51" x2="570" y2="69"/>
+      </g>
+      <!-- Needle tail (針尾) -->
+      <ellipse cx="607" cy="60" rx="20" ry="11" fill="none" stroke="#b45309" stroke-width="4"/>
+      <!-- Labels & ticks -->
+      <g fill="currentColor" font-size="13" font-weight="700" text-anchor="middle">
+        <text x="62" y="28">針尖</text><line x1="62" y1="34" x2="62" y2="53" stroke="#1b4d3e" stroke-dasharray="3,2"/>
+        <text x="235" y="28">鍼體 (針身)</text><line x1="235" y1="34" x2="235" y2="53" stroke="#1b4d3e" stroke-dasharray="3,2"/>
+        <text x="391" y="102">針根</text><line x1="391" y1="70" x2="391" y2="86" stroke="#9a3412" stroke-dasharray="3,2"/>
+        <text x="494" y="28">針柄</text><line x1="494" y1="34" x2="494" y2="49" stroke="#1b4d3e" stroke-dasharray="3,2"/>
+        <text x="607" y="102">針尾</text><line x1="607" y1="73" x2="607" y2="86" stroke="#9a3412" stroke-dasharray="3,2"/>
+      </g>
+    </svg>
+  </div>
+  <ul>
+    <li>針柄에 따라 <strong>卷柄, 花柄, 平柄, 管柄</strong>으로 나눈다.</li>
+    <li><strong>金鍼</strong>이 통증이 제일 없으며, 이는 鍼身이 金으로 된 것이다.</li>
+    <li>요사이 일회용 침을 사용하면서 주의할 점은 <strong>침끝이 휘었는가</strong>와 <strong>침체가 손상당했는가</strong>를 꼭 확인하여야 한다는 것이다.</li>
+  </ul>
+
+  <h3>5. 皮內鍼療法</h3>
+  <ul>
+    <li>가장 많이 사용하는 것이 <strong>耳鍼</strong>이다.</li>
+    <li>많이 움직이는 부위는 삼간다.</li>
+  </ul>
+</section>
+
+<!-- 제5장 -->
+<section class="chapter" id="ch5">
+  <h2>第 5 章 灸療法과 應用</h2>
+  <div class="tree-box">
+    <div class="tree-row"><span class="tree-key">外治法 구분</span><span><strong>灸法:</strong> 血을 위주 (凝血消散), 虛證 / <strong>針法:</strong> 氣를 위주 (氣滯通氣), 實證</span></div>
+    <div class="tree-row"><span class="tree-key">『醫學入門』 4대 응용</span><span>
+      • <strong>寒者灸之</strong> — 使其氣復溫<br>
+      • <strong>熱者灸之</strong> — 引鬱熱之氣發火就燥之義<br>
+      • <strong>虛者灸之</strong> — 使火氣以助元陽<br>
+      • <strong>實者灸之</strong> — 使實邪隨火氣而發散
+    </span></div>
+  </div>
+  <p><strong>灸法의 정의:</strong> 艾絨 혹은 기타 약물을 체표의 穴位上에 놓고 燒灼·溫熨하여 灸火의 熱力을 肌膚에 透入시켜 경락의 작용을 통하여 血氣를 溫通시킴으로써 治病과 保健 목적에 도달하는 일종의 外治法이다.</p>
+
+  <h3>1. 灸法의 分類와 灸의 材料</h3>
+  <ul>
+    <li><strong>灸의 材料:</strong> 쑥을 5~6월경에 채취하여 陰乾하여 사용한다.</li>
+  </ul>
+  <div class="classic-quote">“北方者 天地所閉藏之域也 其地高陵居 風寒冰冽 其民樂野處而乳食 藏寒生滿病 其治宜灸焫 故灸焫者 亦從北方來” <span class="src">[內經·異法方宜論]</span></div>
+
+  <h4>灸法의 올바른 시행 <em>[醫宗金鑑 · 千金方 · 明堂白經]</em></h4>
+  <ol>
+    <li><strong>순서:</strong> <strong>先上後下</strong> (밑에서부터 뜸 뜨면 火氣가 계속 위로 올라가므로), <strong>先左後右</strong></li>
+    <li><strong>量이나 壯數:</strong> 少에서 多로. 팔다리같이 기육이 적은 데에는 뜸 크기를 적게 한다. 氣力이 약한 자는 少灸하고 건실한 자는 상대적으로 多灸한다.</li>
+    <li><strong>크기:</strong> 米粒大나 豌豆大가 적당하다 (원추의 밑면 크기).</li>
+    <li><strong>모양:</strong> <strong>원추형</strong>이 가장 좋다. 쑥을 손으로 비비면 가운데가 볼록해지고 양쪽은 뾰족해지는데, 가운데를 자르면 원추 모양이 된다. 원추형이 안 되면 화상의 우려가 있다.</li>
+    <li>灸法은 <strong>膝冷證</strong>에 특히 좋은 효과를 보인다.</li>
+    <li>뜸을 한 번 뜬 자리에 계속 뜨지 말아야 한다. 피부가 이동할 수 있으니 항상 정확한 取穴을 하여야 한다.</li>
+  </ol>
+
+  <h4>灸法의 분류</h4>
+  <div class="tree-box">
+    <div class="tree-row"><span class="tree-key">艾灸法 — 艾炷灸</span><span><strong>直接灸:</strong> 化膿灸, 非化膿灸<br><strong>隔間灸:</strong> 隔薑灸, 隔蒜灸, 隔餠灸, 黃蠟灸, 硫黃灸, 黃土灸</span></div>
+    <div class="tree-row"><span class="tree-key">艾灸法 — 艾卷灸 · 溫筒灸</span><span><strong>艾卷灸:</strong> 艾條灸, 太乙神灸, 雷火灸 (중국에서 많이 사용, 약물 혼합, 시간 소요) / <strong>溫筒灸</strong></span></div>
+    <div class="tree-row"><span class="tree-key">其他灸法</span><span>日光灸, 電氣灸, 天灸</span></div>
+  </div>
+
+  <ul>
+    <li><strong>直接灸:</strong>
+      <ul>
+        <li><strong>化膿灸:</strong> 완전히 全燒될 때까지 기다리는 것. <strong>重證</strong>에 쓴다.</li>
+        <li><strong>非化膿灸:</strong> 원추 모양 灸의 가운데에 구멍을 뚫어 태우면 쑥 기운이 모이며, 뜨거운 것을 참을 수 있을 때까지 사용. <strong>輕證</strong>에 사용한다.</li>
+        <li>뜸을 계속 뜨다가 化膿이 되면 농이 없어진 후에 다시 뜬다. 『침구대성』의 100장·200장은 치료할 때까지의 총량을 말한다.</li>
+        <li>3장을 기본으로 5장, 7장, 9장 순으로 증가시킨다. 뜸은 <strong>아침보다는 오후</strong>에 뜨는 것이 좋으며, 피로를 많이 느끼는 사람은 양을 줄인다.</li>
+      </ul>
+    </li>
+    <li><strong>隔間灸 (間接灸):</strong> 艾炷와 피부 사이에 생강, 마늘, 부자, 소금 등을 놓고 灸하여 쑥의 열기가 물체의 氣와 함께 들어가게 하는 방법.
+      <ul>
+        <li><strong>소금 (배꼽 간접구):</strong> 완전한 토사곽란으로 지체가 싸늘할 때 <strong>回陽救逆</strong>·기사회생 목적.</li>
+        <li><strong>생강:</strong> 寒腹痛, 泄瀉 같은 <strong>虛寒證</strong>에 다용.</li>
+        <li><strong>마늘:</strong> 瘡에 다용.</li>
+        <li>약물 절편에 침으로 구멍을 뚫어 熱氣가 통하도록 한다.</li>
+        <li>현대에 사용하는 뜸은 隔間灸가 아니고 非化膿灸이다 (隔間灸는 반드시 약물이 있어야 함).</li>
+        <li>뜸에 불을 붙일 때는 라이터나 성냥을 쓰지 말고 <strong>좋은 향</strong>을 이용한다.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="warn-box">
+    <div class="box-title">灸治療의 注意事項</div>
+    <ol>
+      <li>체질이나 병정에 따라 적합한 灸法을 선택한다.</li>
+      <li>施灸中에 艾火가 떨어져 다른 부위를 火傷케 하거나 의복을 태우지 않도록 한다.</li>
+      <li>昏迷 혹은 국소감각이 마비된 병인에게는 불필요한 화상을 방지하도록 과량의 施灸를 하지 않는다.</li>
+      <li>間接灸인 경우에도 과량이 되면 火傷으로 水泡가 생길 수 있다.</li>
+      <li>정상적으로 생긴 灸瘡에는 淡膏藥을 갈아 붙이는 외에 다른 처리를 하지 않는다.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 제6장 -->
+<section class="chapter" id="ch6">
+  <h2>第 6 章 附缸療法과 應用</h2>
+  <div class="classic-quote"><strong>宛陳則除之</strong><br>장부에 宛陳(쌓여서 오래 묵은 것)이 있을 경우, 주로 背兪穴(主穴)과 募穴(補助穴)을 이용하여 기육·관절·장부에 있는 불필요한 물질(痰飮·瘀血)을 경혈을 통해 체외로 배출시켜 질병을 치료한다.</div>
+
+  <ul>
+    <li><strong>瀉血의 목적:</strong> ① 淨血 (增血 작용 — 혈액을 산소와 결합시켜 정화시키는 작용을 통해 혈액을 깨끗이 함) ② 노폐물질을 體外로 배출</li>
+    <li><strong>附缸을 하는 자리:</strong>
+      <ul>
+        <li><strong>① 隆起된 곳:</strong> 出血을 목적</li>
+        <li><strong>② 陷下된 곳:</strong> 건부항을 주로 이용하여 출혈시키지 않고 기육을 정상화 (결핵성 질환 체력 회복, 기혈 불통처). <em>*陷下: 灸法에서는 脈氣虛, 부항요법에서는 虛와 기육의 陷下 포함.</em></li>
+      </ul>
+    </li>
+    <li><strong>부항요법의 종류:</strong>
+      <ul>
+        <li><strong>① 濕부항:</strong> 어혈이 있는 곳을 삼릉침으로 자침 (<strong>邪氣實證</strong>).</li>
+        <li><strong>② 乾부항:</strong> 자침하지 않고 경혈·경결점에 사용 (수액 찌꺼기 제거·淨血, <strong>正氣虛證</strong>).</li>
+      </ul>
+    </li>
+    <li><strong>부항 형식별 분류:</strong>
+      <ul>
+        <li><strong>① 閃罐:</strong> 삼릉침 자침 후 관을 부착하고 혈액이 방울방울 맺히면 떼어냄을 반복. 너무 오래 방치하면 현훈 발생. 특히 血과 관계된 <span class="pt">血海</span>나 <span class="pt">膈兪</span>는 瀉血을 많이 하면 안 된다.</li>
+        <li><strong>② 留罐:</strong> 건부항에 다용, 흡착 후 1~3분 방치. 너무 오래 두면 통증 유발, 퇴행성 관절질환에 주로 이용.</li>
+        <li><strong>③ 走罐:</strong> 흡착 후 피부 표면을 이동. 등허리(주로 背兪穴)나 기육이 많은 곳에 이용.</li>
+      </ul>
+    </li>
+    <li><strong>일반적 적응증:</strong> 류머티즘(風濕痛) — 아시혈 또는 질병 유관 반응점에서 치료.</li>
+  </ul>
+
+  <div class="case-card">
+    <div class="box-title">교수님의 부항 사용 임상 노하우 (Know-how)</div>
+    <ul>
+      <li>하지 모세혈관 출혈·근육 경련 → <span class="pt">腎兪</span>·<span class="pt">脾兪</span>에 부항요법</li>
+      <li>Tennis elbow → <span class="pt">肺兪</span>·<span class="pt">心兪</span>에 부항요법 / 요통 중 <span class="pt">委中</span> 압통 → <span class="pt">腎兪</span>에 부항요법</li>
+      <li>견비통에서 환측이 건측보다 부어 있으면 → <span class="pt">天宗</span>에 刺絡附缸法 이용</li>
+      <li>디스크 질환 시 <span class="pt">跗陽</span>, <span class="pt">委陽</span>, <span class="pt">委中</span>에 硬結 압통점이 있으면 부항으로 사혈</li>
+      <li>방광경에서 발뒤꿈치나 井穴 부위 출혈 시 淨血 효과 (방광경만 유일하게 入腦)</li>
+      <li>사마귀 → <span class="pt">僕參穴</span> 자침 후 삼릉침과 가느다란 흡관으로 출혈시키면 사마귀 소실</li>
+      <li>背部 방광경 건부항 반응: 건강한 사람은 처음 鮮紅色이었다가 곧 사라지나, 몸이 안 좋은 사람은 紫黑色이 된다.</li>
+      <li><strong>주의:</strong> 발목 염좌 초기(진행성으로 붓고 있는 상태)에는 바로 부항하면 역효과. 염좌가 오래되어 시큰시큰할 때만 사용한다.</li>
+    </ul>
+  </div>
+
+  <div class="warn-box">
+    <div class="box-title">부항요법 주의사항</div>
+    <ol>
+      <li>적절한 體位를 取한다.</li>
+      <li>부위에 따라 크기가 적합한 罐을 선택한다.</li>
+      <li>자혈관법 시 자침 출혈 면적과 罐의 口徑이 같거나 약간 큰 것을 쓴다.</li>
+      <li>진공 상태를 만들 때 너무 당겨서 동통감이 생기지 않도록 한다.</li>
+      <li>走罐法 시 骨의 돌출부에서 이동시키지 않는다.</li>
+      <li>拔罐後 針孔 출혈 시 乾棉球로 닦아낸다.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 제7장 -->
+<section class="chapter" id="ch7">
+  <h2>第 7 章 刺鍼副作用 및 處置</h2>
+
+  <h3>1. 拔針困難의 경우 (滯鍼과 曲鍼)</h3>
+  <p><strong>현상:</strong> 침을 刺入한 후 捻轉이나 提揷을 하고 나서 쉽게 拔針되지 않는 것.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>拔針困難 원인 및 처치법</caption>
+      <thead><tr><th>拔針時 困難原因</th><th>處置法</th></tr></thead>
+      <tbody>
+        <tr><td>• 환자의 體位 이동 (주로 曲鍼)</td><td>• 體位를 본래대로 서서히 다시 잡는다 (빨리하면 折鍼 발생).</td></tr>
+        <tr><td>• 鍼身에 어떠한 傷痕이 생길 때 (주로 滯鍼)</td><td>• 침을 상하좌우로 가볍게 요동시킨 후 拔針한다.</td></tr>
+        <tr><td>• 신경이 흥분하여 기육에 경련을 일으킬 때 (주로 滯鍼)<br>• 捻轉時 동일 방향으로만 돌려 근섬유가 鍼體에 얽혔을 때 (주로 滯鍼)</td><td>• 유침시간을 조금 연장<br>• 穴 주위를 가볍게 지압해 근육을 풀어준다.<br>• 동일 경락의 다른 곳에 자침하여 자극을 주면 풀린다.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>예방법:</strong> 침을 처음 맞는 사람이나 신경이 예민한 자는 누워서 침을 맞을 때 <strong>눈에 보이지 않는 곳부터</strong> 먼저 자침하고, 눈에 보이는 곳은 안 아픈 부위부터 놓는다.</p>
+
+  <h3>2. 折鍼</h3>
+  <p><strong>현상:</strong> ① 침체 일부가 피부 밖에 노출된 경우(별문제 없음), ② 절단부위가 피하 속에 있는 경우(문제 심각).</p>
+  <div class="table-wrap">
+    <table>
+      <caption>折鍼 원인 및 처치법</caption>
+      <thead><tr><th>折鍼原因</th><th>折鍼의 處置法</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>• 鍼身에 傷痕이 있어서<br>• 급격한 體位移動으로<br>• 施術者의 잘못: ① 조작이 너무 거칠거나 과격해서 ② 발침 곤란 시 무리하게 발침할 때</td>
+          <td>• 당황하지 않는다.<br>• 折鍼部位가 皮下淺部에 있을 때 경락 유주의 상하를 누르고 三稜鍼으로 찔러서 핀셋으로 빼낸다.<br>• 절침부위가 深部에 있을 경우는 수술요법을 시행한다 (특히 복부).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>3. 暈針</h3>
+  <ul>
+    <li><strong>① 輕證:</strong> 惡心, 頭眩, 目眩, 心悸亢進, 胸悶</li>
+    <li><strong>② 重證:</strong> 顔面蒼白, 四肢厥冷, 汗出滴, 피부지각소실, 口脣·爪甲 靑色, 二便失禁</li>
+  </ul>
+  <div class="table-wrap">
+    <table>
+      <caption>暈針 원인 및 처리법</caption>
+      <thead><tr><th>暈針原因</th><th>暈針處理</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>• 침에 대한 공포로 정신 긴장<br>• 심한 피로 / 공복 시 자침<br>• 刺鍼으로 인한 逆氣<br>• 본래 허약 체질 / 저혈압 환자<br>• 과격한 자극</td>
+          <td><strong>① 자침 도중 발생:</strong> 자침 중지하고 바로 <span class="pt">足三里</span>를 지압 또는 자침.<br><strong>② 자침 후 발생:</strong> ⅰ) 발침 ⅱ) 足上頭下 자세 눕힘 ⅲ) 몸 압박 제거 ⅳ) 溫水 음용 ⅴ) 四肢按摩.<br><strong>③ 重證:</strong> 발침 후 <span class="pt">人中</span>, <span class="pt">百會</span>, <span class="pt">足三里</span>, <span class="pt">湧泉</span>, <span class="pt">承漿</span>, <span class="pt">勞宮</span>, <span class="pt">十宣穴</span> 활용 자침.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn-box">
+    <div class="box-title">暈針 예방 주의사항</div>
+    <ul>
+      <li>훈침을 예방하는 자세는 <strong>臥位</strong>이다.</li>
+      <li>자침 전 꼭 <strong>① 공복 유무, ② 혈압, ③ 음주 유무</strong>를 확인하여야 한다.</li>
+      <li>과격한 운동으로 염좌된 환자는 곧바로 자침하지 않고 <strong>30분 정도 누워 안정</strong>시킨 후 자침한다. 불가피하게 곧바로 자침할 경우 다리를 가슴보다 높이고 약자극을 실시한다.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 제8장 -->
+<section class="chapter" id="ch8">
+  <h2>第 8 章 刺鍼禁忌</h2>
+
+  <h3>1. 환자의 상태에 따른 禁忌</h3>
+  <h4>1) 12禁刺 <em>[素問·刺禁論, 靈樞·終始篇]</em></h4>
+  <ol>
+    <li><strong>①·② 新內勿刺 已刺勿內:</strong> 침 맞고 바로 入房하지 말고, 入房하고 바로 침 맞지 말 것 (得氣 불가). <em>☞ 入房 유무 판별: 入房 후 12~24시간 內에 尺部에 大脈이 뛴다.</em></li>
+    <li><strong>③ 已醉勿刺 已刺勿醉:</strong> 大醉하면 胃氣가 맥락에 충만해져 자침 시 氣亂. <em>☞ 그믐달에 만취하지 않는 것이 양생 필수.</em></li>
+    <li><strong>④ 新怒勿刺 已刺勿怒:</strong> 怒하면 氣逆하는데 자침 시 氣가 더 逆上.</li>
+    <li><strong>⑤ 新勞勿刺 已刺勿勞:</strong> 大勞하면 陽氣가 外越(泄氣).</li>
+    <li><strong>⑥ 已飽勿刺 已刺勿飽:</strong> 飽食 시 기가 盛해져 자침하면 營衛不行.</li>
+    <li><strong>⑦ 已飢勿刺 已刺勿飢:</strong> 飢하면 氣虛, 자침 시 더욱 虛해짐.</li>
+    <li><strong>⑧ 已渴勿刺 已刺勿渴:</strong> 갈증이 심하면 血脈枯燥, 자침 시 진액 고갈.</li>
+    <li><strong>⑨ 大驚者:</strong> 놀라면 氣亂, 자침 시 더욱 氣亂.</li>
+    <li><strong>⑩ 大恐者:</strong> 두려워하면 氣下(대소변을 쌈), 자침 시 더욱 氣下.</li>
+    <li><strong>⑪ 乘車來者:</strong> 밥 한 끼 먹는 시간 동안 臥而休之.</li>
+    <li><strong>⑫ 出行來者:</strong> 약 십 리 걷는 시간(30~40분) 동안 坐而休之하여 마음 안정.</li>
+  </ol>
+
+  <h4>2) 五奪不可瀉法 <em>[靈樞·五禁篇]</em></h4>
+  <ol>
+    <li><strong>形容已奪:</strong> 久病으로 肉脫·瘦削된 상태 — 자침 시 虛極.</li>
+    <li><strong>大奪血之後:</strong> 대량 출혈로 血虛·영양부족 상태.</li>
+    <li><strong>大汗出之後:</strong> 진액 소모 상태.</li>
+    <li><strong>大泄之後:</strong> 심한 설사로 中氣下陷 상태. <em>☞ 肝硬變 腹水는 절대로 설사로 빼면 안 되고 소변으로 빼야 함(설사로 빼면 中氣下陷).</em></li>
+    <li><strong>新産大血之後:</strong> 産母의 眞陰 부족·血虛 상태 — 자침 시 血虛가 極해짐.</li>
+  </ol>
+
+  <div class="warn-box">
+    <div class="box-title">부가설명 — 臟腑·해부학적 深刺 禁忌 [素問·刺禁論]</div>
+    <div class="classic-quote">刺中心一日死 其動爲噫 · 刺中肝五日死 其動爲語 · 刺中腎六日死 其動爲嚔 · 刺中肺三日死 其動爲咳 · 刺中脾十日死 其動爲呑 · 刺中膽一日半死 其動爲嘔</div>
+    <ul>
+      <li>중요 장기 부분, 腹部 혈관(동맥), 굵은 신경근, 眼輪部, 관절부위(예: 슬관절염 시 <span class="pt">膝眼穴</span> 深刺 금지), 近髓 부위(예: <span class="pt">挾脊穴</span>)는 深刺하지 않는다. 생식기 부근 자침 주의.</li>
+    </ul>
+  </div>
+
+  <h3>2. 病症에 따른 禁忌</h3>
+  <p>① 심장쇠약 ② 빈혈환자 ③ 저혈압 ④ 신경쇠약 ⑤ 혈우병 ⑥ 전염성질환 환자</p>
+  <p><em>※ 모든 환자가 오면 반드시 혈압을 체크한다. 일시적으로 낮은 사람은 잠시 눕혔다가 다시 체크한다.</em></p>
+
+  <h3>3. 日時 및 氣候에 따른 禁忌</h3>
+  <ul>
+    <li><strong>「月生無瀉 月滿無補 月廓空無治」:</strong> 초승달에는 瀉法을 신중히, 보름달에는 補를 삼가고, 그믐에는 가급적 자침하지 않는다 (여기서 ‘無’는 절대 금지가 아니라 신중히 하라는 뜻).</li>
+    <li><strong>大寒, 大熱, 大風, 大雪, 大雨</strong> 등 기후 불순 시 人身의 氣가 不定하므로 피한다. 특히 <strong>大雨</strong>가 가장 문제(濕鬱로 효과 저하·통증 악화) — 자침 후 몸을 따뜻하게 해주거나 그냥 돌려보낸다.</li>
+  </ul>
+
+  <h3>4. 穴位에 따른 禁忌</h3>
+  <ul>
+    <li>禁鍼穴은 대략 67개 정도이나, <strong>진정한 禁鍼穴은 ‘神闕’ 하나뿐</strong>이다 (灸에 있어서는 神闕穴도 간접구 허용).</li>
+    <li>나머지 66個穴은 深刺를 禁하거나 證에 따라 禁鍼한다는 의미.</li>
+    <li>예) <span class="pt">合谷</span>은 임신부 주의 / 임신부에게 <span class="pt">合谷</span>과 <span class="pt">三陰交</span>를 같이 쓰지 않는다 <em>[針灸大成]</em>.</li>
+  </ul>
+</section>
+
+<!-- 제9장 -->
+<section class="chapter" id="ch9">
+  <h2>第 9 章 針刺戟의 氣至感應</h2>
+  <p>刺鍼할 때에는 <strong>① 得氣 → ② 行氣 → ③ 送氣</strong>(환자의 氣에 術者의 氣를 얹는 것)가 이루어져야 한다.</p>
+  <p><strong>得氣란?</strong> 일정한 穴位에 자침하였을 때 術者가 아무런 예시나 암시를 주지 않고서도 나타나는 일종의 정상적 생리반응현상(氣至)이다.</p>
+
+  <h3>1. 氣至反應의 현상</h3>
+  <ul>
+    <li><strong>5대 감각:</strong> 麻感 · 痠感 · 痛感 · 脹感 · 觸電感(深刺해서 신경을 건드릴 때 발생 — 별로 좋은 현상은 아님). ⇒ 調氣의 목적.</li>
+    <li><strong>氣至:</strong> 환자 감각(痠痛感) / 術者 감각(針撚轉緊而不轉, 緊澁而不轉) — <em>“氣之至也 如魚呑鉤餌之沈浮”</em></li>
+    <li><strong>氣未至:</strong> 針撚轉滑而不緊, 轉針則輕滑而不緊 — <em>“氣未至也 如閑處幽堂之深邃”</em></li>
+  </ul>
+
+  <h3>2. 得氣의 중요성</h3>
+  <div class="classic-quote">“刺之要 氣至而有效” <span class="src">[靈樞·九鍼十二原篇]</span> &nbsp;|&nbsp; “氣速效速 氣遲效遲” <span class="src">[針灸大成·標幽賦]</span></div>
+
+  <h3>3. 得氣의 體得</h3>
+  <ol>
+    <li><strong>정기·사기 판별 <em>[靈樞·終始篇]</em>:</strong> 正氣가 오면 針感이 緩和, 病邪氣가 오면 針感이 緊 (오랜 경험 요함).</li>
+    <li><strong>虛實 판별:</strong> <strong>허증</strong>은 두부에 찌르는 것처럼 긴장감 없음(淺刺로 사기 배출, 발침 후 針孔을 한동안 눌러줌) / <strong>실증</strong>은 針下가 긴장되어 捻轉하기 어려움.</li>
+    <li><strong>寒熱 판별:</strong> <strong>寒證</strong>은 침이 안으로 들어감 / <strong>熱證</strong>은 침이 밖으로 밀려 나옴.</li>
+  </ol>
+
+  <h3>4. 氣至感應의 特性 · 5. 영향 요인 · 6. 不良한 感應</h3>
+  <ul>
+    <li><strong>特性:</strong> ① 速度(개인차) ② 强度(강자극=瀉, 약자극=補) ③ 方向(병소 방향) ④ 지속시간(유침시간·자극량, 수시 자극으로 行氣).</li>
+    <li><strong>영향 요인:</strong> 手法, 자침 속도, 유침시간, 깊이, 각도, 방향, 行鍼 次數, 자극 斷續, 호흡 등.</li>
+    <li><strong>不良한 感應:</strong> 사증을 제외하고는 불량한 감응이 되지 않는다(?).</li>
+    <li><strong>氣至가 안 되는 경우:</strong> 부정확한 취혈 / 부정확한 각도와 심도 / 필요한 자극량 미파악 / 극히 허약하거나 감각 감퇴·소실.</li>
+  </ul>
+
+  <div class="key-box">
+    <div class="box-title">巨刺法 &amp; 標本刺 핵심</div>
+    <p><strong>巨刺法이 가장 중요하다.</strong> 標本刺는 <strong>軀幹部는 先刺四肢</strong>한다.<br>
+    예) 체했을 때 <span class="pt">合谷</span>·<span class="pt">太衝</span>을 <span class="pt">中脘</span>보다 먼저 놓는다. 중앙은 양측에 놓는다 (食滯 시 양쪽 四關에 놓되 좌우 반응점이 심한 곳부터 자침).</p>
+  </div>
+</section>
+
+<!-- 제10장 -->
+<section class="chapter" id="ch10">
+  <h2>第 10 章 鍼灸治療의 原則</h2>
+  <p><strong>鍼灸治療의 大原則: “扶正去邪”</strong></p>
+  <ul>
+    <li><strong>① 從逆反正 (正治法·反治法):</strong> 調陰陽의 목적 → <strong>巨刺法</strong></li>
+    <li><strong>② 標本治法 (標本緩急):</strong> <strong>標本刺法</strong> — 巨刺法(左患→右刺, 右患→左刺)을 원칙으로 하면서 病在軀幹→先刺四肢, 病在四肢→先刺軀幹. 표증이 심하면 先刺患部 후 원인별 치료 (예: 眼充血·유행성결막염 시 眼部 주위혈 자침).</li>
+    <li><strong>③ 八法:</strong> 補虛瀉實</li>
+  </ul>
+
+  <h3>1. 治病과 治人</h3>
+  <p>扶正去邪를 침구학에서는 <strong>調氣</strong>(경락의 전도작용을 통한 氣血의 調整作用)시킴으로써 달성하며, 이로써 <strong>治神</strong>(體表의 병리상태를 생리적으로 바꾸는 것)의 목적을 이룬다.</p>
+
+  <h3>2. 局所와 全體</h3>
+  <div class="case-card">
+    <div class="box-title">局所 vs 全體 임상 적용 (眼病 · 頭痛)</div>
+    <ul>
+      <li><strong>眼病 ① 麥粒腫 (전체성이 더 많음):</strong> 脾熱 → <span class="pt">隱白</span>(井穴) / 經絡熱 鬱滯 → 上瞼(屬足太陽)은 <span class="pt">後谿</span>(手太陽), 下瞼(屬陽明)은 <span class="pt">三間</span>(手陽明). ⇒ 右患左刺·左患右刺, 눈은 軀幹이므로 四肢穴 자침 (標本刺+巨刺).</li>
+      <li><strong>眼病 ② 赤眼 (유행성결막염, 表熱이 많음):</strong> 眼周圍穴(<span class="pt">太陽穴</span>)을 先刺하고 원인별 자침.</li>
+      <li><strong>頭痛 ① 偏頭痛:</strong> <span class="pt">列缺</span>·<span class="pt">合谷</span> 자침. 경락 울체는 <span class="pt">外關</span>(手少陽 — 측두는 족소양경 유주).</li>
+      <li><strong>頭痛 ② 痰厥頭痛:</strong> 습이 많이 울체되어 생김 → <span class="pt">豊隆</span>·<span class="pt">中脘</span>·<span class="pt">合谷</span> (濕生痰 痰聚於胃).</li>
+    </ul>
+  </div>
+
+  <h3>3. 標治와 本治</h3>
+  <div class="table-wrap">
+    <table>
+      <caption>標와 本의 구분</caption>
+      <thead><tr><th>구분</th><th>標</th><th>本</th></tr></thead>
+      <tbody>
+        <tr><td>질병의 선후</td><td class="tc">後病</td><td class="tc">先病</td></tr>
+        <tr><td>장부경락</td><td class="tc">經絡</td><td class="tc">臟腑</td></tr>
+        <tr><td>穴位</td><td class="tc">軀幹</td><td class="tc">四肢</td></tr>
+        <tr><td>병인과 증상</td><td class="tc">證狀</td><td class="tc">病因</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>急病을 先治하고 緩病을 後治한다 (標本緩急). 表證이 심할 때는 刺 阿是穴(患處穴).</p>
+
+  <h3>4. 補虛와 瀉實</h3>
+  <ul>
+    <li>일반적으로 軟弱한 자극량은 補虛, 강한 자극량은 瀉實.</li>
+    <li><strong>기의 운행 방향:</strong> 지구가 左旋而右回하므로 <strong>大指進·次指退가 補</strong>, <strong>大指退·次指進이 瀉</strong>.</li>
+    <li><strong>경락의 유주 방향:</strong> 흐름을 따라 자침·회전하면 補法, 반대는 瀉法.</li>
+    <li>체질과 <strong>時·地·人</strong>을 참작하여야 한다:
+      <ul>
+        <li><strong>時 (기후변화):</strong> 예) 霍亂病에서 冬月霍亂은 人蔘·乾薑을 많이 쓰고, 夏月霍亂에는 香薷와 白扁豆를 많이 쓴다.</li>
+        <li><strong>地:</strong> 지역에 따라 체질이 약간씩 다름.</li>
+        <li><strong>人:</strong> 체질, 연령, 성별에 따라 다른 치료법칙.</li>
+      </ul>
+    </li>
+  </ul>
+</section>
+
+<!-- 제11장 -->
+<section class="chapter" id="ch11">
+  <h2>第 11 章 鍼治療前의 準備</h2>
+  <ol>
+    <li><strong>指力과 技法의 연습:</strong> 숙련된 조작이란 進針이 신속하고 피부 통과 시 微痛 혹은 無痛이어야 함. 가장 좋은 연습은 針柄만 잡고 자기 자신에게 놓아보는 것.</li>
+    <li><strong>환자의 體位:</strong> 정확한 취혈자세. <strong>臥位(仰臥位, 伏臥位, 側臥位)</strong>가 가장 기본.</li>
+    <li><strong>刺鍼前 준비:</strong> ① 침 검사 ② 소독 (침 소독, 術者 소독 — 挾持進針 다용하므로 필수, 施術部位 알코올 소독 — 중심점에서 외측으로 좁은 곳→넓은 곳) ③ 醫者의 자세 — <strong>“如待貴人”</strong>.</li>
+  </ol>
+  <div class="classic-quote">“手如握虎者 欲其壯也 神無營於衆物者 靜志觀病人 無左右視也” <span class="src">[素問·鍼解篇]</span><br>→ 침을 쥘 때 호랑이를 잡듯 힘 있고 강하게 쥐고, 의사는 오직 환자만을 관찰하며 좌우로 눈을 돌려서는 안 된다.</div>
+</section>
+
+<!-- 제12장 (Part 1: 1~3절 + Part 2: 4~8절 통합) -->
+<section class="chapter" id="ch12">
+  <h2>第 12 章 刺鍼의 方法 <span class="ch-tag">1~3절 · 4~8절 통합</span></h2>
+
+  <h3>1. 進針法</h3>
+  <p>指力을 운용하여 針尖이 신속히 피부를 투입할 수 있게 하는 것이 가장 중요하다.</p>
+  <ol>
+    <li><strong>指切進針法:</strong> 주로 함몰된 자리(<span class="pt">合谷</span>)의 肌肉 부분에 손톱으로 누르고 손톱 등을 따라 자침.</li>
+    <li><strong>挾持進針法:</strong> 가장 많이 사용되는 방법. 혈자리에 針尖을 놓고 鍼體를 두 손으로 잡고 한 손에 힘을 주어 자침 (손 소독 필수).</li>
+    <li><strong>舒張進針法:</strong> 피부에 주름살이 많은 곳은 주름을 펴고 놓는다.</li>
+    <li><strong>摘取進針法:</strong> 피부를 두 손으로 융기되게 잡고 取함 (예: <span class="pt">絲竹空</span>, <span class="pt">攢竹</span>).</li>
+    <li><strong>管針進針法:</strong> <span style="color:var(--accent);font-weight:700;">제발 사용하지 말아라!! 스스로 무덤 파는 짓이다.</span></li>
+  </ol>
+
+  <h3>2. 刺鍼의 角度 · 方向 · 深度</h3>
+  <ul>
+    <li><strong>① 角度:</strong> 直刺, 斜刺, 橫刺 — 혈의 모양을 따라 취함.</li>
+    <li><strong>② 深度:</strong> 대기본원칙은 <strong>‘得氣’가 되는 자리</strong>까지 취함.
+      <ul>
+        <li>질병에 따라 表證/裏證/표리증간 즉 病情에 따라 上(天)·中(人)·下(地)로 심도가 달라짐.</li>
+        <li>穴의 상태에 따라 背部·臀部 등 기육이 많은 곳은 深刺, 井穴 부위는 淺刺해도 득기가 잘 된다.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>3. 基本技法</h3>
+  <ul>
+    <li><strong>① 提揷:</strong> 刺鍼하고 위아래로 자극을 주는 것.</li>
+    <li><strong>② 捻轉:</strong> 침을 좌우로 돌리는 것. 안 돌아가는 저항력을 느끼는 곳까지만 돌려준다.</li>
+    <li><strong>③ 留針:</strong> 30분을 기준으로 하며 낫는 속도에 따라 조절한다.</li>
+  </ul>
+
+  <h3>4. 補助技法</h3>
+  <p>나중 手技法(제3부)에서 설명.</p>
+
+  <h3>5. 刺鍼의 得氣와 行氣 · 送氣</h3>
+  <p><strong>흐름: 得氣 → 行氣 → 送氣</strong></p>
+  <ol>
+    <li><strong>得氣:</strong> 術者가 느끼는 得氣와 患者가 느끼는 得氣가 있다.</li>
+    <li><strong>行氣:</strong>
+      <ul>
+        <li><strong>의미:</strong> ‘氣의 전도현상’ 즉 針刺戟 시 그 감응이 일정한 部位를 따라 확산되는 전도현상.</li>
+        <li>환자의 氣를 돌려줄 수 있는 자극방법(補/瀉 자극, 病所 방향·반대 방향, 氣血運行 노선·臟腑 도달 등)에 덧붙여 <strong>送氣</strong>를 해야 한다.</li>
+        <li><strong>角度, 方向, 深度</strong> 세 가지가 기본 설정되고, 穴位와 刺戟量까지 정확해야 行氣가 결정된다.</li>
+      </ul>
+    </li>
+    <li><strong>送氣:</strong>
+      <ul>
+        <li>1) 患者의 氣에 <strong>施術者의 氣</strong>를 얹어 주는 것 (針을 꽉 잡고 손끝의 氣를 침을 통해 전달).</li>
+        <li>2) 患者의 氣에 <strong>刺戟 시 일어나는 사람의 氣의 방전량</strong>을 더해 주는 것.</li>
+        <li>⇒ 이를 모두 결정하는 것은 <strong>자극방법이 가장 중요!</strong></li>
+      </ul>
+    </li>
+  </ol>
+
+  <h3>6. 刺鍼의 刺戟强度와 時間</h3>
+  <h4>1) 刺戟强度</h4>
+  <div class="tree-box">
+    <div class="tree-row"><span class="tree-key">補하는 刺戟</span><span>『方藥合編』 上統 (補氣血藥) — 正氣虛證에 사용. 氣의 흐름에 따라 돌리는 것.</span></div>
+    <div class="tree-row"><span class="tree-key">補瀉兼用 刺戟</span><span>『方藥合編』 中統 (補瀉兼用藥) — 補·瀉 두 개를 겸용하는 것.</span></div>
+    <div class="tree-row"><span class="tree-key">瀉하는 刺戟</span><span>『方藥合編』 下統 (瀉하는 藥) — 邪氣實證에 사용. 우리 몸의 氣에 역순하는 자극.</span></div>
+  </div>
+  <p>책의 强·中·弱 刺戟은 患者의 체질·병정에 따라 활용하되, 기본은 補·瀉·補瀉兼用 여부이다. 滯했을 때나 염좌 시 그냥 留針만 한 것과 어떤 자극이든 준 것과는 분명한 효과 차이가 난다.</p>
+
+  <h4>2) 刺戟時間 (刺戟量의 개념)</h4>
+  <p>處方에서 좁은 의미로는 各 藥物의 돈수, 넓은 의미로는 藥物 전체의 양과 같다.</p>
+  <div class="case-card">
+    <div class="box-title">임상 예 — 痰飮 肩臂痛에서의 자극량 조절</div>
+    <ul>
+      <li>모든 疼痛疾患: <strong>先 經絡疏通 / 後 病因除去</strong></li>
+      <li>病因이 痰飮 → <span class="pt">足三里</span>, <span class="pt">豊隆</span>, <span class="pt">中脘</span> 중 선택.</li>
+      <li>手太陽小腸經 소속 肩臂痛 → <span class="pt">後谿</span>, <span class="pt">申脈</span>(承山)으로 經絡疏通 후 <span class="pt">豊隆</span> 자침.</li>
+      <li><strong>자극량 배분:</strong> 半夏·陳皮·茯苓을 맨 앞에 둔 격이라면 痰飮 제거용 <span class="pt">豊隆</span>에 자극량을 더 많이 주고, 붓기가 심해 經絡疏通이 지독히 안 되면 <span class="pt">後谿</span>·<span class="pt">申脈</span>에 자극을 더 많이 주는 등 各 穴의 자극 시간과 양을 조절해야 치료가 잘 된다.</li>
+    </ul>
+  </div>
+
+  <h3>7. 透穴法</h3>
+  <p>단점: 통증이 심하다. 숙달되기 전까지는 함부로 사용하지 말 것 (예: 肩臂痛의 <span class="pt">條承穴</span>[條口→承山] 透刺).</p>
+
+  <h3>8. 拔針法 (중요)</h3>
+  <div class="tree-box">
+    <div class="tree-row"><span class="tree-key">補의 拔針</span><span><strong>빨리 빼고</strong> 穴位를 잠시 동안 <strong>막아준다</strong>.</span></div>
+    <div class="tree-row"><span class="tree-key">瀉의 拔針</span><span><strong>천천히 빼고</strong> 그 穴位를 <strong>막지 않는다</strong>.</span></div>
+  </div>
+  <p><strong>요령:</strong> 침을 살짝 만져봐서 꽉 물고 있으면 살짝 흔들어서 빼야 잘 빠진다.</p>
+</section>
+
+    
+<div class="part-banner" id="part-2">
+  <div class="part-kicker">PART II · 침자법 &amp; 배혈원칙</div>
+  <h2>제2부 各種 針刺法 및 治療穴位의 選定 (제13장 · 제15장)</h2>
+</div>
+
+<!-- 제13장 -->
+<section class="chapter" id="ch13">
+  <h2>第 13 章 各種 針刺法</h2>
+
+  <h3>1. 刺鍼의 準則</h3>
+  <ol>
+    <li><strong>침을 놓을 것인가 안 놓을 것인가를 먼저 꼭 결정</strong><span class="fn-ref" title="각주 1">1</span>
+      <div class="fn-note"><strong>주1)</strong> 심장이 나쁜 사람, 혈압이 극도로 낮은 사람 — 침을 놔서는 안 된다.</div>
+    </li>
+    <li><strong>患者의 姿勢:</strong> 臥位(腹臥位, 仰臥位, 側臥位)를 基本으로 한다.</li>
+    <li><strong>정확한 取穴자세:</strong> 예) <span class="pt">足三里</span>(仰臥屈膝) / <span class="pt">曲池</span>(屈肘) / <span class="pt">翳風</span>(開口).</li>
+    <li><strong>정확한 定穴</strong></li>
+    <li><strong>刺戟의 深淺:</strong> 첫째가 得氣가 잘 되는 자리.
+      <div class="table-wrap">
+        <table>
+          <caption>표 13-1 部位와 刺鍼深淺의 關係<span class="fn-ref">2</span></caption>
+          <tbody>
+            <tr><th colspan="2">頭部顔面 (陽)</th><td class="tc">→</td><td class="tc"><strong>淺刺</strong></td></tr>
+            <tr><th rowspan="2">軀幹</th><td>胸背 (陽)</td><td class="tc">→</td><td class="tc"><strong>淺刺</strong></td></tr>
+            <tr><td>腰腹 (陰)</td><td class="tc">→</td><td class="tc"><strong>深刺</strong></td></tr>
+            <tr><th rowspan="2">四肢</th><td>內側 (陰)</td><td class="tc">→</td><td class="tc"><strong>深刺</strong></td></tr>
+            <tr><td>外側 (陽)</td><td class="tc">→</td><td class="tc"><strong>淺刺</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="fn-note"><strong>주2)</strong> 원칙적으로 頭部에는 淺刺해도 得氣가 잘되고 腹部는 深刺해야 得氣가 잘된다는 의미이나, 급성증 환자에 있어서는 腹部지만 淺刺해도 得氣가 잘되는 경우가 많다.</div>
+    </li>
+    <li><strong>刺戟量:</strong> 病人의 體質과 病狀에 따라 그 刺戟方法과 刺戟量을 調節.<span class="fn-ref">3</span>
+      <div class="table-wrap">
+        <table>
+          <caption>표 13-2 體質·病狀과 刺鍼과의 關係</caption>
+          <thead><tr><th>適應 ＼ 刺鍼</th><th>深刺 · 留針 · 大鍼 · 多鍼</th><th>淺刺 · 不留針 · 小鍼 · 少鍼</th></tr></thead>
+          <tbody>
+            <tr><th>體質</th><td>肥胖, 强壯, 感應遲鈍</td><td>瘦小, 虛弱, 小兒, 感應敏感</td></tr>
+            <tr><th>病狀</th><td>寒症, 實症</td><td>熱症, 虛症</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="fn-note"><strong>주3)</strong> 표 13-2에 따라 刺戟方法과 刺戟量을 결정한다.</div>
+      <p><strong>(1) 刺戟의 深淺과 刺戟量 결정 3요소:</strong> ① 穴位의 所在部位 ② 患部組織의 位置 ③ 病人의 體質과 病狀</p>
+    </li>
+  </ol>
+
+  <h3>2. 『內經』의 針刺法</h3>
+  <p>『內經』의 세 가지 기본적 刺法 → <strong>九刺法, 十二刺法, 五刺法</strong>.</p>
+
+  <h4>▶ 九刺法</h4>
+  <div class="table-wrap">
+    <table>
+      <caption>表 13-5 九刺表<span class="fn-ref">4</span></caption>
+      <thead><tr><th>名稱</th><th>刺鍼取穴의 原則</th><th>備考</th></tr></thead>
+      <tbody>
+        <tr><td class="tc"><strong>輸刺</strong></td><td>諸經의 滎·輸·臟輸에 刺함.</td><td>滎·輸·背兪를 取穴한다.</td></tr>
+        <tr><td class="tc"><strong>遠道刺</strong></td><td>病이 上에 있으면 下를 就하고, 腑輸를 刺함.</td><td>遠位取穴함. 上病은 下를 取함. 예) 下合穴</td></tr>
+        <tr><td class="tc"><strong>經刺</strong></td><td>大經의 結絡·經分에 刺함.</td><td>經脈에서 取穴함.</td></tr>
+        <tr><td class="tc"><strong>絡刺</strong></td><td>消濼의 血脈에 刺함.</td><td>絡脈에서 取穴하여 血絡을 瀉함.</td></tr>
+        <tr><td class="tc"><strong>分刺</strong></td><td>分肉之間을 刺함.</td><td>分肉에서 取穴함.</td></tr>
+        <tr><td class="tc"><strong>大瀉刺</strong></td><td>鈹針으로 大膿을 刺함.</td><td>外症의 膿을 瀉함 (現在는 外科).</td></tr>
+        <tr><td class="tc"><strong>毛刺</strong></td><td>皮膚의 浮痺를 刺함.</td><td>皮膚를 淺刺함.</td></tr>
+        <tr><td class="tc"><strong>巨刺</strong></td><td>左病이면 右를, 右病이면 左를 取함.</td><td>交叉取穴함.</td></tr>
+        <tr><td class="tc"><strong>焠刺</strong></td><td>赤燒한 燔鍼을 刺하여 痺를 治함.</td><td>痛點에서 取穴함.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="fn-note"><strong>주4)</strong> 針 놓는 形態에 따라서 명명지어진 것뿐이지 이것을 꼭 지키라는 것은 아니다. 이것은 하나의 基本 理論이다.</div>
+
+  <ol>
+    <li><strong>輸刺法:</strong> 좁은 의미로는 兪字가 들어간 穴(兪穴과 背兪穴 병용), 넓은 의미로는 五兪穴 위주.</li>
+    <li><strong>遠道刺法:</strong> 病在上이면 下取, 病在下이면 上取. 病所에서 먼 곳의 穴을 자침.
+      <div class="case-card">
+        <div class="box-title">임상 예 — 偏頭痛<span class="fn-ref">5</span></div>
+        <ul>
+          <li><strong>基本穴:</strong> <span class="pt">列缺</span>, <span class="pt">合谷</span> (病因에 따라 加減)</li>
+          <li><strong>最多用 穴:</strong> <span class="pt">列缺</span>, <span class="pt">合谷</span>, <span class="pt">豊隆</span>, <span class="pt">外關</span>, <span class="pt">臨泣</span>, <span class="pt">太衝</span></li>
+          <li><strong>『東醫寶鑑』 頭痛 변증별 취혈:</strong>
+            <ul>
+              <li>陽明氣의 鬱滯 → <span class="pt">合谷</span> (『內經』: “合谷은 氣가 塞된 것을 푼다”)</li>
+              <li>火熱 → <span class="pt">列缺</span>: 陽明經 熱을 瀉하는 穴<span class="fn-ref">6</span></li>
+              <li>痰飮 → <span class="pt">豊隆</span>: 痰飮을 없애는 穴</li>
+              <li>血虛 → <span class="pt">太衝</span>: 肝主血 (肝이 血液量을 調節)</li>
+            </ul>
+          </li>
+          <li><span class="pt">外關</span>, <span class="pt">臨泣</span>: 側面이 少陽經. 감기 증상으로 因해 經絡에 經氣가 鬱滯되었을 때 사용하며, 일반 偏頭痛에는 안 놓는다.</li>
+        </ul>
+      </div>
+      <div class="fn-note"><strong>주5)</strong> 일반인에게 편두통이 굉장히 많으며 육식을 좋아하는 서양인·고량진미를 먹는 사람에게 가장 많다.<br><strong>주6)</strong> 모든 頭痛은 火熱이고, 火熱이 뜬 것이므로 列缺을 瀉한다.</div>
+    </li>
+    <li><strong>經刺法:</strong> 循經刺法과 同一. 病 소속 經에 자침.</li>
+    <li><strong>絡刺法:</strong> 病이 絡에 있을 때. 患處穴 또는 瀉血療法에 사용.</li>
+    <li><strong>分刺法:</strong> 病이 分肉之間에 있을 때 諸經의 分肉之間을 대상.</li>
+    <li><strong>大瀉刺法:</strong> 膿을 三稜針으로 따는 것 (外科手術).</li>
+    <li><strong>毛刺法:</strong> 皮膚를 淺刺하는 것 (소아과 피부침 등 피부 자극 정도).</li>
+    <li><strong>巨刺法 (중요):</strong> 반대측에 놓는 것 (右病左刺 · 左病右刺 — 左는 上·陽, 右는 下·陰).
+      <ul>
+        <li><strong>目的:</strong> <strong>調陰陽</strong>. 『內經』에 “針法의 第一은 巨刺法이다”.</li>
+        <li><strong>2종류:</strong> ⓐ 患側 반대쪽 아무 經絡이나 上下 무관하게 놓는 법 / ⓑ 患側과 대칭으로 정반대되는 곳에 놓는 법 (<strong>繆刺法</strong><span class="fn-ref">7</span>).</li>
+        <li><strong>함께 지켜야 할 것:</strong> <strong>標本刺法, 遠道刺法</strong><span class="fn-ref">8</span>.</li>
+      </ul>
+      <div class="fn-note"><strong>주7)</strong> 『內經』 巨刺論·繆刺論, 『靈樞』 根結論·『素問』 陰陽應象大論·『素問』 調經論 참고.<br><strong>주8)</strong> 巨刺法으로 左患右治하되 四肢病이면 標本刺法에 의해 軀幹에 먼저, 軀幹病이면 四肢를 먼저 놓고, 病所에서 멀리 있는 곳에서 刺鍼하는 기준을 세워놓고 자침하라.</div>
+    </li>
+    <li><strong>焠刺法:</strong> 두 가지 의미 — ① 火針의 의미(冷所部位, 예: 下腹部가 冷하면 下腹部에 刺하고 手技는 燒山火法) ② 痛處에 놓는 의미.</li>
+  </ol>
+
+  <h4>▶ 十二刺法</h4>
+  <div class="table-wrap">
+    <table>
+      <caption>표 13-6 十二刺表 (간략히 파악)</caption>
+      <thead><tr><th>名稱</th><th>刺針方法</th><th>主治</th></tr></thead>
+      <tbody>
+        <tr><td class="tc"><strong>偶刺</strong></td><td>前(胸腹)에 一刺, 後(背)에 一刺하여 病所에 對稱으로 刺함.</td><td>心痺를 治함 (兪募配穴 최다용).</td></tr>
+        <tr><td class="tc"><strong>報刺</strong></td><td>刺鍼하여 곧 拔針하지 않고 左手로 病痛部를 按摩하여 再刺함.</td><td>痛處가 一定하지 않고 上下로 流注하는 경우.</td></tr>
+        <tr><td class="tc"><strong>恢刺</strong></td><td>筋肉의 側傍에서 刺入하여 前 或 後로 鍼을 透刺 (透刺法 해당).</td><td>筋痺·筋急을 治함.</td></tr>
+        <tr><td class="tc"><strong>齊刺</strong></td><td>正中에 1鍼, 그 側傍에 2鍼 (+2개, 동씨침법 도마침법 해당, 효능 증강).</td><td>寒痺의 小深한 것.</td></tr>
+        <tr><td class="tc"><strong>揚刺</strong></td><td>正中에 1鍼, 그 周圍에 4鍼 (+4개, 前後左右 淺刺).</td><td>寒痺의 廣大한 것.</td></tr>
+        <tr><td class="tc"><strong>直鍼刺</strong></td><td>皮膚를 손끝으로 집어 올려서 刺入함.</td><td>寒痺가 淺部에 있는 경우.</td></tr>
+        <tr><td class="tc"><strong>輸刺</strong></td><td>垂直으로 深刺하여 천천히 拔針함.</td><td>氣盛한 熱性病.</td></tr>
+        <tr><td class="tc"><strong>浮刺</strong></td><td>側傍으로 淺刺함.</td><td>肌膚의 痙攣寒邪.</td></tr>
+        <tr><td class="tc"><strong>陰刺</strong></td><td>左右를 倂刺함 (例: 足少陰經 양쪽 太谿穴 等).</td><td>寒厥.</td></tr>
+        <tr><td class="tc"><strong>短刺</strong></td><td>약간 搖動시키면서 深刺함.</td><td>骨痺.</td></tr>
+        <tr><td class="tc"><strong>傍鍼刺</strong></td><td>正中에 1鍼, 側傍에 1鍼.</td><td>頑固한 痺證.</td></tr>
+        <tr><td class="tc"><strong>贊刺</strong></td><td>다수의 鍼으로 直入直出하여 出血 (三稜針·란셋 瀉血, 多用).</td><td>癰腫.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4>▶ 五刺法 및 輸刺의 區分</h4>
+  <div class="table-wrap">
+    <table>
+      <caption>표 13-7 五刺表<span class="fn-ref">9</span></caption>
+      <thead><tr><th>名稱</th><th>刺鍼方法</th><th>部位</th><th>對應 五臟</th><th>참고</th></tr></thead>
+      <tbody>
+        <tr><td class="tc"><strong>半刺</strong></td><td>淺刺, 速히 拔針 (완전히 淺刺 直出)</td><td class="tc">皮</td><td class="tc">肺</td><td>肺主皮毛</td></tr>
+        <tr><td class="tc"><strong>豹文刺</strong></td><td>多刺, 出血시킴</td><td class="tc">脈</td><td class="tc">心</td><td>心主脈</td></tr>
+        <tr><td class="tc"><strong>關刺</strong></td><td>筋의 末端에 刺함 (筋肉·肌肉에 刺)</td><td class="tc">筋(根)</td><td class="tc">肝</td><td>肝主筋</td></tr>
+        <tr><td class="tc"><strong>合谷刺</strong></td><td>分肉間을 鷄足狀으로 刺함</td><td class="tc">肌肉</td><td class="tc">脾</td><td>脾主肌肉</td></tr>
+        <tr><td class="tc"><strong>輸刺</strong></td><td>直入·直出하되 深刺함</td><td class="tc">骨</td><td class="tc">腎</td><td>腎主骨</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="fn-note"><strong>주9)</strong> ④(合谷刺), ⑤(輸刺)는 五臟에 억지로 歸屬시킨 것 같다. (김경식 교수님)</div>
+
+  <div class="table-wrap">
+    <table>
+      <caption>표 13-4 輸刺의 區分 (국시 빈출)</caption>
+      <thead><tr><th>項目</th><th>類別</th><th>用途</th><th>內容</th></tr></thead>
+      <tbody>
+        <tr><td class="tc"><strong>九刺中의 輸刺</strong></td><td>配穴의 原則에 屬함</td><td>五臟病을 治함</td><td>肘·膝以下의 本輸穴, 특히 滎穴과 輸穴에 刺鍼한다.</td></tr>
+        <tr><td class="tc"><strong>十二刺中의 輸刺</strong></td><td>病邪의 性質에 따른 刺法 (手技方法)</td><td>熱性病을 治함</td><td>垂直으로 刺鍼·拔針한다. 深刺하여 徐徐히 拔針한다.</td></tr>
+        <tr><td class="tc"><strong>五刺中의 輸刺</strong></td><td>病變組織에 따른 刺法</td><td>骨痺를 治함</td><td>病變局所에 垂直으로 刺鍼·拔針한다. 骨에 이르기까지 深刺한다.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 제15장 -->
+<section class="chapter" id="ch15">
+  <h2>第 15 章 治療穴位의 選定</h2>
+  <h3>2. 配穴法</h3>
+  <p>(1) 前後配穴法 &nbsp; (2) 表裏配穴法 &nbsp; (3) 上下配穴法 &nbsp; (4) 左右配穴法 &nbsp; (5) 遠近配穴法</p>
+
+  <h3>配穴原則 (配穴 = 針處方)</h3>
+  <ol>
+    <li><strong>經絡:</strong> 循經(유주) — 疼痛 부위가 어느 經에 소속되었는가를 제일 먼저 찾는다.
+      <ul>
+        <li>① 表裏接經 (肺-大腸, 心-小腸…) — 接經刺法</li>
+        <li>② 經絡의 上下相傳 (반드시 대칭) — 接經刺法</li>
+        <li>③ 經脈의 六經動氣相傳 — 通經刺法</li>
+        <li>④ 十二經別 (내부에서 어느 장기로 흘러가는지)</li>
+      </ul>
+    </li>
+    <li><strong>臟腑學說:</strong>
+      <ul>
+        <li>① 各 臟腑의 機能</li>
+        <li>② 臟과 臟의 상관관계:
+          <ul>
+            <li>血 관여 — 肝·心·脾 / 排尿 관여 — 三焦·腎·膀胱 / 呼吸 관여 — 肺·腎</li>
+            <li>浮腫 관여 — 肺·脾·腎 (<span class="rx">四苓五皮散</span>: 肺·腎 金生水 불능 / <span class="rx">五苓散</span>: 단순 腎 / <span class="rx">加減胃苓湯</span>: 金生水 불능 부종)</li>
+          </ul>
+        </li>
+        <li>③ 臟腑의 八虛論</li>
+        <li>④ 臟腑의 相通論 (예: 心膽相通 — 놀래서 오는 <strong>怔忡</strong>은 表證이므로 表治를 먼저 하고, 그다음 膽經의 本證을 치료)</li>
+      </ul>
+    </li>
+    <li><strong>病因論:</strong> 怒 → 肝傷 / 통풍 → 脾 관여 (足太陰脾經의 足拇趾에서 發病).</li>
+    <li><strong>五行生理病理:</strong> 水生木·木生火 불능 등 (五行針의 약 1/4 정도가 이론과 맞지 않음).
+      <div class="tree-box">
+        <div class="tree-row"><span class="tree-key">木剋土 (相剋 불능)</span><span><strong>木을 補, 土를 瀉</strong> — 木의 힘이 부족해서 土를 억제하지 못해 土가 實해짐.</span></div>
+        <div class="tree-row"><span class="tree-key">木乘土 (肝氣犯胃)</span><span><strong>木을 瀉, 土를 補</strong> — 木氣가 實해서 土를 완전히 제한시켜 버림.</span></div>
+      </div>
+    </li>
+  </ol>
+
+  <div class="key-box">
+    <div class="box-title">經絡 명칭의 구분 &amp; 配穴 실행 순서</div>
+    <ul>
+      <li><strong>手太陽小腸經</strong> = 臟腑의 反應路線 (소장의 기능 정상화) / <strong>手太陽經</strong> = 氣血運行路線 (예: 後頭痛에 <span class="pt">後谿</span>·<span class="pt">申脈</span>은 小腸 기능과 무관한 經絡疏通).</li>
+      <li><strong>실행 우선순위:</strong> 基本은 <strong>巨刺</strong> → <strong>標本刺</strong> 우선 → <strong>遠道刺</strong> → <strong>陰陽刺法</strong> (예: 전부 병변 시 兪募配穴法 병용).</li>
+    </ul>
+  </div>
+</section>
+
+<div class="part-banner" id="part-3">
+  <div class="part-kicker">PART III · 刺鍼의 補瀉手技法</div>
+  <h2>제3부 刺鍼의 補瀉手技法 (제1절 ~ 제3절)</h2>
+</div>
+
+<!-- 제1절 -->
+<section class="chapter" id="sugi-sec1" data-part="sugi">
+  <h2>第 1 節 補瀉意義와 作用</h2>
+  <p><strong>補瀉를 行하는 意義</strong> <em>(『醫學入門』의 내용<span class="fn-ref">10</span>)</em></p>
+  <div class="diagram-box">
+    <div class="diagram-title">도해 2. 天 · 人 · 地 3部 刺鍼 深度와 적응 영역</div>
+    <svg viewBox="0 0 640 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="천인지 삼부 자침 심도">
+      <rect x="20" y="12" width="120" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+      <text x="80" y="39" text-anchor="middle" font-weight="800" font-size="15" fill="#1e3a8a">天部 (淺)</text>
+      <rect x="152" y="12" width="468" height="44" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="168" y="39" font-size="13.5" fill="#1e293b">大風寒, 또는 熱病 治療 (天部에 淺刺해도 得氣가 잘된다)</text>
+
+      <rect x="20" y="62" width="120" height="44" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+      <text x="80" y="89" text-anchor="middle" font-weight="800" font-size="15" fill="#065f46">人部 (中)</text>
+      <rect x="152" y="62" width="468" height="44" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="168" y="89" font-size="13.5" fill="#1e293b">순수한 經絡病, 또는 臟腑病에 사용 (人部에 刺鍼)</text>
+
+      <rect x="20" y="112" width="120" height="44" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+      <text x="80" y="139" text-anchor="middle" font-weight="800" font-size="15" fill="#9a3412">地部 (深)</text>
+      <rect x="152" y="112" width="468" height="44" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="168" y="139" font-size="13.5" fill="#1e293b">麻痺疾患에 사용 (地部에 刺鍼)</text>
+    </svg>
+  </div>
+  <div class="fn-note"><strong>주10)</strong> 『醫學入門』의 내용.</div>
+</section>
+
+<!-- 제2절 -->
+<section class="chapter" id="sugi-sec2" data-part="sugi">
+  <h2>第 2 節 基本 補瀉手技法 (9法)</h2>
+  <p>鍼處方 후 手技를 제대로 行하지 못하면 소기의 목적을 달성할 수 없다. <strong>刺戟 方法에 의해서 補瀉가 결정</strong>된다.</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption>基本 補瀉手技法 9法 요약</caption>
+      <thead><tr><th>수기법</th><th>시행 시점</th><th>補法</th><th>瀉法</th><th>핵심 설명</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="tc"><strong>1. 徐疾法</strong></td><td class="tc">刺鍼·出鍼 시</td>
+          <td><strong>徐入疾出爲補</strong></td><td><strong>疾入徐出爲瀉</strong></td>
+          <td>徐入으로 表의 陽氣를 모아 肌肉 속으로 넣고 疾出로 덜 빠져나오게 함. 疾入은 陽氣 유입 최소화, 徐出은 氣를 밖으로 빼냄.</td>
+        </tr>
+        <tr>
+          <td class="tc"><strong>2. 提揷法</strong></td><td class="tc">刺鍼·出鍼 시</td>
+          <td><strong>指力偏重於揷爲補</strong></td><td><strong>指力偏重於提爲瀉</strong></td>
+          <td>術者의 손끝에 氣를 모아 힘주어 刺入하면 補, 힘주어 拔針하면 瀉.</td>
+        </tr>
+        <tr>
+          <td class="tc"><strong>3. 迎隨法</strong><span class="fn-ref">11</span></td><td class="tc">刺鍼·出鍼 시</td>
+          <td><strong>隨着經絡去的方向</strong></td><td><strong>迎着經絡來的方向</strong></td>
+          <td>經絡 流注 방향으로 刺入하면 補, 반대 방향으로 刺入하면 瀉.</td>
+        </tr>
+        <tr>
+          <td class="tc"><strong>4. 捻轉法</strong><br>(撚轉·圓方)</td><td class="tc">留針 시</td>
+          <td><strong>大指向前爲補</strong><br>(엄지를 밀어 돌림)</td><td><strong>大指向後爲瀉</strong><br>(엄지를 당겨 돌림)</td>
+          <td>人體의 氣를 循經(左旋而右回). 저항력이 강하게 느껴질 때까지만 돌렸다 놓고 재시행. <strong>九六補瀉法 겸용</strong>.</td>
+        </tr>
+        <tr>
+          <td class="tc"><strong>5. 呼吸法</strong><span class="fn-ref">12</span></td><td class="tc">刺鍼·出鍼 시</td>
+          <td><strong>從呼進 從吸出</strong><br>(내쉴 때 刺, 들숨 拔)</td><td><strong>從吸進 從呼出</strong><br>(들숨 刺, 날숨 拔)</td>
+          <td>呼吸循環의 氣에 순행하면 補, 역행하면 瀉.</td>
+        </tr>
+        <tr>
+          <td class="tc"><strong>6. 開闔法</strong></td><td class="tc">出鍼 후에만</td>
+          <td><strong>出鍼後 急按鍼穴</strong></td><td><strong>出鍼後 慢按鍼穴</strong></td>
+          <td>出鍼 후 氣가 빠져나오지 않게 穴을 눌러주면 補, 그냥 놔두면 瀉.</td>
+        </tr>
+        <tr>
+          <td class="tc"><strong>7. 九六法</strong></td><td class="tc">捻轉과 병행</td>
+          <td><strong>九數</strong> (生數 · 陽)</td><td><strong>六數</strong> (成數 · 陰)</td>
+          <td>大指向前은 주로 9번, 大指向後는 주로 6번 刺戟.</td>
+        </tr>
+        <tr>
+          <td class="tc"><strong>8. 子母法</strong></td><td class="tc">五行鍼 다용</td>
+          <td><strong>虛則補其母</strong></td><td><strong>實則瀉其子</strong></td>
+          <td>五行 상생관계 응용.</td>
+        </tr>
+        <tr>
+          <td class="tc"><strong>9. 納支法</strong></td><td class="tc">시간별 개폐</td>
+          <td colspan="2">奇經八脈을 주로 이용</td>
+          <td>어느 시간에 어느 穴이 열리고 닫히는가로 사용.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="fn-note"><strong>주11)</strong> 迎隨補瀉三法에서 가장 많이 사용. &nbsp; <strong>주12)</strong> 『素問』 離合眞邪論篇 참고.</div>
+</section>
+
+<!-- 제3절: 종합보사수기법 -->
+<section class="chapter" id="sugi-sec3" data-part="sugi">
+  <h2>第 3 節 綜合補瀉手技法</h2>
+
+  <!-- ① 運氣法 -->
+  <h3 id="sugi-1">① 運氣法 (運氣瀉法)</h3>
+  <div class="poem-block">
+    <div class="poem-line"><span class="poem-hanja">運氣法治疼痛病</span><span>외감성 동통·사기실·경락울체로 인한 제반 동통 치료</span></div>
+    <div class="poem-line"><span class="poem-hanja">先用六數氣滿後</span><span>大指退 6陰數를 3回(6×3=18)가 기본, 병정에 따라 반복</span></div>
+    <div class="poem-line"><span class="poem-hanja">便倒其鍼吸五口</span><span>鍼柄을 잡고 病所 반대방향으로 눕히고 깊이 숨을 5번 들이마시게 함</span></div>
+    <div class="poem-line"><span class="poem-hanja">除痛鍼氣朝病所</span><span>鍼氣가 病所에 잘 도달하여 통증이 없어짐</span></div>
+  </div>
+  <ul>
+    <li><strong>핵심 적응증:</strong> ① 모든 疼痛疾患 최다용 기본 자극법 ② <strong>經絡疏通</strong>이 근본 목적 ③ 邪氣實한 동통 및 內傷疾患에서 邪氣實 시 氣血順行 목적 ④ 一切의 經筋病(傷筋, 捻挫) ⑤ 특히 外因性 疼痛에 최다용.</li>
+    <li><strong>取穴 원칙:</strong> 항상 患處 반대편 사용 (左病取右穴, 右病取左穴).</li>
+    <li><strong>조작 순서:</strong> 목적부위(得氣) 刺鍼 → 大指退 6×3회 → 鍼을 病所 반대방향으로 눕힘 → 吸五口.</li>
+  </ul>
+
+  <div class="case-card">
+    <div class="box-title">運氣法 主治별 임상 取穴 (1~6 및 婦人 · 腰部 · DISC)</div>
+    <ol>
+      <li><strong>偏正頭痛:</strong> <span class="pt">列缺</span>, <span class="pt">合谷</span>
+        <ul>
+          <li><em>頭痛 상용혈 전체:</em> <span class="pt">列缺</span>(肺熱·陽明鬱滯·肝經 상하상접), <span class="pt">外關</span>·<span class="pt">臨泣</span>(외감 두통), <span class="pt">申脈</span>(방광경 후두통), <span class="pt">合谷</span>(一名 氣塞穴, 肝氣鬱滯→運氣法+子午搗臼法), <span class="pt">太衝</span>(血虛 두통), <span class="pt">豊隆</span>(痰 두통), <span class="pt">中脘</span>(痰積→內傷이므로 子午搗臼法).</li>
+          <li><strong>좌우 편두통 감별:</strong> 左偏頭痛은 血虛, 右偏頭痛은 痰飮이 원인이나 증상(朝輕夜重 vs 夜輕朝重)으로 구별해야 함.</li>
+          <li><strong>① 基本穴 <span class="pt">列缺</span>:</strong> “모든 頭痛은 火熱이 가장 문제”<em>(『東醫寶鑑』<span class="fn-ref">13</span>)</em>. 肺·肝 上下相接으로 肝陽火·諸熱을 끄고, 原絡補瀉로 陽明經病에 表裏 絡穴 사용.</li>
+          <li><strong>② 補助穴 <span class="pt">合谷</span>:</strong> 頭部는 陽明之海, 陽明經氣 울체 소통.</li>
+          <li><strong>③ 원인별 가감:</strong> 痰飮→加 <span class="pt">豊隆</span>(脾主濕·濕生痰·痰聚於胃, 原絡補瀉) / 消化不良→加 <span class="pt">足三里</span>(合谷+足三里=通胃腑) / 痰積→加 <span class="pt">中脘</span>(압통 있으면 불문하고 刺) / 血虛→加 <span class="pt">太衝</span>(肝이 혈액량 조절).</li>
+        </ul>
+      </li>
+      <li><strong>外感頭痛:</strong> <span class="pt">外關</span>, <span class="pt">臨泣</span> (감기 후유증 두통, 少陽經 소통. 外感 두통의 主穴은 外關).</li>
+      <li><strong>腦後疼痛:</strong> <span class="pt">後谿</span>, <span class="pt">申脈</span> (六經上 太陽, 足太陽經·督脈. 先 經絡疏通[後谿·申脈, 運氣法] → 後 원인치료[肝陽火·肝氣鬱結·心虛·혈압]). <em>※ 手太陽經 소통이며 小腸 기능과는 무관.</em></li>
+      <li><strong>牙齒疼痛:</strong> <span class="pt">二間</span>(下齒, 手陽明大腸經), <span class="pt">足三里</span>(上齒, 足陽明胃經).</li>
+      <li><strong>脇痛:</strong> <span class="pt">支溝</span>, <span class="pt">陽陵泉</span> (六經上 少陽, 臟腑上 肝. 先 手少陽 <span class="pt">支溝</span> → 後 足少陽 <span class="pt">陽陵泉</span>. 안 그치면 肝→痰→瘀血 순서 확인. 간이 부어 늑간신경 압박 시 膽經 <span class="pt">臨泣</span> 근처 최압통점 자침).</li>
+      <li><strong>背後脊間痛:</strong> <span class="pt">中渚</span> (腎·三焦 相通論 — 腎臟 邪氣實). <em>※ 背後疼痛 전반:</em> <span class="pt">後谿</span>·<span class="pt">申脈</span>(太陽寒濕), <span class="pt">豊隆</span>(痰飮), <span class="pt">中渚</span>(腎邪實), <span class="pt">人中</span>·<span class="pt">攢竹</span>(脊强證).</li>
+      <li><strong>婦人 月事不行 腹痛:</strong> 刺 兩 <span class="pt">三陰交</span> (衝脈·帶脈 소통 — 內傷 邪氣實 시 氣血順行 목적 運氣法; 合谷·太衝도 동일 목적).</li>
+      <li><strong>腰部:</strong>
+        <ul>
+          <li><strong>① 腰部捻挫 (經筋病):</strong> 足太陽經(先 <span class="pt">養老</span> → 後 <span class="pt">睛明</span> 或 代 <span class="pt">攢竹</span>), 督脈經(<span class="pt">後谿</span>). 腰部脊强證엔 <strong>攢竹이 睛明보다 낫다</strong><em>(『針灸心悟』<span class="fn-ref">14</span>)</em>. 양쪽 아프면 양쪽, 한쪽만 아프면 健側만 자침. 督脈經筋 傷 시 방치하면 거의 DISC 됨. <em>※ 腎虛腰痛에는 運氣法 금지.</em></li>
+          <li><strong>② 痰飮腰痛:</strong> 先 經絡疏通(<span class="pt">後谿</span>·<span class="pt">申脈</span>, 運氣法) → 後 痰飮제거(<span class="pt">豊隆</span>[소화기 정상] / <span class="pt">足三里</span>[소화기 이상], <span class="pt">中脘</span>[漉漉有聲 또는 심한 疼痛], <strong>子午搗臼法</strong>).</li>
+          <li><strong>③ 經筋病 감별:</strong> 足太陽(脊痛腰似折, 足小趾 저림 → X-ray상 5椎下) / 足太陰(足大趾 저림) / 足少陽(足小趾次趾 저림).</li>
+        </ul>
+      </li>
+      <li><strong>모든 DISC 腰痛:</strong>
+        <ol>
+          <li>先 經絡疏通: 先 手太陽(<span class="pt">後谿</span> 다용 / <span class="pt">養老</span>는 양측 背筋 융기 차가 심할 때) → 後 足太陽(<span class="pt">申脈</span>, 陽蹻脈 기시혈).</li>
+          <li>방산통 소속 경락의 接經 자침: 足少陽→手少陽(<span class="pt">中渚</span>), 足陽明→手陽明, 足太陰→手少陰.</li>
+          <li>병변 椎下 확인 (4·5椎下 최다, 陰陽刺法 背·腹 병용): <strong>4椎下</strong>(大腸兪 → 腹 <span class="pt">天樞</span>, 다리 <span class="pt">上巨虛</span>) / <strong>5椎下</strong>(關元兪 → 腹 <span class="pt">關元</span>, 다리 <span class="pt">足三里</span>).</li>
+          <li>압통점 확인: 大腸兪→<span class="pt">上巨虛</span>(4椎下 <span class="pt">天樞</span>), 關元兪→<span class="pt">下巨虛</span>, 三焦兪→<span class="pt">委陽</span>, 腎兪·氣海兪 압통 확인.</li>
+        </ol>
+      </li>
+    </ol>
+  </div>
+  <div class="fn-note"><strong>주13)</strong> 『東醫寶鑑』의 내용. &nbsp; <strong>주14)</strong> 『針灸心悟』의 내용.</div>
+
+  <!-- ② 提氣法 -->
+  <h3 id="sugi-2">② 提氣法 (瀉法)</h3>
+  <p><strong>의미:</strong> 經絡에 鬱滯된 氣를 소통시키고 邪氣를 뽑아내는 법. <strong>當處(天應穴·阿是穴)</strong>에 사용 (要穴 없음). 肌肉이 厚한 부분에 더욱 효과적.</p>
+  <ul>
+    <li><strong>適應症:</strong> 肢體의 <strong>部分的인 冷痲痺</strong> (冷氣가 經絡에 壅滯되어 기혈 소통 지장 시). <em>※ 관절·내인성·寒積·冷積에는 사용 금지 (예: 腹冷證은 燒山火法 사용; 처방은 <span class="rx">理中湯</span>, <span class="rx">厚朴溫中湯</span>, <span class="rx">桂薑養胃湯</span>).</em></li>
+  </ul>
+
+  <div class="diagram-box">
+    <div class="diagram-title">도해 3. 提氣法 經絡近接 取穴 원칙<span class="fn-ref">15</span></div>
+    <svg viewBox="0 0 600 155" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="제기법 경락 근접 취혈 도해">
+      <!-- Left: 3 meridian lines + cold area -->
+      <g stroke="#1b4d3e" stroke-width="2">
+        <line x1="60" y1="20" x2="60" y2="135"/><line x1="110" y1="20" x2="110" y2="135"/><line x1="160" y1="20" x2="160" y2="135"/>
+      </g>
+      <text x="110" y="14" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b4d3e">經絡 (3條)</text>
+      <ellipse cx="122" cy="82" rx="34" ry="26" fill="#bfdbfe" fill-opacity="0.55" stroke="#2563eb" stroke-dasharray="4,2"/>
+      <circle cx="110" cy="82" r="5" fill="#dc2626"/>
+      <text x="200" y="64" font-size="12" fill="currentColor">← 가장 經絡과 근접한 곳에 刺</text>
+      <text x="200" y="88" font-size="12" fill="#2563eb" font-weight="700">← 冷한 부분 (天應穴 영역)</text>
+
+      <!-- Right: case i vs ii -->
+      <line x1="365" y1="20" x2="365" y2="135" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+      <text x="415" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">i) 穴이 있는 곳</text>
+      <line x1="415" y1="35" x2="415" y2="115" stroke="#1b4d3e" stroke-width="2"/>
+      <ellipse cx="415" cy="75" rx="26" ry="20" fill="#bfdbfe" fill-opacity="0.5" stroke="#2563eb"/>
+      <circle cx="415" cy="75" r="5" fill="#dc2626"/>
+      <text x="415" y="134" text-anchor="middle" font-size="11.5" fill="currentColor">예) 風市穴</text>
+
+      <text x="530" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">ii) 穴이 없는 곳</text>
+      <line x1="530" y1="35" x2="530" y2="115" stroke="#1b4d3e" stroke-width="2"/>
+      <ellipse cx="530" cy="75" rx="26" ry="20" fill="#bfdbfe" fill-opacity="0.5" stroke="#2563eb"/>
+      <circle cx="530" cy="75" r="4.5" fill="#ea580c"/>
+      <text x="530" y="134" text-anchor="middle" font-size="11.5" fill="currentColor">冷痲痺 중앙 경락선상</text>
+    </svg>
+  </div>
+  <div class="fn-note"><strong>주15)</strong> 天應穴을 사용하되 가장 가까운 經絡의 穴을 사용함을 원칙으로 함.</div>
+
+  <div class="poem-block">
+    <div class="poem-line"><span class="poem-hanja">提氣法治冷痲痺</span><span>주로 부분적인 冷痲痺 치료</span></div>
+    <div class="poem-line"><span class="poem-hanja">先用六數氣滿後</span><span>大指退 6數(6×3회 등)로 鍼下 氣充滿(針緊而不轉<span class="fn-ref">16</span>)</span></div>
+    <div class="poem-line"><span class="poem-hanja">微撚輕鍼使其氣</span><span>침을 가볍게 쥐고 살살 비비면서 빼내어 邪氣를 외부로 인출 (출혈 목적 다용)</span></div>
+    <div class="poem-line"><span class="poem-hanja">不聚經絡痲痺消</span><span>邪氣가 바깥으로 인출되어 冷痲痺 소멸</span></div>
+  </div>
+  <p><strong>시술 종합:</strong> 刺鍼 후 大指退 6回를 몇 번 반복<span class="fn-ref">17</span>(鍼이 돌아가는 폭이 점점 좁아짐 = 氣滿)한 후 鍼柄을 가볍게 잡고 천천히 비비며 빼낸다. <em>(교수님 당부: 졸업 전까지 『方藥合編』의 응용방법을 습득하고 나가라.)</em></p>
+  <div class="fn-note"><strong>주16)</strong> 針緊而不轉. &nbsp; <strong>주17)</strong> 病情에 따라 몇 번을 사용해도 좋다.</div>
+
+  <!-- ③ 中氣法 & 腹診 & ④ 留氣法 -->
+  <h3 id="sugi-3">③ 中氣法 (補瀉兼治) &amp; 腹診 · ④ 留氣法</h3>
+  <p><strong>運氣法의 변형:</strong> <strong>虛實이 兼해 있을 때</strong> 사용 (『方藥合編』 中統 해당). 적응증: 一切 <strong>痿痺, 偏枯, 積聚</strong> (積聚 원인: 六鬱·七情[實證] + 氣血虛弱[虛證]).</p>
+  <div class="poem-block">
+    <div class="poem-line"><span class="poem-hanja">先行運氣法</span><span>목적부위 刺鍼 후 先 六陰數(大指退)로 氣滿을 기다림</span></div>
+    <div class="poem-line"><span class="poem-hanja">或陽或陰</span><span>虛實 비율에 따라 9陽數·6陰數 비율 결정 (예: 虛:實 = 補:瀉 = 10:90 或 40:60)</span></div>
+    <div class="poem-line"><span class="poem-hanja">便臥其鍼 / 向外至疼痛</span><span>病所 반대방향으로 鍼柄을 눕혀 氣가 동통 병소로 향하게 유도</span></div>
+    <div class="poem-line"><span class="poem-hanja">立起其鍼 / 不與內氣回也</span><span>눕혔던 침을 도로 세운 뒤 拔針하여 氣血(鍼響) 역류 방지</span></div>
+  </div>
+
+  <h4>▶ 腹診 (무릎을 구부려 腹筋을 이완시킨 뒤 시행)</h4>
+  <ul>
+    <li><strong>積:</strong> 한곳에 모여 있는 것 / <strong>聚:</strong> 돌아다니는 것 (모두 氣의 病이므로 수술하면 나타나지 않음).</li>
+    <li><strong>六鬱:</strong> 氣 · 濕 · 熱 · 痰 · 血 · 食 ⇒ <span class="rx">六鬱湯</span></li>
+  </ul>
+  <div class="diagram-box">
+    <div class="diagram-title">도해 4. 腹診 부위별 痰飮 · 食積 · 血積 판별</div>
+    <svg viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="복진 도해">
+      <!-- Abdomen outline -->
+      <rect x="130" y="14" width="220" height="162" rx="46" fill="#fef3c7" fill-opacity="0.45" stroke="#b45309" stroke-width="1.8"/>
+      <!-- Right / Left labels -->
+      <text x="95" y="100" font-size="14" font-weight="800" fill="#1b4d3e">右</text>
+      <text x="380" y="100" font-size="14" font-weight="800" fill="#1b4d3e">左</text>
+      <!-- Center cross (navel) -->
+      <line x1="233" y1="88" x2="247" y2="102" stroke="#64748b" stroke-width="2.2"/>
+      <line x1="247" y1="88" x2="233" y2="102" stroke="#64748b" stroke-width="2.2"/>
+      <text x="240" y="118" text-anchor="middle" font-size="11" fill="#64748b">배꼽(神闕)</text>
+      <!-- Zhongwan -->
+      <circle cx="240" cy="48" r="7" fill="#1d4ed8"/>
+      <text x="240" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">中脘 (痰飮 최다)</text>
+      <!-- Food retention (Right side) -->
+      <circle cx="182" cy="95" r="7" fill="#b45309"/>
+      <text x="182" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412">食積</text>
+      <text x="182" y="154" text-anchor="middle" font-size="11" fill="#57605a">(右關脈 이상)</text>
+      <!-- Blood stasis (Left side) -->
+      <circle cx="298" cy="95" r="7" fill="#dc2626"/>
+      <text x="298" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">血積</text>
+      <text x="298" y="154" text-anchor="middle" font-size="11" fill="#57605a">(左關脈 이상)</text>
+      <!-- Legend right -->
+      <text x="415" y="60" font-size="12" fill="currentColor">● 中脘 → 痰飮 최다</text>
+      <text x="415" y="92" font-size="12" fill="currentColor">● 食積 → 右關脈 이상</text>
+      <text x="415" y="124" font-size="12" fill="currentColor">● 血積 → 左關脈 이상</text>
+    </svg>
+  </div>
+  <p><strong>④ 留氣法:</strong> 積聚門</p>
+
+  <!-- ⑤ 子午搗臼法 -->
+  <h3 id="sugi-5">⑤ 子午搗臼法 (先補後瀉法)</h3>
+  <p>運氣法과 더불어 꼭 알아야 할 필수적 刺戟法. <strong>적응증:</strong> 一切의 <strong>內傷疾患</strong>과 內因性 疼痛(急滯, 胃痛, 食滯, 鼓脹, 呑酸, 蠱脹). <em>(cf. 運氣法: 經絡疏通·外因性 疼痛)</em></p>
+  <div class="poem-block">
+    <div class="poem-line"><span class="poem-hanja">子午搗臼法最妙 / 九入六出左右轉</span><span>① 목적부위 刺鍼 → ② ↻ 先 大指進 9陽數(들이밀듯, 先補) ↔ ↺ 後 大指退 6陰數(빼듯, 後瀉) 교대 반복<span class="fn-ref">18</span> (邪氣 제거)</span></div>
+  </div>
+  <div class="fn-note"><strong>주18)</strong> 九數 → 六數 → 九數 → 六數 …… 반복.</div>
+  <ul>
+    <li><strong>원리:</strong> 9陽數는 從陽引陰(陽中生陰), 6陰數는 從陰引陽(陰中生陽)으로 <strong>陰陽調和</strong> 목적. <em>(cf. 中氣法은 병정에 따라 先補/先瀉 결정, 子午搗臼法은 무조건 先補後瀉.)</em></li>
+    <li>病在中者는 양쪽에 다 놓는다 (예: 食滯).</li>
+  </ul>
+
+  <div class="case-card">
+    <div class="box-title">子午搗臼法 주요 內傷 臨床例 (食滯 · 肩臂痛 · 胃痙攣 · 胃酸過多 · 十二指腸潰瘍 · 關格)</div>
+    <ul>
+      <li><strong>急性食滯:</strong> <span class="pt">內關</span>, <span class="pt">合谷</span>, <span class="pt">足三里</span>, <span class="pt">太衝</span> 다용.
+        <ul>
+          <li><span class="pt">合谷</span>·<span class="pt">足三里</span> → 通胃腑 최고 / <span class="pt">合谷</span>·<span class="pt">太衝</span> → 氣血疏通(肝·大腸 相通, 담즙분비 도움) / <span class="pt">太衝</span> → 혈액량 조절.</li>
+          <li><span class="pt">內關</span>: “內傷의 一切는 內關主之”<em>(『針灸大成』<span class="fn-ref">19</span>)</em>. 强刺戟·오래 留針 금지(脫氣, 음식 울컥 吐함 — “당신 참 침발 잘받네요”☺). 토할 때도, 체해서 안 토할 때도 사용<span class="fn-ref">20</span>. <strong>가슴 답답(胸痺·胸痛)</strong> 및 <strong>구토·미식거림·구역감</strong> 있을 때만 사용. (心包經이 上中下脘을 유일하게 관통하여 三焦 소통).</li>
+          <li><span class="pt">中脘</span>: <strong>漉漉有聲</strong>·痰積 있을 때만 사용. 지속 사용 시 부작용 → <strong>胸痞證</strong>(가슴 답답).</li>
+          <li><strong>유의점:</strong> 좌우 압통 차이 확인 (<span class="pt">足臨泣</span> 압통 차이 약 80%, 아픈 쪽부터 자침). 순서: 先 <span class="pt">合谷</span> → 配 <span class="pt">太衝</span>·<span class="pt">足三里</span> → 원인·증상 치료.</li>
+        </ul>
+      </li>
+      <li><strong>肩臂痛:</strong> ① 痰飮(最多): <span class="pt">淸溪</span>·<span class="pt">尺松</span>(子午搗臼法, 痰飮 제거) + <span class="pt">承山</span>(運氣法, 手太陽經筋 소통; 견갑을 둘러싸는 경락이 手太陽小腸經) ② 血滯 ③ 胸椎病變.</li>
+      <li><strong>胃痙攣:</strong> 先 四關(<span class="pt">合谷</span>·<span class="pt">太衝</span>, 氣血疏通) → 後 主穴 <span class="pt">梁丘</span>(胃의 郄穴, 子午搗臼法) — 진통효과 빠름.</li>
+      <li><strong>胃酸過多:</strong> 痰이 원인(<span class="rx">二陳湯</span> 위주). 소화 잘됨→<span class="pt">豊隆</span> / 소화 안됨→<span class="pt">足三里</span>. <strong>9陽數만 주로 사용(6陰數 미사용)</strong>. 胃와 相通臟器인 心包의 原穴 사용.</li>
+      <li><strong>十二指腸潰瘍:</strong> 脾·小腸 相通 → 小腸經 合穴 + 脾經 原穴. 潤脾藥 위주(<span class="rx">香砂六君子湯</span>)+消炎之劑. 兼證: 가슴 답답(<span class="pt">神門</span>·<span class="pt">內關</span>), 소화불량(<span class="pt">合谷</span>·<span class="pt">足三里</span>), 小腸火 多(小腸經 火穴 瀉).</li>
+      <li><strong>關格 (토하려 하나 못 토하고, 설사하려 하나 못 함):</strong> 대표 처방 <span class="rx">藿香正氣散</span>. 鍼: <strong>膕部 先出血</strong><em>(『針灸大成』<span class="fn-ref">21</span>)</em> + 通胃腑(<span class="pt">合谷</span>·<span class="pt">足三里</span>, 子午搗臼法 — 통증 있다고 運氣法 금지). <em>※ 食滯 泄瀉: <span class="pt">合谷</span>·<span class="pt">足三里</span>·<span class="pt">天樞</span>(대장질환 최다용).</em></li>
+    </ul>
+  </div>
+  <div class="fn-note"><strong>주19·20·21)</strong> 모두 『針灸大成』의 내용.</div>
+  <p><strong>手技法의 필요성:</strong> 穴=藥, 鍼處方=君臣佐使, 主穴=君藥. 자극법은 ① 전체 뜻 ② 자구 뜻 ③ 조작법 ④ 적응증 ⑤ 요혈을 알아야 한다.</p>
+
+  <!-- 通關四法 -->
+  <h3 id="sugi-tongguan">▶ 通關四法 (一名 中風補瀉四法)</h3>
+  <p><strong>靑龍擺尾法 · 白虎搖頭法 · 蒼龜探穴法 · 赤鳳迎源法</strong> — <strong>中風疾患</strong>에 가장 많이 사용하는 자극법.<br>
+  <em>기본 補瀉 비율:</em> 虛→補(9陽數·大指進), 實→瀉(6陰數·大指退), 補&gt;瀉(先9 後6, 6:4·8:2·9:1), 瀉&gt;補(先6 後9).</p>
+
+  <h4>⑥ 靑龍擺尾法 (補法 — 偏補行氣)</h4>
+  <ul>
+    <li><strong>適應症:</strong> ① <strong>關節諸痛 (虛證)</strong> <em>(cf. 슬관절은 通關交經法)</em> ② <strong>中風虛證·중풍 후유증(左癱右瘓, 不仁·痲痺)</strong> — 諸經의 氣를 관절 부위에 주입.</li>
+    <li><strong>방법:</strong> 得氣 부위까지 <strong>直刺入</strong> → 鍼柄을 病所 반대방향으로 눕혀(倒鍼頭) 휘게 한 채<span class="fn-ref">22</span> 한 번은 左, 한 번은 右로 반원을 그리며(배 꼬리 키 흔들듯, 朝病轉鍼似捩舵) 9回×3度=27回(9~81회 가능).</li>
+    <li><strong>中風 陽經絡 선택 (中風七處穴):</strong> 胃經(濕生痰 제거), 膽經(肝主風의 표리경), 膀胱經(유일하게 腦로 絡).</li>
+    <li><strong>교수님 중풍 응급/후유증 순서:</strong> 先 手厥陰心包經 → 後 足太陽膀胱經 <strong>膕部位 출혈</strong> → <strong>十宣穴</strong>(血病[牛黃淸心丸]은 血臟器부터, 氣病[麝香蘇合元]은 氣臟器부터). 靑龍擺尾法은 <strong>깨어난 후</strong> 不仁·痲痺 시 사용. <strong>위에서 아래로</strong> 놓는 것이 기본 (先 <span class="pt">申脈</span>[陽蹻脈 기시혈], 後 기타혈).</li>
+    <li><strong>要穴:</strong> <span class="pt">足三里</span>, <span class="pt">懸鍾</span>, <span class="pt">條口</span>, <span class="pt">陽陵泉</span>, <span class="pt">中脘</span>, <span class="pt">關元</span>, <span class="pt">翳風</span>(風을 막는 穴), <span class="pt">申脈</span>.</li>
+  </ul>
+  <div class="fn-note"><strong>주22)</strong> 鍼柄을 구부린 채 반원을 그리는 것.</div>
+
+  <div class="diagram-box">
+    <div class="diagram-title">도해 5. 靑龍擺尾法 倒鍼頭(○) vs 斜刺(×) 및 一左一右 반원 회전</div>
+    <svg viewBox="0 0 640 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="청룡파미법 도침두 및 반원 도해">
+      <!-- Correct: Straight insert then tilt -->
+      <text x="115" y="20" text-anchor="middle" font-size="12.5" font-weight="800" fill="#059669">○ 올바른 倒鍼頭 (直刺 후 눕힘)</text>
+      <line x1="25" y1="85" x2="210" y2="85" stroke="#64748b" stroke-width="1.5"/>
+      <ellipse cx="115" cy="122" rx="28" ry="12" fill="#d1fae5" stroke="#059669" stroke-dasharray="3,2"/>
+      <text x="115" y="150" text-anchor="middle" font-size="11" fill="#065f46">穴 범위 유지 → 病所 ↗</text>
+      <line x1="115" y1="40" x2="115" y2="122" stroke="#94a3b8" stroke-dasharray="3,3" stroke-width="1.5"/>
+      <line x1="72" y1="52" x2="115" y2="122" stroke="#1b4d3e" stroke-width="3"/>
+      <text x="175" y="55" font-size="12" font-weight="700" fill="#059669">↗ 病所方向</text>
+
+      <!-- Wrong: Oblique miss -->
+      <text x="330" y="20" text-anchor="middle" font-size="12.5" font-weight="800" fill="#dc2626">× 잘못된 斜刺 (穴 범위 이탈)</text>
+      <line x1="240" y1="85" x2="425" y2="85" stroke="#64748b" stroke-width="1.5"/>
+      <ellipse cx="330" cy="122" rx="28" ry="12" fill="#fee2e2" stroke="#dc2626" stroke-dasharray="3,2"/>
+      <line x1="295" y1="45" x2="375" y2="128" stroke="#dc2626" stroke-width="2.5"/>
+      <text x="330" y="150" text-anchor="middle" font-size="11" fill="#b91c1c">穴 범위를 벗어남 (×)</text>
+
+      <!-- Semicircle swing -->
+      <line x1="445" y1="20" x2="445" y2="150" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+      <text x="542" y="20" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1d4ed8">一左一右 반원 흔들기 (3×9=27)</text>
+      <path d="M 488,108 A 54,54 0 0,1 596,108" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+      <polygon points="596,108 589,98 601,100" fill="#1d4ed8"/>
+      <path d="M 592,118 A 50,50 0 0,0 492,118" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-dasharray="4,2"/>
+      <polygon points="492,118 499,108 487,110" fill="#ea580c"/>
+      <text x="542" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">↻ 一左</text>
+      <text x="542" y="142" text-anchor="middle" font-size="12" font-weight="700" fill="#ea580c">↺ 一右</text>
+    </svg>
+  </div>
+
+  <h4>⑦ 白虎搖頭法 (瀉法 — 偏瀉行血)</h4>
+  <ul>
+    <li><strong>適應症:</strong> 주로 <strong>中風實證</strong>, 반신불수·不仁(痲痺).</li>
+    <li><strong>방법:</strong> 호랑이가 고개를 좌우로 흔들듯(行船櫓), 목적부위 자침 후 鍼柄을 <strong>직선상에서 좌우로 흔듦 (6陰數)</strong>. <em>欲前按後 後按前</em> — 병이 앞·위에 있으면 뒤쪽을 누르고 흔들고, 뒤·아래에 있으면 앞쪽을 누르고 흔들어 氣를 병소로 유도.</li>
+    <li><em>비교:</em> 靑龍擺尾(반원, 9陽數, 中風虛證) vs 白虎搖頭(직선 좌우, 6陰數, 中風實證).</li>
+  </ul>
+
+  <h4>⑧ 蒼龜探穴法 (補法 — 疏氣 · 補氣, 最强刺戟)</h4>
+  <ul>
+    <li><strong>適應症:</strong> 一切 <strong>風冷疾</strong>(손발이 아주 찬 冷痲痺, 중풍 편마비 중 냉마비). 엄청나게 아프나 마비 환처에 탁월.</li>
+    <li><strong>방법 (三進一退 如鑽剔):</strong> 鍼尖을 병소로 향하게 倒臥한 뒤, <strong>1/3씩 3번에 걸쳐 刺入 → 한 번에 皮下까지 후퇴</strong>를 <strong>上(병소) → 下 → 左 → 右</strong> 4방향으로 시행 (거북이가 땅속을 파고드는 형상).</li>
+  </ul>
+
+  <h4>⑨ 赤鳳迎源法 (瀉法 — 飛經走氣)</h4>
+  <ul>
+    <li><strong>適應症:</strong> <strong>膝關節疾患</strong>에 주로 사용 (靑龍擺尾法과 합용 시 <strong>㉓ 通關交經法</strong>).</li>
+    <li><strong>조작 10단계:</strong>
+      <ol>
+        <li><strong>地→天→人 3층 승강:</strong> 地部 刺入(得氣) → 天部로 引提(陰氣 배출, 得氣) → 人部로 復進(陽氣 유입, 得氣)하여 陰陽調和.</li>
+        <li><strong>手技는 人部에서 시행</strong>.</li>
+        <li><strong>上下左右飛旋圍:</strong> 1上(↑) · 2下(↓) · 3左(←) · 4右(→) → 원으로 돌림(○↷).</li>
+        <li><strong>隨病刮鍼能移痛:</strong> 病在上→엄지손톱으로 鍼柄을 위로(↑) 긁음 / 病在下→아래로(↓) 긁음.</li>
+        <li><strong>攣急刮切循經頻:</strong> 動氣針法 — 환처를 움직이거나 안마(마사지)해 줌 (약 1/3 이상 효과 증대).</li>
+        <li><strong>放鍼一時又起鍼:</strong> 잠깐 留針(약 30분) 후 鍼柄을 좌우로 비벼 <strong>緊不緊</strong> 확인.</li>
+        <li><strong>緊則瀉九又補六 / 不緊瀉六仍補九:</strong> 邪氣·正氣 비중 판별 후 1회만 시행.</li>
+        <li><strong>大指退 후 한 번 흔듦</strong> → <strong>上病吸退 下病呼</strong>(病在上은 吸에, 病在下는 呼에 拔針).</li>
+      </ol>
+    </li>
+  </ul>
+
+  <div class="diagram-box">
+    <div class="diagram-title">도해 6. 赤鳳迎源法 3층 승강(地→天→人) · 4방향 飛旋圍 · 刮鍼</div>
+    <svg viewBox="0 0 650 175" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="적봉영원법 도해">
+      <!-- Left: 3 layers -->
+      <text x="115" y="18" text-anchor="middle" font-size="12" font-weight="800" fill="#1b4d3e">① 地→天→人 승강</text>
+      <rect x="20" y="30" width="150" height="36" fill="#dbeafe" stroke="#93c5fd"/><text x="180" y="53" font-size="12" font-weight="700" fill="#1e3a8a">天</text>
+      <rect x="20" y="66" width="150" height="36" fill="#d1fae5" stroke="#6ee7b7"/><text x="180" y="89" font-size="12" font-weight="700" fill="#065f46">人</text>
+      <rect x="20" y="102" width="150" height="36" fill="#ffedd5" stroke="#fdba74"/><text x="180" y="125" font-size="12" font-weight="700" fill="#9a3412">地</text>
+      <!-- Arrows 1,2,3 -->
+      <line x1="52" y1="34" x2="52" y2="128" stroke="#dc2626" stroke-width="2.5"/>
+      <polygon points="52,134 47,124 57,124" fill="#dc2626"/>
+      <text x="52" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">①</text>
+
+      <line x1="95" y1="130" x2="95" y2="42" stroke="#2563eb" stroke-width="2.5"/>
+      <polygon points="95,35 90,45 100,45" fill="#2563eb"/>
+      <text x="95" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">②</text>
+
+      <line x1="138" y1="38" x2="138" y2="86" stroke="#059669" stroke-width="2.5"/>
+      <polygon points="138,93 133,83 143,83" fill="#059669"/>
+      <text x="138" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">③(人部)</text>
+
+      <!-- Middle: 4 directions + swirl -->
+      <text x="345" y="18" text-anchor="middle" font-size="12" font-weight="800" fill="#1b4d3e">③ 上下左右 飛旋圍</text>
+      <circle cx="315" cy="90" r="6" fill="#1b4d3e"/>
+      <line x1="315" y1="80" x2="315" y2="46" stroke="#1b4d3e" stroke-width="2"/><polygon points="315,40 311,48 319,48" fill="#1b4d3e"/>
+      <text x="315" y="34" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">1上</text>
+      <line x1="315" y1="100" x2="315" y2="132" stroke="#1b4d3e" stroke-width="2"/><polygon points="315,138 311,130 319,130" fill="#1b4d3e"/>
+      <text x="315" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">2下</text>
+      <line x1="305" y1="90" x2="270" y2="90" stroke="#1b4d3e" stroke-width="2"/><polygon points="264,90 272,86 272,94" fill="#1b4d3e"/>
+      <text x="248" y="94" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">3左</text>
+      <line x1="325" y1="90" x2="360" y2="90" stroke="#1b4d3e" stroke-width="2"/><polygon points="366,90 358,86 358,94" fill="#1b4d3e"/>
+      <text x="382" y="94" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">4右</text>
+      <text x="415" y="95" font-size="16" font-weight="800" fill="#ea580c">⇒ ○↷</text>
+
+      <!-- Right: Scraping needle -->
+      <line x1="472" y1="20" x2="472" y2="155" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+      <text x="560" y="18" text-anchor="middle" font-size="12" font-weight="800" fill="#1b4d3e">④ 隨病刮鍼</text>
+      <rect x="498" y="42" width="125" height="44" rx="7" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="560" y="61" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">病在上 ↑</text>
+      <text x="560" y="78" text-anchor="middle" font-size="11" fill="#475569">鍼柄을 위로 긁음</text>
+      <rect x="498" y="98" width="125" height="44" rx="7" fill="#fef3eb" stroke="#fdba74"/>
+      <text x="560" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412">病在下 ↓</text>
+      <text x="560" y="134" text-anchor="middle" font-size="11" fill="#475569">鍼柄을 아래로 긁음</text>
+    </svg>
+  </div>
+
+  <!-- ㉓ 通關交經法 -->
+  <h3 id="sugi-23a">㉓ 通關交經法 (先補後瀉法)</h3>
+  <div class="poem-block">
+    <div class="poem-line"><span class="poem-hanja">先用靑龍後赤鳳 / 先補後瀉手法妙</span><span>먼저 靑龍擺尾法, 후에 赤鳳迎源法을 쓰는 先補後瀉法</span></div>
+    <div class="poem-line"><span class="poem-hanja">關節宣痛氣自流 / 關節諸痛效如神</span><span><strong>膝關節疾患</strong>에 특효</span></div>
+  </div>
+  <div class="case-card">
+    <div class="box-title">膝關節疾患 변증 · 처방 · 임상 예</div>
+    <ul>
+      <li><strong>刺法 원칙:</strong> 繆刺法(左病右治·右病左治) 사용. 健側: <span class="pt">二陵泉</span>(陽陵泉·陰陵泉), <span class="pt">足三里</span> / 患側: <span class="pt">足三里</span>(引經 목적, 實則瀉 虛則補). 물이 잡힌 경우(痰飮) → 二陵泉 + 소화불량·식적 시 加 <span class="pt">合谷</span>, 痰飮 加 <span class="pt">中脘</span>.</li>
+      <li><strong>病因 3가지:</strong> ① 肝腎虛(退行性) ② 痰飮(濕性 부종 — 홍씨비전에 胃腸藥으로 고친 예 있음<span class="fn-ref">23</span>) ③ 濕痺(외상 없이 부음).</li>
+      <li><strong>臟器 &amp; 처방:</strong> 膝은 肝之府(<span class="rx">加味四物湯</span>), 肝腎(<span class="rx">雙活湯</span> — 雙和湯 가미방, 퇴행성 肝腎虛엔 <span class="rx">大防風湯</span>).</li>
+      <li><strong>經絡별:</strong> 膝內廉(足太陰·肝·腎 → <span class="pt">陰陵泉</span>) / 膝中(足陽明 → <span class="pt">足三里</span>) / 膝外廉(足少陽 → <span class="pt">陽陵泉</span>) / 膝後(膕中 → 足太陽).</li>
+      <li><strong>임상 예:</strong> 걷지 못할 정도로 무릎이 부은 고등학생 → 通關交經法 사용. <em>※ 할머니 등 허약 노인에겐 센 자극 금지(경락소통 목적만).</em></li>
+    </ul>
+  </div>
+  <div class="fn-note"><strong>주23)</strong> 足陽明胃經이 膝中을 지나므로 胃腸藥으로 治.</div>
+  <p><strong>시술 10단계:</strong> ① 목적부위 直刺入 → ② 鍼柄 반원 그리기(↻/↺, 병증 따라 크기 조절) → ③ 地→天→人 승강 → ④ 1上·2下·3左·4右 → ⑤ 飛旋圍(○↷) → ⑥ 隨病刮鍼(↑/↓) → ⑦ 患部 動氣·안마(남녀 교차 陰陽調和) → ⑧ 휴식/반복 → ⑨ 緊則 瀉九補六 / 不緊則 瀉六補九 → ⑩ 病在上 吸拔針(정기 보존), 病在下 呼拔針.</p>
+
+  <!-- ⑩⑪ 龍虎交戰法 -->
+  <h3 id="sugi-10">⑩⑪ 龍虎交戰法</h3>
+  <p>용과 호랑이가 서로 다투는 형상. <strong>적응증:</strong> ① <strong>寒熱往來</strong>가 규칙적인 질병(<strong>瘧疾</strong> 등) ② <strong>上盛下虛(제1법)</strong> 或 <strong>上虛下實(제2법)</strong>로 인한 제반 疼痛 (열·한 수반 두통). <em>목적: 疏通經氣로 止痛.</em></p>
+  <div class="key-box">
+    <div class="box-title">『東醫寶鑑』 頭痛門 핵심</div>
+    <ul>
+      <li>모든 頭痛疾患은 <strong>上盛下虛</strong>에 의해 생긴다 (上盛=痰涎·風火 / 下虛=氣血不足).</li>
+      <li>제1법의 下虛 → 주로 <strong>腎虛證</strong> / 제2법의 上虛 → 주로 <strong>肝虛證</strong>.</li>
+    </ul>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <caption>龍虎交戰法 제1법 vs 제2법 비교</caption>
+      <thead><tr><th>구분</th><th>第一法 (先補後瀉法)</th><th>第二法 (先瀉後補法)</th></tr></thead>
+      <tbody>
+        <tr><th>적응증</th><td>① 寒熱往來 뚜렷 ② <strong>上盛下虛</strong> ③ <strong>先寒後熱</strong> (寒邪로 인한 熱證, 감기 두통, 瘧疾·食瘧)</td><td>① 寒熱往來 뚜렷 ② <strong>上虛下實</strong> ③ <strong>先熱後寒</strong> (熱邪로 인한 寒證, 胃熱 甚한 齒痛 등)</td></tr>
+        <tr><th>시술 순서</th><td><strong>先淺九數氣滿後</strong> (淺部 大指進 9陽數 반복 → 氣滿)<br>→ <strong>更深六數又氣滿</strong> (深部 大指退 6陰數 반복 → 氣滿)<br>→ <strong>徐徐出鍼 急按穴</strong> (서서히 빼고 급히 막음)</td><td><strong>先深六數氣滿後</strong> (深部 大指退 6陰數 반복 → 氣滿)<br>→ <strong>更淺九數又氣滿</strong> (淺部로 빼서 大指進 9陽數 반복 → 氣滿)<br>→ <strong>徐徐出鍼 慢按穴</strong> (서서히 빼고 막지 않음)</td></tr>
+        <tr><th>임상 예</th><td>風寒 疼痛: <span class="pt">外關</span>·<span class="pt">臨泣</span>(경락소통) + 타혈 龍虎交戰 제1법</td><td>胃熱 齒痛: 제2법 <em>(cf. 한열왕래 없는 치통 二間穴 → 運氣法)</em></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ⑫ 龍虎交騰法 -->
+  <h3 id="sugi-12">⑫ 龍虎交騰法 (補瀉兼用法)</h3>
+  <p>陰陽이 싸우지 않고 서로 세과시하는 형상. <strong>적응증:</strong> <strong>眼赤腫 (麥粒腫, 유행성결막염 등)</strong>에 최다용.</p>
+  <div class="poem-block">
+    <div class="poem-line"><span class="poem-hanja">眼赤腫痛用何法 / 龍虎交騰法最妙</span><span>눈의 충혈·종통에 최고 효과</span></div>
+    <div class="poem-line"><span class="poem-hanja">大指進前鍼頭左 / 大指退後鍼頭右 / 一左一右三九數</span><span>반원이 아니라 <strong>원</strong>을 그림 (9번=1度, 3×9)</span></div>
+    <div class="poem-line"><span class="poem-hanja">推前入內大指彈 / 按而提之其氣行 / 未應再旋亦無妨</span><span>기 미달 시 재회전</span></div>
+  </div>
+  <div class="diagram-box">
+    <div class="diagram-title">도해 7. 龍虎交騰法 원운동 회전 방향</div>
+    <svg viewBox="0 0 560 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="용호교등법 원운동 도해">
+      <circle cx="110" cy="60" r="36" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="180 46"/>
+      <polygon points="146,56 140,66 151,65" fill="#1d4ed8"/>
+      <text x="110" y="64" text-anchor="middle" font-size="13" font-weight="800" fill="#1d4ed8">↻ 一左</text>
+      <text x="165" y="45" font-size="12.5" font-weight="700" fill="#1d4ed8">一左: 大指進 (자극을 위쪽으로)</text>
+
+      <circle cx="390" cy="60" r="36" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="180 46"/>
+      <polygon points="354,56 349,65 360,66" fill="#dc2626"/>
+      <text x="390" y="64" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">↺ 一右</text>
+      <text x="165" y="75" font-size="12.5" font-weight="700" fill="#dc2626">一右: 大指退 (자극을 아래쪽으로)</text>
+      <text x="165" y="102" font-size="11.5" fill="#57605a">※ 반원이 아니라 원을 그리는 형식을 취함</text>
+    </svg>
+  </div>
+  <div class="case-card">
+    <div class="box-title">眼病(결막염 · 맥립종) &amp; 감기 처방 임상 예</div>
+    <ul>
+      <li><strong>유행성결막염:</strong> 반드시 患部 주위혈(標證) 먼저 자침 — <span class="pt">太陽穴</span>(최다용, 膽·外 — 提氣法 또는 點刺出血, <em>龍虎交騰法 불가</em>), <span class="pt">攢竹</span>(膀胱·內), <span class="pt">承泣</span>(胃·下). 그다음 四肢 本部혈(肝熱 <span class="pt">太衝</span>, 陽明熱 <span class="pt">合谷</span>, 肝·大腸經 火穴 瀉)에 <strong>龍虎交騰法</strong> 사용.</li>
+      <li><strong>麥粒腫:</strong> 眼瞼은 모두 脾 소속. 主穴 脾 井穴(<span class="pt">隱白</span>, 提氣法 泄熱) + 上瞼(太陽)→手太陽 <span class="pt">後谿</span>(龍虎交騰法) / 下瞼(陽明)→手陽明 滎·兪穴 / 目內眥(心·心包)→手掌間穴(소화불량자, 龍虎交騰法). <em>※ <span class="pt">間使</span>·<span class="pt">後谿</span>: 모든 寒熱往來 최다용.</em></li>
+      <li><strong>기관지가 약해 감기 걸린 경우:</strong> 標證이므로 <span class="rx">六味</span>가 아닌 해열 목적 <span class="rx">敗毒散</span>(柴胡·前胡·羌活·獨活·桔梗·枳殼·川芎·赤茯苓·甘草·人蔘 各一錢 — 各一錢은 의사가 알아서 君藥을 정하라는 의미).</li>
+    </ul>
+  </div>
+
+  <!-- ⑬ 燒山火法 -->
+  <h3 id="sugi-13">⑬ 燒山火法 (補法)</h3>
+  <p>김경식 교수님이 手技法을 배우게 된 직접적 계기가 된 수기법. <strong>적응증:</strong> 一切의 <strong>冷證, 冷積</strong><span class="fn-ref">24</span>, <strong>體溫低下</strong><span class="fn-ref">25</span> (부분적 冷[상·하복부, 膝冷症], 전신적 冷[수족냉], 癱瘓頑痲及冷痺, 遍身走痛寒瘧等).</p>
+  <div class="fn-note"><strong>주24)</strong> 배가 차고 살살 아프다. &nbsp; <strong>주25)</strong> 전체적·부분적으로 지속적으로 寒하거나 熱한 것 (寒熱往來가 아님).</div>
+  <div class="case-card">
+    <div class="box-title">冷積 상용 처방 &amp; 陰極似陽 臨床例</div>
+    <ul>
+      <li><strong>상용 방제:</strong> <span class="rx">理中湯</span>(완전한 冷積) / <span class="rx">厚朴溫中湯</span>(寒邪가 太陰 상복부·위부 침입) / <span class="rx">桂薑養胃湯</span>(冷積 兼 소화기능 이상, 蒼朮 代 白朮).</li>
+      <li><strong>陰極似陽 임상 예:</strong> 열이 펄펄 끓어 附子 사용이 의심될 때 <span class="pt">中脘</span>에 燒山火法을 시험해 보니 30분 후 배의 熱證이 사라지고 싸늘해져 陰極似陽임을 확신하고 <span class="rx">附子理中湯</span>을 투여.</li>
+    </ul>
+  </div>
+  <div class="poem-block">
+    <div class="poem-line"><span class="poem-hanja">一切冷症燒山火 / 先淺入鍼九陽數</span><span>① 목표 1寸이면 5分(1/2) 미만 刺入 → 大指進 9陽數 → 得氣(氣滿)</span></div>
+    <div class="poem-line"><span class="poem-hanja">得氣入深又九數</span><span>② 침을 꽉 잡고 서서히 목적부위까지 刺入 → 9陽數 → 氣滿</span></div>
+    <div class="poem-line"><span class="poem-hanja">氣滿倒鍼呵五口</span><span>③ 倒鍼(病所 반대방향, 中脘은 倒鍼 안 함) + 환자에게 힘있게 5번 내불게 함</span></div>
+    <div class="poem-line"><span class="poem-hanja">隨吸慢提急按穴 / 一身熱氣通如火</span><span>④ 가볍게 잡고 <strong>吸을 따라</strong> 빼며 급히 穴을 막음 → 불처럼 뜨거워짐</span></div>
+  </div>
+  <ul>
+    <li><strong>주요 취혈:</strong> 上腹部 冷→<span class="pt">中脘</span>(四肢厥冷 제일) / 下腹部 冷·冷에 의한 불임→<span class="pt">關元</span> / 膝冷證→<span class="pt">足三里</span>(肝腎虛 겸비 시 타혈 일반 보법, 足三里만 燒山火) / 손발바닥 냉→<span class="pt">中脘</span>+<span class="pt">足三里</span> / 위급 사지냉→臍部 間接灸.</li>
+  </ul>
+
+  <!-- ⑭ 透天凉法 -->
+  <h3 id="sugi-14">⑭ 透天凉法 (瀉法)</h3>
+  <p><strong>적응증:</strong> 一切 <strong>熱性疾患</strong> (① 邪氣 熱 ② 相火 熱 — 편도선염 <span class="rx">淸火補陰湯</span> ③ 장부경락 사기 火; 風痰壅盛 中風, 喉風, 癲狂, 瘧疾, 單熱).</p>
+  <div class="poem-block">
+    <div class="poem-line"><span class="poem-hanja">先深得氣行六數</span><span>목적부위의 <strong>倍 이상 깊이</strong> 刺入 → 得氣 → 大指退 6陰數 → 凉氣 지각</span></div>
+    <div class="poem-line"><span class="poem-hanja">漸退還到高天部 / 再行六數氣滿後</span><span>목적부위(처음 절반, 高天部)까지 서서히 빼 올림 → 6陰數 재시행</span></div>
+    <div class="poem-line"><span class="poem-hanja">六吸六口徐徐提</span><span>입으로 길게 6번 심호흡(六吸六口) → 서서히 발침(徐徐提)하여 熱邪 배출</span></div>
+  </div>
+  <ul>
+    <li><strong>임상 응용:</strong> 감기(<span class="pt">外關</span>), 腹部熱證(<span class="pt">中脘</span>), 머리 발열(<span class="pt">合谷</span>), 中風(<span class="pt">陽陵泉</span>·<span class="pt">懸鍾</span>), 足心熱(노인 相火 → <span class="pt">足臨泣</span>·<span class="pt">太白</span>·반대쪽 <span class="pt">湧泉</span>).</li>
+  </ul>
+
+  <!-- ⑲ 龍虎升降法 -->
+  <h3 id="sugi-19">⑲ 龍虎升降法 (先補後瀉法)</h3>
+  <p><strong>적응증:</strong> <strong>虛實이 兼한 모든 疼痛</strong> (氣滯疼痛, 寒熱往來, 痲木, 腰痛, 腹痛, 嘔吐 등 — 『方藥合編』 中統 해당). <em>(cf. 運氣法은 완전한 實證 동통)</em></p>
+  <ul>
+    <li><strong>용어 주의 (『針經指南』 氣血問答論):</strong> 左 = 拇指가 上進(補) / 右 = 拇指가 下退(瀉).</li>
+    <li><strong>조작법 (前撚入鍼又前撚 / 得氣轉鍼向左右):</strong> 體表 통과 후 右手 大指進<span class="fn-ref">26</span>하며 목적부위 刺入 → 大指退<span class="fn-ref">27</span> 후 得氣 → 右手만으로 <strong>大指進·大指退 교대 반복</strong> (교수님은 上下交合을 위해 進退 반복 사용 / 다른 설은 進九退六 교대).</li>
+    <li>예) 肺氣不足 痲木(<span class="rx">補中益氣湯</span>), 食指痲木(胃中 濕痰瘀血).</li>
+  </ul>
+  <div class="fn-note"><strong>주26)</strong> 右手의 大指進. &nbsp; <strong>주27)</strong> 右手와는 반대가 됨, 즉 右手의 大指退와 같다.</div>
+
+  <!-- ㉓ 迎隨補瀉鍼法 類型 3種 -->
+  <h3 id="sugi-23b">㉓ 迎隨補瀉鍼法 類型 3種 (迎隨補瀉法)</h3>
+  <p>第1型(針尖 방향) · 第2型(남녀 반대) · 第3型(刺戟方法). <strong>거의 虛證에 사용</strong> (특히 <strong>腎虛腰痛</strong>에 특효!).</p>
+  <ul>
+    <li><strong>4대 원칙:</strong> ① 左右 반드시 동시 자침 ② 男左女右 ③ 男子 午前 左側(=女子 午後 左側) 기준 ④ 午前·午後 補瀉 반대 (午前: 流注방향, 午後: 역방향).</li>
+    <li><strong>이유:</strong> 男子 氣는 早(午前)在上·晩(午後)在下, 女子 氣는 早在下·晩在上이므로 남녀·오전오후가 相反.</li>
+    <li><strong>자극방법 (男女 불문):</strong> 進者(流注방향)는 從呼 大指進 / 退者(流注역방향)는 從吸 大指退. <strong>補法은 무조건 9數, 瀉法은 무조건 6數</strong>.</li>
+  </ul>
+
+  <div class="table-wrap">
+    <table>
+      <caption>迎隨補瀉 ① 足三里(下行) 刺鍼 방향표</caption>
+      <thead>
+        <tr><th rowspan="2">穴</th><th colspan="3">男</th><th rowspan="2">시간</th><th colspan="3">女</th></tr>
+        <tr><th>補瀉</th><th>左</th><th>右</th><th>補瀉</th><th>左</th><th>右</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="tc" rowspan="4"><strong>足三里</strong><br>(下行)</td><td class="tc">補</td><td class="tc">↓</td><td class="tc">↑</td><td class="tc" rowspan="2"><strong>午前</strong></td><td class="tc">補</td><td class="tc">↑</td><td class="tc">↓</td></tr>
+        <tr><td class="tc">瀉</td><td class="tc">↑</td><td class="tc">↓</td><td class="tc">瀉</td><td class="tc">↓</td><td class="tc">↑</td></tr>
+        <tr><td class="tc">補</td><td class="tc">↑</td><td class="tc">↓</td><td class="tc" rowspan="2"><strong>午後</strong></td><td class="tc">補</td><td class="tc">↓</td><td class="tc">↑</td></tr>
+        <tr><td class="tc">瀉</td><td class="tc">↓</td><td class="tc">↑</td><td class="tc">瀉</td><td class="tc">↑</td><td class="tc">↓</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <caption>迎隨補瀉 ② 陽經(足三里) · 陰經(三陰交) 동시 사용 (男子 補 기준, 女子는 반대)</caption>
+      <thead><tr><th>陽經</th><th>左</th><th>右</th><th>補 (시간)</th><th>左</th><th>右</th><th>陰經</th></tr></thead>
+      <tbody>
+        <tr><td class="tc" rowspan="2"><strong>足三里</strong> (下行)</td><td class="tc">↓</td><td class="tc">↑</td><td class="tc"><strong>午前</strong></td><td class="tc">↑</td><td class="tc">↓</td><td class="tc" rowspan="2"><strong>三陰交</strong> (上行)</td></tr>
+        <tr><td class="tc">↑</td><td class="tc">↓</td><td class="tc"><strong>午後</strong></td><td class="tc">↓</td><td class="tc">↑</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <caption>迎隨補瀉 ③ 足三里(下行) 補法 자극 상세 (瀉法은 방향·진퇴 반대 및 6數)</caption>
+      <thead><tr><th>구분</th><th>左</th><th>右</th></tr></thead>
+      <tbody>
+        <tr><th rowspan="2">足三里 (下行) 補</th><td class="tc">↓</td><td class="tc">↑</td></tr>
+        <tr><td class="tc">大指進 (從呼) · <strong>9數</strong></td><td class="tc">大指退 (從吸) · <strong>9數</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <caption>迎隨補瀉 ④ 腎虛腰痛 (<span class="pt">委中</span> · <span class="pt">崑崙</span>, <span class="rx">六味地黃湯</span> · <span class="rx">腎氣丸</span> 병용)</caption>
+      <thead>
+        <tr><th rowspan="2">穴</th><th colspan="2">男</th><th rowspan="2">補 (시간)</th><th colspan="2">女</th></tr>
+        <tr><th>左</th><th>右</th><th>左</th><th>右</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="tc"><strong>委中</strong></td><td class="tc">↓</td><td class="tc">↑</td><td class="tc" rowspan="3"><strong>午前</strong></td><td class="tc">↑</td><td class="tc">↓</td></tr>
+        <tr><td class="tc"><strong>崑崙</strong></td><td class="tc">↓</td><td class="tc">↑</td><td class="tc">↑</td><td class="tc">↓</td></tr>
+        <tr><td class="tc"><em>수기</em></td><td class="tc">大指進 9數</td><td class="tc">大指退 9數</td><td class="tc">大指退 9數</td><td class="tc">大指進 9數</td></tr>
+        <tr><td class="tc"><strong>委中</strong></td><td class="tc">↑</td><td class="tc">↓</td><td class="tc" rowspan="3"><strong>午後</strong></td><td class="tc">↓</td><td class="tc">↑</td></tr>
+        <tr><td class="tc"><strong>崑崙</strong></td><td class="tc">↑</td><td class="tc">↓</td><td class="tc">↓</td><td class="tc">↑</td></tr>
+        <tr><td class="tc"><em>수기</em></td><td class="tc">大指退 9數</td><td class="tc">大指進 9數</td><td class="tc">大指進 9數</td><td class="tc">大指退 9數</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="case-card">
+    <div class="box-title">腎虛腰痛 임상 요점</div>
+    <ul>
+      <li>전형적 腎虛腰痛(脈 大而虛)에 <span class="rx">六味地黃湯</span>(<span class="pt">腎兪</span> 압통) / <span class="rx">腎氣丸</span>(<span class="pt">志室</span> 압통)과 함께 迎隨補瀉法을 쓰면 효과가 탁월하다.</li>
+      <li>반대로 瀉法을 쓰면 2~3회차에 환자가 더 지치고 허리가 더 아파진다 (六味 대신 五積散 쓴 격). 교수님은 腎虛腰痛에 迎隨補瀉法을 최우선 활용.</li>
+    </ul>
+  </div>
+  <p><em>※ 지금까지의 手技方法이 臨床에 95% 이상 사용된다.</em></p>
+</section>
+
+<!-- 부록: 당부말씀 -->
+<section class="chapter" id="appendix-advice">
+  <h2>부록 · 김경식 교수님의 당부말씀 및 핵심 임상 요약</h2>
+
+  <h3>1. 藥處方과 鍼處方의 구성법은 항상 같아야 한다</h3>
+  <p>鍼 시술은 의사가 꼭 시행하며 <strong>① 取穴자세·定穴 ② 深度(得氣) ③ 刺戟方法과 刺戟量(9陽數·6陰數)</strong>을 반드시 지킬 것.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>질환별 핵심 補瀉手技法 총정리</caption>
+      <thead><tr><th>질환 / 병증 유형</th><th>핵심 선택 手技法</th></tr></thead>
+      <tbody>
+        <tr><td>疼痛 實證 (外邪 · 經絡鬱滯 · 捻挫)</td><td><strong>運氣法</strong></td></tr>
+        <tr><td>疼痛 虛實 兼證 (氣滯 · 痲木)</td><td><strong>龍虎升降法</strong></td></tr>
+        <tr><td>內傷疾患 (食滯 · 胃痛 · 痰飮)</td><td><strong>子午搗臼法</strong></td></tr>
+        <tr><td>關節炎 (膝關節疾患)</td><td><strong>赤鳳迎源法 · 靑龍擺尾法 (通關交經法)</strong></td></tr>
+        <tr><td>腎虛腰痛</td><td><strong>迎隨補瀉法</strong></td></tr>
+        <tr><td>一切 冷證 / 一切 熱證</td><td><strong>燒山火法</strong> / <strong>透天凉法</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>2. 君藥을 定할 줄 알아야 한다</h3>
+  <ol>
+    <li><strong>구성 약물량이 同量(各一錢)인 경우 — 의사가 君臣佐使를 정하라:</strong>
+      <ul>
+        <li><span class="rx">十全大補湯</span>(各一錢): 氣虛 심함→氣藥&gt;血藥 / 血虛 심함→氣藥&lt;血藥.</li>
+        <li><span class="rx">敗毒散</span>(各一錢): 寒熱往來 심함→<strong>柴胡 爲君</strong> / 熱 심함→<strong>前胡 爲君</strong> / 목 부음→<strong>桔梗 爲君</strong>.</li>
+      </ul>
+    </li>
+    <li><strong>君藥이 3개인 경우 — 예: <span class="rx">烏藥順氣散</span>:</strong>
+      <ul>
+        <li>烏藥(順氣) · 陳皮(順氣 兼 下氣) · 麻黃(發散 順氣) → 項强에는 <strong>烏藥 爲君</strong>, 中風에는 <strong>陳皮 爲君</strong>.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h3>3. 加味의 이유를 설명할 수 있어야 한다 &amp; 4. 기초 분야를 충실히 하라</h3>
+  <ul>
+    <li>여러 증상이 <strong>1개의 證</strong>으로 분류되면 加味 불필요 / <strong>2개의 證</strong>으로 분류되면 加味 或 合方 필요 (예: <span class="rx">藿香正氣散</span>, <span class="rx">五積散</span>[평위산·이진탕 등 포함]).</li>
+  </ul>
+
+  <div class="case-card">
+    <div class="box-title">핵심 3대 증상 변증별 鍼 · 藥 병용 정리 (背痛 · 頭痛 · 怔忡)</div>
+    <div class="tree-box">
+      <div class="tree-row"><span class="tree-key">背痛</span><span>
+        • 太陽寒濕 → <span class="pt">後谿</span>, <span class="pt">申脈</span> — <span class="rx">羌活勝濕湯</span><br>
+        • 腎虛 → <span class="pt">中渚</span> — <span class="rx">六味地黃湯</span><br>
+        • 痰飮 → <span class="pt">豊隆</span>, <span class="pt">中脘</span> — <span class="rx">二陳湯</span><br>
+        <em>※ 경락울체 背痛은 양측 背筋이 찌그러진 경우가 많다.</em>
+      </span></div>
+      <div class="tree-row"><span class="tree-key">頭痛</span><span>
+        • 제일 먼저 놓을 穴: <span class="pt">合谷</span> (頭部는 諸陽之海, 諸陽의 氣 소통 최고)<br>
+        • 因 熱 → 加 <span class="pt">列缺</span> / 因 痰飮 → 加 <span class="pt">豊隆</span> / 因 經絡鬱滯 → 加 <span class="pt">外關</span>, <span class="pt">臨泣</span>
+      </span></div>
+      <div class="tree-row"><span class="tree-key">怔忡</span><span>
+        • 놀래서 온 怔忡 → <span class="rx">加味溫膽湯</span> / <span class="pt">陽陵泉</span>, <span class="pt">神門</span> (臟腑相通論)<br>
+        • 思慮傷脾 심한 怔忡 → <span class="rx">歸脾湯</span> / <span class="pt">神門</span>, 脾經穴 中 一<br>
+        • 心虛熱 怔忡 → <span class="rx">醒心散</span> / <span class="pt">神門</span>, <span class="pt">手三里</span> (水克火 불능)
+      </span></div>
+    </div>
+  </div>
+</section>
+
+  </main>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="맨 위로">↑</button>
+
+<script>
+
+(function() {
+  // Theme toggle
+  const themeBtn = document.getElementById('themeBtn');
+  const savedTheme = localStorage.getItem('chimku_theme');
+  if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
+  themeBtn.addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('chimku_theme', next);
+    themeBtn.textContent = next === 'dark' ? '☀️ 라이트' : '🌙 다크';
+  });
+  if (document.documentElement.getAttribute('data-theme') === 'dark') {
+    themeBtn.textContent = '☀️ 라이트';
+  }
+
+  // Font size control
+  let fsize = parseInt(localStorage.getItem('chimku_fsize') || '16', 10);
+  const applyFont = () => {
+    document.documentElement.style.setProperty('--font-size', fsize + 'px');
+    localStorage.setItem('chimku_fsize', String(fsize));
+  };
+  applyFont();
+  document.getElementById('fontDec').addEventListener('click', () => { if (fsize > 13) { fsize--; applyFont(); } });
+  document.getElementById('fontInc').addEventListener('click', () => { if (fsize < 22) { fsize++; applyFont(); } });
+
+  // Mobile sidebar
+  const sidebar = document.getElementById('sidebar');
+  document.getElementById('menuBtn').addEventListener('click', () => sidebar.classList.toggle('open'));
+  sidebar.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => sidebar.classList.remove('open'));
+  });
+
+  // Back to top
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 400);
+  });
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // Scroll spy for TOC
+  const tocLinks = Array.from(sidebar.querySelectorAll('a[href^="#"]'));
+  const targets = tocLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const spy = () => {
+    let current = targets[0];
+    const scrollPos = window.scrollY + 110;
+    for (const el of targets) {
+      if (el.offsetTop <= scrollPos) current = el;
+    }
+    tocLinks.forEach(a => a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id));
+  };
+  window.addEventListener('scroll', spy, { passive: true });
+  spy();
+
+  // Filter chips
+  const chips = document.querySelectorAll('.filter-chip');
+  const chapters = document.querySelectorAll('.chapter');
+  const partBanners = document.querySelectorAll('.part-banner');
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      chips.forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      const mode = chip.dataset.filter;
+      if (mode === 'all') {
+        chapters.forEach(ch => {
+          ch.classList.remove('filtered-hide');
+          ch.querySelectorAll('[data-block]').forEach(b => b.classList.remove('filtered-hide'));
+        });
+        partBanners.forEach(p => p.classList.remove('filtered-hide'));
+      } else if (mode === 'sugi') {
+        partBanners.forEach(p => p.classList.toggle('filtered-hide', p.id !== 'part-3'));
+        chapters.forEach(ch => {
+          const keep = ch.dataset.part === 'sugi';
+          ch.classList.toggle('filtered-hide', !keep);
+          ch.querySelectorAll('[data-block]').forEach(b => b.classList.remove('filtered-hide'));
+        });
+      } else if (mode === 'cases') {
+        partBanners.forEach(p => p.classList.add('filtered-hide'));
+        chapters.forEach(ch => {
+          const hasCases = ch.querySelectorAll('.case-card').length > 0;
+          ch.classList.toggle('filtered-hide', !hasCases);
+        });
+      } else if (mode === 'tables') {
+        partBanners.forEach(p => p.classList.add('filtered-hide'));
+        chapters.forEach(ch => {
+          const hasTables = ch.querySelectorAll('.table-wrap, .diagram-box').length > 0;
+          ch.classList.toggle('filtered-hide', !hasTables);
+        });
+      }
+    });
+  });
+
+  // Instant Search & Highlight
+  const searchInput = document.getElementById('searchInput');
+  const searchCount = document.getElementById('searchCount');
+  const prevBtn = document.getElementById('searchPrev');
+  const nextBtn = document.getElementById('searchNext');
+  const mainEl = document.getElementById('mainContent');
+  let hits = [];
+  let hitIdx = -1;
+
+  function clearHighlights() {
+    mainEl.querySelectorAll('mark.search-hit').forEach(m => {
+      const parent = m.parentNode;
+      parent.replaceChild(document.createTextNode(m.textContent), m);
+      parent.normalize();
+    });
+    hits = [];
+    hitIdx = -1;
+    searchCount.textContent = '';
+  }
+
+  function highlightTerm(term) {
+    clearHighlights();
+    if (!term || term.length < 1) return;
+    const regex = new RegExp(term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    const walker = document.createTreeWalker(mainEl, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const p = node.parentNode;
+        if (!p || ['SCRIPT', 'STYLE', 'SVG', 'TEXT', 'TSPAN'].includes(p.tagName.toUpperCase())) return NodeFilter.FILTER_REJECT;
+        return regex.test(node.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(node => {
+      const frag = document.createDocumentFragment();
+      let lastIndex = 0;
+      const text = node.nodeValue;
+      regex.lastIndex = 0;
+      let match;
+      while ((match = regex.exec(text)) !== null) {
+        if (match.index > lastIndex) frag.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
+        const mark = document.createElement('mark');
+        mark.className = 'search-hit';
+        mark.textContent = match[0];
+        frag.appendChild(mark);
+        lastIndex = regex.lastIndex;
+      }
+      if (lastIndex < text.length) frag.appendChild(document.createTextNode(text.slice(lastIndex)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    hits = Array.from(mainEl.querySelectorAll('mark.search-hit'));
+    if (hits.length > 0) {
+      hitIdx = 0;
+      focusHit();
+    } else {
+      searchCount.textContent = '0건';
+    }
+  }
+
+  function focusHit() {
+    hits.forEach(h => h.classList.remove('current'));
+    if (hitIdx >= 0 && hitIdx < hits.length) {
+      hits[hitIdx].classList.add('current');
+      hits[hitIdx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      searchCount.textContent = (hitIdx + 1) + '/' + hits.length;
+    }
+  }
+
+  let debounceTimer;
+  searchInput.addEventListener('input', () => {
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(() => highlightTerm(searchInput.value.trim()), 200);
+  });
+  searchInput.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && hits.length > 0) {
+      e.preventDefault();
+      hitIdx = e.shiftKey ? (hitIdx - 1 + hits.length) % hits.length : (hitIdx + 1) % hits.length;
+      focusHit();
+    }
+  });
+  nextBtn.addEventListener('click', () => { if (hits.length) { hitIdx = (hitIdx + 1) % hits.length; focusHit(); } });
+  prevBtn.addEventListener('click', () => { if (hits.length) { hitIdx = (hitIdx - 1 + hits.length) % hits.length; focusHit(); } });
+})();
+
+</script>
+</body>
+</html>
